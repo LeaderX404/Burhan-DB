@@ -1,0 +1,73 @@
+{
+  "tested_commit": "780729eb9d6d7a78d6f69f9678c0ad5223bc7a3f",
+  "workload": {
+    "ledger_events": 12000,
+    "historical_reads_per_trial": 192,
+    "workers": 1,
+    "logical_cpu_count": 1,
+    "timing_unit": "ms"
+  },
+  "pair_columns": [
+    "linear_ms",
+    "indexed_ms"
+  ],
+  "warm": {
+    "scope": "after_snapshot_open_and_index_construction",
+    "pairs": [
+      [
+        2449,
+        42
+      ],
+      [
+        2491,
+        41
+      ],
+      [
+        2745,
+        40
+      ],
+      [
+        3112,
+        36
+      ],
+      [
+        2544,
+        44
+      ]
+    ],
+    "summary": {
+      "trials": 5,
+      "linear_median_ms": 2544,
+      "indexed_median_ms": 41
+    }
+  },
+  "cold": {
+    "scope": "fresh_process_including_snapshot_open_and_index_construction_when_indexed",
+    "pairs": [
+      [
+        3498,
+        3767
+      ],
+      [
+        3627,
+        3290
+      ],
+      [
+        3200,
+        2861
+      ]
+    ],
+    "summary": {
+      "trials": 3,
+      "linear_median_ms": 3498,
+      "indexed_median_ms": 3290
+    }
+  },
+  "correctness": {
+    "historical_results_match_linear": true,
+    "decision_receipts_checked": 8000,
+    "decision_receipts_match": true,
+    "hash_collision_is_disambiguated_by_full_payload": true,
+    "roots_are_explicit_annotations": true
+  }
+}
