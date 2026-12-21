@@ -40,3 +40,6 @@
 /tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-claim-signature-test توثيق-حدث /tmp/bdb-verify
 /tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-chain-signature-test توثيق-سلسلة /tmp/bdb-verify
 ```
+
+اختبار المزامنة والنصاب: `/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-catch-up-test مزامنة /tmp/bdb-verify`.
+اختبار تكامل الطبقات: `/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-cross-layer-test طبقات /tmp/bdb-verify`.
