@@ -1,0 +1,145 @@
+{
+  "revision": "68a893c1cbb8c0f5af8c79c82f48349301a9d44b",
+  "elapsed_ms": 181492,
+  "writers": 6,
+  "readers": 4,
+  "affinity": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "final_generation": 425,
+  "final_events": 851,
+  "ledger_bytes": 121797,
+  "committed_operations_in_load": 424,
+  "verified_idempotent_replays": 21,
+  "unexpected_errors": 0,
+  "expected_conflicts": 72,
+  "adler32_verified": true,
+  "pinned_read_bytes_identical": true,
+  "final_snapshot_sha256": "9d9edd9517ffa6cf862180e6deedbe98b29ca693a3d832bbe61d1db1dd1ae35e",
+  "summary": {
+    "disjoint_commits": {
+      "count": 345,
+      "median_us": 709417,
+      "p95_us": 8918418,
+      "p99_us": 13467116,
+      "max_us": 13649653
+    },
+    "contended_commits": {
+      "count": 79,
+      "median_us": 631029,
+      "p95_us": 9740346,
+      "p99_us": 13250517,
+      "max_us": 13250517
+    },
+    "expected_conflicts": {
+      "count": 72,
+      "median_us": 930835,
+      "p95_us": 9841208,
+      "p99_us": 13316934,
+      "max_us": 13316934
+    },
+    "pinned_reads": {
+      "count": 1446,
+      "median_us": 170504,
+      "p95_us": 795478,
+      "p99_us": 1439780,
+      "max_us": 1710903
+    },
+    "causal_reads": {
+      "count": 482,
+      "median_us": 172736,
+      "p95_us": 870482,
+      "p99_us": 1501954,
+      "max_us": 1627594
+    },
+    "begin_requests": {
+      "count": 633,
+      "median_us": 174193,
+      "p95_us": 765085,
+      "p99_us": 1391264,
+      "max_us": 1746714
+    }
+  },
+  "windows": [
+    {
+      "start_s": 0,
+      "end_s": 30,
+      "completed_requests": 837,
+      "commits": {
+        "count": 237,
+        "median_us": 277869,
+        "p95_us": 1923496,
+        "p99_us": 6465302,
+        "max_us": 6729620
+      }
+    },
+    {
+      "start_s": 30,
+      "end_s": 60,
+      "completed_requests": 547,
+      "commits": {
+        "count": 52,
+        "median_us": 2231939,
+        "p95_us": 5474083,
+        "p99_us": 5736825,
+        "max_us": 5736825
+      }
+    },
+    {
+      "start_s": 60,
+      "end_s": 90,
+      "completed_requests": 475,
+      "commits": {
+        "count": 40,
+        "median_us": 1730147,
+        "p95_us": 10137544,
+        "p99_us": 10888802,
+        "max_us": 10888802
+      }
+    },
+    {
+      "start_s": 90,
+      "end_s": 120,
+      "completed_requests": 438,
+      "commits": {
+        "count": 35,
+        "median_us": 3837541,
+        "p95_us": 11415919,
+        "p99_us": 11437251,
+        "max_us": 11437251
+      }
+    },
+    {
+      "start_s": 120,
+      "end_s": 150,
+      "completed_requests": 395,
+      "commits": {
+        "count": 29,
+        "median_us": 3509297,
+        "p95_us": 10601366,
+        "p99_us": 10635391,
+        "max_us": 10635391
+      }
+    },
+    {
+      "start_s": 150,
+      "end_s": 180,
+      "completed_requests": 355,
+      "commits": {
+        "count": 26,
+        "median_us": 3353221,
+        "p95_us": 3858397,
+        "p99_us": 3862693,
+        "max_us": 3862693
+      }
+    }
+  ],
+  "scope": "isolated synthetic steady mixed load, local backing filesystem; one CLI process per request; excludes production hardware, service traffic and multi-node replication",
+  "published_test_binary_sha256": {
+    "store": "54e589420cd7f5474d486d8b8f45408d9b70acfb00fc8b83a8d65e82dc01decd",
+    "logic": "a2c3a1489394160ae7026b4d4a2368da60d56d34ba9114e454110bbd0f49b5ae"
+  }
+}
