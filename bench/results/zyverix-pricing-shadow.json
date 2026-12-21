@@ -1,0 +1,54 @@
+{
+  "base": "78e162a876fee8ae72946dfa669caf8475fdebaa",
+  "scope": "offline replay of one public origin response; not user traffic",
+  "response_origin": "https://zyverix.fly.dev/api/public/plans",
+  "public_endpoint": "https://zyverix.valcryptia.com/api/zyverix/plans",
+  "public_endpoint_source": "verified_snapshot",
+  "public_source_matches_origin_on_four_plan_prices_and_points": true,
+  "live_origin_captures": 1,
+  "plan_count": 4,
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cpus_allowed": 9,
+  "timing_scope": "local native publisher and helper process startup plus read; not network or queue wait before worker assignment",
+  "results": [
+    {
+      "concurrency": 1,
+      "reads": 512,
+      "exact_matches": 512,
+      "elapsed_us": 2061602,
+      "p50_us": 3618,
+      "p95_us": 6831,
+      "p99_us": 8577,
+      "max_us": 11320
+    },
+    {
+      "concurrency": 4,
+      "reads": 512,
+      "exact_matches": 512,
+      "elapsed_us": 586987,
+      "p50_us": 4206,
+      "p95_us": 7901,
+      "p99_us": 12597,
+      "max_us": 17372
+    },
+    {
+      "concurrency": 16,
+      "reads": 512,
+      "exact_matches": 512,
+      "elapsed_us": 266888,
+      "p50_us": 7461,
+      "p95_us": 14396,
+      "p99_us": 17767,
+      "max_us": 23957
+    }
+  ],
+  "backup_all_reads_byte_identical": true,
+  "backup_replayed_receipt_byte_identical": true,
+  "negative_cases": [
+    "wrong prices reference",
+    "modified reply",
+    "duplicate plan",
+    "sales off",
+    "fallback snapshot"
+  ]
+}
