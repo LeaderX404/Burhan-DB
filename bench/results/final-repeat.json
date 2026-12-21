@@ -1,0 +1,174 @@
+{
+  "mode": "fresh_process_postgres_single_user_warm_filesystem",
+  "mix": "repeat",
+  "requests": 2000,
+  "worlds": 8000,
+  "distinct_request_pairs": 24,
+  "event_count": 48,
+  "output_sha256": "96c2ad10dc8f377fb9d8b0e4a12441f75a3f011e12c9f29fbc4e1e517393c26b",
+  "seed_sha256": "a83639f8d9d76271dab8430e5e6ffdb586412b86907621e47961c8706cd7d4e5",
+  "postgres_version": "postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "affinity_cpu_count": 1,
+  "timing": {
+    "burhan": [
+      {
+        "wall_ns": 1243433972,
+        "peak_rss_kib": 40320
+      },
+      {
+        "wall_ns": 1320611657,
+        "peak_rss_kib": 40320
+      },
+      {
+        "wall_ns": 1264135301,
+        "peak_rss_kib": 40320
+      },
+      {
+        "wall_ns": 1315253610,
+        "peak_rss_kib": 40320
+      },
+      {
+        "wall_ns": 1445235043,
+        "peak_rss_kib": 40320
+      },
+      {
+        "wall_ns": 1299418177,
+        "peak_rss_kib": 40320
+      },
+      {
+        "wall_ns": 1280795138,
+        "peak_rss_kib": 40320
+      },
+      {
+        "wall_ns": 1262119275,
+        "peak_rss_kib": 40320
+      }
+    ],
+    "burhan_memo": [
+      {
+        "wall_ns": 39639061,
+        "peak_rss_kib": 15488
+      },
+      {
+        "wall_ns": 42360697,
+        "peak_rss_kib": 15488
+      },
+      {
+        "wall_ns": 39478101,
+        "peak_rss_kib": 15488
+      },
+      {
+        "wall_ns": 40769346,
+        "peak_rss_kib": 15488
+      },
+      {
+        "wall_ns": 41372395,
+        "peak_rss_kib": 15488
+      },
+      {
+        "wall_ns": 39840347,
+        "peak_rss_kib": 15488
+      },
+      {
+        "wall_ns": 41313347,
+        "peak_rss_kib": 15488
+      },
+      {
+        "wall_ns": 40821298,
+        "peak_rss_kib": 15488
+      }
+    ],
+    "burhan_bands": [
+      {
+        "wall_ns": 47804657,
+        "peak_rss_kib": 15488
+      },
+      {
+        "wall_ns": 51744923,
+        "peak_rss_kib": 15488
+      },
+      {
+        "wall_ns": 57534304,
+        "peak_rss_kib": 15488
+      },
+      {
+        "wall_ns": 48693244,
+        "peak_rss_kib": 15488
+      },
+      {
+        "wall_ns": 53664983,
+        "peak_rss_kib": 15488
+      },
+      {
+        "wall_ns": 49823944,
+        "peak_rss_kib": 15488
+      },
+      {
+        "wall_ns": 49603968,
+        "peak_rss_kib": 15488
+      },
+      {
+        "wall_ns": 48725142,
+        "peak_rss_kib": 15488
+      }
+    ],
+    "postgres": [
+      {
+        "wall_ns": 33860213,
+        "peak_rss_kib": 29612
+      },
+      {
+        "wall_ns": 31782886,
+        "peak_rss_kib": 29588
+      },
+      {
+        "wall_ns": 38221650,
+        "peak_rss_kib": 29596
+      },
+      {
+        "wall_ns": 33675631,
+        "peak_rss_kib": 29588
+      },
+      {
+        "wall_ns": 30338433,
+        "peak_rss_kib": 29588
+      },
+      {
+        "wall_ns": 31073952,
+        "peak_rss_kib": 29596
+      },
+      {
+        "wall_ns": 30462977,
+        "peak_rss_kib": 29588
+      },
+      {
+        "wall_ns": 32202320,
+        "peak_rss_kib": 29480
+      }
+    ]
+  },
+  "summary": {
+    "burhan": {
+      "median_ms": 1290.1066575,
+      "p95_ms_nearest_rank": 1445.235043,
+      "median_peak_rss_kib": 40320.0
+    },
+    "burhan_memo": {
+      "median_ms": 40.795322,
+      "p95_ms_nearest_rank": 42.360697,
+      "median_peak_rss_kib": 15488.0
+    },
+    "burhan_bands": {
+      "median_ms": 49.713956,
+      "p95_ms_nearest_rank": 57.534304,
+      "median_peak_rss_kib": 15488.0
+    },
+    "postgres": {
+      "median_ms": 31.992603,
+      "p95_ms_nearest_rank": 38.22165,
+      "median_peak_rss_kib": 29588.0
+    }
+  }
+}
