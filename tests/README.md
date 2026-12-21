@@ -49,3 +49,5 @@
 - اختبار نشر لقطة جديدة ورفض الكتابة فوق الاسم القائم: `/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-publish-test نشر /tmp/bdb-verify`.
 
 اختبار شجرة B+ وتصادم بصمة الادعاء وتقاطع الجذور: `/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-history-test فهارس`. راجع [دليل فهارس التاريخ](../docs/فهارس-التاريخ.md).
+
+اختبار دليل الحقائق المحفوظ، بما فيه رفض حدث محذوف أو مكرر وطلب متأخر معيب دون خرج جزئي: `/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-cold-history-test دليل-محفوظ /tmp/bdb-cold-history`. [بناء قارئ الفتح البارد](../docs/فهارس-التاريخ.md#دليل-التاريخ-المحفوظ).

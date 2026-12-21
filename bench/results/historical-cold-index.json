@@ -1,0 +1,96 @@
+{
+  "base_commit": "0d02f3890cdc4b789801ed4bd1db832ed79f33af",
+  "workload": {
+    "events": 12000,
+    "requests": 192,
+    "logical_cpus": 1,
+    "snapshot_bytes": 412627,
+    "index_bytes": 77238
+  },
+  "measurement": {
+    "scope": "fresh_process_through_complete_stdout_on_warm_filesystem",
+    "unit": "ns",
+    "same_request_file_on_all_paths": true
+  },
+  "raw_ns": {
+    "linear": [
+      3720175443,
+      3441050389,
+      3404206929,
+      3298078052,
+      3365255357
+    ],
+    "in_memory_index": [
+      2887122087,
+      2861277222,
+      2791165749,
+      2748701145,
+      2809427879
+    ],
+    "persisted_index_native": [
+      19570922,
+      20147610,
+      19445049,
+      20425361,
+      22171391
+    ]
+  },
+  "median_ns": {
+    "linear": 3404206929,
+    "in_memory_index": 2809427879,
+    "persisted_index_native": 20147610
+  },
+  "index_build": {
+    "samples_ns": [
+      2593129065,
+      2574154755,
+      2754131566
+    ],
+    "median_ns": 2593129065
+  },
+  "correctness": {
+    "byte_identical_all_trials": true,
+    "output_sha256": "fb49fa1d81684fe587fe02cdb88abc3253598e99d323c294bb96e140dbdfa90d",
+    "rejected_in_tests": [
+      "missing_posting",
+      "repeated_posting",
+      "wrong_key",
+      "split_duplicate_key_group",
+      "invalid_late_request",
+      "stale_index_with_fewer_events",
+      "truncated_index_without_end"
+    ]
+  },
+  "single_request": {
+    "description": "one missing key at revision 8000 in the same snapshot",
+    "raw_ns": {
+      "linear": [
+        762789046,
+        752226874,
+        787750477,
+        799252111,
+        761893870
+      ],
+      "in_memory_index": [
+        3141732207,
+        3017851125,
+        3069229855,
+        3068004771,
+        2942632061
+      ],
+      "persisted_index_native": [
+        20965514,
+        26196820,
+        22174032,
+        37709465,
+        22139222
+      ]
+    },
+    "median_ns": {
+      "linear": 762789046,
+      "in_memory_index": 3068004771,
+      "persisted_index_native": 22174032
+    },
+    "byte_identical_all_trials": true
+  }
+}
