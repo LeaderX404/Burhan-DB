@@ -1,0 +1,41 @@
+{
+  "etcd_version": "3.6.18",
+  "scope": "isolated loopback only, no production traffic",
+  "native_cluster_tests": {
+    "members": 3,
+    "plain": "pass",
+    "mutual_tls": "pass",
+    "initial_endpoint_stopped": "read and commit succeed through another member",
+    "majority_lost": "no verified read or commit acknowledgement",
+    "missing_guard": "rejected",
+    "mismatched_pinned_cluster_id": "rejected",
+    "regressions": {
+      "snapshot_quorum": "pass",
+      "attestation_chain": "pass",
+      "layers": "pass"
+    }
+  },
+  "transport_fault_lab": {
+    "backend_members": 1,
+    "setup": "local proxy plus direct endpoint",
+    "cases": [
+      {
+        "case": "lost",
+        "status": "already_committed",
+        "exit": 0,
+        "head": 2
+      },
+      {
+        "case": "superseded",
+        "status": "commit_unconfirmed",
+        "exit": 2,
+        "head": 3
+      },
+      {
+        "case": "guard",
+        "head": 1,
+        "rejected_atomically": true
+      }
+    ]
+  }
+}
