@@ -1,0 +1,16 @@
+{
+  "name": "Burhan",
+  "scopeName": "source.burhan",
+  "fileTypes": ["burhan"],
+  "patterns": [
+    {"name": "comment.line.number-sign.burhan", "match": "#[^\\n]*"},
+    {"name": "string.quoted.double.burhan", "begin": "\"", "end": "\"", "patterns": [{"name": "constant.character.escape.burhan", "match": "\\\\."}]},
+    {"match": "^\\s*(دالة)\\s+([\\p{L}_][\\p{L}\\p{M}\\p{N}_]*)", "captures": {"1": {"name": "storage.type.function.burhan"}, "2": {"name": "entity.name.function.burhan"}}},
+    {"name": "keyword.control.burhan", "match": "(?<![\\p{L}\\p{M}\\p{N}_])(?:استورد|اجعل|دالة|أرجع|إن|وإلا|لكل|في|طالما|توقف|نهاية)(?![\\p{L}\\p{M}\\p{N}_])"},
+    {"name": "keyword.operator.word.burhan", "match": "(?<![\\p{L}\\p{M}\\p{N}_])(?:و|أو|ليس)(?![\\p{L}\\p{M}\\p{N}_])"},
+    {"name": "constant.language.burhan", "match": "(?<![\\p{L}\\p{M}\\p{N}_])(?:حق|باطل|لاشيء)(?![\\p{L}\\p{M}\\p{N}_])"},
+    {"name": "support.function.burhan", "match": "(?<![\\p{L}\\p{M}\\p{N}_])(?:اطبع_سطر|اطبع|ارفض|اقرأ|أضف|طول|نوع|نص|مدى|قسم|صل|بدل)(?![\\p{L}\\p{M}\\p{N}_])"},
+    {"name": "constant.numeric.burhan", "match": "(?<![\\p{L}\\p{M}\\p{N}_])(?:0[xX][0-9A-Fa-f]+|[0-9]+(?:\\.[0-9]+)?)(?![\\p{L}\\p{M}\\p{N}_])"},
+    {"name": "punctuation.separator.burhan", "match": "[،,]"}
+  ]
+}
