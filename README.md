@@ -53,7 +53,7 @@ terminal="$(mktemp -d)"
 "$terminal/shipping" تهيئة "$terminal/orders.db"
 "$terminal/shipping" فسر "$terminal/orders.db" 2
 "$terminal/shipping" فسر "$terminal/orders.db" 3
-sh tests/run.sh "$seed"
+/tmp/bdb-test "$seed" /tmp/bdb-base-test أساس
 ```
 
 النسخة ٢ تُرجع «حق» وتشير إلى الفاتورة والجرد. النسخة ٣ تُرجع «باطل» وتشير إلى سجل التصحيح الذي سحب تأكيد الدفع. «باطل» هنا تعني أن شروط القاعدة لم تكتمل حسب السجل، ولا تثبت بمفردها أن الدفع لم يقع.
@@ -84,3 +84,5 @@ sh tests/run.sh "$seed"
 ## الرخصة
 
 [Apache-2.0](LICENSE). الرخصة تخص Burhan-DB، لا مترجم برهان.
+
+بناء المشغّل: [اختبارات برهان الأصلية](tests/README.md).

@@ -25,9 +25,9 @@
 ## التحقق
 
 ```sh
-sh tests/claims.sh /absolute/path/to/seed1
-sh tests/claim-relations.sh /absolute/path/to/seed1
-sh tests/causal-index.sh /absolute/path/to/seed1
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-claim-test ادعاءات
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-branch-test علاقات
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-claim-causal-test أثر-الادعاءات
 ```
 
 يفحص المثال 334 جوابًا مطابقًا للاستعلام المباشر عبر النسخ والرؤوس،
@@ -35,3 +35,5 @@ sh tests/causal-index.sh /absolute/path/to/seed1
 الحكم إلى متناقض. كما يفصل التوابع الراهنة من المستقبلية ويرفض سؤال فهرس
 قديم عن نسخة أحدث منه. لا توجد نتيجة أداء معممة أو فهرسة على القرص
 أو تحديث تزايدي في هذه المرحلة.
+
+بناء المشغّل: [اختبارات برهان الأصلية](tests/README.md).

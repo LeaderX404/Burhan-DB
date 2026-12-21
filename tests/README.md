@@ -1,0 +1,35 @@
+# تشغيل اختبارات Burhan-DB ببرهان
+
+مشغّل الاختبارات مكتوب ببرهان لهدف نواتها Linux x86-64. يطلق كل حالة في عملية منفصلة بوسائط مباشرة وبيئة فارغة؛ لا يستدعي Shell أو Python. يفحص الخرج الدقيق، وحالة الخروج ووجهة رسالة الرفض، وإذن الملفات، وتطابق الإيصالات. الاختبار الذي يفشل يترك سجليه في مجلد الاختبار للفحص، والذي ينجح ينظف مجلده.
+
+## البناء
+
+يلزم توفر بذرة برهان الأصلية ونسخة محلية من **مصادر** برهان تحوي `apps/compiler.burhan` و`linux/x86_64/core.burhan` و`linux/x86_64/compiler_linux.burhan`. لا يغيّر المولّد هذه النسخة ولا ينسخها إلى المستودع. نفّذ الأوامر من جذر `Burhan-DB`، واستبدل المسارين الأولين بمواقعك الفعلية. يجب ألا تكون المخرجات موجودة عند البدء:
+
+```text
+/absolute/path/to/seed1 ولد_نواة_الاختبار.burhan -o /tmp/bdb-core-generator
+/tmp/bdb-core-generator /absolute/path/to/Burhan /tmp/bdb-test-core.burhan
+/absolute/path/to/seed1 /tmp/bdb-test-core.burhan -o /tmp/bdb-test-core
+/tmp/bdb-test-core < tests/مشغل.burhan > /tmp/bdb-test-runner.hex
+/absolute/path/to/seed1 غلف_المشغل.burhan -o /tmp/bdb-test-packer
+/tmp/bdb-test-packer /tmp/bdb-test-runner.hex /tmp/bdb-test
+```
+
+علامتا `<` و`>` لتوصيل الدخل والخرج أثناء البناء، وليستا جزءًا من المشغّل ولا ملفًا برمجيًا مطلوبًا في المستودع. المشغّل الناتج لا يعتمد عليهما:
+
+```text
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-base-test أساس
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-decision-test قرارات
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-claim-test ادعاءات
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-branch-test علاقات
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-causal-test أثر-القرار
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-claim-causal-test أثر-الادعاءات
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-inference-test استدلال
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-replica-test نصاب
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-index-test فهرس
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-capacity-test سعة
+```
+
+- «فهرس» يطابق ٨٠٠٠ إيصالًا ويختبر رفض اللقطات والفهارس غير الصالحة.
+- «سعة» ينتظر جاهزية عملية الاستعلام قبل بدء القياس؛ يقارن ١٠٬٠٠٠ حدث و٢٥ برهانًا تاريخيًا و١٦ جوابًا ساخنًا.
+- اختبارات توقيع L2، وعميل etcd/mTLS، والمقارنة التاريخية مع PostgreSQL لا تزال تستخدم أدوات Python القديمة. لم تُلغ لاختفاء النسب من GitHub.

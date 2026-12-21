@@ -14,5 +14,7 @@
 - هذه قواعد لقضايا معيّنة بأسماء صريحة، وليست SQL عودية أو Datalog ذا متغيرات وربط عام. لا تغيّر الطبقة فهرس القرص أو صيغة الدفتر أو الثقة التشفيرية.
 
 ```sh
-sh tests/inference.sh /absolute/path/to/Burhan/linux/x86_64/seed1
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-inference-test استدلال
 ```
+
+بناء المشغّل: [اختبارات برهان الأصلية](tests/README.md).

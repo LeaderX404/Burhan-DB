@@ -37,5 +37,7 @@ This is a **two-condition benchmark projection**, not a new authoritative databa
 The harness includes indexed reads in its byte-for-byte gate. It times eight separate builds (plus two warmups); build time is **not** included in indexed read time. The read acquires the snapshot and index, checks the source matches, and writes the same output as all earlier variants. Report both files' sizes, and both build and read time. For repeated read-only batches, amortization depends on how often the authoritative snapshot changes.
 
 ```sh
-sh tests/index.sh /absolute/path/to/seed1
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-index-test فهرس
 ```
+
+Build the [native test runner](../tests/README.md) before running this check. The same historical data is available from the [native fixture generator](ترتيب/README.md).

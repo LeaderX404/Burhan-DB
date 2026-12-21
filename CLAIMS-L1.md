@@ -18,11 +18,13 @@
 النسخة المحددة، كما في `ادعاء_اسأل`.
 
 ```sh
-sh tests/claims.sh /absolute/path/to/seed1
-sh tests/claim-relations.sh /absolute/path/to/seed1
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-claim-test ادعاءات
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-branch-test علاقات
 ```
 
 يعزل الاختبار رأسي مراجعتين متفرعتين من قرار واحد، ويعيد «صحيح»
 أو «باطل» في كل فرع و«متناقض» عند جمعهما. لا ترجيح أو ثقة رقمية
 أو توقيع، ولا تحويل تلقائي للقطة التجريبية السابقة ذات نطاق A إلى
 دفتر L0/L1؛ لم تُنشر تلك الصيغة في `main`.
+
+بناء المشغّل: [اختبارات برهان الأصلية](tests/README.md).
