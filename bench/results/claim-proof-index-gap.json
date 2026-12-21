@@ -1,0 +1,75 @@
+{
+  "scope": "local replay of sparse headed proofs, no production or PostgreSQL comparison",
+  "events": 10000,
+  "queries_per_pass": 16,
+  "runs_per_mode": 5,
+  "requested_heads_per_query": "1 or 2",
+  "logical_cpu": 0,
+  "output_sha256": "c0dc0a041b0e4383418639150341f45f9610dcca8f9b55eb6147f7b82d13ed0e",
+  "same_bytes_in_all_runs": true,
+  "elapsed_after_ready_microseconds": {
+    "مرجع": {
+      "samples": [
+        1631358,
+        1650480,
+        1685131,
+        1648685,
+        1540822
+      ],
+      "median": 1648685
+    },
+    "مباشر": {
+      "samples": [
+        25615,
+        26910,
+        24118,
+        24106,
+        24493
+      ],
+      "median": 24493
+    },
+    "مفهرس": {
+      "samples": [
+        25227,
+        26375,
+        26049,
+        25933,
+        25905
+      ],
+      "median": 25933
+    }
+  },
+  "startup_until_ready_microseconds": {
+    "مرجع": {
+      "samples": [
+        1229592,
+        1076271,
+        1128709,
+        1066001,
+        981506
+      ],
+      "median": 1076271
+    },
+    "مباشر": {
+      "samples": [
+        1011507,
+        969001,
+        935629,
+        1004609,
+        944587
+      ],
+      "median": 969001
+    },
+    "مفهرس": {
+      "samples": [
+        1413466,
+        1421797,
+        1390598,
+        1550154,
+        1362762
+      ],
+      "median": 1413466
+    }
+  },
+  "base_sha": "66acc48154fcf576237a150ff75fd9bcd779b506"
+}
