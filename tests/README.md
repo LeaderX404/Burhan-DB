@@ -32,4 +32,11 @@
 
 - «فهرس» يطابق ٨٠٠٠ إيصالًا ويختبر رفض اللقطات والفهارس غير الصالحة.
 - «سعة» ينتظر جاهزية عملية الاستعلام قبل بدء القياس؛ يقارن ١٠٬٠٠٠ حدث و٢٥ برهانًا تاريخيًا و١٦ جوابًا ساخنًا.
-- اختبارات توقيع L2، وعميل etcd/mTLS، والمقارنة التاريخية مع PostgreSQL لا تزال تستخدم أدوات Python القديمة. لم تُلغ لاختفاء النسب من GitHub.
+- اختبارات التكامل مع عميل etcd/mTLS القديم، والمقارنة التاريخية مع PostgreSQL لا تزال تستخدم أدوات Python القديمة. لم تُلغ لاختفاء النسب من GitHub.
+
+بعد [بناء موثّق برهان](../tools/README.md)، يشغّل الأمران التاليان اختبارات OpenSSL بمفاتيح مؤقتة:
+
+```text
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-claim-signature-test توثيق-حدث /tmp/bdb-verify
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-chain-signature-test توثيق-سلسلة /tmp/bdb-verify
+```

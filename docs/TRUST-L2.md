@@ -28,7 +28,7 @@ The detached signature is exactly 64 raw bytes and covers the **entire manifest*
 
 ```sh
 seed=/absolute/path/to/Burhan/linux/x86_64/seed1
-python3 tests/l2.py "$seed"
+/tmp/bdb-test "$seed" /tmp/bdb-chain-signature-test توثيق-سلسلة /tmp/bdb-verify
 ```
 
 The interoperability test uses disposable keys in a temporary directory. It signs exact bytes with the established OpenSSL CLI, checks a two-checkpoint chain and rejects altered snapshots, altered signature bytes, an untrusted signer, rewritten/reordered history signed by the pinned key, wrong ledger and key type, noncanonical changes, and rollback against a pinned head.
@@ -37,9 +37,7 @@ To verify existing checkpoints with a trusted native build of the helper:
 
 ```sh
 "$seed" توثيق.burhan -o /your/private/path/burhan-attest
-python3 tools/l2_verify.py --native /your/private/path/burhan-attest \
-  --ledger example --key /trusted/channel/issuer.pem \
-  --expect-head YOUR_64_LOWERCASE_HEX_DIGEST /path/checkpoint-1 /path/checkpoint-2
+/tmp/bdb-verify chain /your/private/path/burhan-attest /trusted/channel/issuer.pem example YOUR_64_LOWERCASE_HEX_DIGEST /path/checkpoint-1 /path/checkpoint-2
 ```
 
 The helper's `manifest` subcommand is a canonical serializer, not a sign or verify command. `snapshot` validates one L0 snapshot and `extends` proves only structural append-only behavior of two plain L0 snapshots. Use the reference verifier, not a standalone helper subcommand, when checking signed provenance.
@@ -53,3 +51,5 @@ python3 tests/طبقات.py "$seed"
 يوقّع الاختبار نسختين منفصلتين من دفتر يتضمن تعديل L1، ويتحقق منهما بأداة L2 المرجعية، ثم يمرر اللقطتين نفسيهما إلى الاختبار المحلي لـL3 وL4. يختبر احترام رؤوس الفروع ورصد تبعية قرار لم يتغير، وغياب الجواب عند فقدان الأغلبية. هذا اختبار للتركيب لا تغيير لصيغة L2: استعلام L4 نفسه لا يتحقق من التوقيعات، ولا يضمن هذا الاختبار نقلًا أو مزامنة عبر الشبكة.
 
 لتوقيع حدث بعينه، انظر [أداة توثيق مصدر الادعاء](CLAIM-SOURCE-ATTESTATION.md). حد 64 في بيان L2/1 يخص عدد نقاط التحقق في السلسلة، لا عدد أحداث اللقطة الحالية.
+
+Build the [native OpenSSL-backed verifier](../tools/README.md) before running the interoperability suite.

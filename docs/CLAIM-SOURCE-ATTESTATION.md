@@ -6,18 +6,14 @@
 
 ## الاستخدام
 
-```sh
-seed=/absolute/path/to/Burhan/linux/x86_64/seed1
-"$seed" توثيق.burhan -o /trusted/bin/burhan-attest
-python3 tools/claim_attestation.py --native /trusted/bin/burhan-attest \
-  --ledger orders --event 2 --source warehouse --key /trusted/warehouse.pem \
-  --snapshot orders.bdb --signature event-2.sig
+بعد [بناء أداة التحقق ببرهان](../tools/README.md):
+
+```text
+/tmp/bdb-verify claim /tmp/bdb-attest /trusted/warehouse.pem orders warehouse 2 orders.bdb event-2.sig
 ```
 
-اختيار المعرّف والمفتاح العام المعتمد **مسؤولية التطبيق**؛ لا تستخرجهما من مصدر غير موثوق أو من العبوة الموقّعة. يجب توفير التوقيع في ملف ثنائي خام من 64 بايتًا. للحصول على البايتات التي يوقّعها صاحب المفتاح، احذف `--signature` من الأمر والتقط الخرج كما هو؛ هذا الخرج بيان غير موقّع، وقد يحتوي على محتوى الحدث. استخدم OpenSSL أو خدمة التوقيع المعتمدة لتوقيعه بـEd25519. الأداة لا تتعامل مع مفاتيح خاصة في مسار التحقق.
+اختيار المعرّف والمفتاح العام المعتمد **مسؤولية التطبيق**؛ لا تستخرجهما من مصدر غير موثوق أو من العبوة الموقّعة. يجب توفير التوقيع في ملف ثنائي خام من 64 بايتًا. للحصول على البايتات المراد توقيعها خارجيًا، احذف وسيط ملف التوقيع الأخير والتقط الخرج كما هو. الأداة لا تتعامل مع مفاتيح خاصة في مسار التحقق.
 
-يجمع الاختبار المحلي بين برنامج برهان الأصلي وPython وOpenSSL بمفاتيح مؤقتة:
-
-```sh
-python3 tests/claim-attestation.py "$seed"
+```text
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-claim-signature-test توثيق-حدث /tmp/bdb-verify
 ```
