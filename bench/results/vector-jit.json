@@ -1,0 +1,142 @@
+{
+  "runtime": {
+    "platform": "Linux x86-64",
+    "linux_release": "6.18.64",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "logical_cpu_affinity": 2,
+    "postgresql": "17.12",
+    "postgresql_execution": "standalone backend, prepared SQL, jit=on with default cost thresholds",
+    "repeats": 5,
+    "scope": "fresh-process wall time, filesystem warm, preparation excluded; exact counts checked outside the timer"
+  },
+  "workloads": {
+    "broad": {
+      "rows": 16384,
+      "queries": 4096,
+      "output_sha256": "21391a0bb45b9f65873a969fd131cc6b614c214f23a1063e6ccbeeffd2070f28",
+      "byte_identical": true,
+      "ms": {
+        "postgres": [
+          2934.18,
+          2487.718,
+          2634.911,
+          2703.661,
+          2888.666
+        ],
+        "خطي": [
+          2097.998,
+          2136.105,
+          2084.23,
+          2415.439,
+          2139.826
+        ],
+        "متجهي": [
+          668.067,
+          708.278,
+          625.618,
+          738.638,
+          658.762
+        ],
+        "تحقق-jit": [
+          13.69,
+          16.069,
+          17.229,
+          16.236,
+          12.534
+        ]
+      },
+      "median_ms": {
+        "postgres": 2703.661,
+        "خطي": 2136.105,
+        "متجهي": 668.067,
+        "تحقق-jit": 16.069
+      },
+      "postgres_plan_modes": {
+        "auto": {
+          "ms": [
+            2557.042,
+            2554.525,
+            2798.214,
+            2692.687,
+            2810.671
+          ],
+          "median_ms": 2692.687
+        },
+        "force_custom_plan": {
+          "ms": [
+            1579.804,
+            1640.136,
+            1832.376,
+            2122.899,
+            1769.925
+          ],
+          "median_ms": 1769.925
+        }
+      }
+    },
+    "selective": {
+      "rows": 16384,
+      "queries": 4096,
+      "output_sha256": "2aff351e356a822960657f9c484c79db661d2202ebccfd3a3150b7defd40aba3",
+      "byte_identical": true,
+      "ms": {
+        "postgres": [
+          840.076,
+          1063.724,
+          945.27,
+          875.057,
+          876.307
+        ],
+        "خطي": [
+          1265.206,
+          1180.762,
+          1235.187,
+          1124.157,
+          1160.557
+        ],
+        "متجهي": [
+          975.037,
+          889.803,
+          778.287,
+          707.381,
+          762.36
+        ],
+        "تحقق-jit": [
+          20.564,
+          22.6,
+          17.936,
+          19.307,
+          19.339
+        ]
+      },
+      "median_ms": {
+        "postgres": 876.307,
+        "خطي": 1180.762,
+        "متجهي": 778.287,
+        "تحقق-jit": 19.339
+      },
+      "postgres_plan_modes": {
+        "auto": {
+          "ms": [
+            812.954,
+            907.153,
+            867.912,
+            881.797,
+            830.875
+          ],
+          "median_ms": 867.912
+        },
+        "force_custom_plan": {
+          "ms": [
+            304.711,
+            285.27,
+            405.448,
+            314.249,
+            292.238
+          ],
+          "median_ms": 304.711
+        }
+      }
+    }
+  }
+}
