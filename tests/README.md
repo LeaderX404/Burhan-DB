@@ -44,3 +44,6 @@
 اختبار المزامنة والنصاب: `/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-catch-up-test مزامنة /tmp/bdb-verify`.
 اختبار تكامل الطبقات: `/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-cross-layer-test طبقات /tmp/bdb-verify`.
 اختبار الشبكة بتثبيت مفاتيح مستقلة: `/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-net-test شبكة /tmp/bdb-verify`. راجع [عنقود etcd بثلاث عقد وmTLS](../REPLICA-WRITES.md#اختبار-فعلي).
+
+- اختبار القارئ الأصلي والتحقق من عدم إخراج نتائج جزئية: `/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-index-native-test فهرس /tmp/bdb-native-index`. [تعليمات بناء القارئ](../bench/README.md#native-batch-executor).
+- اختبار نشر لقطة جديدة ورفض الكتابة فوق الاسم القائم: `/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-publish-test نشر /tmp/bdb-verify`.

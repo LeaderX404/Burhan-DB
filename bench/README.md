@@ -39,3 +39,21 @@ The harness includes indexed reads in its byte-for-byte gate. It times eight sep
 Build the [native test runner](../tests/README.md) before running this check. The same historical data is available from the [native fixture generator](ترتيب/README.md).
 
 [أرقام المقارنة على فرع الترحيل وعيناتها الخام](results/NATIVE-COMPARISON.md).
+
+## Native batch executor
+
+`قياس_أصلي.burhan` compiles with the Burhan native core, not the application seed alone. It reads the same trusted `BURHAN-PROOF-TILE/1` file, binds it byte-for-byte to the supplied snapshot, checks the axes, and returns a complete receipt batch. It emits no partial stdout if a late request fails. This is **a specialized proof projection**, not a general query executor. The native path caps the proof tile at 600,000 bytes, the request file at 1,048,575 bytes and 10,000 requests, and the output at 4 MiB. It assumes trusted index files; format checks are not cryptographic authentication of stored proof cells.
+
+After [building the native core and test runner](../tests/README.md), from the repository root:
+
+```text
+/tmp/bdb-test-core < قياس_أصلي.burhan > /tmp/bdb-native-index.hex
+/tmp/bdb-test-packer /tmp/bdb-native-index.hex /tmp/bdb-native-index
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-index-native-test فهرس /tmp/bdb-native-index
+taskset -c 2 /tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-native-pg-repeat قياس /usr/lib/postgresql/17/bin /usr/share/postgresql/17 repeat 2000 8 /tmp/bdb-native-repeat.json - /tmp/bdb-native-index
+taskset -c 2 /tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-native-pg-unique قياس /usr/lib/postgresql/17/bin /usr/share/postgresql/17 unique 2000 8 /tmp/bdb-native-unique.json - /tmp/bdb-native-index
+```
+
+The penultimate argument is the optional directory for relocated PostgreSQL libraries, or `-` to leave it unset. With a native executor as the last argument, the runner times **both** the original and native index paths and checks that both match direct evaluation and the PostgreSQL receipts. Index construction remains a separate recorded cost.
+
+[نتائج قارئ البلاطة الأصلي ونشر اللقطات](results/NATIVE-PROOF-SPEED.md).

@@ -85,7 +85,7 @@
 نهاية
 
 دالة قياس_تقرير(مجلد، ملف، نمط، محاولات، أنوية)
-    اجعل قياسات = {"build": []، "burhan": []، "burhan_memo": []، "burhan_bands": []، "burhan_index": []، "postgres": []}
+    اجعل قياسات = {"build": []، "burhan": []، "burhan_memo": []، "burhan_bands": []، "burhan_index": []، "postgres": []، "burhan_native_index": []}
     لكل سطر في قسم(تنظيف(لينكس_اقرأ_ملف(مجلد + "/measurements"))، "\n")
         اجعل ف = قسم(سطر، "|")
         إن طول(ف) != 4 أو ليس يحتوي(قياسات، ف[0])
@@ -101,7 +101,10 @@
     اجعل كل_العينات = []
     اجعل كل_الملخصات = []
     اجعل بناء = []
-    لكل اسم في ["build"، "burhan"، "burhan_memo"، "burhan_bands"، "burhan_index"، "postgres"]
+    لكل اسم في ["build"، "burhan"، "burhan_memo"، "burhan_bands"، "burhan_index"، "postgres"، "burhan_native_index"]
+        إن اسم == "burhan_native_index" و طول(قياسات[اسم]) == 0
+            تابع
+        نهاية
         إن طول(قياسات[اسم]) != محاولات
             ارفض("عدد عينات القياس لا يطابق المحاولات.")
         نهاية
