@@ -12,7 +12,7 @@ import tempfile
 from l2_verify import bounded, verify
 
 
-FILES = {"manifest.txt": 512, "manifest.sig": 64, "snapshot.bdb": 400_000}
+FILES = {"manifest.txt": 512, "manifest.sig": 64, "snapshot.bdb": 4 * 1024 * 1024}
 
 
 def fetch(port, seq, name, limit):

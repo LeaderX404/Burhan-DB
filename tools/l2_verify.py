@@ -60,7 +60,7 @@ def verify(ledger, native, pinned_key, checkpoints, expect_head=None):
         for seq, checkpoint in enumerate(checkpoints, 1):
             manifest = bounded(checkpoint / "manifest.txt", 512)
             signature = bounded(checkpoint / "manifest.sig", 64)
-            snapshot = bounded(checkpoint / "snapshot.bdb", 400000)
+            snapshot = bounded(checkpoint / "snapshot.bdb", 4 * 1024 * 1024)
             expected = run([native,"manifest",ledger,str(seq),key_id,prev,digest(snapshot)],
                            f"checkpoint {seq}: native manifest generation failed")
             if manifest != expected:
