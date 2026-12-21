@@ -37,3 +37,5 @@ The harness includes indexed reads in its byte-for-byte gate. It times eight sep
 ```
 
 Build the [native test runner](../tests/README.md) before running this check. The same historical data is available from the [native fixture generator](ترتيب/README.md).
+
+[أرقام المقارنة على فرع الترحيل وعيناتها الخام](results/NATIVE-COMPARISON.md).
