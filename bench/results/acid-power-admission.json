@@ -1,0 +1,221 @@
+{
+  "revision": "writer-reservation candidate derived from 3425cda72f0b0563b13f5fbc0a75d142c707b195",
+  "qemu": "10.0.13 TCG x86-64",
+  "guest_kernel": "6.12.117+deb13-amd64",
+  "guest_filesystem": "ext4 data=ordered barriers enabled",
+  "backing_model": "NBD over inherited AF_UNIX socketpair; volatile RAM write cache; persistence only for acknowledged FLUSH or FUA; discard pending writes when VM disappears; boot guest on same surviving image",
+  "volatile_cache_positive_control": {
+    "backing_image_unchanged": true,
+    "backing_sha256_before": "ec60cfa50828d496447975985651e8dd4d33e60f4f879a2207f4573e2ac4e15a",
+    "backing_sha256_after": "ec60cfa50828d496447975985651e8dd4d33e60f4f879a2207f4573e2ac4e15a",
+    "killed_vm_from_host": true,
+    "writes": 1,
+    "write_bytes": 4096,
+    "flushes": 0,
+    "flushed_bytes": 0,
+    "fua": 0,
+    "discarded_on_cut_bytes": 4096
+  },
+  "checks": [
+    {
+      "repetition": 1,
+      "phase": 1,
+      "recovered_generation_before_retry": 1,
+      "after_retry": 2,
+      "pinned_read_identical": true,
+      "receipt_idempotent": true,
+      "crash_virtual_disk": {
+        "killed_vm_from_host": true,
+        "writes": 4,
+        "write_bytes": 20480,
+        "flushes": 3,
+        "flushed_bytes": 20480,
+        "fua": 0,
+        "discarded_on_cut_bytes": 0
+      },
+      "recovery_virtual_disk": {
+        "killed_vm_from_host": false,
+        "writes": 30,
+        "write_bytes": 258048,
+        "flushes": 31,
+        "flushed_bytes": 258048,
+        "fua": 0,
+        "discarded_on_cut_bytes": 0
+      }
+    },
+    {
+      "repetition": 1,
+      "phase": 2,
+      "recovered_generation_before_retry": 1,
+      "after_retry": 2,
+      "pinned_read_identical": true,
+      "receipt_idempotent": true,
+      "crash_virtual_disk": {
+        "killed_vm_from_host": true,
+        "writes": 7,
+        "write_bytes": 53248,
+        "flushes": 5,
+        "flushed_bytes": 53248,
+        "fua": 0,
+        "discarded_on_cut_bytes": 0
+      },
+      "recovery_virtual_disk": {
+        "killed_vm_from_host": false,
+        "writes": 38,
+        "write_bytes": 327680,
+        "flushes": 35,
+        "flushed_bytes": 327680,
+        "fua": 0,
+        "discarded_on_cut_bytes": 0
+      }
+    },
+    {
+      "repetition": 1,
+      "phase": 3,
+      "recovered_generation_before_retry": 1,
+      "after_retry": 2,
+      "pinned_read_identical": true,
+      "receipt_idempotent": true,
+      "crash_virtual_disk": {
+        "killed_vm_from_host": true,
+        "writes": 10,
+        "write_bytes": 90112,
+        "flushes": 7,
+        "flushed_bytes": 90112,
+        "fua": 0,
+        "discarded_on_cut_bytes": 0
+      },
+      "recovery_virtual_disk": {
+        "killed_vm_from_host": false,
+        "writes": 39,
+        "write_bytes": 335872,
+        "flushes": 35,
+        "flushed_bytes": 335872,
+        "fua": 0,
+        "discarded_on_cut_bytes": 0
+      }
+    },
+    {
+      "repetition": 1,
+      "phase": 4,
+      "recovered_generation_before_retry": 2,
+      "after_retry": 2,
+      "pinned_read_identical": true,
+      "receipt_idempotent": true,
+      "crash_virtual_disk": {
+        "killed_vm_from_host": true,
+        "writes": 12,
+        "write_bytes": 126976,
+        "flushes": 9,
+        "flushed_bytes": 126976,
+        "fua": 0,
+        "discarded_on_cut_bytes": 0
+      },
+      "recovery_virtual_disk": {
+        "killed_vm_from_host": false,
+        "writes": 28,
+        "write_bytes": 200704,
+        "flushes": 27,
+        "flushed_bytes": 200704,
+        "fua": 0,
+        "discarded_on_cut_bytes": 0
+      }
+    },
+    {
+      "repetition": 1,
+      "phase": 5,
+      "recovered_generation_before_retry": 1,
+      "after_retry": 2,
+      "pinned_read_identical": true,
+      "receipt_idempotent": true,
+      "crash_virtual_disk": {
+        "killed_vm_from_host": true,
+        "writes": 4,
+        "write_bytes": 20480,
+        "flushes": 3,
+        "flushed_bytes": 20480,
+        "fua": 0,
+        "discarded_on_cut_bytes": 0
+      },
+      "recovery_virtual_disk": {
+        "killed_vm_from_host": false,
+        "writes": 30,
+        "write_bytes": 258048,
+        "flushes": 31,
+        "flushed_bytes": 258048,
+        "fua": 0,
+        "discarded_on_cut_bytes": 0
+      }
+    },
+    {
+      "repetition": 1,
+      "phase": 6,
+      "recovered_generation_before_retry": 2,
+      "after_retry": 2,
+      "pinned_read_identical": true,
+      "receipt_idempotent": true,
+      "crash_virtual_disk": {
+        "killed_vm_from_host": true,
+        "writes": 12,
+        "write_bytes": 126976,
+        "flushes": 9,
+        "flushed_bytes": 126976,
+        "fua": 0,
+        "discarded_on_cut_bytes": 0
+      },
+      "recovery_virtual_disk": {
+        "killed_vm_from_host": false,
+        "writes": 28,
+        "write_bytes": 200704,
+        "flushes": 27,
+        "flushed_bytes": 200704,
+        "fua": 0,
+        "discarded_on_cut_bytes": 0
+      }
+    },
+    {
+      "repetition": 1,
+      "phase": 7,
+      "recovered_generation_before_retry": 1,
+      "after_retry": 2,
+      "pinned_read_identical": true,
+      "receipt_idempotent": true,
+      "crash_virtual_disk": {
+        "killed_vm_from_host": true,
+        "writes": 6,
+        "write_bytes": 49152,
+        "flushes": 5,
+        "flushed_bytes": 49152,
+        "fua": 0,
+        "discarded_on_cut_bytes": 0
+      },
+      "recovery_virtual_disk": {
+        "killed_vm_from_host": false,
+        "writes": 35,
+        "write_bytes": 311296,
+        "flushes": 33,
+        "flushed_bytes": 311296,
+        "fua": 0,
+        "discarded_on_cut_bytes": 0
+      },
+      "reader_completed_during_writer_preparation": true
+    }
+  ],
+  "candidate_sources_sha256": {
+    "معاملات_أصلي.burhan": "e89cfe56e34750ab0237b787e82eb581536bf0ef7715e48884a661dbd872145f",
+    "معاملات_منطق.burhan": "59244ea187c8f45a50fa42e15c5d2e9a492c9655a0e6a711285e3bd40168afee",
+    "lib/معاملة.burhan": "d4377297c2fb98e190090b5bde86de3d6b6f698af1bdfaca6f10db6f73f573ec"
+  },
+  "published_test_binary_sha256": {
+    "store": "43fe0913cde94a38cc3503b513c92b24d99bae82701041ad0e2b18cdcdcb7361",
+    "logic": "6061707377952ef49e7688bd14f989aa72bf16a118afc7f9abdf6874b30b3813"
+  },
+  "paused_writer_fanout": {
+    "start_generation": 787,
+    "reader_requests_completed": 16,
+    "fixed_generation_reads": 8,
+    "current_generation_queries": 8,
+    "max_reader_latency_us": 1241425,
+    "writer_published_after_continue": true
+  }
+}
