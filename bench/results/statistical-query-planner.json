@@ -1,0 +1,37 @@
+{
+  "base_commit": "3deb174ac06bad39b6bef6c49e537d5b779272ea",
+  "workload": {
+    "events": 4096,
+    "queries": 16,
+    "logical_cpus": 1,
+    "results_across_queries": 416
+  },
+  "correctness": {
+    "composite_query_cases": 288,
+    "byte_identical_benchmark_outputs": true
+  },
+  "scope": "elapsed_after_preparation_before_complete_stdout",
+  "warm_ms": {
+    "linear_reference": [
+      1083,
+      988,
+      1056,
+      1092,
+      1164
+    ],
+    "statistical_planner": [
+      48,
+      48,
+      47,
+      53,
+      49
+    ],
+    "median_linear": 1083,
+    "median_planner": 48
+  },
+  "per_workload": {
+    "reference_row_visits": 63496,
+    "planner_candidate_visits_inc_disjunction_overlap": 2280,
+    "planner_residual_checks": 2280
+  }
+}
