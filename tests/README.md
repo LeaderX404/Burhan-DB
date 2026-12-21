@@ -32,7 +32,7 @@
 
 - «فهرس» يطابق ٨٠٠٠ إيصالًا ويختبر رفض اللقطات والفهارس غير الصالحة.
 - «سعة» ينتظر جاهزية عملية الاستعلام قبل بدء القياس؛ يقارن ١٠٬٠٠٠ حدث و٢٥ برهانًا تاريخيًا و١٦ جوابًا ساخنًا.
-- اختبارات التكامل مع عميل etcd/mTLS القديم، والمقارنة التاريخية مع PostgreSQL لا تزال تستخدم أدوات Python القديمة. لم تُلغ لاختفاء النسب من GitHub.
+- المقارنة التاريخية مع PostgreSQL فقط لا تزال تستخدم أدوات Python القديمة. لم تُلغ لاختفاء النسب من GitHub.
 
 بعد [بناء موثّق برهان](../tools/README.md)، يشغّل الأمران التاليان اختبارات OpenSSL بمفاتيح مؤقتة:
 
@@ -43,3 +43,4 @@
 
 اختبار المزامنة والنصاب: `/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-catch-up-test مزامنة /tmp/bdb-verify`.
 اختبار تكامل الطبقات: `/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-cross-layer-test طبقات /tmp/bdb-verify`.
+اختبار الشبكة بتثبيت مفاتيح مستقلة: `/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-net-test شبكة /tmp/bdb-verify`. راجع [عنقود etcd بثلاث عقد وmTLS](../REPLICA-WRITES.md#اختبار-فعلي).
