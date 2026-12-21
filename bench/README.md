@@ -27,3 +27,15 @@ done
 ```
 
 For relocated Debian binaries, also supply `--pg-share` and the matching library directory through `LD_LIBRARY_PATH`. This scenario is a baseline for historical explanations, **not** a general database performance score. It does not measure concurrent writers, durability, index maintenance, cold I/O, network latency or large data volumes. The next gate is a normally running PostgreSQL server with a warm client and a larger trace with sparse, dense, and bursty changes.
+
+## Persisted proof tiles
+
+The experimental `indexed` path moves work outside the query batch. It stores one receipt per pair of effective fact band and rule definition, not per request or per pair of global revision numbers. A data axis maps every revision to its latest relevant band; a rule axis chooses the as-of definition (or marks it undefined). Combining those axes selects four pre-rendered proofs without re-evaluating the rule. The file embeds the exact input snapshot and the reader rejects a different snapshot, even if its byte length and event count are unchanged. Building uses the same in-memory source text for decisions and binding, and exclusive file creation preserves an existing index.
+
+This is a **two-condition benchmark projection**, not a new authoritative database format, a public general-purpose index, or tacit tamper protection. Reader checks include version, source match, dimensions, monotonic axis bounds, and receipt shape. A malicious editor could still replace stored proofs; keep the files trusted and derive them again if in doubt. Names and source identifiers may not use the projection's delimiters. The prototype rejects rule-definition retractions and more than 1,024 materialized cells; index growth follows the product of effective bands and rule revisions, not just the number of rules. This is a full rebuild, not update-in-place, and is not a power-loss durability guarantee.
+
+The harness includes indexed reads in its byte-for-byte gate. It times eight separate builds (plus two warmups); build time is **not** included in indexed read time. The read acquires the snapshot and index, checks the source matches, and writes the same output as all earlier variants. Report both files' sizes, and both build and read time. For repeated read-only batches, amortization depends on how often the authoritative snapshot changes.
+
+```sh
+sh tests/index.sh /absolute/path/to/seed1
+```

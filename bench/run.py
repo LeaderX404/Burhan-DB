@@ -76,13 +76,25 @@ with tempfile.TemporaryDirectory(prefix="bdbpg-") as tmp:
     (d/"query.sql").write_text(" ".join(sql.replace("TO STDOUT","TO "+literal(pg_out)).split())+"\n")
     burhan_out = d/"burhan.out"
     base = [d/"burhan",d/"snapshot.bdb",d/"requests.bdb"]
-    names = ["burhan","burhan_memo","burhan_bands","postgres"]
+    index_path = d/"proof.index"
+    build = [d/"burhan",d/"snapshot.bdb",index_path,"build"]
+    for _ in range(2):
+        index_path.unlink(missing_ok=True)
+        measure(build,d/"index.log",empty,err)
+    builds=[]
+    for _ in range(a.trials):
+        index_path.unlink(missing_ok=True)
+        builds.append(measure(build,d/"index.log",empty,err))
+    names = ["burhan","burhan_memo","burhan_bands","burhan_index","postgres"]
     def one(name):
         if name=="postgres":
             pg_out.unlink(missing_ok=True)
             result=measure(pg,d/"postgres.log",d/"query.sql",err)
             return result,pg_out.read_bytes()
-        result=measure([*base,{"burhan_memo":"memo","burhan_bands":"bands"}.get(name,"direct")],burhan_out,empty,err)
+        cmd=[*base,{"burhan_memo":"memo","burhan_bands":"bands","burhan_index":"indexed"}.get(name,"direct")]
+        if name=="burhan_index":
+            cmd.append(index_path)
+        result=measure(cmd,burhan_out,empty,err)
         return result,burhan_out.read_bytes()
     truth = None
     for _ in range(2):
@@ -95,6 +107,8 @@ with tempfile.TemporaryDirectory(prefix="bdbpg-") as tmp:
     evidence = {"mode":"fresh_process_postgres_single_user_warm_filesystem",
                 "mix":a.mix,"requests":a.requests,"worlds":a.requests*4,
                 "distinct_request_pairs":len(set((d/"requests.bdb").read_text().splitlines())),
+                "index_build":builds,"index_build_summary":summary(builds),
+                "index_bytes":index_path.stat().st_size,"snapshot_bytes":(d/"snapshot.bdb").stat().st_size,
                 "event_count":int((d/"snapshot.bdb").read_text().splitlines()[1]),
                 "output_sha256":hashlib.sha256(truth).hexdigest(),
                 "seed_sha256":hashlib.sha256(seed.read_bytes()).hexdigest(),
