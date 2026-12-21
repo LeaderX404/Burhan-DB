@@ -1,0 +1,78 @@
+{
+  "cpu_affinity": 2,
+  "input_events": 4093,
+  "queries": 32,
+  "output_ids": 14259,
+  "output_bytes": 67583,
+  "output_sha256": "5d9bf6ec59a7eb0e9dc7087d09715eca0db425fa15471a85cb5b72529d10b479",
+  "byte_identical": true,
+  "standalone_fixture_preparation_and_write_once_ms": 1141.724,
+  "warm_ms": {
+    "planner": [
+      931.298,
+      903.116,
+      913.77,
+      991.789,
+      971.662
+    ],
+    "scalar": [
+      13.102,
+      13.783,
+      14.559,
+      11.264,
+      13.118
+    ],
+    "simd": [
+      6.298,
+      5.287,
+      5.252,
+      5.791,
+      5.523
+    ],
+    "jit": [
+      3.887,
+      3.975,
+      3.798,
+      3.693,
+      3.899
+    ]
+  },
+  "median_ms": {
+    "planner": 931.298,
+    "scalar": 13.118,
+    "simd": 5.523,
+    "jit": 3.887
+  },
+  "postgres17_12_standalone_prepared_with_partial_index": {
+    "auto": {
+      "ms": [
+        23.905,
+        26.579,
+        24.375,
+        22.804,
+        22.893
+      ],
+      "median_ms": 23.905
+    },
+    "force_generic_plan": {
+      "ms": [
+        23.733,
+        23.756,
+        24.938,
+        23.952,
+        25.624
+      ],
+      "median_ms": 23.952
+    },
+    "force_custom_plan": {
+      "ms": [
+        26.139,
+        25.94,
+        26.8,
+        28.831,
+        27.663
+      ],
+      "median_ms": 26.8
+    }
+  }
+}
