@@ -158,7 +158,7 @@ def main(seed):
             reports = [acquire(port, received / str(i), attest, pins[i])
                        for i, port in enumerate(ports)]
             status = [item[0] for item in reports]
-            output = run(fixture, "شبكة", *(item[1] for item in reports)).decode().strip()
+            output = run(fixture, "شبكة", *(item[1] for item in reports), "دفع").decode().strip()
             if status != expected or output != decision:
                 raise RuntimeError((phase, status, output))
             print(f"{phase}: {', '.join(status)}؛ {output}")
