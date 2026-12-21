@@ -47,3 +47,5 @@
 
 - اختبار القارئ الأصلي والتحقق من عدم إخراج نتائج جزئية: `/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-index-native-test فهرس /tmp/bdb-native-index`. [تعليمات بناء القارئ](../bench/README.md#native-batch-executor).
 - اختبار نشر لقطة جديدة ورفض الكتابة فوق الاسم القائم: `/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-publish-test نشر /tmp/bdb-verify`.
+
+اختبار شجرة B+ وتصادم بصمة الادعاء وتقاطع الجذور: `/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-history-test فهارس`. راجع [دليل فهارس التاريخ](../docs/فهارس-التاريخ.md).
