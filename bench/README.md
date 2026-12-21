@@ -2,8 +2,8 @@
 
 This fixture evaluates 2,000 historical requests over 48 events and eight rule names. Each request emits four counterfactual worlds, each with a decision, the rule event and both fact events, plus their source IDs. Both systems must produce 8,000 byte-identical lines; all recorded timing samples repeat the byte-equality check outside the timed region.
 
-- **repeat**: 24 distinct request triples, shuffled with a fixed seed.
-- **unique**: 2,000 distinct (rule, old revision, new revision) triples, selected with a fixed seed. Different global revisions can still have identical evidence.
+- **repeat**: 24 distinct request triples, in the original fixed order.
+- **unique**: 2,000 distinct (rule, old revision, new revision) triples, in the original fixed order. Different global revisions can still have identical evidence.
 - **Burhan direct**: evaluates the four worlds for every request.
 - **Burhan exact memo**: reuses only identical requests within the same read-only batch.
 - **Burhan bands**: derives conservative change points per rule from that rule's definition events and every fact key referenced by any of its definitions. Between two change points, the relevant event IDs, values and source IDs do not change. It memoizes rendered receipts by rule and the two effective revisions. Query revision labels are not part of these cached bytes; a future public API must attach actual requested revisions separately. This is a benchmark prototype, not a generally reusable persistence or cross-snapshot cache.
@@ -13,20 +13,16 @@ This is a single-process experiment: every batch starts a fresh process for both
 
 ## Reproduce
 
-Use Linux x86-64, Python 3, a native Burhan seed, and PostgreSQL 17 binaries with their share directory. No database listener or administrator rights are required. The harness creates and removes a private temporary cluster. It will not reuse installed databases or overwrite an existing result JSON.
+Build the [native runner](../tests/README.md) and use PostgreSQL 17's `initdb`, `postgres` and matching share directory. Run from the repository root as a non-root user. The example pins the old single-core setup to CPU 2; substitute a CPU allowed in your environment. Give each run a new work directory and report path. The runner creates an isolated standalone cluster, uses no database listener, and cannot replace an existing JSON report.
 
-```sh
-seed=/absolute/path/to/seed1
-pgbin=/usr/lib/postgresql/17/bin
-cpu="$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')"
-for mix in repeat unique; do
-  taskset -c "$cpu" python3 bench/run.py \
-    --seed "$seed" --pg-bin "$pgbin" \
-    --requests 2000 --trials 8 --mix "$mix" --out "result-$mix.json"
-done
+```text
+taskset -c 2 /tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-pg-repeat قياس /usr/lib/postgresql/17/bin /usr/share/postgresql/17 repeat 2000 8 /tmp/result-repeat.json
+taskset -c 2 /tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-pg-unique قياس /usr/lib/postgresql/17/bin /usr/share/postgresql/17 unique 2000 8 /tmp/result-unique.json
 ```
 
-For relocated Debian binaries, also supply `--pg-share` and the matching library directory through `LD_LIBRARY_PATH`. This scenario is a baseline for historical explanations, **not** a general database performance score. It does not measure concurrent writers, durability, index maintenance, cold I/O, network latency or large data volumes. The next gate is a normally running PostgreSQL server with a warm client and a larger trace with sparse, dense, and bursty changes.
+The native generator reproduces the original fixture order and the runner checks every receipt against both engines before recording each timing sample. It uses Linux's monotonic clock and `wait4` for peak RSS. The historical report JSONs checked into this repository are unchanged.
+
+For relocated Debian binaries, pass the matching library directory as the last optional argument. This scenario is a baseline for historical explanations, **not** a general database performance score. It does not measure concurrent writers, durability, index maintenance, cold I/O, network latency or large data volumes. The next gate is a normally running PostgreSQL server with a warm client and a larger trace with sparse, dense, and bursty changes.
 
 ## Persisted proof tiles
 
