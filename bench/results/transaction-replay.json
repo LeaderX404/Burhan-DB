@@ -1,0 +1,71 @@
+{
+  "baseline_revision": "4af80e7ba4a8e9abf1c3e65186b0144fafb4009c",
+  "machine": "x86_64",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "logical_cpu": 8,
+  "wal_bytes": 200228,
+  "generations": 130,
+  "events": 2050,
+  "batch_queries": 8,
+  "differential_queries": 224,
+  "rejected_batches": 7,
+  "batch_output_sha256": "fe18df6e3802dcb64b9682b2bd185ff0faaa42578a2dd18c4cce2f779e5278fb",
+  "batch_measurement": {
+    "baseline_individual_calls": {
+      "samples_ms": [
+        7272.596,
+        8368.854,
+        8126.627,
+        9418.18,
+        7482.22
+      ],
+      "median_ms": 8126.627
+    },
+    "candidate_individual_calls": {
+      "samples_ms": [
+        7662.968,
+        8093.944,
+        8603.674,
+        8324.418,
+        9688.176
+      ],
+      "median_ms": 8324.418
+    },
+    "candidate_one_batch": {
+      "samples_ms": [
+        1189.602,
+        968.53,
+        908.479,
+        1101.502,
+        1216.746
+      ],
+      "median_ms": 1101.502
+    }
+  },
+  "duplicate_measurement": {
+    "baseline_retry": {
+      "samples_ms": [
+        796.422,
+        827.657,
+        867.991,
+        1303.818,
+        975.08,
+        1176.879,
+        1099.535
+      ],
+      "median_ms": 975.08
+    },
+    "candidate_retry": {
+      "samples_ms": [
+        806.433,
+        812.458,
+        966.257,
+        1158.743,
+        1121.451,
+        1235.411,
+        1021.207
+      ],
+      "median_ms": 1021.207
+    }
+  }
+}
