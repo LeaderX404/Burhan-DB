@@ -1,0 +1,63 @@
+{
+  "qemu": "10.0.13 TCG x86-64",
+  "kernel": "vmlinuz-6.12.117+deb13-amd64",
+  "filesystem": "ext4 ordered",
+  "volatile_cache_positive_control": {
+    "sha256_before": "d4230e3e10edea8745d20f5942babb0de55fe18184a1a0a39f5133ccf07d63f4",
+    "sha256_after": "d4230e3e10edea8745d20f5942babb0de55fe18184a1a0a39f5133ccf07d63f4",
+    "killed_vm_from_host": true,
+    "writes": 1,
+    "write_bytes": 4096,
+    "flushes": 0,
+    "flushed_bytes": 0,
+    "fua": 0,
+    "discarded_on_cut_bytes": 4096
+  },
+  "results": [
+    {
+      "phase": 1,
+      "recovered_vote": 0,
+      "competing_vote_in_same_term_accepted": true,
+      "higher_term_vote_accepted": true,
+      "crash_disk": {
+        "killed_vm_from_host": true,
+        "writes": 8,
+        "write_bytes": 53248,
+        "flushes": 5,
+        "flushed_bytes": 53248,
+        "fua": 0,
+        "discarded_on_cut_bytes": 0
+      }
+    },
+    {
+      "phase": 2,
+      "recovered_vote": 0,
+      "competing_vote_in_same_term_accepted": true,
+      "higher_term_vote_accepted": true,
+      "crash_disk": {
+        "killed_vm_from_host": true,
+        "writes": 8,
+        "write_bytes": 53248,
+        "flushes": 5,
+        "flushed_bytes": 53248,
+        "fua": 0,
+        "discarded_on_cut_bytes": 0
+      }
+    },
+    {
+      "phase": 3,
+      "recovered_vote": 1,
+      "competing_vote_in_same_term_accepted": false,
+      "higher_term_vote_accepted": true,
+      "crash_disk": {
+        "killed_vm_from_host": true,
+        "writes": 10,
+        "write_bytes": 86016,
+        "flushes": 7,
+        "flushed_bytes": 86016,
+        "fua": 0,
+        "discarded_on_cut_bytes": 0
+      }
+    }
+  ]
+}
