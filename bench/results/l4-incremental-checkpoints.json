@@ -1,0 +1,33 @@
+{
+  "signed_checkpoints": 72,
+  "actual_raft_offer_stores": 3,
+  "exact_consensus_receipts": 2,
+  "committed_raft_position": 72,
+  "legacy_chain_admit_max": 64,
+  "widened_local_chain_extend_test": 66,
+  "native_offer_elapsed_seconds": 13.03,
+  "without_old_ancestor_admitted_position": 73,
+  "new_cryptographic_primitives": false,
+  "defensive_validation": {
+    "missing_predecessor": "الكائن المرسل لم يمر من بوابة L4 الموقعة.",
+    "legacy_bound_65": "الاستخدام: تحقق chain توثيق المفتاح الدفتر الرأس-المثبت-أو-- دليل_نقطة [أدلة_أخرى]",
+    "foreign_publisher_replay": "علامة المرساة لا تطابق الرأس والدفتر ومفتاح الناشر المثبت.",
+    "wrong_ledger_replay": "علامة المرساة لا تطابق الرأس والدفتر ومفتاح الناشر المثبت.",
+    "wrong_sequence": "بيان نقطة التحقق لا يطابق الربط المثبت.",
+    "prefix_changed_valid_signature": "لقطة الامتداد لا تحفظ البادئة المحلية المقبولة.",
+    "bad_signature": "رُفض توقيع نقطة التحقق.",
+    "anchor_marker": "علامة المرساة لا تطابق الرأس والدفتر ومفتاح الناشر المثبت.",
+    "anchor_snapshot": "بيان نقطة التحقق لا يطابق الربط المثبت.",
+    "anchor_manifest": "بيان المرساة لا يطابق بصمتها.",
+    "anchor_signature": "رُفض توقيع نقطة التحقق.",
+    "wrong_requested_head": "الامتداد لا يبلغ الرأس المطلوب."
+  },
+  "position_after_elected_leader_proposal": 74,
+  "signed_checkpoint_index_committed_after_election": 73,
+  "no_receipt_before_quorum_for_73": true,
+  "scope": "Three isolated stores on one Linux host; native raft-offer input frames and native peer commands. No external network or production traffic.",
+  "regression_suites": [
+    "توثيق-سلسلة",
+    "توثيق-حدث"
+  ]
+}
