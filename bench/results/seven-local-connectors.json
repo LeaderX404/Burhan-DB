@@ -1,0 +1,161 @@
+{
+  "fixture_key": 1,
+  "runs": [
+    {
+      "case": "agreement",
+      "result": {
+        "أدلة": [
+          {
+            "حالة": "موجود",
+            "قيمة": "مؤكّد",
+            "مرجع": "burhan_bridge:burhan_bridge.observations/1@747:747:",
+            "مصدر": "postgresql-local"
+          },
+          {
+            "حالة": "موجود",
+            "قيمة": "مؤكّد",
+            "مرجع": "db0:burhan:1",
+            "مصدر": "valkey-local"
+          },
+          {
+            "حالة": "موجود",
+            "قيمة": "مؤكّد",
+            "مرجع": "main.observations/1",
+            "مصدر": "sqlite-local"
+          },
+          {
+            "حالة": "موجود",
+            "قيمة": "مؤكّد",
+            "مرجع": "main.observations/1",
+            "مصدر": "duckdb-local"
+          },
+          {
+            "حالة": "موجود",
+            "قيمة": "مؤكّد",
+            "مرجع": "burhan_bridge.observations/1@9",
+            "مصدر": "mariadb-local"
+          },
+          {
+            "حالة": "موجود",
+            "قيمة": "مؤكّد",
+            "مرجع": "18022696267744315425:/burhan/observations/1@8",
+            "مصدر": "etcd-local"
+          },
+          {
+            "حالة": "موجود",
+            "قيمة": "مؤكّد",
+            "مرجع": "burhan_bridge/points/1",
+            "مصدر": "qdrant-local"
+          }
+        ],
+        "حكم": "موجود",
+        "قيمة": "مؤكّد",
+        "ناقص": false
+      }
+    },
+    {
+      "case": "one-dissent",
+      "result": {
+        "أدلة": [
+          {
+            "حالة": "موجود",
+            "قيمة": "مؤكّد",
+            "مرجع": "burhan_bridge:burhan_bridge.observations/1@747:747:",
+            "مصدر": "postgresql-local"
+          },
+          {
+            "حالة": "موجود",
+            "قيمة": "مؤكّد",
+            "مرجع": "db0:burhan:1",
+            "مصدر": "valkey-local"
+          },
+          {
+            "حالة": "موجود",
+            "قيمة": "مخالف",
+            "مرجع": "main.observations/1",
+            "مصدر": "sqlite-local"
+          },
+          {
+            "حالة": "موجود",
+            "قيمة": "مؤكّد",
+            "مرجع": "main.observations/1",
+            "مصدر": "duckdb-local"
+          },
+          {
+            "حالة": "موجود",
+            "قيمة": "مؤكّد",
+            "مرجع": "burhan_bridge.observations/1@9",
+            "مصدر": "mariadb-local"
+          },
+          {
+            "حالة": "موجود",
+            "قيمة": "مؤكّد",
+            "مرجع": "18022696267744315425:/burhan/observations/1@8",
+            "مصدر": "etcd-local"
+          },
+          {
+            "حالة": "موجود",
+            "قيمة": "مؤكّد",
+            "مرجع": "burhan_bridge/points/1",
+            "مصدر": "qdrant-local"
+          }
+        ],
+        "حكم": "متعارض",
+        "قيمة": null,
+        "ناقص": false
+      }
+    },
+    {
+      "case": "one-unavailable",
+      "result": {
+        "أدلة": [
+          {
+            "حالة": "موجود",
+            "قيمة": "مؤكّد",
+            "مرجع": "burhan_bridge:burhan_bridge.observations/1@747:747:",
+            "مصدر": "postgresql-local"
+          },
+          {
+            "حالة": "موجود",
+            "قيمة": "مؤكّد",
+            "مرجع": "db0:burhan:1",
+            "مصدر": "valkey-local"
+          },
+          {
+            "حالة": "موجود",
+            "قيمة": "مؤكّد",
+            "مرجع": "main.observations/1",
+            "مصدر": "sqlite-local"
+          },
+          {
+            "حالة": "موجود",
+            "قيمة": "مؤكّد",
+            "مرجع": "main.observations/1",
+            "مصدر": "duckdb-local"
+          },
+          {
+            "حالة": "موجود",
+            "قيمة": "مؤكّد",
+            "مرجع": "burhan_bridge.observations/1@9",
+            "مصدر": "mariadb-local"
+          },
+          {
+            "حالة": "موجود",
+            "قيمة": "مؤكّد",
+            "مرجع": "18022696267744315425:/burhan/observations/1@8",
+            "مصدر": "etcd-local"
+          },
+          {
+            "حالة": "غير-متاح",
+            "قيمة": null,
+            "مرجع": "",
+            "مصدر": "qdrant-local"
+          }
+        ],
+        "حكم": "موجود",
+        "قيمة": "مؤكّد",
+        "ناقص": true
+      }
+    }
+  ]
+}
