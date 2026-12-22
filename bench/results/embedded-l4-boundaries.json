@@ -1,0 +1,33 @@
+{
+  "transport": "three separately pinned OpenSSH listeners and independent durable stores on one host",
+  "elected_nodes": [
+    1,
+    2
+  ],
+  "checkpoint_heads": [
+    "1cda4490337db3b3e854e07b508bca25f8a06d9a9d54163dc0d3a3542558e658",
+    "546af51888775fc1c3c529cc7132815c516fea53652d8f5458aa4dcd0cbf9983"
+  ],
+  "spoofed_member_refused": true,
+  "unknown_peer_key_refused": true,
+  "wrong_host_pin_refused": true,
+  "unsigned_corrupt_snapshot_refused": true,
+  "no_ack_without_deposited_signed_object": true,
+  "read_barrier_without_quorum_refused": true,
+  "old_leader_rejoined": true,
+  "burhan_raft_peer_round_exercised": true,
+  "retained_checkpoint_bytes_verified": true,
+  "signed_quorum_certificate_verified": true,
+  "authenticated_object_transfer_retry_and_partial_recovery": true,
+  "old_leader_ssh_endpoint_stopped_and_restarted": true,
+  "out_of_order_object_refused": true,
+  "under_quorum_reused_signature_duplicate_key_policy_reorder_wrong_cluster_and_tamper_refused": true,
+  "admission_boundary": {
+    "snapshot_bytes": 1038910,
+    "events": 5000,
+    "truncated_and_extra_tail_refused": true,
+    "copied_bytes_exact": true,
+    "digest": "595a2c4776d3682c4fe7c38ff5d6952c9061029acd417398450c0d3ef03fa3dc",
+    "path": "binary admission receiver; separate source and target stores; no WAN claim"
+  }
+}
