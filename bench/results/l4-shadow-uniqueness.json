@@ -1,0 +1,287 @@
+{
+  "base_revision": "2d6549ab44574a2f55250a182a6435d81acc068a",
+  "scope": "Local CPU time, no networking, native Burhan diagnostic. Each process starts fresh; index-mode timings include one full index build per process. Linear reference scans the archive once per batch, not per key. Fingerprints on the mixed fixture are synthetic. The diagnostic does not alter or authorize an append.",
+  "single_batch": [
+    {
+      "fixture": "mixed",
+      "archive_entries": 4160,
+      "named_barriers": 0,
+      "fingerprinted": 520,
+      "queries": 48,
+      "measurements": [
+        {
+          "trial": 1,
+          "mode": "خطي",
+          "cpu_s": 0.49107,
+          "wall_s": 0.49381
+        },
+        {
+          "trial": 1,
+          "mode": "فهرس",
+          "cpu_s": 0.46763,
+          "wall_s": 0.46822
+        },
+        {
+          "trial": 1,
+          "mode": "بناء",
+          "cpu_s": 0.48458,
+          "wall_s": 0.48494
+        },
+        {
+          "trial": 2,
+          "mode": "بناء",
+          "cpu_s": 0.44721,
+          "wall_s": 0.44815
+        },
+        {
+          "trial": 2,
+          "mode": "فهرس",
+          "cpu_s": 0.52792,
+          "wall_s": 0.5378
+        },
+        {
+          "trial": 2,
+          "mode": "خطي",
+          "cpu_s": 0.52699,
+          "wall_s": 0.52751
+        },
+        {
+          "trial": 3,
+          "mode": "خطي",
+          "cpu_s": 0.66336,
+          "wall_s": 0.66374
+        },
+        {
+          "trial": 3,
+          "mode": "فهرس",
+          "cpu_s": 0.56505,
+          "wall_s": 0.56538
+        },
+        {
+          "trial": 3,
+          "mode": "بناء",
+          "cpu_s": 0.62159,
+          "wall_s": 0.62203
+        }
+      ],
+      "partial_coverage_checked": [
+        65,
+        64,
+        32
+      ]
+    },
+    {
+      "fixture": "dense",
+      "archive_entries": 4160,
+      "named_barriers": 4159,
+      "fingerprinted": 1,
+      "queries": 48,
+      "measurements": [
+        {
+          "trial": 1,
+          "mode": "خطي",
+          "cpu_s": 0.48949,
+          "wall_s": 0.4912
+        },
+        {
+          "trial": 1,
+          "mode": "فهرس",
+          "cpu_s": 1.44917,
+          "wall_s": 1.45091
+        },
+        {
+          "trial": 1,
+          "mode": "بناء",
+          "cpu_s": 1.34795,
+          "wall_s": 1.35018
+        },
+        {
+          "trial": 2,
+          "mode": "بناء",
+          "cpu_s": 1.24954,
+          "wall_s": 1.2572
+        },
+        {
+          "trial": 2,
+          "mode": "فهرس",
+          "cpu_s": 1.29557,
+          "wall_s": 1.30914
+        },
+        {
+          "trial": 2,
+          "mode": "خطي",
+          "cpu_s": 0.38792,
+          "wall_s": 0.38843
+        },
+        {
+          "trial": 3,
+          "mode": "خطي",
+          "cpu_s": 0.42423,
+          "wall_s": 0.42462
+        },
+        {
+          "trial": 3,
+          "mode": "فهرس",
+          "cpu_s": 1.27737,
+          "wall_s": 1.28812
+        },
+        {
+          "trial": 3,
+          "mode": "بناء",
+          "cpu_s": 1.25496,
+          "wall_s": 1.25694
+        }
+      ],
+      "partial_coverage_checked": [
+        65,
+        64,
+        32
+      ]
+    }
+  ],
+  "eight_batches": [
+    {
+      "fixture": "mixed",
+      "trial": 1,
+      "mode": "خطي",
+      "batches": 8,
+      "query_pairs_per_batch": 48,
+      "cpu_s": 3.58272,
+      "wall_s": 3.58884
+    },
+    {
+      "fixture": "mixed",
+      "trial": 1,
+      "mode": "فهرس",
+      "batches": 8,
+      "query_pairs_per_batch": 48,
+      "cpu_s": 0.67229,
+      "wall_s": 0.6735
+    },
+    {
+      "fixture": "mixed",
+      "trial": 2,
+      "mode": "فهرس",
+      "batches": 8,
+      "query_pairs_per_batch": 48,
+      "cpu_s": 0.68759,
+      "wall_s": 0.68813
+    },
+    {
+      "fixture": "mixed",
+      "trial": 2,
+      "mode": "خطي",
+      "batches": 8,
+      "query_pairs_per_batch": 48,
+      "cpu_s": 3.43464,
+      "wall_s": 3.43771
+    },
+    {
+      "fixture": "mixed",
+      "trial": 3,
+      "mode": "خطي",
+      "batches": 8,
+      "query_pairs_per_batch": 48,
+      "cpu_s": 3.63748,
+      "wall_s": 3.64431
+    },
+    {
+      "fixture": "mixed",
+      "trial": 3,
+      "mode": "فهرس",
+      "batches": 8,
+      "query_pairs_per_batch": 48,
+      "cpu_s": 0.65708,
+      "wall_s": 0.65756
+    },
+    {
+      "fixture": "dense",
+      "trial": 1,
+      "mode": "خطي",
+      "batches": 8,
+      "query_pairs_per_batch": 48,
+      "cpu_s": 3.02669,
+      "wall_s": 3.03581
+    },
+    {
+      "fixture": "dense",
+      "trial": 1,
+      "mode": "فهرس",
+      "batches": 8,
+      "query_pairs_per_batch": 48,
+      "cpu_s": 1.30906,
+      "wall_s": 1.32157
+    },
+    {
+      "fixture": "dense",
+      "trial": 2,
+      "mode": "فهرس",
+      "batches": 8,
+      "query_pairs_per_batch": 48,
+      "cpu_s": 1.35659,
+      "wall_s": 1.36463
+    },
+    {
+      "fixture": "dense",
+      "trial": 2,
+      "mode": "خطي",
+      "batches": 8,
+      "query_pairs_per_batch": 48,
+      "cpu_s": 3.08352,
+      "wall_s": 3.08702
+    },
+    {
+      "fixture": "dense",
+      "trial": 3,
+      "mode": "خطي",
+      "batches": 8,
+      "query_pairs_per_batch": 48,
+      "cpu_s": 3.05838,
+      "wall_s": 3.06055
+    },
+    {
+      "fixture": "dense",
+      "trial": 3,
+      "mode": "فهرس",
+      "batches": 8,
+      "query_pairs_per_batch": 48,
+      "cpu_s": 1.33939,
+      "wall_s": 1.34007
+    }
+  ],
+  "exhaustive_index_audits": [
+    {
+      "fixture": "mixed",
+      "result": {
+        "أسماء": 520,
+        "بصمات": 520,
+        "تغطية": 65
+      }
+    },
+    {
+      "fixture": "dense",
+      "result": {
+        "أسماء": 4160,
+        "بصمات": 1,
+        "تغطية": 65
+      }
+    },
+    {
+      "fixture": "128",
+      "result": {
+        "أسماء": 8192,
+        "بصمات": 1,
+        "تغطية": 128
+      }
+    }
+  ],
+  "unit_case_count": 33,
+  "negative_checks": [
+    "duplicate_id",
+    "duplicate_fingerprint",
+    "changed_snapshot_metadata",
+    "missing_covered_segment",
+    "missing_uncovered_segment",
+    "noncanonical_covered_segment"
+  ]
+}
