@@ -26,6 +26,31 @@
     "new_election_started": false,
     "process_exit_code": 1,
     "stderr": "نفدت سعة مدد أو سجل تجربة الإجماع.",
-    "scope": "standalone compiled Burhan consensus model, separate experiment from QEMU"
+    "scope": "standalone compiled Burhan consensus model, separate experiment from QEMU",
+    "ready_followers": 2,
+    "source": "اختبار_حد_انتخاب.burhan"
+  },
+  "delayed_link_repeat": {
+    "topology": "three independent Linux QEMU guests, virtio NICs, isolated packet switch, independent ext4 block images, single physical host",
+    "checkpoint_heads": [
+      "1cda4490337db3b3e854e07b508bca25f8a06d9a9d54163dc0d3a3542558e658",
+      "546af51888775fc1c3c529cc7132815c516fea53652d8f5458aa4dcd0cbf9983"
+    ],
+    "leader_transition": [
+      1,
+      2
+    ],
+    "isolated_old_leader_write_and_barrier_not_committed": true,
+    "majority_while_partitioned_committed": true,
+    "old_leader_converged_without_stale_barrier": true,
+    "guest_unclean_restart_preserved_committed_receipt": true,
+    "partition_seconds": 12.934,
+    "shim_one_way_base_delay_ms": [
+      12,
+      43
+    ],
+    "holds_link_packet_order": true,
+    "packets_forwarded": 1143,
+    "packets_dropped_partition": 309
   }
 }
