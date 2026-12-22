@@ -1,0 +1,127 @@
+{
+  "environment": "isolated Linux QEMU (no network card)",
+  "engines": [
+    "PostgreSQL 17.12",
+    "Valkey 8.1.1",
+    "SQLite 3.46.1",
+    "DuckDB 1.4.4"
+  ],
+  "runs": {
+    "all": {
+      "أدلة": [
+        {
+          "حالة": "موجود",
+          "قيمة": "مؤكّد",
+          "مرجع": "burhan_bridge:burhan_bridge.observations/1@747:747:",
+          "مصدر": "postgresql-local"
+        },
+        {
+          "حالة": "موجود",
+          "قيمة": "مؤكّد",
+          "مرجع": "db0:burhan:1",
+          "مصدر": "valkey-local"
+        },
+        {
+          "حالة": "موجود",
+          "قيمة": "مؤكّد",
+          "مرجع": "main.observations/1",
+          "مصدر": "sqlite-local"
+        },
+        {
+          "حالة": "موجود",
+          "قيمة": "مؤكّد",
+          "مرجع": "main.observations/1",
+          "مصدر": "duckdb-local"
+        }
+      ],
+      "حكم": "موجود",
+      "قيمة": "مؤكّد",
+      "مفتاح": "1",
+      "ناقص": false
+    },
+    "conflict": {
+      "أدلة": [
+        {
+          "حالة": "موجود",
+          "قيمة": null,
+          "مرجع": "burhan_bridge:burhan_bridge.observations/2@747:747:",
+          "مصدر": "postgresql-local"
+        },
+        {
+          "حالة": "موجود",
+          "قيمة": "نص فعلي",
+          "مرجع": "db0:burhan:2",
+          "مصدر": "valkey-local"
+        }
+      ],
+      "حكم": "متعارض",
+      "قيمة": null,
+      "مفتاح": "2",
+      "ناقص": false
+    },
+    "partial": {
+      "أدلة": [
+        {
+          "حالة": "موجود",
+          "قيمة": "مؤكّد",
+          "مرجع": "burhan_bridge:burhan_bridge.observations/1@747:747:",
+          "مصدر": "postgresql-local"
+        },
+        {
+          "حالة": "غير-متاح",
+          "قيمة": null,
+          "مرجع": "",
+          "مصدر": "valkey-local"
+        },
+        {
+          "حالة": "موجود",
+          "قيمة": "مؤكّد",
+          "مرجع": "main.observations/1",
+          "مصدر": "sqlite-local"
+        },
+        {
+          "حالة": "موجود",
+          "قيمة": "مؤكّد",
+          "مرجع": "main.observations/1",
+          "مصدر": "duckdb-local"
+        }
+      ],
+      "حكم": "موجود",
+      "قيمة": "مؤكّد",
+      "مفتاح": "1",
+      "ناقص": true
+    },
+    "missing": {
+      "أدلة": [
+        {
+          "حالة": "لا-بيانات",
+          "قيمة": null,
+          "مرجع": "burhan_bridge:burhan_bridge.observations/999@747:747:",
+          "مصدر": "postgresql-local"
+        },
+        {
+          "حالة": "لا-بيانات",
+          "قيمة": null,
+          "مرجع": "db0:burhan:999",
+          "مصدر": "valkey-local"
+        },
+        {
+          "حالة": "لا-بيانات",
+          "قيمة": null,
+          "مرجع": "main.observations/999",
+          "مصدر": "sqlite-local"
+        },
+        {
+          "حالة": "لا-بيانات",
+          "قيمة": null,
+          "مرجع": "main.observations/999",
+          "مصدر": "duckdb-local"
+        }
+      ],
+      "حكم": "لا-بيانات",
+      "قيمة": null,
+      "مفتاح": "999",
+      "ناقص": false
+    }
+  }
+}
