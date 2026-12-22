@@ -1,0 +1,105 @@
+{
+  "mode": "تدوير-مفتوح (opt-in, fresh store)",
+  "native_local_test": {
+    "seeded_committed_position": 4095,
+    "two_nodes_after_re_election": [
+      {
+        "commit": 4608,
+        "segments": 72,
+        "state_bytes": 537
+      },
+      {
+        "commit": 4608,
+        "segments": 72,
+        "state_bytes": 472
+      }
+    ],
+    "old_commit_receipt_preserved": true,
+    "old_read_barrier_preserved": true,
+    "missing_segment_fails_closed": true,
+    "process_cuts_and_retry": 2,
+    "state_bytes_at_4607": 1290,
+    "native_local_peer_dispatch_not_multi_host": true
+  },
+  "signed_checkpoint_test": {
+    "commit": 4673,
+    "matching_committed_receipts_on_two_nodes": true,
+    "signature_fixture_reverified_with_chain_admit": true,
+    "local_peer_dispatch_not_ssh": true
+  },
+  "virtual_power_cuts": {
+    "backend": "QEMU TCG, ext4 ordered, volatile NBD write cache",
+    "volatile_cache_positive_control": {
+      "unchanged_backing": true,
+      "killed_vm_from_host": true,
+      "writes": 1,
+      "write_bytes": 4096,
+      "flushes": 0,
+      "flushed_bytes": 0,
+      "fua": 0,
+      "discarded_on_cut_bytes": 4096
+    },
+    "phases": [
+      {
+        "phase": 1,
+        "committed_index_after_power_cut": 4159,
+        "archive_reference_position": 4096,
+        "persisted_vote": 1,
+        "crash_disk": {
+          "killed_vm_from_host": true,
+          "writes": 13,
+          "write_bytes": 131072,
+          "flushes": 9,
+          "flushed_bytes": 131072,
+          "fua": 0,
+          "discarded_on_cut_bytes": 0
+        }
+      },
+      {
+        "phase": 2,
+        "committed_index_after_power_cut": 4159,
+        "archive_reference_position": 4096,
+        "persisted_vote": 1,
+        "crash_disk": {
+          "killed_vm_from_host": true,
+          "writes": 13,
+          "write_bytes": 131072,
+          "flushes": 9,
+          "flushed_bytes": 131072,
+          "fua": 0,
+          "discarded_on_cut_bytes": 0
+        }
+      },
+      {
+        "phase": 3,
+        "committed_index_after_power_cut": 4160,
+        "archive_reference_position": 4160,
+        "persisted_vote": 1,
+        "crash_disk": {
+          "killed_vm_from_host": true,
+          "writes": 15,
+          "write_bytes": 172032,
+          "flushes": 11,
+          "flushed_bytes": 172032,
+          "fua": 0,
+          "discarded_on_cut_bytes": 0
+        }
+      },
+      {
+        "phase": 4,
+        "committed_index_after_power_cut": 4159,
+        "archive_reference_position": 4096,
+        "persisted_vote": 1,
+        "crash_disk": {
+          "killed_vm_from_host": true,
+          "writes": 13,
+          "write_bytes": 131072,
+          "flushes": 9,
+          "flushed_bytes": 131072,
+          "fua": 0,
+          "discarded_on_cut_bytes": 0
+        }
+      }
+    ]
+  }
+}
