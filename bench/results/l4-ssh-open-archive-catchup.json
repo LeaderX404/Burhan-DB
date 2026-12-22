@@ -1,0 +1,20 @@
+{
+  "topology": "3 Linux QEMU guests with isolated virtio switch, pinned SSH, separate ext4 stores, one host",
+  "synthetic_prefix": true,
+  "leader_initial_commit_position": 255,
+  "follower_initial_commit_position": 127,
+  "archive_segments_leader_initial": 3,
+  "archive_segments_follower_initial": 1,
+  "live_replication_receipt_position": 257,
+  "follower_archive_segments_after": 4,
+  "follower_newly_published_segments": 3,
+  "follower_restart_after_commit_position": 128,
+  "follower_restart_seconds": 7.835,
+  "first_matching_current_receipt_seconds_including_restart": 98.546,
+  "old_receipt_position": 1,
+  "old_and_current_receipts_match": true,
+  "next_write_via_recovered_follower_position": 258,
+  "archived_request_retried_without_log_growth": true,
+  "manual_follower_append_after_reconnect": 0,
+  "frames_dropped": 6
+}
