@@ -1,0 +1,392 @@
+{
+  "description": "Two appended entries on restored 4,223-position prefixes; only the second entry type changes.",
+  "scope": "Lab only; Linux QEMU guests on one physical host, isolated virtio switch, pinned forced-command SSH, ext4, sparse synthetic Raft prefix with an actual signed and staged head. Wall clock includes native persistence. No production load.",
+  "baseline_revision": "05db24aba74c019bf5de7719c989afa8c5b4e895",
+  "batch_entries": 2,
+  "starting_commit": 4223,
+  "starting_archive_segments": 65,
+  "diagnostic_raw_ssh_limit_s": 30,
+  "standard_raft_peer_limit_s": 5,
+  "baseline": {
+    "samples": [
+      {
+        "trial": 1,
+        "variant": "control",
+        "route": "direct",
+        "seconds": 0.7527,
+        "commit": 4225
+      },
+      {
+        "trial": 1,
+        "variant": "control",
+        "route": "ssh",
+        "seconds": 1.2498,
+        "commit": 4225
+      },
+      {
+        "trial": 1,
+        "variant": "barrier",
+        "route": "direct",
+        "seconds": 14.7068,
+        "commit": 4225
+      },
+      {
+        "trial": 1,
+        "variant": "barrier",
+        "route": "ssh",
+        "seconds": 17.8973,
+        "commit": 4225
+      },
+      {
+        "trial": 1,
+        "variant": "signed",
+        "route": "direct",
+        "seconds": 13.9535,
+        "commit": 4225
+      },
+      {
+        "trial": 1,
+        "variant": "signed",
+        "route": "ssh",
+        "seconds": 15.1288,
+        "commit": 4225
+      },
+      {
+        "trial": 2,
+        "variant": "signed",
+        "route": "direct",
+        "seconds": 15.4677,
+        "commit": 4225
+      },
+      {
+        "trial": 2,
+        "variant": "signed",
+        "route": "ssh",
+        "seconds": 17.5903,
+        "commit": 4225
+      },
+      {
+        "trial": 2,
+        "variant": "barrier",
+        "route": "direct",
+        "seconds": 14.1766,
+        "commit": 4225
+      },
+      {
+        "trial": 2,
+        "variant": "barrier",
+        "route": "ssh",
+        "seconds": 15.6714,
+        "commit": 4225
+      },
+      {
+        "trial": 2,
+        "variant": "control",
+        "route": "direct",
+        "seconds": 0.9237,
+        "commit": 4225
+      },
+      {
+        "trial": 2,
+        "variant": "control",
+        "route": "ssh",
+        "seconds": 1.5507,
+        "commit": 4225
+      },
+      {
+        "trial": 3,
+        "variant": "barrier",
+        "route": "direct",
+        "seconds": 17.5132,
+        "commit": 4225
+      },
+      {
+        "trial": 3,
+        "variant": "barrier",
+        "route": "ssh",
+        "seconds": 17.7468,
+        "commit": 4225
+      },
+      {
+        "trial": 3,
+        "variant": "control",
+        "route": "direct",
+        "seconds": 0.8309,
+        "commit": 4225
+      },
+      {
+        "trial": 3,
+        "variant": "control",
+        "route": "ssh",
+        "seconds": 1.536,
+        "commit": 4225
+      },
+      {
+        "trial": 3,
+        "variant": "signed",
+        "route": "direct",
+        "seconds": 16.6938,
+        "commit": 4225
+      },
+      {
+        "trial": 3,
+        "variant": "signed",
+        "route": "ssh",
+        "seconds": 16.3065,
+        "commit": 4225
+      }
+    ],
+    "standard_ssh": {
+      "sender_seconds": 5.0525,
+      "sender_reply": false,
+      "follower_commit_after_4s": 4223
+    }
+  },
+  "optimized": {
+    "samples": [
+      {
+        "trial": 1,
+        "variant": "control",
+        "route": "direct",
+        "seconds": 0.4993,
+        "commit": 4225
+      },
+      {
+        "trial": 1,
+        "variant": "control",
+        "route": "ssh",
+        "seconds": 0.8439,
+        "commit": 4225
+      },
+      {
+        "trial": 1,
+        "variant": "barrier",
+        "route": "direct",
+        "seconds": 2.2747,
+        "commit": 4225
+      },
+      {
+        "trial": 1,
+        "variant": "barrier",
+        "route": "ssh",
+        "seconds": 3.4443,
+        "commit": 4225
+      },
+      {
+        "trial": 1,
+        "variant": "signed",
+        "route": "direct",
+        "seconds": 2.689,
+        "commit": 4225
+      },
+      {
+        "trial": 1,
+        "variant": "signed",
+        "route": "ssh",
+        "seconds": 3.4446,
+        "commit": 4225
+      },
+      {
+        "trial": 2,
+        "variant": "signed",
+        "route": "direct",
+        "seconds": 2.8193,
+        "commit": 4225
+      },
+      {
+        "trial": 2,
+        "variant": "signed",
+        "route": "ssh",
+        "seconds": 3.1765,
+        "commit": 4225
+      },
+      {
+        "trial": 2,
+        "variant": "barrier",
+        "route": "direct",
+        "seconds": 3.1091,
+        "commit": 4225
+      },
+      {
+        "trial": 2,
+        "variant": "barrier",
+        "route": "ssh",
+        "seconds": 3.3105,
+        "commit": 4225
+      },
+      {
+        "trial": 2,
+        "variant": "control",
+        "route": "direct",
+        "seconds": 0.4456,
+        "commit": 4225
+      },
+      {
+        "trial": 2,
+        "variant": "control",
+        "route": "ssh",
+        "seconds": 0.954,
+        "commit": 4225
+      },
+      {
+        "trial": 3,
+        "variant": "barrier",
+        "route": "direct",
+        "seconds": 2.7738,
+        "commit": 4225
+      },
+      {
+        "trial": 3,
+        "variant": "barrier",
+        "route": "ssh",
+        "seconds": 3.1763,
+        "commit": 4225
+      },
+      {
+        "trial": 3,
+        "variant": "control",
+        "route": "direct",
+        "seconds": 0.5475,
+        "commit": 4225
+      },
+      {
+        "trial": 3,
+        "variant": "control",
+        "route": "ssh",
+        "seconds": 0.9064,
+        "commit": 4225
+      },
+      {
+        "trial": 3,
+        "variant": "signed",
+        "route": "direct",
+        "seconds": 2.9568,
+        "commit": 4225
+      },
+      {
+        "trial": 3,
+        "variant": "signed",
+        "route": "ssh",
+        "seconds": 3.1437,
+        "commit": 4225
+      }
+    ],
+    "standard_ssh": {
+      "sender_seconds": 3.4181,
+      "sender_reply": true,
+      "follower_commit_after_4s": 4225
+    }
+  },
+  "native_host_denser_fixture": {
+    "prepared_archived_entries": 4160,
+    "archived_with_fingerprints": 520,
+    "samples": [
+      {
+        "trial": 1,
+        "parser": "bdb-logic-writer",
+        "seconds": 1.9443,
+        "commit": 4162
+      },
+      {
+        "trial": 1,
+        "parser": "logic-fast",
+        "seconds": 0.4219,
+        "commit": 4162
+      },
+      {
+        "trial": 2,
+        "parser": "logic-fast",
+        "seconds": 0.4071,
+        "commit": 4162
+      },
+      {
+        "trial": 2,
+        "parser": "bdb-logic-writer",
+        "seconds": 1.8531,
+        "commit": 4162
+      },
+      {
+        "trial": 3,
+        "parser": "bdb-logic-writer",
+        "seconds": 1.8025,
+        "commit": 4162
+      },
+      {
+        "trial": 3,
+        "parser": "logic-fast",
+        "seconds": 0.419,
+        "commit": 4162
+      }
+    ]
+  },
+  "native_host_regression_checks": {
+    "bdb-logic-writer": [
+      {
+        "case": "valid",
+        "seconds": 1.2871,
+        "exit": 0,
+        "state_unchanged": false,
+        "message": ""
+      },
+      {
+        "case": "archived-id",
+        "seconds": 0.0484,
+        "exit": 1,
+        "state_unchanged": true,
+        "message": "تكرر معرّف أو بصمة من الأرشيف."
+      },
+      {
+        "case": "malformed",
+        "seconds": 0.6872,
+        "exit": 1,
+        "state_unchanged": true,
+        "message": "مقطع أرشيف الإجماع ناقص أو غير قياسي."
+      },
+      {
+        "case": "missing",
+        "seconds": 0.6985,
+        "exit": 1,
+        "state_unchanged": true,
+        "message": "Linux: تعذّر فتح الملف."
+      }
+    ],
+    "logic-fast": [
+      {
+        "case": "valid",
+        "seconds": 0.2208,
+        "exit": 0,
+        "state_unchanged": false,
+        "message": ""
+      },
+      {
+        "case": "archived-id",
+        "seconds": 0.014,
+        "exit": 1,
+        "state_unchanged": true,
+        "message": "تكرر معرّف أو بصمة من الأرشيف."
+      },
+      {
+        "case": "malformed",
+        "seconds": 0.0954,
+        "exit": 1,
+        "state_unchanged": true,
+        "message": "مقطع أرشيف الإجماع ناقص أو غير قياسي."
+      },
+      {
+        "case": "missing",
+        "seconds": 0.0958,
+        "exit": 1,
+        "state_unchanged": true,
+        "message": "Linux: تعذّر فتح الملف."
+      }
+    ]
+  },
+  "independent_replay_observation": {
+    "quorum_commit_position": 4225,
+    "initial_follower_commit_position": 4095,
+    "leader_confirmed_follower_match_sample": 832,
+    "next_position_in_sample": 833,
+    "follower_replay_completed_in_observation": false,
+    "qualification": "Archived catch-up has not been validated at this scale. Snapshot taken from the leader store in the lab; the horizon of this observation is not a recovery-time bound."
+  }
+}
