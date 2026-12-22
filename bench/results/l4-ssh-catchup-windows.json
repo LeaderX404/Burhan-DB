@@ -1,0 +1,40 @@
+{
+  "topology": "3 Linux QEMU guests, isolated virtio switch, separate durable ext4 images, 1 physical host, pinned SSH host and sender keys",
+  "committed_checkpoints_while_isolated": 7,
+  "absent_or_lost_acknowledgments_in_sample": 0,
+  "majority_elapsed_s": 41.725,
+  "snapshot_payload_min_bytes": 42679,
+  "snapshot_payload_max_bytes": 46567,
+  "snapshot_payload_sum_bytes": 312361,
+  "catchup_elapsed_to_last_received_object_s": 29.808,
+  "catchup_elapsed_to_first_current_matching_receipt_s": 31.486,
+  "guest_restart_seconds": 7.071,
+  "all_7_recovered_receipts_identical": true,
+  "ssh_automatic_anchor_after_restart": true,
+  "bodies_per_invocation_limit": 2,
+  "initial_target_distance": 7,
+  "partial_progress_exit_status": 3,
+  "iterations_with_partial_progress": 3,
+  "zero_object_success_without_current_receipt_observed": true,
+  "unfounded_follower_unchanged": true,
+  "current_follower_unchanged": true,
+  "duplicate_bodies_after_restart": 0,
+  "no_commit_from_object_acceptance": true,
+  "new_write_using_recovered_member": true,
+  "ethernet_bytes_sender_to_recovering_member": 423095,
+  "ethernet_bytes_recovering_member_to_sender": 92265,
+  "follower_store_before": {
+    "allocated_kib": 48,
+    "files": 7
+  },
+  "follower_store_before_restart": {
+    "allocated_kib": 141,
+    "files": 17
+  },
+  "follower_store_after": {
+    "allocated_kib": 387,
+    "files": 42
+  },
+  "packets_forwarded": 2990,
+  "packets_dropped_partition": 10
+}
