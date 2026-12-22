@@ -1,0 +1,112 @@
+{
+  "topology": "three independent Linux QEMU guests, virtio NICs, isolated packet switch, independent ext4 block images, single physical host",
+  "checkpoint_heads": [
+    "1cda4490337db3b3e854e07b508bca25f8a06d9a9d54163dc0d3a3542558e658",
+    "546af51888775fc1c3c529cc7132815c516fea53652d8f5458aa4dcd0cbf9983"
+  ],
+  "leader_transition": [
+    1,
+    2
+  ],
+  "isolated_old_leader_write_and_barrier_not_committed": true,
+  "majority_while_partitioned_committed": true,
+  "old_leader_converged_without_stale_barrier": true,
+  "guest_unclean_restart_preserved_committed_receipt": true,
+  "partition_seconds": 8.643,
+  "packets_forwarded": 1131,
+  "packets_dropped_partition": 297,
+  "capacity_soak": {
+    "seconds": 482.702,
+    "barriers_verified": 251,
+    "journal_commit_index": [
+      256,
+      256,
+      256
+    ],
+    "extra_barrier_refused_without_mutation": true,
+    "distinct_signed_head_during_load": "3856a531c042e545a125f05c1630e42b5eba23c2fd3e30e9e35ad88f0dd49009",
+    "median_replication_until_last_barrier_s": 7.162,
+    "cycles": [
+      {
+        "cycle": 1,
+        "barriers": 15,
+        "elapsed_seconds": 6.547
+      },
+      {
+        "cycle": 2,
+        "barriers": 15,
+        "elapsed_seconds": 10.123
+      },
+      {
+        "cycle": 3,
+        "barriers": 15,
+        "elapsed_seconds": 12.708
+      },
+      {
+        "cycle": 4,
+        "barriers": 15,
+        "elapsed_seconds": 14.893
+      },
+      {
+        "cycle": 5,
+        "barriers": 15,
+        "elapsed_seconds": 17.19
+      },
+      {
+        "cycle": 6,
+        "barriers": 15,
+        "elapsed_seconds": 19.178
+      },
+      {
+        "cycle": 7,
+        "barriers": 15,
+        "elapsed_seconds": 22.062
+      },
+      {
+        "cycle": 8,
+        "barriers": 15,
+        "elapsed_seconds": 27.018
+      },
+      {
+        "cycle": 9,
+        "barriers": 15,
+        "elapsed_seconds": 30.068
+      },
+      {
+        "cycle": 10,
+        "barriers": 15,
+        "elapsed_seconds": 30.935
+      },
+      {
+        "cycle": 11,
+        "barriers": 15,
+        "elapsed_seconds": 34.367
+      },
+      {
+        "cycle": 12,
+        "barriers": 15,
+        "elapsed_seconds": 36.539
+      },
+      {
+        "cycle": 13,
+        "barriers": 15,
+        "elapsed_seconds": 40.281
+      },
+      {
+        "cycle": 14,
+        "barriers": 15,
+        "elapsed_seconds": 41.034
+      },
+      {
+        "cycle": 15,
+        "barriers": 15,
+        "elapsed_seconds": 45.077
+      },
+      {
+        "cycle": 16,
+        "barriers": 15,
+        "elapsed_seconds": 44.655
+      }
+    ]
+  }
+}
