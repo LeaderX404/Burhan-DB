@@ -1,0 +1,37 @@
+{
+  "baseline_revision": "188b616124c4165f990667ab9d10bd185ba4611d",
+  "deterministic_local_comparison": {
+    "setup": "leader and voting peer at 4223; isolated follower at 4095 with 80 conflicting uncommitted entries, cold per-peer match; leaders append an initial no-op and named barrier",
+    "baseline": {
+      "\u0627\u0644\u062a\u0632\u0627\u0645": 4225,
+      "\u062c\u0648\u0644\u0627\u062a": 267
+    },
+    "optimized": {
+      "\u0627\u0644\u062a\u0632\u0627\u0645": 4225,
+      "\u062c\u0648\u0644\u0627\u062a": 23
+    }
+  },
+  "ssh_lab": {
+    "topology": "3 Linux QEMU guests with isolated virtio switch, pinned SSH, separate ext4 stores, one host",
+    "synthetic_prefix": true,
+    "leader_initial_commit_position": 4223,
+    "follower_initial_commit_position": 4095,
+    "archive_segments_leader_initial": 65,
+    "archive_segments_follower_initial": 63,
+    "live_replication_receipt_position": 4225,
+    "follower_archive_segments_after": 66,
+    "follower_newly_published_segments": 3,
+    "follower_restart_after_commit_position": 4111,
+    "follower_restart_seconds": 7.909,
+    "first_matching_current_receipt_seconds_including_restart": 96.427,
+    "old_receipt_position": 1,
+    "old_and_current_receipts_match": true,
+    "next_write_via_recovered_follower_position": 4226,
+    "archived_request_retried_without_log_growth": true,
+    "manual_follower_append_after_reconnect": 0,
+    "follower_raft_ssh_sessions_before_recovery": 23,
+    "raft_peer_remote_timeout_s": 5,
+    "frames_dropped": 7
+  },
+  "scope": "The local round counts are measured on identical synthetic prefixes. The SSH result is a single full optimized run, not a WAN or production-load benchmark; guest restart was a process restart on separate ext4 images, not physical power-loss qualification."
+}
