@@ -1,0 +1,25 @@
+استورد "lib/مفتاح_المصدر.burhan"
+
+دالة يلزم(ق)
+    إن ليس ق
+        ارفض("اختل فحص مفتاح موصل.")
+    نهاية
+نهاية
+
+اجعل مراجع = [
+    ["postgresql-local"، "burhan_bridge:burhan_bridge.observations/1@747:747:"، "burhan_bridge:burhan_bridge.observations/11@747:747:"]،
+    ["valkey-local"، "db0:burhan:1"، "db0:burhan:11"]،
+    ["sqlite-local"، "main.observations/1"، "main.observations/11"]،
+    ["duckdb-local"، "main.observations/1"، "main.observations/11"]،
+    ["mariadb-local"، "burhan_bridge.observations/1@9"، "burhan_bridge.observations/11@9"]،
+    ["etcd-local"، "18022696267744315425:/burhan/observations/1@8"، "18022696267744315425:/burhan/observations/11@8"]،
+    ["qdrant-local"، "burhan_bridge/points/1"، "burhan_bridge/points/11"]
+]
+لكل م في مراجع
+    يلزم(نطاق_مرجع(م[0]، "1"، م[1]))
+    يلزم(ليس نطاق_مرجع(م[0]، "1"، م[2]))
+    يلزم(ليس نطاق_مرجع(م[0]، "1"، ""))
+نهاية
+يلزم(رقم_قياسي("0") و رقم_قياسي("999999999999999999"))
+يلزم(ليس رقم_قياسي("01") و ليس رقم_قياسي("١") و ليس رقم_قياسي("9999999999999999999"))
+اطبع_سطر "نجحت مطابقة المفاتيح ورفض مراجع خاطئة للمصادر السبعة."
