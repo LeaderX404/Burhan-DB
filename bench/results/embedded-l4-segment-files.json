@@ -1,0 +1,235 @@
+{
+  "native_process_cuts": [
+    {
+      "phase": 1,
+      "recovered_index": 127,
+      "committed_prefix_byte_identical": true,
+      "unreferenced_stage_without_plan_cleaned": true,
+      "missing_latest_segment_refused": true
+    },
+    {
+      "phase": 2,
+      "recovered_index": 128,
+      "committed_prefix_byte_identical": true,
+      "unreferenced_stage_without_plan_cleaned": true,
+      "missing_latest_segment_refused": true
+    },
+    {
+      "phase": 3,
+      "recovered_index": 128,
+      "committed_prefix_byte_identical": true,
+      "unreferenced_stage_without_plan_cleaned": true,
+      "missing_latest_segment_refused": true
+    },
+    {
+      "phase": 4,
+      "recovered_index": 127,
+      "committed_prefix_byte_identical": true,
+      "unreferenced_stage_without_plan_cleaned": true,
+      "missing_latest_segment_refused": true
+    }
+  ],
+  "qemu_power_cuts": {
+    "backend": "QEMU TCG, ext4 ordered, volatile NBD write cache",
+    "volatile_cache_positive_control": {
+      "unchanged_backing": true,
+      "killed_vm_from_host": true,
+      "writes": 1,
+      "write_bytes": 4096,
+      "flushes": 0,
+      "flushed_bytes": 0,
+      "fua": 0,
+      "discarded_on_cut_bytes": 4096
+    },
+    "phases": [
+      {
+        "phase": 1,
+        "committed_index_after_power_cut": 127,
+        "archive_reference_position": 64,
+        "persisted_vote": 1,
+        "crash_disk": {
+          "killed_vm_from_host": true,
+          "writes": 12,
+          "write_bytes": 122880,
+          "flushes": 9,
+          "flushed_bytes": 122880,
+          "fua": 0,
+          "discarded_on_cut_bytes": 0
+        }
+      },
+      {
+        "phase": 2,
+        "committed_index_after_power_cut": 127,
+        "archive_reference_position": 64,
+        "persisted_vote": 1,
+        "crash_disk": {
+          "killed_vm_from_host": true,
+          "writes": 12,
+          "write_bytes": 122880,
+          "flushes": 9,
+          "flushed_bytes": 122880,
+          "fua": 0,
+          "discarded_on_cut_bytes": 0
+        }
+      },
+      {
+        "phase": 3,
+        "committed_index_after_power_cut": 128,
+        "archive_reference_position": 128,
+        "persisted_vote": 1,
+        "crash_disk": {
+          "killed_vm_from_host": true,
+          "writes": 14,
+          "write_bytes": 159744,
+          "flushes": 11,
+          "flushed_bytes": 159744,
+          "fua": 0,
+          "discarded_on_cut_bytes": 0
+        }
+      },
+      {
+        "phase": 4,
+        "committed_index_after_power_cut": 127,
+        "archive_reference_position": 64,
+        "persisted_vote": 1,
+        "crash_disk": {
+          "killed_vm_from_host": true,
+          "writes": 12,
+          "write_bytes": 122880,
+          "flushes": 9,
+          "flushed_bytes": 122880,
+          "fua": 0,
+          "discarded_on_cut_bytes": 0
+        }
+      }
+    ]
+  },
+  "matched_cut_comparison": {
+    "committed_index_before": 127,
+    "proposed_commit_index": 128,
+    "rows": [
+      {
+        "phase": 1,
+        "before_write_bytes": 139264,
+        "after_write_bytes": 122880,
+        "before_flushes": 9,
+        "after_flushes": 9
+      },
+      {
+        "phase": 2,
+        "before_write_bytes": 139264,
+        "after_write_bytes": 122880,
+        "before_flushes": 9,
+        "after_flushes": 9
+      },
+      {
+        "phase": 3,
+        "before_write_bytes": 176128,
+        "after_write_bytes": 159744,
+        "before_flushes": 11,
+        "after_flushes": 11
+      },
+      {
+        "phase": 4,
+        "before_write_bytes": 139264,
+        "after_write_bytes": 122880,
+        "before_flushes": 9,
+        "after_flushes": 9
+      }
+    ],
+    "scope": "NBD bytes on ext4/QEMU synthetic cuts; includes filesystem overhead; no throughput claim"
+  },
+  "qemu_final_power_cuts": {
+    "backend": "QEMU TCG, ext4 ordered, volatile NBD write cache",
+    "volatile_cache_positive_control": {
+      "unchanged_backing": true,
+      "killed_vm_from_host": true,
+      "writes": 1,
+      "write_bytes": 4096,
+      "flushes": 0,
+      "flushed_bytes": 0,
+      "fua": 0,
+      "discarded_on_cut_bytes": 4096
+    },
+    "phases": [
+      {
+        "phase": 1,
+        "committed_index_after_power_cut": 127,
+        "archive_reference_position": 64,
+        "persisted_vote": 1,
+        "crash_disk": {
+          "killed_vm_from_host": true,
+          "writes": 12,
+          "write_bytes": 122880,
+          "flushes": 9,
+          "flushed_bytes": 122880,
+          "fua": 0,
+          "discarded_on_cut_bytes": 0
+        }
+      },
+      {
+        "phase": 2,
+        "committed_index_after_power_cut": 127,
+        "archive_reference_position": 64,
+        "persisted_vote": 1,
+        "crash_disk": {
+          "killed_vm_from_host": true,
+          "writes": 12,
+          "write_bytes": 122880,
+          "flushes": 9,
+          "flushed_bytes": 122880,
+          "fua": 0,
+          "discarded_on_cut_bytes": 0
+        }
+      },
+      {
+        "phase": 3,
+        "committed_index_after_power_cut": 128,
+        "archive_reference_position": 128,
+        "persisted_vote": 1,
+        "crash_disk": {
+          "killed_vm_from_host": true,
+          "writes": 14,
+          "write_bytes": 159744,
+          "flushes": 11,
+          "flushed_bytes": 159744,
+          "fua": 0,
+          "discarded_on_cut_bytes": 0
+        }
+      },
+      {
+        "phase": 4,
+        "committed_index_after_power_cut": 127,
+        "archive_reference_position": 64,
+        "persisted_vote": 1,
+        "crash_disk": {
+          "killed_vm_from_host": true,
+          "writes": 12,
+          "write_bytes": 122880,
+          "flushes": 9,
+          "flushed_bytes": 122880,
+          "fua": 0,
+          "discarded_on_cut_bytes": 0
+        }
+      }
+    ]
+  },
+  "cold_start_native_ssh": {
+    "isolated_ssh_listeners": 3,
+    "physical_hosts": 1,
+    "election_after_position": 1058,
+    "leader_sequence": [
+      1,
+      2,
+      3
+    ],
+    "catchup_rounds": 68,
+    "commit_after_second_re_election": 1060,
+    "durable_vote_after_resume": true,
+    "hash_and_historical_barrier_preserved": true,
+    "nodes_started_with_empty_stores": true,
+    "archive_segment_zero_unchanged_at_end": true,
+    "index_logic_updated_during_load": true,
+    "last_node_post_election_state_bytes": 1204
+  }
+}

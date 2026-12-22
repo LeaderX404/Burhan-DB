@@ -1,0 +1,133 @@
+{
+  "native_live_ssh": {
+    "isolated_ssh_listeners": 3,
+    "physical_hosts": 1,
+    "election_after_position": 530,
+    "leader_sequence": [
+      1,
+      2,
+      3
+    ],
+    "catchup_rounds": 35,
+    "commit_after_second_re_election": 532,
+    "durable_vote_after_resume": true,
+    "hash_and_historical_barrier_preserved": true
+  },
+  "native_process_cuts": [
+    {
+      "phase": 1,
+      "visible_after_cut": 127,
+      "published_segments": 2,
+      "reply_before_state_publication": false,
+      "missing_archive_refused": true
+    },
+    {
+      "phase": 2,
+      "visible_after_cut": 128,
+      "published_segments": 2,
+      "reply_before_state_publication": false,
+      "missing_archive_refused": true
+    },
+    {
+      "phase": 3,
+      "visible_after_cut": 128,
+      "published_segments": 2,
+      "reply_before_state_publication": false,
+      "missing_archive_refused": true
+    },
+    {
+      "phase": 4,
+      "visible_after_cut": 127,
+      "published_segments": 2,
+      "reply_before_state_publication": false,
+      "missing_archive_refused": true
+    }
+  ],
+  "qemu_power_cuts": {
+    "backend": "QEMU TCG, ext4 ordered, volatile NBD write cache",
+    "volatile_cache_positive_control": {
+      "unchanged_backing": true,
+      "killed_vm_from_host": true,
+      "writes": 1,
+      "write_bytes": 4096,
+      "flushes": 0,
+      "flushed_bytes": 0,
+      "fua": 0,
+      "discarded_on_cut_bytes": 4096
+    },
+    "phases": [
+      {
+        "phase": 1,
+        "committed_index_after_power_cut": 127,
+        "archive_reference_position": 64,
+        "persisted_vote": 1,
+        "crash_disk": {
+          "killed_vm_from_host": true,
+          "writes": 12,
+          "write_bytes": 139264,
+          "flushes": 9,
+          "flushed_bytes": 139264,
+          "fua": 0,
+          "discarded_on_cut_bytes": 0
+        }
+      },
+      {
+        "phase": 2,
+        "committed_index_after_power_cut": 127,
+        "archive_reference_position": 64,
+        "persisted_vote": 1,
+        "crash_disk": {
+          "killed_vm_from_host": true,
+          "writes": 12,
+          "write_bytes": 139264,
+          "flushes": 9,
+          "flushed_bytes": 139264,
+          "fua": 0,
+          "discarded_on_cut_bytes": 0
+        }
+      },
+      {
+        "phase": 3,
+        "committed_index_after_power_cut": 128,
+        "archive_reference_position": 128,
+        "persisted_vote": 1,
+        "crash_disk": {
+          "killed_vm_from_host": true,
+          "writes": 14,
+          "write_bytes": 176128,
+          "flushes": 11,
+          "flushed_bytes": 176128,
+          "fua": 0,
+          "discarded_on_cut_bytes": 0
+        }
+      },
+      {
+        "phase": 4,
+        "committed_index_after_power_cut": 127,
+        "archive_reference_position": 64,
+        "persisted_vote": 1,
+        "crash_disk": {
+          "killed_vm_from_host": true,
+          "writes": 12,
+          "write_bytes": 139264,
+          "flushes": 9,
+          "flushed_bytes": 139264,
+          "fua": 0,
+          "discarded_on_cut_bytes": 0
+        }
+      }
+    ]
+  },
+  "qemu_seeded_network": {
+    "qemu_linux_guests": 3,
+    "physical_hosts": 1,
+    "isolated_guest": 3,
+    "fresh_guest_replayed_through": 534,
+    "catchup_rounds": 35,
+    "initial_seed_from_native_SSH_test": 532,
+    "heads_and_historical_receipt_match": true,
+    "old_isolated_guest_caught_up_after_switch_reconnect": true,
+    "packets_forwarded": 2239,
+    "packets_dropped_partition": 1901
+  }
+}
