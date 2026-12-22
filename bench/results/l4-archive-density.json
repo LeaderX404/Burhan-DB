@@ -1,0 +1,182 @@
+{
+  "baseline_revision": "bde18a5e058cc28f7c69df15b78d0c102a4e07f7",
+  "scope": "Lab only, seeded unique named read barriers and a real three-checkpoint signed chain, not thousands of signed claims. Each SSH density is one run, not a percentile or an SLA. Threshold remains 5 seconds per remote peer invocation; reported majority round elapsed includes plumbing outside the remote deadline. No production deployment.",
+  "default_fixture_65_segments_byte_identical": true,
+  "ssh_trials": [
+    {
+      "topology": "3 Linux QEMU guests with isolated virtio switch, pinned SSH, separate ext4 stores, one host",
+      "synthetic_prefix": true,
+      "barrier_stride": 4,
+      "named_archive_barriers_initial": 1041,
+      "archived_barrier_positions_matched": [
+        2,
+        4160
+      ],
+      "leader_initial_commit_position": 4223,
+      "follower_initial_commit_position": 4095,
+      "archive_segments_leader_initial": 65,
+      "archive_segments_follower_initial": 63,
+      "live_replication_receipt_position": 4225,
+      "follower_archive_segments_after": 66,
+      "follower_newly_published_segments": 3,
+      "follower_restart_after_commit_position": 4111,
+      "follower_restart_seconds": 7.462,
+      "first_matching_current_receipt_seconds_including_restart": 112.874,
+      "old_receipt_position": 1,
+      "old_and_current_receipts_match": true,
+      "next_write_via_recovered_follower_position": 4226,
+      "archived_request_retried_without_log_growth": true,
+      "manual_follower_append_after_reconnect": 0,
+      "follower_raft_ssh_sessions_before_recovery": 23,
+      "raft_peer_remote_timeout_s": 5,
+      "frames_dropped": 7
+    },
+    {
+      "topology": "3 Linux QEMU guests with isolated virtio switch, pinned SSH, separate ext4 stores, one host",
+      "synthetic_prefix": true,
+      "barrier_stride": 1,
+      "named_archive_barriers_initial": 4159,
+      "archived_barrier_positions_matched": [
+        2,
+        4160
+      ],
+      "leader_initial_commit_position": 4223,
+      "follower_initial_commit_position": 4095,
+      "archive_segments_leader_initial": 65,
+      "archive_segments_follower_initial": 63,
+      "live_replication_receipt_position": 4225,
+      "follower_archive_segments_after": 66,
+      "follower_newly_published_segments": 3,
+      "follower_restart_after_commit_position": 4111,
+      "follower_restart_seconds": 7.34,
+      "first_matching_current_receipt_seconds_including_restart": 222.146,
+      "old_receipt_position": 1,
+      "old_and_current_receipts_match": true,
+      "next_write_via_recovered_follower_position": 4226,
+      "archived_request_retried_without_log_growth": true,
+      "manual_follower_append_after_reconnect": 0,
+      "follower_raft_ssh_sessions_before_recovery": 35,
+      "raft_peer_remote_timeout_s": 5,
+      "majority_raft_round_observed_s": [
+        5.3176,
+        1.1201
+      ],
+      "frames_dropped": 9
+    }
+  ],
+  "native_density_samples": [
+    {
+      "trial": 1,
+      "stride": 0,
+      "cpu_seconds": 0.1918,
+      "wall_seconds": 0.1967,
+      "commit": 4225
+    },
+    {
+      "trial": 1,
+      "stride": 4,
+      "cpu_seconds": 0.2657,
+      "wall_seconds": 0.272,
+      "commit": 4225
+    },
+    {
+      "trial": 1,
+      "stride": 1,
+      "cpu_seconds": 0.3719,
+      "wall_seconds": 0.3763,
+      "commit": 4225
+    },
+    {
+      "trial": 2,
+      "stride": 1,
+      "cpu_seconds": 0.3609,
+      "wall_seconds": 0.3678,
+      "commit": 4225
+    },
+    {
+      "trial": 2,
+      "stride": 4,
+      "cpu_seconds": 0.2117,
+      "wall_seconds": 0.2149,
+      "commit": 4225
+    },
+    {
+      "trial": 2,
+      "stride": 0,
+      "cpu_seconds": 0.1616,
+      "wall_seconds": 0.1646,
+      "commit": 4225
+    },
+    {
+      "trial": 3,
+      "stride": 0,
+      "cpu_seconds": 0.1734,
+      "wall_seconds": 0.1766,
+      "commit": 4225
+    },
+    {
+      "trial": 3,
+      "stride": 4,
+      "cpu_seconds": 0.2251,
+      "wall_seconds": 0.2327,
+      "commit": 4225
+    },
+    {
+      "trial": 3,
+      "stride": 1,
+      "cpu_seconds": 0.3568,
+      "wall_seconds": 0.3599,
+      "commit": 4225
+    }
+  ],
+  "native_archive_size_samples_at_maximum_density": [
+    {
+      "trial": 1,
+      "archived_segments": 65,
+      "named_archived_barriers": 4159,
+      "cpu_seconds": 0.4008,
+      "wall_seconds": 0.4047,
+      "commit": 4225
+    },
+    {
+      "trial": 1,
+      "archived_segments": 128,
+      "named_archived_barriers": 8191,
+      "cpu_seconds": 0.6596,
+      "wall_seconds": 0.6623,
+      "commit": 8257
+    },
+    {
+      "trial": 2,
+      "archived_segments": 128,
+      "named_archived_barriers": 8191,
+      "cpu_seconds": 0.8186,
+      "wall_seconds": 0.8221,
+      "commit": 8257
+    },
+    {
+      "trial": 2,
+      "archived_segments": 65,
+      "named_archived_barriers": 4159,
+      "cpu_seconds": 0.3049,
+      "wall_seconds": 0.3079,
+      "commit": 4225
+    },
+    {
+      "trial": 3,
+      "archived_segments": 65,
+      "named_archived_barriers": 4159,
+      "cpu_seconds": 0.4284,
+      "wall_seconds": 0.4334,
+      "commit": 4225
+    },
+    {
+      "trial": 3,
+      "archived_segments": 128,
+      "named_archived_barriers": 8191,
+      "cpu_seconds": 0.7864,
+      "wall_seconds": 0.7902,
+      "commit": 8257
+    }
+  ]
+}
