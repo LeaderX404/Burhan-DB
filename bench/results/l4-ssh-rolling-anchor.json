@@ -1,0 +1,89 @@
+{
+  "baseline_revision": "041501245398745ca2bcf316f177fda5244dbabd",
+  "synthetic_checkpoints_signed_and_admitted": 263,
+  "scope": "Same pinned SSH topology for baseline and optimized anchor probes on one physical host; separate end-to-end trial. Boundary 257 verifies discovery and transfer of the first two bodies, not full catch-up of 257 checkpoints. No security, latency or production SLA claim.",
+  "boundary_trials": [
+    {
+      "case": "old-47",
+      "target_checkpoint": 48,
+      "initial_checkpoint": 1,
+      "batch": 2,
+      "exit": 3,
+      "transferred_checkpoints": [
+        2,
+        3
+      ],
+      "elapsed_s": 11.911
+    },
+    {
+      "case": "old-48",
+      "target_checkpoint": 49,
+      "initial_checkpoint": 1,
+      "batch": 2,
+      "exit": 1,
+      "transferred_checkpoints": [],
+      "elapsed_s": 9.253
+    },
+    {
+      "case": "new-window-boundary",
+      "target_checkpoint": 258,
+      "initial_checkpoint": 1,
+      "batch": 2,
+      "exit": 3,
+      "transferred_checkpoints": [
+        2,
+        3
+      ],
+      "elapsed_s": 12.54
+    },
+    {
+      "case": "new-48",
+      "target_checkpoint": 49,
+      "initial_checkpoint": 1,
+      "batch": 2,
+      "exit": 3,
+      "transferred_checkpoints": [
+        2,
+        3
+      ],
+      "elapsed_s": 4.424
+    },
+    {
+      "case": "new-48-resume",
+      "target_checkpoint": 49,
+      "initial_checkpoint": 1,
+      "batch": 2,
+      "exit": 3,
+      "transferred_checkpoints": [
+        2,
+        3
+      ],
+      "elapsed_s": 4.784
+    }
+  ],
+  "unfounded_peer_refused_before_transfer": true,
+  "end_to_end": {
+    "topology": "three QEMU Linux guests, pinned SSH and isolated switch, separate ext4 stores on one host",
+    "bounds": [
+      {
+        "case": "new-48-resume",
+        "target_checkpoint": 49,
+        "initial_checkpoint": 1,
+        "batch": 2,
+        "exit": 3,
+        "transferred_checkpoints": [
+          2,
+          3
+        ],
+        "elapsed_s": 5.504
+      }
+    ],
+    "old_limits_compared_in_separate_run": true,
+    "first_autonomous_receipt_s": 167.461,
+    "raft_receipt_position": 50,
+    "receipt_matches_across_three_members": true,
+    "catchup_worker_batch": 8,
+    "application_checkpoint": 49,
+    "manual_follower_raft_rounds_after_reconnection": 0
+  }
+}
