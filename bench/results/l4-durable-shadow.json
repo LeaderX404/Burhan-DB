@@ -1,0 +1,369 @@
+{
+  "base_revision": "9ce2a07947796b91be27543fe1533a288389270a",
+  "scope": "Separate shadow directory over immutable synthetic fixtures, not a live Raft store. Local elapsed seconds, cold per-process reopens through native publisher. The scan reads every segment once per batch. Process SIGKILL (not physical power loss). Publishing algorithms were identical for batched and earlier per-key readers.",
+  "fixtures": [
+    {
+      "fixture": "mixed",
+      "covered_segments": 65,
+      "generations": 130,
+      "published_bundles": 130,
+      "page_bytes": 317848,
+      "publication_total_s": 20.7767,
+      "publication_generation_median_s": 0.09614,
+      "per_key_opening_experiment": [
+        {
+          "trial": 1,
+          "lookup_reopen_wall_s": 2.36723,
+          "lookup_reopen_cpu_s": 2.36423,
+          "linear_batch_wall_s": 0.53617
+        },
+        {
+          "trial": 2,
+          "lookup_reopen_wall_s": 2.59022,
+          "lookup_reopen_cpu_s": 2.58807,
+          "linear_batch_wall_s": 0.50322
+        },
+        {
+          "trial": 3,
+          "lookup_reopen_wall_s": 2.29862,
+          "lookup_reopen_cpu_s": 2.29305,
+          "linear_batch_wall_s": 0.46468
+        }
+      ]
+    },
+    {
+      "fixture": "dense",
+      "covered_segments": 65,
+      "generations": 130,
+      "published_bundles": 66,
+      "page_bytes": 169220,
+      "publication_total_s": 15.9288,
+      "publication_generation_median_s": 0.10343,
+      "per_key_opening_experiment": [
+        {
+          "trial": 1,
+          "lookup_reopen_wall_s": 6.0028,
+          "lookup_reopen_cpu_s": 5.99861,
+          "linear_batch_wall_s": 0.3821
+        },
+        {
+          "trial": 2,
+          "lookup_reopen_wall_s": 5.8654,
+          "lookup_reopen_cpu_s": 5.85296,
+          "linear_batch_wall_s": 0.46363
+        },
+        {
+          "trial": 3,
+          "lookup_reopen_wall_s": 6.20441,
+          "lookup_reopen_cpu_s": 6.17795,
+          "linear_batch_wall_s": 0.453
+        }
+      ]
+    },
+    {
+      "fixture": "scale128",
+      "covered_segments": 128,
+      "generations": 256,
+      "published_bundles": 129,
+      "page_bytes": 354349,
+      "publication_total_s": 31.5557,
+      "publication_generation_median_s": 0.10887,
+      "per_key_opening_experiment": [
+        {
+          "trial": 1,
+          "lookup_reopen_wall_s": 6.85219,
+          "lookup_reopen_cpu_s": 6.84049,
+          "linear_batch_wall_s": 0.80097
+        },
+        {
+          "trial": 2,
+          "lookup_reopen_wall_s": 6.87782,
+          "lookup_reopen_cpu_s": 6.86787,
+          "linear_batch_wall_s": 0.84625
+        },
+        {
+          "trial": 3,
+          "lookup_reopen_wall_s": 7.0281,
+          "lookup_reopen_cpu_s": 7.00396,
+          "linear_batch_wall_s": 0.75138
+        }
+      ]
+    }
+  ],
+  "batched_lookup_samples": [
+    {
+      "fixture": "mixed",
+      "workload": "new-1",
+      "keys_pairs": 1,
+      "trial": 1,
+      "reopen_s": 0.03612,
+      "scan_s": 0.41752
+    },
+    {
+      "fixture": "mixed",
+      "workload": "new-1",
+      "keys_pairs": 1,
+      "trial": 2,
+      "reopen_s": 0.03193,
+      "scan_s": 0.43314
+    },
+    {
+      "fixture": "mixed",
+      "workload": "new-1",
+      "keys_pairs": 1,
+      "trial": 3,
+      "reopen_s": 0.03371,
+      "scan_s": 0.37369
+    },
+    {
+      "fixture": "mixed",
+      "workload": "mixed-16",
+      "keys_pairs": 16,
+      "trial": 1,
+      "reopen_s": 0.62075,
+      "scan_s": 0.43467
+    },
+    {
+      "fixture": "mixed",
+      "workload": "mixed-16",
+      "keys_pairs": 16,
+      "trial": 2,
+      "reopen_s": 0.62318,
+      "scan_s": 0.44971
+    },
+    {
+      "fixture": "mixed",
+      "workload": "mixed-16",
+      "keys_pairs": 16,
+      "trial": 3,
+      "reopen_s": 0.61411,
+      "scan_s": 0.4126
+    },
+    {
+      "fixture": "mixed",
+      "workload": "mixed-48",
+      "keys_pairs": 48,
+      "trial": 1,
+      "reopen_s": 1.34793,
+      "scan_s": 0.49898
+    },
+    {
+      "fixture": "mixed",
+      "workload": "mixed-48",
+      "keys_pairs": 48,
+      "trial": 2,
+      "reopen_s": 1.32501,
+      "scan_s": 0.45138
+    },
+    {
+      "fixture": "mixed",
+      "workload": "mixed-48",
+      "keys_pairs": 48,
+      "trial": 3,
+      "reopen_s": 1.38931,
+      "scan_s": 0.42988
+    },
+    {
+      "fixture": "dense",
+      "workload": "new-1",
+      "keys_pairs": 1,
+      "trial": 1,
+      "reopen_s": 0.18263,
+      "scan_s": 0.45806
+    },
+    {
+      "fixture": "dense",
+      "workload": "new-1",
+      "keys_pairs": 1,
+      "trial": 2,
+      "reopen_s": 0.19506,
+      "scan_s": 0.38034
+    },
+    {
+      "fixture": "dense",
+      "workload": "new-1",
+      "keys_pairs": 1,
+      "trial": 3,
+      "reopen_s": 0.18599,
+      "scan_s": 0.36751
+    },
+    {
+      "fixture": "dense",
+      "workload": "mixed-16",
+      "keys_pairs": 16,
+      "trial": 1,
+      "reopen_s": 0.70037,
+      "scan_s": 0.38409
+    },
+    {
+      "fixture": "dense",
+      "workload": "mixed-16",
+      "keys_pairs": 16,
+      "trial": 2,
+      "reopen_s": 0.69515,
+      "scan_s": 0.37504
+    },
+    {
+      "fixture": "dense",
+      "workload": "mixed-16",
+      "keys_pairs": 16,
+      "trial": 3,
+      "reopen_s": 0.77957,
+      "scan_s": 0.39586
+    },
+    {
+      "fixture": "dense",
+      "workload": "mixed-48",
+      "keys_pairs": 48,
+      "trial": 1,
+      "reopen_s": 1.55718,
+      "scan_s": 0.38389
+    },
+    {
+      "fixture": "dense",
+      "workload": "mixed-48",
+      "keys_pairs": 48,
+      "trial": 2,
+      "reopen_s": 1.47497,
+      "scan_s": 0.4065
+    },
+    {
+      "fixture": "dense",
+      "workload": "mixed-48",
+      "keys_pairs": 48,
+      "trial": 3,
+      "reopen_s": 1.52176,
+      "scan_s": 0.42622
+    },
+    {
+      "fixture": "scale128",
+      "workload": "new-1",
+      "keys_pairs": 1,
+      "trial": 1,
+      "reopen_s": 0.17587,
+      "scan_s": 0.72938
+    },
+    {
+      "fixture": "scale128",
+      "workload": "new-1",
+      "keys_pairs": 1,
+      "trial": 2,
+      "reopen_s": 0.17901,
+      "scan_s": 0.73135
+    },
+    {
+      "fixture": "scale128",
+      "workload": "new-1",
+      "keys_pairs": 1,
+      "trial": 3,
+      "reopen_s": 0.1906,
+      "scan_s": 0.69834
+    },
+    {
+      "fixture": "scale128",
+      "workload": "mixed-16",
+      "keys_pairs": 16,
+      "trial": 1,
+      "reopen_s": 0.72541,
+      "scan_s": 0.70185
+    },
+    {
+      "fixture": "scale128",
+      "workload": "mixed-16",
+      "keys_pairs": 16,
+      "trial": 2,
+      "reopen_s": 0.72856,
+      "scan_s": 0.74375
+    },
+    {
+      "fixture": "scale128",
+      "workload": "mixed-16",
+      "keys_pairs": 16,
+      "trial": 3,
+      "reopen_s": 0.70934,
+      "scan_s": 0.77702
+    },
+    {
+      "fixture": "scale128",
+      "workload": "mixed-48",
+      "keys_pairs": 48,
+      "trial": 1,
+      "reopen_s": 1.67921,
+      "scan_s": 0.81622
+    },
+    {
+      "fixture": "scale128",
+      "workload": "mixed-48",
+      "keys_pairs": 48,
+      "trial": 2,
+      "reopen_s": 1.78784,
+      "scan_s": 0.76496
+    },
+    {
+      "fixture": "scale128",
+      "workload": "mixed-48",
+      "keys_pairs": 48,
+      "trial": 3,
+      "reopen_s": 1.65678,
+      "scan_s": 0.82577
+    }
+  ],
+  "process_cuts": [
+    {
+      "phase": 1,
+      "generation_after_reopen": 0,
+      "reply_bytes": 0
+    },
+    {
+      "phase": 2,
+      "generation_after_reopen": 1,
+      "reply_bytes": 0
+    },
+    {
+      "phase": 3,
+      "generation_after_reopen": 1,
+      "reply_bytes": 0
+    },
+    {
+      "phase": 4,
+      "generation_after_reopen": 0,
+      "reply_bytes": 0
+    }
+  ],
+  "earlier_process_cut_details": [
+    {
+      "phase": 1,
+      "exit": -9,
+      "reply_bytes": 0,
+      "reopened_generation": 0
+    },
+    {
+      "phase": 2,
+      "exit": -9,
+      "reply_bytes": 0,
+      "reopened_generation": 1
+    },
+    {
+      "phase": 3,
+      "exit": -9,
+      "reply_bytes": 0,
+      "reopened_generation": 1
+    },
+    {
+      "phase": 4,
+      "exit": -9,
+      "reply_bytes": 0,
+      "reopened_generation": 0
+    }
+  ],
+  "additional_cases": [
+    "missing reachable root fails without reply",
+    "nonascending root fails without reply",
+    "valid page restored",
+    "source metadata mismatch fails without reply",
+    "missing-root-page",
+    "nonascending-root-page",
+    "missing uncovered source segment rejected",
+    "source dense checksum listing unchanged"
+  ]
+}
