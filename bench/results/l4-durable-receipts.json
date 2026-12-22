@@ -1,0 +1,122 @@
+{
+  "scope": "isolated lab; 80 archived segments, 5120 committed positions, 640 synthetic receipts; warm OS filesystem, new process for each lookup",
+  "comparison": {
+    "queries": 38,
+    "distinct_positions": 19,
+    "range": [
+      4097,
+      5105
+    ],
+    "linear_ms": {
+      "median": 1896.32,
+      "p95": 2114.82
+    },
+    "indexed_ms": {
+      "median": 115.74,
+      "p95": 152.37
+    },
+    "includes": "native CLI, validation, JSON and process startup; excludes index construction"
+  },
+  "build": {
+    "elapsed_seconds": 14.0044,
+    "index_bytes": 141572,
+    "state_bytes": 674,
+    "largest_pack_bytes": 2578,
+    "packs": 80
+  },
+  "checked": {
+    "all_receipt_positions": 640,
+    "matching_benchmark_receipts": 38,
+    "verified_archived_signed_receipt_position": 4673,
+    "nodes_with_identical_signed_receipt": 2,
+    "missing_acceptance_rejected": true,
+    "missing_referenced_pack_and_segment_rejected": true,
+    "invisible_uncommitted_tail": true,
+    "publish_failure_replied": false,
+    "fresh_automatic_publication": true
+  },
+  "power_cut": {
+    "backend": "QEMU TCG, ext4 ordered, volatile NBD write cache",
+    "volatile_cache_positive_control": {
+      "unchanged_backing": true,
+      "killed_vm_from_host": true,
+      "writes": 1,
+      "write_bytes": 4096,
+      "flushes": 0,
+      "flushed_bytes": 0,
+      "fua": 0,
+      "discarded_on_cut_bytes": 4096
+    },
+    "phases": [
+      {
+        "phase": 1,
+        "indexed_segments_after_power_cut": 0,
+        "commit_position": 5120,
+        "persisted_vote": 1,
+        "historical_receipt_position": 1,
+        "uncommitted_invisible": true,
+        "crash_disk": {
+          "killed_vm_from_host": true,
+          "writes": 12,
+          "write_bytes": 147456,
+          "flushes": 9,
+          "flushed_bytes": 147456,
+          "fua": 0,
+          "discarded_on_cut_bytes": 0
+        }
+      },
+      {
+        "phase": 2,
+        "indexed_segments_after_power_cut": 0,
+        "commit_position": 5120,
+        "persisted_vote": 1,
+        "historical_receipt_position": 1,
+        "uncommitted_invisible": true,
+        "crash_disk": {
+          "killed_vm_from_host": true,
+          "writes": 12,
+          "write_bytes": 147456,
+          "flushes": 9,
+          "flushed_bytes": 147456,
+          "fua": 0,
+          "discarded_on_cut_bytes": 0
+        }
+      },
+      {
+        "phase": 3,
+        "indexed_segments_after_power_cut": 1,
+        "commit_position": 5120,
+        "persisted_vote": 1,
+        "historical_receipt_position": 1,
+        "uncommitted_invisible": true,
+        "crash_disk": {
+          "killed_vm_from_host": true,
+          "writes": 14,
+          "write_bytes": 192512,
+          "flushes": 11,
+          "flushed_bytes": 192512,
+          "fua": 0,
+          "discarded_on_cut_bytes": 0
+        }
+      },
+      {
+        "phase": 4,
+        "indexed_segments_after_power_cut": 0,
+        "commit_position": 5120,
+        "persisted_vote": 1,
+        "historical_receipt_position": 1,
+        "uncommitted_invisible": true,
+        "crash_disk": {
+          "killed_vm_from_host": true,
+          "writes": 12,
+          "write_bytes": 147456,
+          "flushes": 9,
+          "flushed_bytes": 147456,
+          "fua": 0,
+          "discarded_on_cut_bytes": 0
+        }
+      }
+    ],
+    "build_note": "Identical native publisher and index logic as delivered; VM snapshot predates addition of the explicit reset command and automatic-only-when-caught-up guard. The explicit indexing path in the delivery build was separately exercised with process cuts."
+  }
+}
