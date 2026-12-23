@@ -1,0 +1,61 @@
+{
+  "transferred_bundle": {
+    "node_count": 14,
+    "pages": 1,
+    "files": 26,
+    "bytes": 33522
+  },
+  "retained_bundle": {
+    "node_count": 14,
+    "pages": 1,
+    "files": 26,
+    "bytes": 33522
+  },
+  "accepted_digest": "569238af35d9ab1b11c4e68b01d2ba04668387eba5c4739724f6255b7652c3e4",
+  "accept_seconds": 0.626,
+  "replay_identical": true,
+  "receiver_has_no_raft_state": true,
+  "cuts": {
+    "1": {
+      "reference_after_cut": false,
+      "replayed_receipt": true,
+      "no_reply_when_cut": true
+    },
+    "2": {
+      "reference_after_cut": true,
+      "replayed_receipt": true,
+      "no_reply_when_cut": true
+    },
+    "3": {
+      "reference_after_cut": true,
+      "replayed_receipt": true,
+      "no_reply_when_cut": true
+    },
+    "4": {
+      "reference_after_cut": false,
+      "replayed_receipt": true,
+      "no_reply_when_cut": true
+    }
+  },
+  "negative_cases": {
+    "missing-node": "حزمة القبول لم تجتز إثبات الشهادة.",
+    "corrupt-node": "حزمة القبول لم تجتز إثبات الشهادة.",
+    "wrong-page": "حزمة القبول لم تجتز إثبات الشهادة.",
+    "wrong-signature": "حزمة القبول لم تجتز إثبات الشهادة.",
+    "ready-marker": "علامة اكتمال الحزمة لا تطابق بيانها.",
+    "wrong-anchor": "حزمة القبول لم تجتز إثبات الشهادة.",
+    "wrong-plan": "خطة القبول لا تطابق الخطة المثبتة.",
+    "different-valid-final": "مرجع قبول نهائي مثبت؛ يرفض التراجع أو استبدال الانتقال.",
+    "bad-replay": "حزمة القبول لم تجتز إثبات الشهادة.",
+    "missing-retained-evidence": "مرجع القبول موجود لكن دليل الشهادة مفقود.",
+    "export_signed_divergent_tail_no_ready": "الذيل الملتزم لا يطابق صفحة الجذر الجديد.",
+    "invalid_extension_no_exported_nodes": "عدد صفحات الجذر الجديد أصغر من القديم.",
+    "self_export_rejected": "لا تصدر الحزمة إلى مخزن المصدر نفسه."
+  },
+  "extension_1_to_65": {
+    "nodes": 15,
+    "data_pages": 0,
+    "source_nodes": 455
+  },
+  "native_driver": "نجح نقل الحزمة ومرجع القبول، وأربع نقاط قطع، وتكرار مطابق ورفض إعادة حزمة تالفة."
+}
