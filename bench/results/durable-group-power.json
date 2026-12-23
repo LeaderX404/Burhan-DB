@@ -1,0 +1,536 @@
+{
+  "positive_control": {
+    "writes": 1,
+    "write_bytes": 4096,
+    "flushes": 0,
+    "fua": 0,
+    "flushed_bytes": 0,
+    "discarded_bytes": 4096,
+    "backing_image_unchanged": true,
+    "killed_vm_from_host": true
+  },
+  "baseline": {
+    "writes": 34,
+    "write_bytes": 364544,
+    "flushes": 21,
+    "fua": 0,
+    "flushed_bytes": 339968,
+    "discarded_bytes": 24576
+  },
+  "checks": [
+    {
+      "phase": 1,
+      "pre_retry": {
+        "أساس": 1,
+        "حد": 1,
+        "هوية": "power-lab"
+      },
+      "post_retry": {
+        "أساس": 3,
+        "حد": 3,
+        "هوية": "power-lab"
+      },
+      "cut": {
+        "writes": 12,
+        "write_bytes": 65536,
+        "flushes": 6,
+        "fua": 0,
+        "flushed_bytes": 65536,
+        "discarded_bytes": 0
+      },
+      "recovery": {
+        "writes": 27,
+        "write_bytes": 249856,
+        "flushes": 19,
+        "fua": 0,
+        "flushed_bytes": 249856,
+        "discarded_bytes": 0
+      },
+      "old_read": {
+        "البرهان": [
+          {
+            "أدلة": [],
+            "إشارة": "+",
+            "رقم": 1,
+            "شروط": [],
+            "قاعدة": 0,
+            "مصدر": "src",
+            "مكتمل": true,
+            "موضوع": "old",
+            "ناقص": [],
+            "نوع": "O"
+          }
+        ],
+        "تأييد": [
+          1
+        ],
+        "تعارض": [],
+        "ثقة": null,
+        "حالة": "صحيح",
+        "معلّق": [],
+        "موضوع": "old",
+        "نسخة": 1,
+        "نفي": []
+      },
+      "receipts": {
+        "إيصالات": [
+          {
+            "أحداث": [
+              2
+            ],
+            "أساس": 1,
+            "جيل": 2,
+            "حالة": "ملتزمة",
+            "حد": 2,
+            "معاملة": "g1",
+            "هوية": "power-lab"
+          },
+          {
+            "أحداث": [
+              3
+            ],
+            "أساس": 1,
+            "جيل": 3,
+            "حالة": "ملتزمة",
+            "حد": 3,
+            "معاملة": "g2",
+            "هوية": "power-lab"
+          }
+        ],
+        "حالة": "ملتزمة"
+      },
+      "killed_vm_from_host": true,
+      "receipt_idempotent": true
+    },
+    {
+      "phase": 2,
+      "pre_retry": {
+        "أساس": 1,
+        "حد": 1,
+        "هوية": "power-lab"
+      },
+      "post_retry": {
+        "أساس": 3,
+        "حد": 3,
+        "هوية": "power-lab"
+      },
+      "cut": {
+        "writes": 15,
+        "write_bytes": 98304,
+        "flushes": 8,
+        "fua": 0,
+        "flushed_bytes": 98304,
+        "discarded_bytes": 0
+      },
+      "recovery": {
+        "writes": 35,
+        "write_bytes": 319488,
+        "flushes": 23,
+        "fua": 0,
+        "flushed_bytes": 319488,
+        "discarded_bytes": 0
+      },
+      "old_read": {
+        "البرهان": [
+          {
+            "أدلة": [],
+            "إشارة": "+",
+            "رقم": 1,
+            "شروط": [],
+            "قاعدة": 0,
+            "مصدر": "src",
+            "مكتمل": true,
+            "موضوع": "old",
+            "ناقص": [],
+            "نوع": "O"
+          }
+        ],
+        "تأييد": [
+          1
+        ],
+        "تعارض": [],
+        "ثقة": null,
+        "حالة": "صحيح",
+        "معلّق": [],
+        "موضوع": "old",
+        "نسخة": 1,
+        "نفي": []
+      },
+      "receipts": {
+        "إيصالات": [
+          {
+            "أحداث": [
+              2
+            ],
+            "أساس": 1,
+            "جيل": 2,
+            "حالة": "ملتزمة",
+            "حد": 2,
+            "معاملة": "g1",
+            "هوية": "power-lab"
+          },
+          {
+            "أحداث": [
+              3
+            ],
+            "أساس": 1,
+            "جيل": 3,
+            "حالة": "ملتزمة",
+            "حد": 3,
+            "معاملة": "g2",
+            "هوية": "power-lab"
+          }
+        ],
+        "حالة": "ملتزمة"
+      },
+      "killed_vm_from_host": true,
+      "receipt_idempotent": true
+    },
+    {
+      "phase": 3,
+      "pre_retry": {
+        "أساس": 1,
+        "حد": 1,
+        "هوية": "power-lab"
+      },
+      "post_retry": {
+        "أساس": 3,
+        "حد": 3,
+        "هوية": "power-lab"
+      },
+      "cut": {
+        "writes": 18,
+        "write_bytes": 135168,
+        "flushes": 10,
+        "fua": 0,
+        "flushed_bytes": 135168,
+        "discarded_bytes": 0
+      },
+      "recovery": {
+        "writes": 36,
+        "write_bytes": 327680,
+        "flushes": 23,
+        "fua": 0,
+        "flushed_bytes": 327680,
+        "discarded_bytes": 0
+      },
+      "old_read": {
+        "البرهان": [
+          {
+            "أدلة": [],
+            "إشارة": "+",
+            "رقم": 1,
+            "شروط": [],
+            "قاعدة": 0,
+            "مصدر": "src",
+            "مكتمل": true,
+            "موضوع": "old",
+            "ناقص": [],
+            "نوع": "O"
+          }
+        ],
+        "تأييد": [
+          1
+        ],
+        "تعارض": [],
+        "ثقة": null,
+        "حالة": "صحيح",
+        "معلّق": [],
+        "موضوع": "old",
+        "نسخة": 1,
+        "نفي": []
+      },
+      "receipts": {
+        "إيصالات": [
+          {
+            "أحداث": [
+              2
+            ],
+            "أساس": 1,
+            "جيل": 2,
+            "حالة": "ملتزمة",
+            "حد": 2,
+            "معاملة": "g1",
+            "هوية": "power-lab"
+          },
+          {
+            "أحداث": [
+              3
+            ],
+            "أساس": 1,
+            "جيل": 3,
+            "حالة": "ملتزمة",
+            "حد": 3,
+            "معاملة": "g2",
+            "هوية": "power-lab"
+          }
+        ],
+        "حالة": "ملتزمة"
+      },
+      "killed_vm_from_host": true,
+      "receipt_idempotent": true
+    },
+    {
+      "phase": 4,
+      "pre_retry": {
+        "أساس": 3,
+        "حد": 3,
+        "هوية": "power-lab"
+      },
+      "post_retry": {
+        "أساس": 3,
+        "حد": 3,
+        "هوية": "power-lab"
+      },
+      "cut": {
+        "writes": 20,
+        "write_bytes": 172032,
+        "flushes": 12,
+        "fua": 0,
+        "flushed_bytes": 172032,
+        "discarded_bytes": 0
+      },
+      "recovery": {
+        "writes": 25,
+        "write_bytes": 192512,
+        "flushes": 15,
+        "fua": 0,
+        "flushed_bytes": 192512,
+        "discarded_bytes": 0
+      },
+      "old_read": {
+        "البرهان": [
+          {
+            "أدلة": [],
+            "إشارة": "+",
+            "رقم": 1,
+            "شروط": [],
+            "قاعدة": 0,
+            "مصدر": "src",
+            "مكتمل": true,
+            "موضوع": "old",
+            "ناقص": [],
+            "نوع": "O"
+          }
+        ],
+        "تأييد": [
+          1
+        ],
+        "تعارض": [],
+        "ثقة": null,
+        "حالة": "صحيح",
+        "معلّق": [],
+        "موضوع": "old",
+        "نسخة": 1,
+        "نفي": []
+      },
+      "receipts": {
+        "إيصالات": [
+          {
+            "أحداث": [
+              2
+            ],
+            "أساس": 1,
+            "جيل": 2,
+            "حالة": "ملتزمة",
+            "حد": 2,
+            "معاملة": "g1",
+            "هوية": "power-lab"
+          },
+          {
+            "أحداث": [
+              3
+            ],
+            "أساس": 1,
+            "جيل": 3,
+            "حالة": "ملتزمة",
+            "حد": 3,
+            "معاملة": "g2",
+            "هوية": "power-lab"
+          }
+        ],
+        "حالة": "ملتزمة"
+      },
+      "killed_vm_from_host": true,
+      "receipt_idempotent": true
+    },
+    {
+      "phase": 5,
+      "pre_retry": {
+        "أساس": 1,
+        "حد": 1,
+        "هوية": "power-lab"
+      },
+      "post_retry": {
+        "أساس": 3,
+        "حد": 3,
+        "هوية": "power-lab"
+      },
+      "cut": {
+        "writes": 12,
+        "write_bytes": 65536,
+        "flushes": 6,
+        "fua": 0,
+        "flushed_bytes": 65536,
+        "discarded_bytes": 0
+      },
+      "recovery": {
+        "writes": 27,
+        "write_bytes": 249856,
+        "flushes": 19,
+        "fua": 0,
+        "flushed_bytes": 249856,
+        "discarded_bytes": 0
+      },
+      "old_read": {
+        "البرهان": [
+          {
+            "أدلة": [],
+            "إشارة": "+",
+            "رقم": 1,
+            "شروط": [],
+            "قاعدة": 0,
+            "مصدر": "src",
+            "مكتمل": true,
+            "موضوع": "old",
+            "ناقص": [],
+            "نوع": "O"
+          }
+        ],
+        "تأييد": [
+          1
+        ],
+        "تعارض": [],
+        "ثقة": null,
+        "حالة": "صحيح",
+        "معلّق": [],
+        "موضوع": "old",
+        "نسخة": 1,
+        "نفي": []
+      },
+      "receipts": {
+        "إيصالات": [
+          {
+            "أحداث": [
+              2
+            ],
+            "أساس": 1,
+            "جيل": 2,
+            "حالة": "ملتزمة",
+            "حد": 2,
+            "معاملة": "g1",
+            "هوية": "power-lab"
+          },
+          {
+            "أحداث": [
+              3
+            ],
+            "أساس": 1,
+            "جيل": 3,
+            "حالة": "ملتزمة",
+            "حد": 3,
+            "معاملة": "g2",
+            "هوية": "power-lab"
+          }
+        ],
+        "حالة": "ملتزمة"
+      },
+      "killed_vm_from_host": true,
+      "receipt_idempotent": true
+    }
+  ],
+  "acknowledged_cut": {
+    "cut": {
+      "writes": 20,
+      "write_bytes": 172032,
+      "flushes": 12,
+      "fua": 0,
+      "flushed_bytes": 172032,
+      "discarded_bytes": 0
+    },
+    "recovery": {
+      "writes": 25,
+      "write_bytes": 192512,
+      "flushes": 15,
+      "fua": 0,
+      "flushed_bytes": 192512,
+      "discarded_bytes": 0
+    },
+    "receipt_before_cut": {
+      "إيصالات": [
+        {
+          "أحداث": [
+            2
+          ],
+          "أساس": 1,
+          "جيل": 2,
+          "حالة": "ملتزمة",
+          "حد": 2,
+          "معاملة": "g1",
+          "هوية": "power-lab"
+        },
+        {
+          "أحداث": [
+            3
+          ],
+          "أساس": 1,
+          "جيل": 3,
+          "حالة": "ملتزمة",
+          "حد": 3,
+          "معاملة": "g2",
+          "هوية": "power-lab"
+        }
+      ],
+      "حالة": "ملتزمة"
+    },
+    "receipt_after_retry": {
+      "إيصالات": [
+        {
+          "أحداث": [
+            2
+          ],
+          "أساس": 1,
+          "جيل": 2,
+          "حالة": "ملتزمة",
+          "حد": 2,
+          "معاملة": "g1",
+          "هوية": "power-lab"
+        },
+        {
+          "أحداث": [
+            3
+          ],
+          "أساس": 1,
+          "جيل": 3,
+          "حالة": "ملتزمة",
+          "حد": 3,
+          "معاملة": "g2",
+          "هوية": "power-lab"
+        }
+      ],
+      "حالة": "ملتزمة"
+    },
+    "head_before_retry": {
+      "أساس": 3,
+      "حد": 3,
+      "هوية": "power-lab"
+    },
+    "head_after_retry": {
+      "أساس": 3,
+      "حد": 3,
+      "هوية": "power-lab"
+    },
+    "killed_vm_from_host": true
+  },
+  "environment": {
+    "qemu": "10.0.13 TCG",
+    "kernel": "6.12.117+deb13-amd64",
+    "guest_memory_mib": 384,
+    "guest_filesystem": "ext4 data=ordered, 32 MiB filesystem in 64 MiB raw image, no network",
+    "backend": "NBD via inherited socketpair, writes lost on guest kill unless promoted by FLUSH or FUA; no partial-sector model",
+    "base_image_sha256": "4ab38c2275842087f1642adf5fa1b75b2ddd78a8d31322af1c516a86262f0e39",
+    "committed_image_sha256": "c147a0f9ac047e5e8ab6de76d60ddf4b65494e747f362c08cf5260249895b8cb",
+    "publisher_sha256": "399f914d7461b8ef0635759bff4b9d55a46d3082e7e7248a25c2cf4605a40f6c",
+    "logic_sha256": "69206bd99343facc069b288696c209db99c3fa702ed856d02ad2b2eec967c76a"
+  }
+}
