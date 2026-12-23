@@ -1,0 +1,121 @@
+{
+  "mixed_8192_events": [
+    {
+      "requests_per_frame": 16,
+      "frames": 8,
+      "consumer_ready_ms": 2142.85960000052,
+      "consumer_frame_ms": [
+        192.19228200017824,
+        192.4009180002031,
+        207.55413100050646,
+        186.50186100057908,
+        187.61250899842707,
+        218.471509997471,
+        193.84372999775223,
+        192.58173999696737
+      ],
+      "consumer_median_ms": 192.49132899858523,
+      "consumer_p95_ms": 218.471509997471,
+      "direct_ready_ms": 2146.959313999105,
+      "direct_frame_ms": [
+        53.82840899983421,
+        51.11103599847411,
+        49.279005001153564,
+        45.934400997794,
+        45.788254999934,
+        46.60788899855106,
+        56.23589099923265,
+        55.0482020007621
+      ],
+      "direct_median_ms": 50.195020499813836,
+      "report_bytes": 17448,
+      "policy_bytes": 19019,
+      "exact_reports": true
+    },
+    {
+      "requests_per_frame": 64,
+      "frames": 4,
+      "consumer_ready_ms": 2463.5751890018582,
+      "consumer_frame_ms": [
+        1254.6928200026741,
+        1272.052555999835,
+        1198.9965659995505,
+        1312.2618950001197
+      ],
+      "consumer_median_ms": 1263.3726880012546,
+      "consumer_p95_ms": 1312.2618950001197,
+      "direct_ready_ms": 2422.0608489995357,
+      "direct_frame_ms": [
+        314.6478839989868,
+        299.0366189987981,
+        308.13717800265294,
+        377.2475340010715
+      ],
+      "direct_median_ms": 311.3925310008199,
+      "report_bytes": 111845,
+      "policy_bytes": 118120,
+      "exact_reports": true
+    },
+    {
+      "requests_per_frame": 256,
+      "frames": 3,
+      "consumer_ready_ms": 2349.315226001636,
+      "consumer_frame_ms": [
+        5930.313828997896,
+        6501.980142998946,
+        5794.6816090006905
+      ],
+      "consumer_median_ms": 5930.313828997896,
+      "consumer_p95_ms": 6501.980142998946,
+      "direct_ready_ms": 2319.400915999722,
+      "direct_frame_ms": [
+        1395.981921999919,
+        1394.773077001446,
+        1320.4882949976309
+      ],
+      "direct_median_ms": 1394.773077001446,
+      "report_bytes": 511285,
+      "policy_bytes": 536379,
+      "exact_reports": true
+    }
+  ],
+  "public_fixture": {
+    "frames": 36,
+    "requests": 288,
+    "startup_ms": 36.44562699992093,
+    "median_ms": 116.8365024986997,
+    "p95_ms": 191.65825200252584,
+    "exact_bytes": true
+  },
+  "measurement": "Wall-clock locally with synthetic data; direct path measured separately, client includes UTF-8, full structural validation and policy emission, p95 nearest rank (small samples); not production or PostgreSQL comparison.",
+  "native_test": {
+    "public_frames": 4,
+    "requests": 32,
+    "rejections": 25,
+    "no_partial_policy_frame": true,
+    "historical_true_withheld": true,
+    "all_five_states": true,
+    "literal_report_escape_roundtrip": true,
+    "client_disconnect_both_temp_directories_removed": true,
+    "truncated_client_request_no_reply_or_leak": true,
+    "invalid_utf8_input_rejected_without_reply_or_leak": true,
+    "utf8_rejection_cases": 3
+  },
+  "clean_build": {
+    "seed1_sha256": "3d42c649c685b665a6466a6ae1f3ab677fb834ebadd72eb94284e9e5762e6a47",
+    "compiler_burhan_sha256": "3ae6e3d1c2e194a7376918d7c1ed8ba498312c39237706710d00fc7c8c161ad9",
+    "core_burhan_sha256": "fec2845dbad301d76226d7f26bcccc8656aa44fa480931c684e50854d4577c94",
+    "compiler_linux_burhan_sha256": "c25d1625e0462028957149e78f6029231092ee5eb3bc2acd0d7a14dcba8d047d",
+    "original_generator_collision": true,
+    "allocated_filter_instruction_ids": [
+      144,
+      145,
+      146
+    ],
+    "consumer_test_pass": true,
+    "vector_test_pass": true,
+    "session_regression_pass": true,
+    "generated_machine_outputs_equal": true,
+    "requires_external_seed_and_sources": true
+  }
+}
