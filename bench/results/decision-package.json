@@ -1,0 +1,113 @@
+{
+  "contract": "BURHAN-DB-PACKAGE/1",
+  "source_lock_sha256": "875b30729b3b553aaf4fc4b7d9be059c319a301d851d657d9ab6b5e2d9b422ae",
+  "package_manifest_sha256": "97adb6f121f25757793fc9a60a2bc97e91776bf2f79236afb0b047c2f8935d23",
+  "package_files": 11,
+  "payload_bytes": 1210670,
+  "files": [
+    {
+      "name": "attest",
+      "bytes": 213629,
+      "sha256": "b149d29cb183b48d9756544e5f987d11f5edbc03cbf7519eb8f39854d45cd977"
+    },
+    {
+      "name": "burhan-db",
+      "bytes": 34239,
+      "sha256": "f57dca32813f1e7f98a58a169e54ee94f8aaf4d94b51ee3f77e0ac8ff7e111b5"
+    },
+    {
+      "name": "consumer",
+      "bytes": 17883,
+      "sha256": "0ae69e4731da1e466569ab35ae3ec3bd42d721c65a8a42c78b7c265f35b3bc3b"
+    },
+    {
+      "name": "fixture-chain.json",
+      "bytes": 2194,
+      "sha256": "9e53f6393c5e2e334261febbd18cea8a543a688e6f098f2319aca9f54c6fa733"
+    },
+    {
+      "name": "fixture-extractor",
+      "bytes": 247474,
+      "sha256": "82a27aac2665aaae3df037d21d136556e108a925d30e208cbf3b843b50cbd2b2"
+    },
+    {
+      "name": "fixture-policy.ndjson",
+      "bytes": 9823,
+      "sha256": "972237dde8f9cee64814397993fdd8d0aa602663bc5c5699aa635311cd461f41"
+    },
+    {
+      "name": "fixture-requests.ndjson",
+      "bytes": 479,
+      "sha256": "80be1138c03fd01e31e0da086233642969d345221afaa9de1ed486a14905ca9a"
+    },
+    {
+      "name": "formatter",
+      "bytes": 260492,
+      "sha256": "cbe0fee143185f37d7ac9fcc372b6ee0733c5240ccd829075559cd59b6a056ed"
+    },
+    {
+      "name": "logic",
+      "bytes": 271587,
+      "sha256": "4d99cc298a391cef0057826331db89a99cc6b32f298240d100eb33b56f66b3a3"
+    },
+    {
+      "name": "manifest.sha256",
+      "bytes": 922,
+      "sha256": "97adb6f121f25757793fc9a60a2bc97e91776bf2f79236afb0b047c2f8935d23"
+    },
+    {
+      "name": "verify",
+      "bytes": 151948,
+      "sha256": "a70948b9bc0b4ca4524e4cc762a9808b8255e5ddcfb280bdb77f4c5db44e2cdc"
+    }
+  ],
+  "independent_builds": {
+    "identical_bytes": true,
+    "seconds": [
+      12.528,
+      10.492
+    ],
+    "selftest_before_publish": true
+  },
+  "native_test": {
+    "builds": 2,
+    "all_files_byte_exact": true,
+    "relocated_self_test_decisions": 16,
+    "relocated_consume_decisions": 8,
+    "rejections": 11,
+    "forced_cut_before_publish": true,
+    "no_destination_after_cut": true,
+    "private_stage_retained_after_kill": true,
+    "test_stages_cleaned_afterward": true
+  },
+  "race": {
+    "results": [
+      {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "تعذر نشر الاسم الجديد ذريًا دون استبدال."
+      },
+      {
+        "exit": 0,
+        "stdout": "97adb6f121f25757793fc9a60a2bc97e91776bf2f79236afb0b047c2f8935d23",
+        "stderr": ""
+      }
+    ],
+    "seconds": 14.46049575899815,
+    "identical_final_bytes": true,
+    "no_stage_left": true
+  },
+  "runtime": {
+    "platform": "Linux x86-64",
+    "openssl_version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)",
+    "seed_in_package": false,
+    "source_in_package": false,
+    "trace_unavailable": "ptrace denied by sandbox; relocation and explicit execution through package tools tested"
+  },
+  "release_published": false,
+  "autocrlf_checkout": {
+    "locked_files": 43,
+    "exact_lf_hashes": true,
+    "rebuilt_identical_package": true
+  }
+}
