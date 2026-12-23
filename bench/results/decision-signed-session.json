@@ -1,0 +1,160 @@
+{
+  "65_points_16_requests_per_frame": {
+    "startup_ms": 1722.8691860000254,
+    "warm_ms": [
+      138.03751500017825,
+      132.45641899993643,
+      162.3004690009111,
+      138.00938700296683,
+      137.8747779999685,
+      142.74188399940613,
+      137.02657199974055,
+      148.20693400179152
+    ],
+    "cold_batch_ms": [
+      1858.7447099998826,
+      1891.5620719999424,
+      2049.096886999905,
+      1953.2597080033156,
+      1814.8143369980971,
+      1877.6184169983026,
+      1663.578604999202,
+      1917.4502570022014
+    ],
+    "warm_median_ms": 138.02345100157254,
+    "warm_p95_ms": 162.3004690009111,
+    "exact_bytes": true,
+    "cold_median_ms": 1884.5902444991225,
+    "cold_p95_ms": 2049.096886999905,
+    "frames": 8
+  },
+  "8192_events_16_requests_per_frame": {
+    "startup_ms": 2907.5644759977877,
+    "warm_ms": [
+      54.98024400003487,
+      47.3400449991459,
+      50.810892000299646,
+      51.37435099823051,
+      49.3818229988392,
+      50.081594999937806,
+      51.55147099867463,
+      70.92637999812723
+    ],
+    "cold_batch_ms": [
+      1754.0048510018096,
+      2408.113482000772,
+      1923.3697119998396,
+      1755.4497829987668,
+      1633.0526290003036,
+      2820.210263998888,
+      2098.090265000792,
+      2437.2355499981495
+    ],
+    "warm_median_ms": 51.09262149926508,
+    "warm_p95_ms": 70.92637999812723,
+    "exact_bytes": true,
+    "cold_median_ms": 2010.7299885003158,
+    "cold_p95_ms": 2820.210263998888,
+    "frames": 8
+  },
+  "8192_events_256_requests_per_frame": {
+    "startup_ms": 2292.911551998259,
+    "warm_ms": [
+      1369.8830680004903,
+      1470.4872710026393,
+      1389.3213940027636,
+      1410.226184001658,
+      2855.8079329995962,
+      1410.0020509977185,
+      1525.7752230027108,
+      1429.1721129993675
+    ],
+    "cold_batch_ms": [
+      3631.579414999578,
+      3710.283383999922,
+      3799.1362739994656,
+      3759.7140159996343,
+      3582.7380969967635,
+      3776.4283920005255,
+      3691.4178610022645,
+      3748.678349998954
+    ],
+    "warm_median_ms": 1419.6991485005128,
+    "warm_p95_ms": 2855.8079329995962,
+    "exact_bytes": true,
+    "cold_median_ms": 3729.480866999438,
+    "cold_p95_ms": 3799.1362739994656,
+    "frames": 8
+  },
+  "long_run": {
+    "startup_ms": 2131.0057079972466,
+    "successful_frames": 64,
+    "requests_per_frame": 64,
+    "warm_median_ms": 292.25110149855027,
+    "warm_p95_ms": 330.81092000065837,
+    "stop_observed": false,
+    "exact_bytes": true
+  },
+  "deleted_source_rotation": {
+    "frames": 9,
+    "requests": 2304,
+    "frame_ms": [
+      1561.46,
+      1407.292,
+      1518.744,
+      2523.06,
+      2612.636,
+      1282.021,
+      1629.988,
+      2545.657,
+      4099.273
+    ],
+    "source_deleted_after_ready": true,
+    "exact_bytes": true,
+    "exit": 0
+  },
+  "without_worker_rotation": {
+    "complete_frames": 6,
+    "requests_per_frame": 256,
+    "next_frame_internal_lines_before_runtime_store_exhaustion": 46,
+    "public_failed_frame_bytes": 0
+  },
+  "native_test": {
+    "frames": 175,
+    "requests": 1050,
+    "source_renamed_before_rotation": true,
+    "negative_frames": 10,
+    "clean_empty_session": true,
+    "consumer_disconnect": true,
+    "directory_mode": "0700",
+    "fifo_mode": "0600",
+    "temporary_directory_removed_after_disconnect": true,
+    "batch_regression_rejections": 11,
+    "single_regression_rejections": 12,
+    "invalid_chains_before_ready": 3
+  },
+  "measurement": "Local wall clock synthetic workloads; cold repeated independent verified batches; persistent frames include rotation when needed; startup measured separately; nearest rank p95; small sample and some concurrent isolated lab tests; not production or PostgreSQL benchmark.",
+  "rotation": {
+    "request_budget": 1024,
+    "prior_response_bytes_threshold": 2097152,
+    "not_a_session_total_limit": true,
+    "snapshot_reopened_from_private_verified_copy_only": true
+  },
+  "varied_frames": {
+    "request_counts": [
+      1,
+      16,
+      64,
+      1024,
+      1
+    ],
+    "report_1024_bytes": 2047732,
+    "exact_bytes": true
+  },
+  "hanging_worker": {
+    "seconds": 120.10133080500236,
+    "public_output_bytes": 0,
+    "exit_nonzero": true,
+    "temporary_directory_removed": true
+  }
+}
