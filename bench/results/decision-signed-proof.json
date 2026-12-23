@@ -1,0 +1,71 @@
+{
+  "negative": [
+    "wrong issuer pin",
+    "wrong genesis pin",
+    "wrong expected head",
+    "wrong ledger",
+    "untrusted publisher key",
+    "altered signature",
+    "truncated signature",
+    "altered snapshot",
+    "altered manifest",
+    "missing body",
+    "missing point",
+    "reordered points",
+    "symlink snapshot",
+    "symlink point",
+    "symlink root",
+    "signed incorrect predecessor with pinned bad head",
+    "signed divergent snapshot with pinned bad head",
+    "report for earlier version",
+    "report for different topic",
+    "report for another signed head",
+    "bad-report-judge",
+    "bad-report-root",
+    "bad-report-ref",
+    "bad-report-source",
+    "trailing bytes",
+    "noncanonical requested version",
+    "outside signed history",
+    "changed source rejected on fresh verification"
+  ],
+  "count": 28,
+  "exact_current_and_historical_parity": true,
+  "staged_source_race": true,
+  "wrong_link_head": "b4005540671a78fd0bf6fe584d733428d5149270d6301fc5e8e7a579b13e2138",
+  "rewrite_head": "13eb0fac9618029a2769d3c686aec2d52a6d03dab33440f303949c2d71a3bbc3",
+  "stage": "signed-L2-decision",
+  "native_fixture_test": {
+    "exit": 0,
+    "negative": 12,
+    "recomputed_reports": 2,
+    "staged_race": true
+  },
+  "capacity": {
+    "65_checkpoints": {
+      "generation_ms": 1873,
+      "check_ms": 2149,
+      "report_bytes": 12385
+    },
+    "5100_events": {
+      "snapshot_bytes": 706200,
+      "report_bytes": 148394,
+      "generation_ms": 1461,
+      "check_ms": 1658,
+      "second_block_mutation_rejected": true
+    }
+  },
+  "legacy_chain_exact": true,
+  "synthetic_data_only": true,
+  "trust": "externally pinned issuer DER fingerprint, ledger, genesis, head, topic and version; full signed append-only chain; not external truth, freshness or quorum",
+  "canonical_layout_tests": {
+    "same_parsed_json_variants": [
+      "removed final LF",
+      "CRLF",
+      "pretty formatting"
+    ],
+    "signed_rejections": 3,
+    "local_rejections": 3,
+    "checkout_autocrlf_true_exact": true
+  }
+}
