@@ -1,0 +1,23 @@
+{
+  "scope": "research branch; four independent node stores and processes, single Linux host, manually relayed native engine messages",
+  "native_wrapper_unchanged": true,
+  "process_runs_successful": 2,
+  "process_cuts_per_run": 2,
+  "cut_phase": "after state rename before directory fsync",
+  "responses_from_cut_operations": 0,
+  "initial_voters": [1, 2, 3],
+  "learner": 4,
+  "final_voters": [1, 2, 4],
+  "joint_position": 3,
+  "final_position": 5,
+  "historical_receipt_position": 2,
+  "post_replacement_receipt_position": 7,
+  "same_full_receipts_and_log_on_a_and_d": true,
+  "b_absent_when_a_d_commit": true,
+  "c_old_state_request_term": 4,
+  "a_term_after_c_request": 3,
+  "memory_cases_successful": ["replacement", "joint rollback", "final rollback", "excluded leader stepdown"],
+  "fixed_regressions": {"schedules": 80, "steps": 24000, "rotating_committed": 304, "prefix_committed": 4225, "prefix_probes": 12, "snapshot_answers_match": 642, "window_committed": 771, "archive_parser_expected_rejections": 11, "native_persistence": "pass"},
+  "operational_entry_rejects_research_state": true,
+  "limits": ["one last-member replacement with derived identities", "no authenticated network", "no archival membership", "process death is not physical power loss", "not merged"]
+}
