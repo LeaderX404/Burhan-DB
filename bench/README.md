@@ -57,3 +57,7 @@ taskset -c 2 /tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-native-pg-unique ق�
 The penultimate argument is the optional directory for relocated PostgreSQL libraries, or `-` to leave it unset. With a native executor as the last argument, the runner times **both** the original and native index paths and checks that both match direct evaluation and the PostgreSQL receipts. Index construction remains a separate recorded cost.
 
 [نتائج قارئ البلاطة الأصلي ونشر اللقطات](results/NATIVE-PROOF-SPEED.md).
+
+## مقارنة حية متعددة القراء
+
+[PostgreSQL 17.12 مع 1 و4 و16 قارئًا](../docs/مقارنة-حية-للقراءة.md): 10752 جوابًا كاملًا متطابقًا على 256 و8192 حدثًا؛ الخادم الحقيقي يتقدم في الحمل المتوازي.
