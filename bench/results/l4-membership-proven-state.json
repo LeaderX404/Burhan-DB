@@ -1,0 +1,197 @@
+{
+  "samples": {
+    "64": {
+      "elapsed_s": 0.367,
+      "phase": 1,
+      "proof_pages": 1,
+      "state_bytes": 1259,
+      "root": "8f44a47f7e1b7f37659cc44c00363078c53b3f02a80c5e9c0d7fa14c1f85ef9a"
+    },
+    "128": {
+      "elapsed_s": 1.448,
+      "phase": 2,
+      "proof_pages": 2,
+      "state_bytes": 1261,
+      "root": "f0e8101eeca14b8b8e5d959f5e3cbea158dbcab01bc2657c7485840b3e66fec1"
+    },
+    "1024": {
+      "elapsed_s": 24.766,
+      "phase": 2,
+      "proof_pages": 16,
+      "state_bytes": 1264,
+      "root": "8124f67fd9ba1d8266c6e0909b495a2b5f34166f61ebb2bcaf707b74232b8795"
+    },
+    "4096": {
+      "elapsed_s": 103.775,
+      "phase": 2,
+      "proof_pages": 64,
+      "state_bytes": 1264,
+      "root": "1991b1f7979c0819137e7b95c370105c917d25f7e918ac9f7506a07d16a05864"
+    },
+    "4160": {
+      "elapsed_s": 109.014,
+      "phase": 2,
+      "proof_pages": 65,
+      "state_bytes": 1267,
+      "root": "8371b7d6efb03171a05be93990fb4b6a283e6c2e6cab1f856e2c3c5b8cb56783"
+    }
+  },
+  "pages": 65,
+  "roots_matched": 65,
+  "old_receipt": {
+    "بصمة": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "سابق": "",
+    "مدة": 1,
+    "معرف": "before",
+    "موضع": 2
+  },
+  "new_receipt": {
+    "بصمة": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "سابق": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "مدة": 1,
+    "معرف": "after",
+    "موضع": 4160
+  },
+  "uncommitted_truncated": true,
+  "elapsed_seconds": 127.014,
+  "cuts": {
+    "3-1": {
+      "base_after_cut": 0,
+      "root_matches": true,
+      "no_reply": true,
+      "base_after_replay": 64
+    },
+    "3-2": {
+      "base_after_cut": 64,
+      "root_matches": true,
+      "no_reply": true,
+      "base_after_replay": 64
+    },
+    "3-3": {
+      "base_after_cut": 64,
+      "root_matches": true,
+      "no_reply": true,
+      "base_after_replay": 64
+    },
+    "3-4": {
+      "base_after_cut": 0,
+      "root_matches": true,
+      "no_reply": true,
+      "base_after_replay": 64
+    },
+    "3-5": {
+      "base_after_cut": 0,
+      "root_matches": true,
+      "no_reply": true,
+      "base_after_replay": 64
+    },
+    "7-1": {
+      "base_after_cut": 64,
+      "root_matches": true,
+      "no_reply": true,
+      "base_after_replay": 128
+    },
+    "7-2": {
+      "base_after_cut": 128,
+      "root_matches": true,
+      "no_reply": true,
+      "base_after_replay": 128
+    },
+    "7-3": {
+      "base_after_cut": 128,
+      "root_matches": true,
+      "no_reply": true,
+      "base_after_replay": 128
+    },
+    "7-4": {
+      "base_after_cut": 64,
+      "root_matches": true,
+      "no_reply": true,
+      "base_after_replay": 128
+    },
+    "7-5": {
+      "base_after_cut": 64,
+      "root_matches": true,
+      "no_reply": true,
+      "base_after_replay": 128
+    },
+    "259-1": {
+      "base_after_cut": 4096,
+      "root_matches": true,
+      "no_reply": true,
+      "base_after_replay": 4160
+    },
+    "259-2": {
+      "base_after_cut": 4160,
+      "root_matches": true,
+      "no_reply": true,
+      "base_after_replay": 4160
+    },
+    "259-3": {
+      "base_after_cut": 4160,
+      "root_matches": true,
+      "no_reply": true,
+      "base_after_replay": 4160
+    },
+    "259-4": {
+      "base_after_cut": 4096,
+      "root_matches": true,
+      "no_reply": true,
+      "base_after_replay": 4160
+    },
+    "259-5": {
+      "base_after_cut": 4096,
+      "root_matches": true,
+      "no_reply": true,
+      "base_after_replay": 4160
+    }
+  },
+  "negative_cases": {
+    "valid_quadruple": {
+      "error": "بصمة الصفحة لا تطابق البرهان المثبت.\nفشل برهان صفحة؛ حجب الرد والحالة.",
+      "reply_suppressed": true,
+      "state_and_pages_unchanged": true
+    },
+    "policy": {
+      "error": "قيد العضوية لا يطابق خطة الهويات والسياسات المثبتة.",
+      "reply_suppressed": true,
+      "state_and_pages_unchanged": true
+    },
+    "missing_page": {
+      "error": "Linux: تعذّر فتح الملف.",
+      "reply_suppressed": true,
+      "state_and_pages_unchanged": true
+    },
+    "wrong_root": {
+      "error": "تعذر فحص ملف المخزن.\nفشل برهان صفحة؛ حجب الرد والحالة.",
+      "reply_suppressed": true,
+      "state_and_pages_unchanged": true
+    },
+    "missing_root_node": {
+      "error": "تعذر فحص ملف المخزن.\nفشل برهان صفحة؛ حجب الرد والحالة.",
+      "reply_suppressed": true,
+      "state_and_pages_unchanged": true
+    },
+    "corrupt_root_node": {
+      "error": "عقدة لا تطابق البصمة المرجعية.\nفشل برهان صفحة؛ حجب الرد والحالة.",
+      "reply_suppressed": true,
+      "state_and_pages_unchanged": true
+    },
+    "valid_page_write_rejected": {
+      "error": "بصمة الصفحة لا تطابق البرهان المثبت.\nفشل برهان صفحة؛ حجب الرد والحالة.",
+      "reply_suppressed": true,
+      "state_and_pages_unchanged": true
+    },
+    "unproven_loader": "حالة مبرهنة؛ يلزم الغلاف المبرهن ولا يقبلها المسار غير المبرهن.",
+    "fixed_loader": "لا يستقبل مسار L4 التشغيلي حالات العضوية البحثية."
+  },
+  "read_restore_race": {
+    "tampered_page_restored_after_logic_before_proof": true,
+    "staged_exact_corrupt_images": 1,
+    "no_reply": true,
+    "state_unchanged": true,
+    "successful_read_after_restore": true
+  },
+  "scope": "رسائل إلحاق اختبارية مولدة؛ التحقق والغلاف والنشر على قرص حقيقي في مضيف واحد، ليس نصابًا شبكيًا",
+  "burhan_native_driver": "نجحت 65 صفحة و4160 قيدًا وخمس تجارب قطع ومطابقة الجذر والإيصالين."
+}

@@ -1,0 +1,158 @@
+{
+  "samples": {
+    "64": {
+      "elapsed_s": 0.252,
+      "base": 64,
+      "phase": 1,
+      "state_bytes": 1163
+    },
+    "128": {
+      "elapsed_s": 0.944,
+      "base": 128,
+      "phase": 2,
+      "state_bytes": 1165
+    },
+    "1024": {
+      "elapsed_s": 12.514,
+      "base": 1024,
+      "phase": 2,
+      "state_bytes": 1167
+    },
+    "4096": {
+      "elapsed_s": 50.781,
+      "base": 4096,
+      "phase": 2,
+      "state_bytes": 1167
+    },
+    "4160": {
+      "elapsed_s": 51.827,
+      "base": 4160,
+      "phase": 2,
+      "state_bytes": 1170
+    }
+  },
+  "pages": 65,
+  "phase": 2,
+  "old_receipt": {
+    "بصمة": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "سابق": "",
+    "مدة": 1,
+    "معرف": "before",
+    "موضع": 2
+  },
+  "new_receipt": {
+    "بصمة": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "سابق": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "مدة": 1,
+    "معرف": "after",
+    "موضع": 4160
+  },
+  "uncommitted_truncated": true,
+  "elapsed_seconds": 53.753,
+  "cuts": {
+    "3-1": {
+      "base_after_cut": 0,
+      "base_after_replay": 64,
+      "no_reply": true
+    },
+    "3-2": {
+      "base_after_cut": 64,
+      "base_after_replay": 64,
+      "no_reply": true
+    },
+    "3-3": {
+      "base_after_cut": 64,
+      "base_after_replay": 64,
+      "no_reply": true
+    },
+    "3-4": {
+      "base_after_cut": 0,
+      "base_after_replay": 64,
+      "no_reply": true
+    },
+    "7-1": {
+      "base_after_cut": 64,
+      "base_after_replay": 128,
+      "no_reply": true
+    },
+    "7-2": {
+      "base_after_cut": 128,
+      "base_after_replay": 128,
+      "no_reply": true
+    },
+    "7-3": {
+      "base_after_cut": 128,
+      "base_after_replay": 128,
+      "no_reply": true
+    },
+    "7-4": {
+      "base_after_cut": 64,
+      "base_after_replay": 128,
+      "no_reply": true
+    },
+    "259-1": {
+      "base_after_cut": 4096,
+      "base_after_replay": 4160,
+      "no_reply": true
+    },
+    "259-2": {
+      "base_after_cut": 4160,
+      "base_after_replay": 4160,
+      "no_reply": true
+    },
+    "259-3": {
+      "base_after_cut": 4160,
+      "base_after_replay": 4160,
+      "no_reply": true
+    },
+    "259-4": {
+      "base_after_cut": 4096,
+      "base_after_replay": 4160,
+      "no_reply": true
+    }
+  },
+  "prior_generic_decoder": {
+    "64": {
+      "elapsed_s": 0.26,
+      "base": 64,
+      "phase": 1,
+      "state_bytes": 1163
+    },
+    "128": {
+      "elapsed_s": 1.115,
+      "base": 128,
+      "phase": 2,
+      "state_bytes": 1165
+    },
+    "1024": {
+      "elapsed_s": 14.416,
+      "base": 1024,
+      "phase": 2,
+      "state_bytes": 1167
+    },
+    "4096": {
+      "elapsed_s": 61.707,
+      "base": 4096,
+      "phase": 2,
+      "state_bytes": 1167
+    },
+    "4160": {
+      "elapsed_s": 63.368,
+      "base": 4160,
+      "phase": 2,
+      "state_bytes": 1170
+    }
+  },
+  "corruption_rejections": {
+    "policy": "قيد العضوية لا يطابق خطة الهويات والسياسات المثبتة.",
+    "kind": "قيد العضوية في موضع غير موثق.",
+    "header": "غلاف صفحة العضوية العادية لا يطابق الموضع والمؤشر.",
+    "bad-quadruple": "اسم إجماع غير صالح.",
+    "missing-anchor": "Linux: تعذّر فتح الملف.",
+    "missing-middle": "Linux: تعذّر فتح الملف.",
+    "cursor": "غلاف صفحة العضوية العادية لا يطابق الموضع والمؤشر.",
+    "fixed": "لا يستقبل مسار L4 التشغيلي حالات العضوية البحثية."
+  },
+  "burhan_native_driver": "نجحت 65 صفحة و4160 قيدًا و12 تجربة قطع واقتطاع الذيل ومطابقة الإيصالين.",
+  "scope": "رسائل إلحاق مولدة ببرهان إلى عملية مستقلة على مضيف واحد تحت الغلاف الأصلي؛ ليست شبكة نصاب حية"
+}

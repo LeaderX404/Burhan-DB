@@ -1,0 +1,83 @@
+{
+  "large_pages": 65,
+  "large_limit": 4160,
+  "large_reads": {
+    "receipt-old.json": {
+      "بصمة": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "سابق": "",
+      "مدة": 1,
+      "معرف": "before",
+      "موضع": 2,
+      "نوع": "كتابة"
+    },
+    "receipt-new.json": {
+      "بصمة": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "سابق": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "مدة": 1,
+      "معرف": "after",
+      "موضع": 4160,
+      "نوع": "كتابة"
+    },
+    "receipt-pending.json": null
+  },
+  "large_read_seconds": {
+    "receipt-old.json": 3.785,
+    "receipt-new.json": 3.747,
+    "receipt-pending.json": 4.157
+  },
+  "small_committed_tail": 129,
+  "uncommitted_tail_rejected": 130,
+  "cuts": {
+    "1": {
+      "published_after_cut": false,
+      "no_reply": true,
+      "replayed_limit": 129
+    },
+    "2": {
+      "published_after_cut": true,
+      "no_reply": true,
+      "replayed_limit": 129
+    },
+    "3": {
+      "published_after_cut": true,
+      "no_reply": true,
+      "replayed_limit": 129
+    },
+    "4": {
+      "published_after_cut": false,
+      "no_reply": true,
+      "replayed_limit": 129
+    },
+    "large-4": {
+      "published_after_cut": false,
+      "no_reply": true,
+      "replayed_limit": 4160
+    }
+  },
+  "negative_cases": {
+    "source-missing": "تعذر فتح ملف مدخل عادي.",
+    "source-tamper": "لا برهان لصفحة اللقطة المطلوبة.",
+    "source-missing-proof": "لا برهان لصفحة اللقطة المطلوبة.",
+    "snapshot-page": "لا برهان لصفحة اللقطة المطلوبة.",
+    "snapshot-node": "لا برهان لصفحة اللقطة المطلوبة.",
+    "snapshot-statement": "بيان اللقطة لا يطابق الشهادة المقبولة.",
+    "snapshot-marker": "مرجع لقطة مثبت لشهادة مختلفة.",
+    "voter_destination": "لا تستعمل مخزن مصوت وجهة للقطة.",
+    "missing_accepted": "تعذر فتح ملف مدخل عادي."
+  },
+  "signed_duplicate_history_rejected": true,
+  "no_voting_state": true,
+  "large_certificate": {
+    "signers": [
+      23,
+      59
+    ],
+    "separate_local_stores": true,
+    "signed_limit": 4160,
+    "sha256": "7d7b6aeeb403fb1adf87f538932e4074f7ac332f1c849da51b907c83bd47001b",
+    "root": "8371b7d6efb03171a05be93990fb4b6a283e6c2e6cab1f856e2c3c5b8cb56783"
+  },
+  "large_initial_restore_seconds": 9.465,
+  "native_driver": "نجحت استعادة القراءة وأربع نقاط قطع، والإيصالان عند 2 و127 دون إعادة هوية.",
+  "scope": "لقطة سجل الإجماع وإيصالاته الاصطناعية فقط؛ لم تستعد أجسام الادعاءات."
+}

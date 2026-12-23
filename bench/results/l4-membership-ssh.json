@@ -1,0 +1,49 @@
+{
+  "elected": 11,
+  "body_commits": [
+    2,
+    3
+  ],
+  "joint_commit": 4,
+  "final_commit": 5,
+  "new_majority_commit": 6,
+  "negative": [
+    "wrong host key",
+    "wrong SSH key",
+    "missing signed body"
+  ],
+  "elapsed": 255.454,
+  "boot_elapsed": 18.759,
+  "network": {
+    "packets_forwarded": 1289,
+    "packets_dropped_partition": 7
+  },
+  "wire_bytes": {
+    "11>23": 74000,
+    "11>37": 27198,
+    "11>59": 53448,
+    "23>11": 70690,
+    "23>37": 866,
+    "23>59": 866,
+    "37>11": 26250,
+    "37>23": 866,
+    "37>59": 866,
+    "59>11": 52028,
+    "59>23": 866,
+    "59>37": 866
+  },
+  "stage": "research-ssh-membership",
+  "physical_hosts": 1,
+  "qemu_guests": 4,
+  "guest_ram_mib": 384,
+  "network_isolated": true,
+  "transport": "OpenSSH with pinned host key and forced peer identity; Ed25519 request and response",
+  "negative_no_remote_state_change": 3,
+  "stdin_timeout_seconds": 30.08,
+  "stdin_timeout_extra_temp_dirs": 0,
+  "native_timeout_test_exit": 0,
+  "native_vote_fixture_exit": 0,
+  "production_ready": false,
+  "active_voter_disk_loss_tested": false,
+  "stopped_after_test": true
+}

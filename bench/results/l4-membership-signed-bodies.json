@@ -1,0 +1,70 @@
+{
+  "committed_checkpoints": 4,
+  "actual_head": "fff1b95ef81a486edb14cefbbce8a5b667ad4430fa5f938010fead1a6ab2ab09",
+  "actual_claim_sources": [
+    "invoice-1",
+    "invoice-2",
+    "invoice-3",
+    "invoice-4"
+  ],
+  "verified_query": "payment",
+  "matched_source_query_bytes": true,
+  "restore_seconds": 1.171,
+  "reopen_without_source": true,
+  "no_voting_state": true,
+  "cuts": {
+    "1": {
+      "reference_after_cut": false,
+      "no_reply": true,
+      "reopen_without_source": true
+    },
+    "2": {
+      "reference_after_cut": true,
+      "no_reply": true,
+      "reopen_without_source": true
+    },
+    "3": {
+      "reference_after_cut": true,
+      "no_reply": true,
+      "reopen_without_source": true
+    },
+    "4": {
+      "reference_after_cut": false,
+      "no_reply": true,
+      "reopen_without_source": true
+    }
+  },
+  "negative_cases": {
+    "missing": "تعذر قبول جسم بيانات موقّع من السلسلة المطلوبة.",
+    "corrupt": "تعذر قبول جسم بيانات موقّع من السلسلة المطلوبة.",
+    "swapped-manifest": "تعذر قبول جسم بيانات موقّع من السلسلة المطلوبة.",
+    "forged-signature": "تعذر قبول جسم بيانات موقّع من السلسلة المطلوبة.",
+    "wrong-ledger": "تعذر قبول جسم بيانات موقّع من السلسلة المطلوبة.",
+    "wrong-genesis": "أول جسم في السجل ليس التأسيس المثبت.",
+    "wrong-issuer": "تعذر قبول جسم بيانات موقّع من السلسلة المطلوبة.",
+    "retained-body-lost": "جسم السجل لا يطابق القيد المبرهن."
+  },
+  "body_gate": {
+    "independent_stores": 3,
+    "actual_checkpoints": 4,
+    "signed_final_digest": "c90f77f6d7fc2d1123130208fe6ab589f245cc819b87923f58fa27e6475aa676",
+    "negative_cases": {
+      "missing-snapshot": "تعذر فتح ملف مدخل عادي.\nجسم L4 غير مقبول؛ لم ينشر الرد أو الحالة.",
+      "corrupt-snapshot": "بيان نقطة التحقق لا يطابق الربط المثبت.\nجسم L4 غير مقبول؛ لم ينشر الرد أو الحالة.",
+      "wrong-ledger": "ثقة الأجسام لا تطابق الحالة المثبتة.",
+      "missing-ready": "تعذر فتح ملف مدخل عادي.\nجسم L4 غير مقبول؛ لم ينشر الرد أو الحالة.",
+      "missing_new_body_precommit": "تعذر فتح ملف مدخل عادي.\nجسم L4 غير مقبول؛ لم ينشر الرد أو الحالة.",
+      "unbound_wrapper": "يلزم غلاف تحقق أجسام بيانات لهذه الحالة.",
+      "wrong_publisher": "ناشر الجسم لا يطابق المفتاح المثبت.\nجسم L4 غير مقبول؛ لم ينشر الرد أو الحالة."
+    },
+    "new_body_rejected_at_committed_limit": 16,
+    "cut_before_body_state": {
+      "no_reply": true,
+      "committed_limit_after_cut": 16,
+      "replay_without_body_rejected": true,
+      "replay_after_restore": 32
+    }
+  },
+  "native_driver": "نجحت استعادة الأجسام الأربعة وأربع نقاط قطع، وقراءة مطابقة للمصدر.",
+  "scope": "أجسام L2 موقعة من دفتر بيانات اصطناعي، ومخازن مستقلة محليًا؛ رسائل Raft مولدة وليست تصويتًا شبكيًا حقيقيًا."
+}
