@@ -82,3 +82,18 @@
 يبني `اختبار_بداية_أرشيف_صفحي.burhan` زوجًا من حالة التصويت والمقاطع لأرضية مختبر فوق أو قرب سقف L4 السابق. لا تستعمله لترحيل مخزن أو تشغيله. [اختبارات الانتخاب والالتزام والقطع](../docs/أرشيف-L4-صفحي.md).
 
 اختبار فهرس إيصالات L4 على الأرشيف الصفحي: [بناء المخزن والتحقق من كل موضع مفهرس](../docs/فهرس-إيصالات-L4.md).
+
+### مختبر سجل العضوية البحثي
+
+استخدم دليلًا جديدًا لا يحوي أي بيانات عقدة. الاختبار التالي يبني الغلاف الأصلي والمنطق البحثي ومشغل قطع العمليات ببرهان، بعد بناء `/tmp/bdb-test-core` و`/tmp/bdb-test-packer` وفق الخطوات أعلاه:
+
+```text
+/tmp/bdb-test-core < عقدة_إجماع_أصلي.burhan > /tmp/bdb-member-wrapper.hex
+/tmp/bdb-test-packer /tmp/bdb-member-wrapper.hex /tmp/bdb-member-wrapper
+/absolute/path/to/seed1 اختبار_منطق_عضوية.burhan -o /tmp/bdb-member-logic
+/tmp/bdb-test-core < tests/عضوية-متينة.burhan > /tmp/bdb-member-tests.hex
+/tmp/bdb-test-packer /tmp/bdb-member-tests.hex /tmp/bdb-member-tests
+/tmp/bdb-member-tests /tmp/bdb-member-wrapper /tmp/bdb-member-logic /tmp/bdb-member-lab-new
+```
+
+الخرج المنتظر: `نجحت ١٢ نقطة قطع و٢٦ رفضًا لقيود العضوية البحثية.` رسائل الرفض على قناة الخطأ متوقعة. يبقى دليل الاختبار للفحص. لا تصل هذه الصيغة إلى محرك الإجماع الفعلي.

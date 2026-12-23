@@ -1,0 +1,21 @@
+{
+  "scope": "isolated research logic under unchanged native raft persistence wrapper, Linux processes on one host",
+  "member_replacements_tested": [3, 5],
+  "three_member_cut_scenarios": 3,
+  "cut_positions_per_transition": ["before-state-rename", "after-state-rename", "after-directory-fsync"],
+  "transitions_tested": ["append-joint", "commit-joint", "append-final", "commit-final"],
+  "process_cuts": 12,
+  "responses_from_cut_operations": 0,
+  "rejected_operations_or_states": 26,
+  "responses_from_rejected_operations": 0,
+  "uncommitted_joint_truncations": 3,
+  "uncommitted_final_truncations": 3,
+  "committed_prefix_truncation_rejections": 6,
+  "same_term_vote_replacement_rejections": 3,
+  "local_old_term_proposal_rejections": 3,
+  "late_commit_distinguished_from_latest_configuration": true,
+  "final_state_sha256_equal_across_three_cut_scenarios": "40584101cb0dda4ecab90324254363a51286664fb4b294161abfeb35acee6bb7",
+  "native_wrapper_sha256": "e1b8ec6543e9cd6c7e3ebb8034f4d5234d07a89a98c5edd16423d33a6007ecfa",
+  "unchanged_engine_rejects_research_state": {"exit": 1, "reason": "missing native state field"},
+  "limitations": ["test-only local commit injection, not quorum evidence", "one replacement per research state", "no network, election or archival membership integration", "process cuts, not physical power loss", "native wrapper bounded state file"]
+}
