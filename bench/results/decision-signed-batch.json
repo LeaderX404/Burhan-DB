@@ -1,0 +1,162 @@
+{
+  "mixed": [
+    {
+      "requests": 1,
+      "strategy": "reference",
+      "verified_batch_ms": 1488.391,
+      "batch_check_ms": 1744.895,
+      "direct_indexed_ms": 1638.027,
+      "reference_ms": 698.083,
+      "reference_chunks": 1,
+      "phase_independent_ms": {
+        "فتح": 671.093,
+        "فهرس": 1681.877,
+        "عد": 1672.316
+      },
+      "report_bytes": 535,
+      "exact_reference": true
+    },
+    {
+      "requests": 16,
+      "strategy": "reference",
+      "verified_batch_ms": 1789.066,
+      "batch_check_ms": 1825.729,
+      "direct_indexed_ms": 1489.153,
+      "reference_ms": 858.705,
+      "reference_chunks": 1,
+      "phase_independent_ms": {
+        "فتح": 650.128,
+        "فهرس": 1504.117,
+        "عد": 1499.2
+      },
+      "report_bytes": 17448,
+      "exact_reference": true
+    },
+    {
+      "requests": 64,
+      "strategy": "indexed",
+      "verified_batch_ms": 2712.066,
+      "batch_check_ms": 2711.872,
+      "direct_indexed_ms": 1893.03,
+      "reference_ms": 3138.665,
+      "reference_chunks": 1,
+      "phase_independent_ms": {
+        "فتح": 675.441,
+        "فهرس": 1586.377,
+        "عد": 1529.771
+      },
+      "report_bytes": 111845,
+      "exact_reference": true
+    },
+    {
+      "requests": 256,
+      "strategy": "indexed",
+      "verified_batch_ms": 3747.962,
+      "batch_check_ms": 3637.01,
+      "direct_indexed_ms": 2909.959,
+      "reference_ms": 14281.882,
+      "reference_chunks": 4,
+      "phase_independent_ms": {
+        "فتح": 745.711,
+        "فهرس": 1574.408,
+        "عد": 1607.496
+      },
+      "report_bytes": 511285,
+      "exact_reference": true
+    },
+    {
+      "requests": 1024,
+      "strategy": "indexed",
+      "verified_batch_ms": 8426.263,
+      "batch_check_ms": 8353.033,
+      "direct_indexed_ms": 7488.678,
+      "reference_ms": 66255.124,
+      "reference_chunks": 16,
+      "phase_independent_ms": {
+        "فتح": 1688.009,
+        "فهرس": 2590.308,
+        "عد": 2641.745
+      },
+      "report_bytes": 2047732,
+      "exact_reference": true
+    }
+  ],
+  "initial_forced_index_measurements": [
+    {
+      "requests": 1,
+      "verified_batch_ms": 2246.377,
+      "batch_check_ms": 2266.707,
+      "direct_indexed_ms": 1561.791,
+      "direct_reference_ms": 649.596,
+      "phase_independent_ms": {
+        "فتح": 650.155,
+        "فهرس": 1445.718,
+        "عد": 1441.273
+      },
+      "report_bytes": 535,
+      "exact_reference": true
+    },
+    {
+      "requests": 16,
+      "verified_batch_ms": 2234.743,
+      "batch_check_ms": 2687.376,
+      "direct_indexed_ms": 2177.647,
+      "direct_reference_ms": 1176.058,
+      "phase_independent_ms": {
+        "فتح": 756.225,
+        "فهرس": 1668.133,
+        "عد": 1477.143
+      },
+      "report_bytes": 17448,
+      "exact_reference": true
+    },
+    {
+      "requests": 64,
+      "verified_batch_ms": 2672.809,
+      "batch_check_ms": 2393.058,
+      "direct_indexed_ms": 1991.876,
+      "direct_reference_ms": 3161.83,
+      "phase_independent_ms": {
+        "فتح": 758.517,
+        "فهرس": 1678.829,
+        "عد": 1532.524
+      },
+      "report_bytes": 111845,
+      "exact_reference": true
+    }
+  ],
+  "chain_65": {
+    "requests": 16,
+    "batch_ms": 2566.869,
+    "cold_repeated_sum_ms": 32480.991,
+    "cold_median_ms": 2024.024,
+    "exact_reference": true
+  },
+  "workload": "8192 synthetic events, 512 topics plus historical L1 examples and unknown; one signed checkpoint mixed; 65 checkpoints repeated path",
+  "measurement": "single sequential local wall-clock runs; phase measurements separate, not additive; includes process startup; independent linear oracle in chunks of 64 for >64 requests due current step limit",
+  "native_fixture_test": {
+    "exit": 0,
+    "negative": 11,
+    "request_source_race": true
+  },
+  "single_proof_regression": {
+    "exit": 0,
+    "negative": 12,
+    "snapshot_race": true
+  },
+  "output_budget_bytes": 67108864,
+  "oversized_formatter_attempt_bytes": 68157440,
+  "oversize_refused_no_stdout": true,
+  "request_file_budget_bytes": 4194304,
+  "native_cap_version_exact_1024": true,
+  "persistent_session": false,
+  "fifo_reopen_probe": {
+    "two_frames_same_process": true,
+    "stdout": [
+      "READY",
+      "1:6",
+      "2:7"
+    ]
+  },
+  "production_performance_claim": false
+}
