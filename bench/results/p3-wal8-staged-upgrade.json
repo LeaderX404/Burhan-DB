@@ -1,0 +1,91 @@
+{
+  "verified_fixtures": [
+    {
+      "fixture": "small",
+      "old_head": "823510a3846429772526eb5c06c2a6d4d46808fddcc016f460fa88ff095d02fd",
+      "new_head": "08ac6b3b73791c82e5c8d15d0d891808cdb1e13a38b97f6b12010fbc29bebf67",
+      "events": 577,
+      "generations": 10,
+      "source_segments": 3,
+      "proof_generations": [
+        1,
+        10
+      ],
+      "same_as_independent_inplace": true,
+      "original_content_unchanged": true
+    },
+    {
+      "fixture": "large",
+      "old_head": "fa59a698a99b202af9036d1333c67b7441de5f604a3f1fe22a858fec413bffed",
+      "new_head": "38db9fbdd0abc29b1273842198ae2c84f5ef3d00b34ac27df6885d24308a4336",
+      "events": 4224,
+      "generations": 66,
+      "source_segments": 10,
+      "proof_generations": [
+        1
+      ],
+      "same_as_independent_inplace": true,
+      "original_content_unchanged": true
+    }
+  ],
+  "native_eight_cuts": true,
+  "legacy_original_head_unchanged": true,
+  "backup_restore_after_upgrade_exact_proof": true,
+  "additional_rejections": [
+    "head-missing",
+    "head-corrupt",
+    "segment-missing",
+    "segment-corrupt",
+    "descriptor-missing",
+    "descriptor-corrupt",
+    "previous-missing",
+    "previous-corrupt",
+    "pack-missing",
+    "pack-corrupt",
+    "object-missing",
+    "object-corrupt",
+    "wrong-pin",
+    "nested-parent",
+    "directory-symlink"
+  ],
+  "same_destination_race_winners": 1,
+  "ready_for_voting": false,
+  "million_staged_upgrade": {
+    "events": 1048624,
+    "synthetic_events": 1048576,
+    "actual_previous_WAL6_and_WAL7_commits": 48,
+    "generations": 16432,
+    "segments": 528,
+    "original_head": "68399bdfe47a0eafd814d6c2dacc386c3a8603cf3d5ccb62a9e6e36d00b3c522",
+    "new_head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+    "proofs": [
+      {
+        "subject": "موضوع-0",
+        "generation": 1,
+        "state": "صحيح",
+        "proof_events": 1,
+        "old_seconds": 0.125,
+        "new_seconds": 0.201,
+        "exact": true
+      },
+      {
+        "subject": "فعلي-نهائي-31",
+        "generation": 16432,
+        "state": "صحيح",
+        "proof_events": 1,
+        "old_seconds": 0.126,
+        "new_seconds": 0.13,
+        "exact": true
+      }
+    ],
+    "source_head_unchanged": true,
+    "all_segment_hashes_match": true,
+    "migration_log": [
+      "started 2026-12-24T16:08:36Z 68399bdfe47a0eafd814d6c2dacc386c3a8603cf3d5ccb62a9e6e36d00b3c522",
+      "BURHAN-WAL7-TO-WAL8/1",
+      "68399bdfe47a0eafd814d6c2dacc386c3a8603cf3d5ccb62a9e6e36d00b3c522",
+      "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "exit 0 2026-12-24T16:10:06Z"
+    ]
+  }
+}
