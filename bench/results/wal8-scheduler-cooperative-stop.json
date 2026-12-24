@@ -1,0 +1,62 @@
+{
+  "local": {
+    "continuous_idle_stopped": true,
+    "clean_stage": true,
+    "late_stop_refused": true,
+    "restart_after_stop": true,
+    "malformed_control_fail_closed": true,
+    "synthetic_busy_stop_twice_idempotent": true,
+    "synthetic_slow_drained": true,
+    "no_new_slow_slot_after_stop": true
+  },
+  "native_local": "لا يوجد واصف تحكم فعال للمرحلة.\nPASS native cooperative scheduler stop, cleanup and restart",
+  "native_network": "PASS isolated peer slots and overlapping healthy completions",
+  "network": {
+    "single_host_three_guests": true,
+    "delay_after_authenticated_forced_command_seconds": 60,
+    "durable_receipt_before_slow_round_completion": true,
+    "observed_slow_entered_seconds": 7.248809388001973,
+    "first_durable_receipt_seconds": 23.15657763800118,
+    "observed_slow_finished_seconds": 65.42616027999611,
+    "observed_round_completion_seconds": 75.83259448700119,
+    "healthy_exchanges_from_scheduler_during_slow": 2,
+    "no_external_leader_tick_during_scheduler": true,
+    "scheduler_stage_empty": true,
+    "duplicate_supervisor_refused_before_stage": true,
+    "continuous_mode_stopped_by_operator": true,
+    "stop_requested_seconds": 39.4893602039956,
+    "stop_to_drained_seconds": 36.343234283005586,
+    "all_term_1_before_partition": true,
+    "leader_unavailable_old_read_refused": true,
+    "partition_to_observed_leader_seconds": 43.482999551997636,
+    "partition_to_write_receipt_seconds": 75.73093067399896,
+    "partition_to_latest_read_seconds": 112.85513838399493,
+    "exact_proof_and_receipts_after_heal": true,
+    "observer_clock": "single host monotonic",
+    "timer_windows_seconds": {
+      "11": [
+        4,
+        6,
+        1
+      ],
+      "23": [
+        45,
+        50,
+        2
+      ],
+      "37": [
+        60,
+        70,
+        2
+      ]
+    },
+    "prior_9_to_11_second_control_unexpected_election": true,
+    "network": {
+      "frames": 903,
+      "dropped": 214
+    },
+    "round_calls": 25,
+    "scope": "bounded native scheduler isolates peer slots; remaining failover test uses legacy tick cycles; no independent physical hosts"
+  },
+  "network_log": "BURHAN-L4-WAL8-SCHEDULE/1\n37 EXCHANGE_STARTED\n23 EXCHANGE_STARTED\n23 EXCHANGE_OK\n23 EXCHANGE_STARTED\n23 EXCHANGE_OK\n37 EXCHANGE_OK\nSTOPPED\nNO_CLIENT_RECEIPT\n"
+}
