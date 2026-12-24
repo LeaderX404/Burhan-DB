@@ -1,0 +1,102 @@
+{
+  "environment": "QEMU/NBD Linux ext4 64MiB; isolated no network",
+  "positive_control_dropped_bytes": 4096,
+  "phases": {
+    "1": {
+      "cut": {
+        "writes": 43,
+        "flushes": 29,
+        "dropped_bytes": 0,
+        "durable_bytes": 771072
+      },
+      "recover": {
+        "writes": 50,
+        "flushes": 32,
+        "dropped_bytes": 0,
+        "durable_bytes": 969728
+      },
+      "visible_before_retry": "old",
+      "exact_proof": true
+    },
+    "2": {
+      "cut": {
+        "writes": 43,
+        "flushes": 29,
+        "dropped_bytes": 0,
+        "durable_bytes": 771072
+      },
+      "recover": {
+        "writes": 50,
+        "flushes": 32,
+        "dropped_bytes": 0,
+        "durable_bytes": 969728
+      },
+      "visible_before_retry": "old",
+      "exact_proof": true
+    },
+    "3": {
+      "cut": {
+        "writes": 46,
+        "flushes": 31,
+        "dropped_bytes": 0,
+        "durable_bytes": 783360
+      },
+      "recover": {
+        "writes": 50,
+        "flushes": 32,
+        "dropped_bytes": 0,
+        "durable_bytes": 969728
+      },
+      "visible_before_retry": "old",
+      "exact_proof": true
+    },
+    "4": {
+      "cut": {
+        "writes": 46,
+        "flushes": 31,
+        "dropped_bytes": 0,
+        "durable_bytes": 783360
+      },
+      "recover": {
+        "writes": 50,
+        "flushes": 32,
+        "dropped_bytes": 0,
+        "durable_bytes": 969728
+      },
+      "visible_before_retry": "old",
+      "exact_proof": true
+    },
+    "ack": {
+      "cut": {
+        "writes": 48,
+        "flushes": 33,
+        "dropped_bytes": 0,
+        "durable_bytes": 792576
+      },
+      "recover": {
+        "writes": 41,
+        "flushes": 28,
+        "dropped_bytes": 0,
+        "durable_bytes": 956416
+      },
+      "visible_before_retry": "new",
+      "exact_proof": true
+    },
+    "full": {
+      "cut": {
+        "writes": 47,
+        "flushes": 7,
+        "dropped_bytes": 0,
+        "durable_bytes": 56121344
+      },
+      "recover": {
+        "writes": 65,
+        "flushes": 38,
+        "dropped_bytes": 0,
+        "durable_bytes": 1033216
+      },
+      "visible_before_retry": "old",
+      "exact_proof": true
+    }
+  }
+}
