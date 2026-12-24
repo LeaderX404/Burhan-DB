@@ -1,0 +1,537 @@
+{
+  "environment": {
+    "qemu": "10.0.13",
+    "kernel": "6.12.117+deb13-cloud-amd64",
+    "accelerator": "TCG",
+    "filesystem": "ext4",
+    "disk_bytes": 67108864,
+    "vcpus": 1,
+    "memory_mib": 512,
+    "network": "none"
+  },
+  "failure_model": "private virtual block backend discards writes not covered by FLUSH/FUA after abrupt QEMU termination",
+  "fixture": {
+    "events_before": 3,
+    "events_after": 4,
+    "old_head": "2c67eff49cb74ab93bc2209100cc3c38d78c9273535ea37e317c57e17a103909",
+    "new_head": "a6282b14097ee785f006f3e85763856b19f9fdf4c2284d23212228bf5a2a42bd"
+  },
+  "v3_selective": {
+    "control": {
+      "writes": 1,
+      "flushes": 0,
+      "dropped_bytes": 4096,
+      "durable_bytes": 0
+    },
+    "1": {
+      "cut": {
+        "writes": 53,
+        "flushes": 35,
+        "dropped_bytes": 0,
+        "durable_bytes": 768000
+      },
+      "recover": {
+        "writes": 68,
+        "flushes": 44,
+        "dropped_bytes": 0,
+        "durable_bytes": 1121280
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "2": {
+      "cut": {
+        "writes": 53,
+        "flushes": 35,
+        "dropped_bytes": 0,
+        "durable_bytes": 768000
+      },
+      "recover": {
+        "writes": 68,
+        "flushes": 44,
+        "dropped_bytes": 0,
+        "durable_bytes": 1121280
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "3": {
+      "cut": {
+        "writes": 55,
+        "flushes": 37,
+        "dropped_bytes": 0,
+        "durable_bytes": 773120
+      },
+      "recover": {
+        "writes": 62,
+        "flushes": 42,
+        "dropped_bytes": 0,
+        "durable_bytes": 1026048
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "4": {
+      "cut": {
+        "writes": 58,
+        "flushes": 39,
+        "dropped_bytes": 0,
+        "durable_bytes": 782336
+      },
+      "recover": {
+        "writes": 63,
+        "flushes": 42,
+        "dropped_bytes": 0,
+        "durable_bytes": 1026048
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "5": {
+      "cut": {
+        "writes": 58,
+        "flushes": 39,
+        "dropped_bytes": 0,
+        "durable_bytes": 782336
+      },
+      "recover": {
+        "writes": 63,
+        "flushes": 42,
+        "dropped_bytes": 0,
+        "durable_bytes": 1026048
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "6": {
+      "cut": {
+        "writes": 60,
+        "flushes": 41,
+        "dropped_bytes": 0,
+        "durable_bytes": 787456
+      },
+      "recover": {
+        "writes": 60,
+        "flushes": 40,
+        "dropped_bytes": 0,
+        "durable_bytes": 1013760
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "7": {
+      "cut": {
+        "writes": 63,
+        "flushes": 43,
+        "dropped_bytes": 0,
+        "durable_bytes": 796672
+      },
+      "recover": {
+        "writes": 60,
+        "flushes": 40,
+        "dropped_bytes": 0,
+        "durable_bytes": 1020928
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "8": {
+      "cut": {
+        "writes": 63,
+        "flushes": 43,
+        "dropped_bytes": 0,
+        "durable_bytes": 796672
+      },
+      "recover": {
+        "writes": 60,
+        "flushes": 40,
+        "dropped_bytes": 0,
+        "durable_bytes": 1020928
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "9": {
+      "cut": {
+        "writes": 65,
+        "flushes": 45,
+        "dropped_bytes": 0,
+        "durable_bytes": 805888
+      },
+      "recover": {
+        "writes": 46,
+        "flushes": 35,
+        "dropped_bytes": 1024,
+        "durable_bytes": 994304
+      },
+      "visible_before_retry": "new",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "10": {
+      "cut": {
+        "writes": 41,
+        "flushes": 27,
+        "dropped_bytes": 0,
+        "durable_bytes": 662528
+      },
+      "recover": {
+        "writes": 68,
+        "flushes": 44,
+        "dropped_bytes": 0,
+        "durable_bytes": 1113088
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "ack": {
+      "cut": {
+        "writes": 65,
+        "flushes": 45,
+        "dropped_bytes": 0,
+        "durable_bytes": 805888
+      },
+      "recover": {
+        "writes": 46,
+        "flushes": 35,
+        "dropped_bytes": 1024,
+        "durable_bytes": 994304
+      },
+      "visible_before_retry": "new",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "full": {
+      "cut": {
+        "writes": 76,
+        "flushes": 11,
+        "dropped_bytes": 0,
+        "durable_bytes": 56151040
+      },
+      "recover": {
+        "writes": 85,
+        "flushes": 50,
+        "dropped_bytes": 0,
+        "durable_bytes": 1437696
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    }
+  },
+  "v4_selective": {
+    "control": {
+      "writes": 1,
+      "flushes": 0,
+      "dropped_bytes": 4096,
+      "durable_bytes": 0
+    },
+    "2": {
+      "cut": {
+        "writes": 53,
+        "flushes": 35,
+        "dropped_bytes": 0,
+        "durable_bytes": 768000
+      },
+      "recover": {
+        "writes": 68,
+        "flushes": 44,
+        "dropped_bytes": 0,
+        "durable_bytes": 1121280
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "1": {
+      "cut": {
+        "writes": 53,
+        "flushes": 35,
+        "dropped_bytes": 0,
+        "durable_bytes": 768000
+      },
+      "recover": {
+        "writes": 68,
+        "flushes": 44,
+        "dropped_bytes": 0,
+        "durable_bytes": 1121280
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "3": {
+      "cut": {
+        "writes": 55,
+        "flushes": 37,
+        "dropped_bytes": 0,
+        "durable_bytes": 773120
+      },
+      "recover": {
+        "writes": 62,
+        "flushes": 42,
+        "dropped_bytes": 0,
+        "durable_bytes": 1026048
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "4": {
+      "cut": {
+        "writes": 58,
+        "flushes": 39,
+        "dropped_bytes": 0,
+        "durable_bytes": 782336
+      },
+      "recover": {
+        "writes": 63,
+        "flushes": 42,
+        "dropped_bytes": 0,
+        "durable_bytes": 1026048
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "5": {
+      "cut": {
+        "writes": 58,
+        "flushes": 39,
+        "dropped_bytes": 0,
+        "durable_bytes": 782336
+      },
+      "recover": {
+        "writes": 63,
+        "flushes": 42,
+        "dropped_bytes": 0,
+        "durable_bytes": 1026048
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "6": {
+      "cut": {
+        "writes": 60,
+        "flushes": 41,
+        "dropped_bytes": 0,
+        "durable_bytes": 787456
+      },
+      "recover": {
+        "writes": 60,
+        "flushes": 40,
+        "dropped_bytes": 0,
+        "durable_bytes": 1013760
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "7": {
+      "cut": {
+        "writes": 63,
+        "flushes": 43,
+        "dropped_bytes": 0,
+        "durable_bytes": 796672
+      },
+      "recover": {
+        "writes": 60,
+        "flushes": 40,
+        "dropped_bytes": 0,
+        "durable_bytes": 1020928
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "8": {
+      "cut": {
+        "writes": 63,
+        "flushes": 43,
+        "dropped_bytes": 0,
+        "durable_bytes": 796672
+      },
+      "recover": {
+        "writes": 60,
+        "flushes": 40,
+        "dropped_bytes": 0,
+        "durable_bytes": 1020928
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "10": {
+      "cut": {
+        "writes": 41,
+        "flushes": 27,
+        "dropped_bytes": 0,
+        "durable_bytes": 662528
+      },
+      "recover": {
+        "writes": 68,
+        "flushes": 44,
+        "dropped_bytes": 0,
+        "durable_bytes": 1113088
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "9": {
+      "cut": {
+        "writes": 65,
+        "flushes": 45,
+        "dropped_bytes": 0,
+        "durable_bytes": 805888
+      },
+      "recover": {
+        "writes": 46,
+        "flushes": 35,
+        "dropped_bytes": 1024,
+        "durable_bytes": 994304
+      },
+      "visible_before_retry": "new",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "ack": {
+      "cut": {
+        "writes": 65,
+        "flushes": 45,
+        "dropped_bytes": 0,
+        "durable_bytes": 805888
+      },
+      "recover": {
+        "writes": 46,
+        "flushes": 35,
+        "dropped_bytes": 1024,
+        "durable_bytes": 994304
+      },
+      "visible_before_retry": "new",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "full": {
+      "cut": {
+        "writes": 77,
+        "flushes": 11,
+        "dropped_bytes": 0,
+        "durable_bytes": 56151040
+      },
+      "recover": {
+        "writes": 85,
+        "flushes": 50,
+        "dropped_bytes": 0,
+        "durable_bytes": 1437696
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    }
+  },
+  "v4_strict": {
+    "control": {
+      "writes": 1,
+      "flushes": 0,
+      "dropped_bytes": 4096,
+      "durable_bytes": 0
+    },
+    "1": {
+      "cut": {
+        "writes": 53,
+        "flushes": 35,
+        "dropped_bytes": 0,
+        "durable_bytes": 956416
+      },
+      "recover": {
+        "writes": 68,
+        "flushes": 44,
+        "dropped_bytes": 0,
+        "durable_bytes": 1121280
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "8": {
+      "cut": {
+        "writes": 63,
+        "flushes": 43,
+        "dropped_bytes": 0,
+        "durable_bytes": 985088
+      },
+      "recover": {
+        "writes": 60,
+        "flushes": 40,
+        "dropped_bytes": 0,
+        "durable_bytes": 1020928
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "9": {
+      "cut": {
+        "writes": 65,
+        "flushes": 45,
+        "dropped_bytes": 0,
+        "durable_bytes": 994304
+      },
+      "recover": {
+        "writes": 46,
+        "flushes": 35,
+        "dropped_bytes": 1024,
+        "durable_bytes": 994304
+      },
+      "visible_before_retry": "new",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "full": {
+      "cut": {
+        "writes": 62,
+        "flushes": 9,
+        "dropped_bytes": 0,
+        "durable_bytes": 56139776
+      },
+      "recover": {
+        "writes": 85,
+        "flushes": 50,
+        "dropped_bytes": 0,
+        "durable_bytes": 1437696
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "ack": {
+      "cut": {
+        "writes": 65,
+        "flushes": 45,
+        "dropped_bytes": 0,
+        "durable_bytes": 994304
+      },
+      "recover": {
+        "writes": 46,
+        "flushes": 35,
+        "dropped_bytes": 1024,
+        "durable_bytes": 994304
+      },
+      "visible_before_retry": "new",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    }
+  },
+  "scope": "virtual single-host durability tests; no production qualification"
+}
