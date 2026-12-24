@@ -1,0 +1,1890 @@
+{
+  "scope": "experimental opt-in native WAL8 batch proof dependency request; single host tmpfs, no deployment",
+  "previous_baseline": {
+    "individual": {
+      "p50_ms": 578.228,
+      "p95_ms": 793.619,
+      "total_ms": 9524.316,
+      "orders_per_second": 1.68
+    },
+    "group": {
+      "p50_ms": 3051.17,
+      "p95_ms": 3317.2,
+      "total_ms": 11946.29,
+      "orders_per_second": 1.339
+    }
+  },
+  "profile_note": "before and after instrumented runs not simultaneous controlled A/B; post-change profile overlaps functional qualification, timings descriptive only. Noninstrumented bulk arm separate from profile; comparison previous PR79 same input and environment.",
+  "profile": {
+    "individual": [
+      {
+        "request": "order-0.json",
+        "root": "e63cdf5d0b692da1bdfddc7365f6626d0aeac81a4d467bb947c2911f34c52720",
+        "prepare_ms": 219.852775,
+        "apply_ms": 227.85614,
+        "prepare_log": {
+          "chain": 15.570012,
+          "anchor": 0.02888,
+          "logic": 124.880488,
+          "worker": 16.709228,
+          "split": 39.501906,
+          "tree": 22.091632,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 295,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 0
+        },
+        "apply_log": {
+          "chain": 15.036754,
+          "anchor": 0.042332,
+          "logic": 120.791564,
+          "worker": 18.152279,
+          "split": 42.100209,
+          "tree": 30.181629,
+          "publish": 0.214839,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 295,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 0
+        }
+      },
+      {
+        "request": "order-1.json",
+        "root": "7a033d4c8c00dd96547a6fda7b205ff3352ec3181cb77f2a8929547f1f47fc18",
+        "prepare_ms": 239.361717,
+        "apply_ms": 237.089765,
+        "prepare_log": {
+          "chain": 18.474912,
+          "anchor": 0.029347,
+          "logic": 130.579982,
+          "worker": 16.689987,
+          "split": 46.374615,
+          "tree": 26.252725,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 733,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 45
+        },
+        "apply_log": {
+          "chain": 14.629619,
+          "anchor": 0.039892,
+          "logic": 132.540183,
+          "worker": 20.809269,
+          "split": 45.536971,
+          "tree": 22.488855,
+          "publish": 0.090539,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 733,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 45
+        }
+      },
+      {
+        "request": "order-2.json",
+        "root": "a3927f016760b5d722a82dbac2e4c9955ea43b3bec403a34fb2223a794830239",
+        "prepare_ms": 248.468198,
+        "apply_ms": 252.707961,
+        "prepare_log": {
+          "chain": 14.71509,
+          "anchor": 0.024613,
+          "logic": 135.62951,
+          "worker": 17.890152,
+          "split": 54.472788,
+          "tree": 24.761461,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1080,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 0
+        },
+        "apply_log": {
+          "chain": 24.377416,
+          "anchor": 0.047719,
+          "logic": 137.85812,
+          "worker": 21.062544,
+          "split": 46.493326,
+          "tree": 21.580276,
+          "publish": 0.186386,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1080,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 0
+        }
+      },
+      {
+        "request": "order-3.json",
+        "root": "16c1ce1b26a0b625727b025418b7578e11f919764c43469838fa10c485d2dfef",
+        "prepare_ms": 278.271185,
+        "apply_ms": 276.909512,
+        "prepare_log": {
+          "chain": 18.398271,
+          "anchor": 0.031036,
+          "logic": 151.064924,
+          "worker": 19.228041,
+          "split": 60.800592,
+          "tree": 26.69899,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1472,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 0
+        },
+        "apply_log": {
+          "chain": 16.155706,
+          "anchor": 0.070215,
+          "logic": 147.348233,
+          "worker": 24.212409,
+          "split": 62.117867,
+          "tree": 25.878334,
+          "publish": 0.111503,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1472,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 0
+        }
+      },
+      {
+        "request": "order-4.json",
+        "root": "9042b23b131e304b346e4916d03336273edc4ccd67accf198d19fe94f9e35829",
+        "prepare_ms": 300.559157,
+        "apply_ms": 304.458412,
+        "prepare_log": {
+          "chain": 16.889326,
+          "anchor": 0.03067,
+          "logic": 161.205013,
+          "worker": 24.620109,
+          "split": 68.072925,
+          "tree": 28.199148,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1972,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 106
+        },
+        "apply_log": {
+          "chain": 15.436146,
+          "anchor": 0.040775,
+          "logic": 164.926114,
+          "worker": 21.594645,
+          "split": 75.293502,
+          "tree": 25.536223,
+          "publish": 0.231538,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1972,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 106
+        }
+      },
+      {
+        "request": "order-5.json",
+        "root": "2e092cb33532adc1ebc957aeadfae9f52bf8e65915ffe9c48fc9c7941ff47f97",
+        "prepare_ms": 320.9383,
+        "apply_ms": 322.587211,
+        "prepare_log": {
+          "chain": 23.01174,
+          "anchor": 0.032502,
+          "logic": 143.374525,
+          "worker": 22.676878,
+          "split": 75.431966,
+          "tree": 52.419708,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2364,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 106
+        },
+        "apply_log": {
+          "chain": 17.404861,
+          "anchor": 0.04462,
+          "logic": 164.02804,
+          "worker": 33.915279,
+          "split": 73.348568,
+          "tree": 32.583123,
+          "publish": 0.204133,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2364,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 106
+        }
+      },
+      {
+        "request": "order-6.json",
+        "root": "59dc35c9866acceb42bb2e53e434abaec88dcfcf46c16ec567fe2b1be52f5f93",
+        "prepare_ms": 296.679331,
+        "apply_ms": 312.12352,
+        "prepare_log": {
+          "chain": 17.805573,
+          "anchor": 0.033221,
+          "logic": 159.052467,
+          "worker": 25.106752,
+          "split": 64.153614,
+          "tree": 29.556237,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2756,
+          "changed_leaves": 13,
+          "new_objects": 13,
+          "additional_authenticated_bucket_bytes": 106
+        },
+        "apply_log": {
+          "chain": 21.603816,
+          "anchor": 0.126274,
+          "logic": 165.577606,
+          "worker": 25.761576,
+          "split": 65.760129,
+          "tree": 32.180028,
+          "publish": 0.116508,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2756,
+          "changed_leaves": 13,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 106
+        }
+      },
+      {
+        "request": "order-7.json",
+        "root": "1a17af75af9a82ba85be351818e58414bf62c8ff98455896911c3f50fc9b1bee",
+        "prepare_ms": 304.714096,
+        "apply_ms": 350.599035,
+        "prepare_log": {
+          "chain": 19.641854,
+          "anchor": 0.031735,
+          "logic": 158.943161,
+          "worker": 19.830071,
+          "split": 70.403066,
+          "tree": 34.910077,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 308,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 151
+        },
+        "apply_log": {
+          "chain": 18.467763,
+          "anchor": 0.046552,
+          "logic": 172.934181,
+          "worker": 29.474347,
+          "split": 93.559714,
+          "tree": 34.057614,
+          "publish": 0.22909,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 308,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 151
+        }
+      },
+      {
+        "request": "order-8.json",
+        "root": "ff6292f2329efd2b8989707d34b3dd9fbdcf84bfbf69d63118009e60f3677aa3",
+        "prepare_ms": 317.521388,
+        "apply_ms": 322.016,
+        "prepare_log": {
+          "chain": 19.348825,
+          "anchor": 0.096557,
+          "logic": 176.136469,
+          "worker": 15.585221,
+          "split": 70.015881,
+          "tree": 35.290676,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 800,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 248
+        },
+        "apply_log": {
+          "chain": 18.443706,
+          "anchor": 0.047054,
+          "logic": 164.750252,
+          "worker": 19.792485,
+          "split": 77.47405,
+          "tree": 40.370759,
+          "publish": 0.092068,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 800,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 248
+        }
+      },
+      {
+        "request": "order-9.json",
+        "root": "d333cb67e7a407773ed1d9167fc9f3fe9240f678e366f10512f1c63d717208bd",
+        "prepare_ms": 323.594792,
+        "apply_ms": 280.810023,
+        "prepare_log": {
+          "chain": 27.576452,
+          "anchor": 0.03098,
+          "logic": 171.604614,
+          "worker": 24.302733,
+          "split": 61.786368,
+          "tree": 37.072625,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1147,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 203
+        },
+        "apply_log": {
+          "chain": 17.188981,
+          "anchor": 0.04641,
+          "logic": 153.191336,
+          "worker": 20.534786,
+          "split": 59.317976,
+          "tree": 29.468775,
+          "publish": 0.113811,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1147,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 203
+        }
+      },
+      {
+        "request": "order-10.json",
+        "root": "d19f6346a43b4f3afeac5e4ee8b2c301e0b81271c8691ae0b6ed4648b6b4a0cb",
+        "prepare_ms": 317.134147,
+        "apply_ms": 333.019319,
+        "prepare_log": {
+          "chain": 18.860909,
+          "anchor": 0.030987,
+          "logic": 161.176338,
+          "worker": 18.949898,
+          "split": 74.683538,
+          "tree": 42.093096,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1539,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 203
+        },
+        "apply_log": {
+          "chain": 17.311939,
+          "anchor": 0.125148,
+          "logic": 181.017968,
+          "worker": 22.003,
+          "split": 80.139269,
+          "tree": 30.667114,
+          "publish": 0.105397,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1539,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 203
+        }
+      },
+      {
+        "request": "order-11.json",
+        "root": "07881fd093fbe2cbf6d3af9ee9234edd1d5ece88589d7ff42bfb17124947098a",
+        "prepare_ms": 345.905869,
+        "apply_ms": 340.72479,
+        "prepare_log": {
+          "chain": 20.133587,
+          "anchor": 0.884686,
+          "logic": 163.309582,
+          "worker": 24.552369,
+          "split": 102.661047,
+          "tree": 32.85219,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1943,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 203
+        },
+        "apply_log": {
+          "chain": 20.501427,
+          "anchor": 0.07089,
+          "logic": 184.604481,
+          "worker": 25.735105,
+          "split": 76.816662,
+          "tree": 31.560532,
+          "publish": 0.095915,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1943,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 203
+        }
+      },
+      {
+        "request": "order-12.json",
+        "root": "1e5419bac4465f14b2c703a50e352c269b930bd0a66e050d72fc2d5062933ebe",
+        "prepare_ms": 329.555682,
+        "apply_ms": 319.041224,
+        "prepare_log": {
+          "chain": 17.219001,
+          "anchor": 0.029803,
+          "logic": 167.89811,
+          "worker": 22.644575,
+          "split": 89.789333,
+          "tree": 31.092617,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2345,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 203
+        },
+        "apply_log": {
+          "chain": 18.095741,
+          "anchor": 0.047434,
+          "logic": 168.9241,
+          "worker": 22.350421,
+          "split": 79.069825,
+          "tree": 27.862254,
+          "publish": 0.098206,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2345,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 203
+        }
+      },
+      {
+        "request": "order-13.json",
+        "root": "fe68886d6e15faa0fba9d8d1d0d4608419795013217d9077008c625f41d3d739",
+        "prepare_ms": 296.299306,
+        "apply_ms": 348.242969,
+        "prepare_log": {
+          "chain": 15.939827,
+          "anchor": 0.027409,
+          "logic": 148.561521,
+          "worker": 26.593337,
+          "split": 69.768932,
+          "tree": 34.45388,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2747,
+          "changed_leaves": 13,
+          "new_objects": 13,
+          "additional_authenticated_bucket_bytes": 203
+        },
+        "apply_log": {
+          "chain": 16.908216,
+          "anchor": 0.067089,
+          "logic": 162.813069,
+          "worker": 23.459474,
+          "split": 102.803525,
+          "tree": 40.924163,
+          "publish": 0.103612,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2747,
+          "changed_leaves": 13,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 203
+        }
+      },
+      {
+        "request": "order-14.json",
+        "root": "6022bd6ef54774f31784c9fef942c374ce8abd26d5196d4b8a1030d39954e306",
+        "prepare_ms": 360.26832,
+        "apply_ms": 309.487962,
+        "prepare_log": {
+          "chain": 17.426254,
+          "anchor": 0.027708,
+          "logic": 213.093327,
+          "worker": 19.218191,
+          "split": 74.108039,
+          "tree": 33.55915,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 362,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 250
+        },
+        "apply_log": {
+          "chain": 17.322067,
+          "anchor": 0.043631,
+          "logic": 169.270782,
+          "worker": 22.589859,
+          "split": 66.302781,
+          "tree": 31.017594,
+          "publish": 0.338094,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 362,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 250
+        }
+      },
+      {
+        "request": "order-15.json",
+        "root": "7409d95253dc929e60ccf3c574738200ab7eae7bcf755dc8519c8cd2363ce43a",
+        "prepare_ms": 309.042291,
+        "apply_ms": 321.044635,
+        "prepare_log": {
+          "chain": 20.553692,
+          "anchor": 0.032681,
+          "logic": 152.68363,
+          "worker": 16.74861,
+          "split": 76.850496,
+          "tree": 41.166243,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 811,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 294
+        },
+        "apply_log": {
+          "chain": 26.415809,
+          "anchor": 0.054735,
+          "logic": 163.332309,
+          "worker": 17.981469,
+          "split": 74.500101,
+          "tree": 37.3301,
+          "publish": 0.171494,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 811,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 294
+        }
+      }
+    ],
+    "group": [
+      {
+        "request": "group-0.json",
+        "root": "dcd52d089b104c06ab7ab4c0082b1c638518d64de87a451ac6b3c66ac914f102",
+        "prepare_ms": 1371.473641,
+        "apply_ms": 1308.68985,
+        "prepare_log": {
+          "chain": 17.557087,
+          "anchor": 0.03161,
+          "logic": 1093.191362,
+          "worker": 43.71686,
+          "split": 162.690304,
+          "tree": 51.246114,
+          "verified_dependency_count": 40,
+          "verified_dependency_bytes": 295,
+          "changed_leaves": 44,
+          "new_objects": 44,
+          "additional_authenticated_bucket_bytes": 0
+        },
+        "apply_log": {
+          "chain": 15.312554,
+          "anchor": 0.063523,
+          "logic": 1034.629919,
+          "worker": 42.3159,
+          "split": 154.208615,
+          "tree": 59.131512,
+          "publish": 0.133799,
+          "verified_dependency_count": 40,
+          "verified_dependency_bytes": 295,
+          "changed_leaves": 44,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 0
+        }
+      },
+      {
+        "request": "group-4.json",
+        "root": "6f1a7646cacba8de2b724891a0dcc3b83d8724fc5b797e8304e286dc2d175835",
+        "prepare_ms": 1486.457012,
+        "apply_ms": 1465.925058,
+        "prepare_log": {
+          "chain": 15.904143,
+          "anchor": 0.026183,
+          "logic": 1128.588297,
+          "worker": 54.163944,
+          "split": 237.375942,
+          "tree": 49.202731,
+          "verified_dependency_count": 41,
+          "verified_dependency_bytes": 2335,
+          "changed_leaves": 46,
+          "new_objects": 46,
+          "additional_authenticated_bucket_bytes": 469
+        },
+        "apply_log": {
+          "chain": 14.739071,
+          "anchor": 0.04171,
+          "logic": 1094.734071,
+          "worker": 49.687219,
+          "split": 247.6699,
+          "tree": 57.397943,
+          "publish": 0.110107,
+          "verified_dependency_count": 41,
+          "verified_dependency_bytes": 2335,
+          "changed_leaves": 46,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 469
+        }
+      },
+      {
+        "request": "group-8.json",
+        "root": "d3d020ebcd76dd3dab23dd2b812e93289bb20698884b27cf204e38083ba53b88",
+        "prepare_ms": 1609.772708,
+        "apply_ms": 1689.668244,
+        "prepare_log": {
+          "chain": 16.217773,
+          "anchor": 0.029781,
+          "logic": 1185.411016,
+          "worker": 59.839551,
+          "split": 291.543472,
+          "tree": 55.318663,
+          "verified_dependency_count": 41,
+          "verified_dependency_bytes": 1409,
+          "changed_leaves": 45,
+          "new_objects": 45,
+          "additional_authenticated_bucket_bytes": 857
+        },
+        "apply_log": {
+          "chain": 19.955316,
+          "anchor": 0.04834,
+          "logic": 1243.18298,
+          "worker": 45.658995,
+          "split": 324.857639,
+          "tree": 52.82856,
+          "publish": 0.099821,
+          "verified_dependency_count": 41,
+          "verified_dependency_bytes": 1409,
+          "changed_leaves": 45,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 857
+        }
+      },
+      {
+        "request": "group-12.json",
+        "root": "fa095fa139e506cc67f9f94824298b63097b72d551cbbe94cab5c7595154fa67",
+        "prepare_ms": 1712.564847,
+        "apply_ms": 1788.980018,
+        "prepare_log": {
+          "chain": 16.848191,
+          "anchor": 0.030898,
+          "logic": 1268.527575,
+          "worker": 50.41154,
+          "split": 313.694952,
+          "tree": 61.90218,
+          "verified_dependency_count": 41,
+          "verified_dependency_bytes": 3092,
+          "changed_leaves": 46,
+          "new_objects": 46,
+          "additional_authenticated_bucket_bytes": 950
+        },
+        "apply_log": {
+          "chain": 24.036957,
+          "anchor": 0.074388,
+          "logic": 1333.997253,
+          "worker": 64.974402,
+          "split": 310.035763,
+          "tree": 54.271668,
+          "publish": 0.097843,
+          "verified_dependency_count": 41,
+          "verified_dependency_bytes": 3092,
+          "changed_leaves": 46,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 950
+        }
+      }
+    ]
+  },
+  "bulk_profile": {
+    "individual": [
+      {
+        "request": "order-0.json",
+        "root": "e63cdf5d0b692da1bdfddc7365f6626d0aeac81a4d467bb947c2911f34c52720",
+        "prepare_ms": 186.302679,
+        "apply_ms": 255.967172,
+        "prepare_log": {
+          "chain": 16.327606,
+          "anchor": 0.064644,
+          "logic": 76.526587,
+          "worker": 23.716108,
+          "split": 41.325624,
+          "tree": 27.22307,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 295,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 0
+        },
+        "apply_log": {
+          "chain": 21.569578,
+          "anchor": 0.043954,
+          "logic": 140.623826,
+          "worker": 16.672933,
+          "split": 46.155206,
+          "tree": 29.723748,
+          "publish": 0.1402,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 295,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 0
+        }
+      },
+      {
+        "request": "order-1.json",
+        "root": "7a033d4c8c00dd96547a6fda7b205ff3352ec3181cb77f2a8929547f1f47fc18",
+        "prepare_ms": 219.963522,
+        "apply_ms": 202.078793,
+        "prepare_log": {
+          "chain": 19.008721,
+          "anchor": 0.030875,
+          "logic": 85.712565,
+          "worker": 16.496935,
+          "split": 68.159162,
+          "tree": 28.415306,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 733,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 45
+        },
+        "apply_log": {
+          "chain": 22.714875,
+          "anchor": 0.046297,
+          "logic": 91.578135,
+          "worker": 18.481361,
+          "split": 45.42041,
+          "tree": 22.477629,
+          "publish": 0.168211,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 733,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 45
+        }
+      },
+      {
+        "request": "order-2.json",
+        "root": "a3927f016760b5d722a82dbac2e4c9955ea43b3bec403a34fb2223a794830239",
+        "prepare_ms": 220.412373,
+        "apply_ms": 216.253676,
+        "prepare_log": {
+          "chain": 24.705145,
+          "anchor": 0.029078,
+          "logic": 90.761076,
+          "worker": 19.978119,
+          "split": 59.160894,
+          "tree": 24.515855,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1080,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 0
+        },
+        "apply_log": {
+          "chain": 19.602072,
+          "anchor": 0.072962,
+          "logic": 90.754849,
+          "worker": 26.305581,
+          "split": 50.998141,
+          "tree": 26.78436,
+          "publish": 0.217381,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1080,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 0
+        }
+      },
+      {
+        "request": "order-3.json",
+        "root": "16c1ce1b26a0b625727b025418b7578e11f919764c43469838fa10c485d2dfef",
+        "prepare_ms": 304.927448,
+        "apply_ms": 241.011334,
+        "prepare_log": {
+          "chain": 15.815322,
+          "anchor": 0.028384,
+          "logic": 110.445601,
+          "worker": 33.825178,
+          "split": 100.907151,
+          "tree": 40.038685,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1472,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 0
+        },
+        "apply_log": {
+          "chain": 20.355341,
+          "anchor": 0.123741,
+          "logic": 104.888149,
+          "worker": 25.256529,
+          "split": 62.461209,
+          "tree": 26.667795,
+          "publish": 0.233555,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1472,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 0
+        }
+      },
+      {
+        "request": "order-4.json",
+        "root": "9042b23b131e304b346e4916d03336273edc4ccd67accf198d19fe94f9e35829",
+        "prepare_ms": 300.637438,
+        "apply_ms": 270.82293,
+        "prepare_log": {
+          "chain": 15.94777,
+          "anchor": 0.028511,
+          "logic": 129.533775,
+          "worker": 24.548049,
+          "split": 82.670974,
+          "tree": 46.638162,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1972,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 106
+        },
+        "apply_log": {
+          "chain": 22.79797,
+          "anchor": 0.044018,
+          "logic": 109.941679,
+          "worker": 25.250721,
+          "split": 70.002821,
+          "tree": 39.6427,
+          "publish": 0.199419,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1972,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 106
+        }
+      },
+      {
+        "request": "order-5.json",
+        "root": "2e092cb33532adc1ebc957aeadfae9f52bf8e65915ffe9c48fc9c7941ff47f97",
+        "prepare_ms": 287.117541,
+        "apply_ms": 278.847948,
+        "prepare_log": {
+          "chain": 18.021769,
+          "anchor": 0.030548,
+          "logic": 112.552674,
+          "worker": 24.784875,
+          "split": 85.700837,
+          "tree": 42.852957,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2364,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 106
+        },
+        "apply_log": {
+          "chain": 22.906628,
+          "anchor": 0.050633,
+          "logic": 109.781304,
+          "worker": 29.190171,
+          "split": 79.831523,
+          "tree": 34.103912,
+          "publish": 0.961461,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2364,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 106
+        }
+      },
+      {
+        "request": "order-6.json",
+        "root": "59dc35c9866acceb42bb2e53e434abaec88dcfcf46c16ec567fe2b1be52f5f93",
+        "prepare_ms": 316.267275,
+        "apply_ms": 302.473983,
+        "prepare_log": {
+          "chain": 18.125387,
+          "anchor": 0.03031,
+          "logic": 132.486868,
+          "worker": 33.544057,
+          "split": 84.150459,
+          "tree": 47.011309,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2756,
+          "changed_leaves": 13,
+          "new_objects": 13,
+          "additional_authenticated_bucket_bytes": 106
+        },
+        "apply_log": {
+          "chain": 18.224555,
+          "anchor": 0.044967,
+          "logic": 134.099911,
+          "worker": 28.219618,
+          "split": 73.913219,
+          "tree": 46.833993,
+          "publish": 0.168543,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2756,
+          "changed_leaves": 13,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 106
+        }
+      },
+      {
+        "request": "order-7.json",
+        "root": "1a17af75af9a82ba85be351818e58414bf62c8ff98455896911c3f50fc9b1bee",
+        "prepare_ms": 323.721248,
+        "apply_ms": 267.539656,
+        "prepare_log": {
+          "chain": 29.737577,
+          "anchor": 0.028487,
+          "logic": 142.046485,
+          "worker": 28.015072,
+          "split": 84.819845,
+          "tree": 37.71457,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 308,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 151
+        },
+        "apply_log": {
+          "chain": 25.726111,
+          "anchor": 0.147828,
+          "logic": 110.604842,
+          "worker": 18.005918,
+          "split": 80.796896,
+          "tree": 31.071285,
+          "publish": 0.092712,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 308,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 151
+        }
+      },
+      {
+        "request": "order-8.json",
+        "root": "ff6292f2329efd2b8989707d34b3dd9fbdcf84bfbf69d63118009e60f3677aa3",
+        "prepare_ms": 285.948813,
+        "apply_ms": 292.932246,
+        "prepare_log": {
+          "chain": 26.447774,
+          "anchor": 0.029711,
+          "logic": 120.402983,
+          "worker": 21.461102,
+          "split": 75.395587,
+          "tree": 41.434597,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 800,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 248
+        },
+        "apply_log": {
+          "chain": 20.642812,
+          "anchor": 0.980168,
+          "logic": 112.137713,
+          "worker": 34.539998,
+          "split": 84.708546,
+          "tree": 36.777341,
+          "publish": 0.560643,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 800,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 248
+        }
+      },
+      {
+        "request": "order-9.json",
+        "root": "d333cb67e7a407773ed1d9167fc9f3fe9240f678e366f10512f1c63d717208bd",
+        "prepare_ms": 272.365262,
+        "apply_ms": 243.257171,
+        "prepare_log": {
+          "chain": 17.620999,
+          "anchor": 0.029444,
+          "logic": 94.943221,
+          "worker": 21.333076,
+          "split": 70.375085,
+          "tree": 67.134759,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1147,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 203
+        },
+        "apply_log": {
+          "chain": 31.420874,
+          "anchor": 0.109457,
+          "logic": 98.994542,
+          "worker": 22.637677,
+          "split": 59.384859,
+          "tree": 29.341931,
+          "publish": 0.096222,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1147,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 203
+        }
+      },
+      {
+        "request": "order-10.json",
+        "root": "d19f6346a43b4f3afeac5e4ee8b2c301e0b81271c8691ae0b6ed4648b6b4a0cb",
+        "prepare_ms": 296.063627,
+        "apply_ms": 311.741766,
+        "prepare_log": {
+          "chain": 19.761446,
+          "anchor": 0.032834,
+          "logic": 134.668908,
+          "worker": 29.602607,
+          "split": 79.188754,
+          "tree": 31.793268,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1539,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 203
+        },
+        "apply_log": {
+          "chain": 18.825954,
+          "anchor": 0.10045,
+          "logic": 143.705937,
+          "worker": 23.631057,
+          "split": 92.669048,
+          "tree": 28.628382,
+          "publish": 0.107325,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1539,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 203
+        }
+      },
+      {
+        "request": "order-11.json",
+        "root": "07881fd093fbe2cbf6d3af9ee9234edd1d5ece88589d7ff42bfb17124947098a",
+        "prepare_ms": 291.211234,
+        "apply_ms": 306.78105,
+        "prepare_log": {
+          "chain": 24.295371,
+          "anchor": 0.032138,
+          "logic": 124.478184,
+          "worker": 21.009539,
+          "split": 86.371943,
+          "tree": 34.072811,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1943,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 203
+        },
+        "apply_log": {
+          "chain": 18.672254,
+          "anchor": 0.044378,
+          "logic": 117.615094,
+          "worker": 31.849831,
+          "split": 101.824179,
+          "tree": 35.679721,
+          "publish": 0.181498,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1943,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 203
+        }
+      },
+      {
+        "request": "order-12.json",
+        "root": "1e5419bac4465f14b2c703a50e352c269b930bd0a66e050d72fc2d5062933ebe",
+        "prepare_ms": 287.786781,
+        "apply_ms": 290.546037,
+        "prepare_log": {
+          "chain": 21.158295,
+          "anchor": 0.031005,
+          "logic": 112.980267,
+          "worker": 23.397943,
+          "split": 98.42234,
+          "tree": 30.530741,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2345,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 203
+        },
+        "apply_log": {
+          "chain": 16.448305,
+          "anchor": 0.041573,
+          "logic": 132.564228,
+          "worker": 24.626384,
+          "split": 84.828338,
+          "tree": 30.858562,
+          "publish": 0.116856,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2345,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 203
+        }
+      },
+      {
+        "request": "order-13.json",
+        "root": "fe68886d6e15faa0fba9d8d1d0d4608419795013217d9077008c625f41d3d739",
+        "prepare_ms": 257.158381,
+        "apply_ms": 273.05384,
+        "prepare_log": {
+          "chain": 22.172144,
+          "anchor": 0.030274,
+          "logic": 112.550014,
+          "worker": 27.663477,
+          "split": 63.991666,
+          "tree": 29.19179,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2747,
+          "changed_leaves": 13,
+          "new_objects": 13,
+          "additional_authenticated_bucket_bytes": 203
+        },
+        "apply_log": {
+          "chain": 18.417145,
+          "anchor": 0.044253,
+          "logic": 119.579241,
+          "worker": 31.013557,
+          "split": 68.764336,
+          "tree": 33.800672,
+          "publish": 0.217966,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2747,
+          "changed_leaves": 13,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 203
+        }
+      },
+      {
+        "request": "order-14.json",
+        "root": "6022bd6ef54774f31784c9fef942c374ce8abd26d5196d4b8a1030d39954e306",
+        "prepare_ms": 252.998129,
+        "apply_ms": 276.839754,
+        "prepare_log": {
+          "chain": 19.30146,
+          "anchor": 0.02976,
+          "logic": 117.355999,
+          "worker": 14.98145,
+          "split": 68.517834,
+          "tree": 31.730678,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 362,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 250
+        },
+        "apply_log": {
+          "chain": 15.86396,
+          "anchor": 0.036782,
+          "logic": 125.216227,
+          "worker": 19.53147,
+          "split": 70.787539,
+          "tree": 44.26708,
+          "publish": 0.151181,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 362,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 250
+        }
+      },
+      {
+        "request": "order-15.json",
+        "root": "7409d95253dc929e60ccf3c574738200ab7eae7bcf755dc8519c8cd2363ce43a",
+        "prepare_ms": 264.85361,
+        "apply_ms": 306.187907,
+        "prepare_log": {
+          "chain": 27.426085,
+          "anchor": 0.036534,
+          "logic": 108.17448,
+          "worker": 16.481454,
+          "split": 77.200716,
+          "tree": 34.663169,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 811,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 294
+        },
+        "apply_log": {
+          "chain": 27.170305,
+          "anchor": 0.045581,
+          "logic": 128.080122,
+          "worker": 17.177742,
+          "split": 77.70063,
+          "tree": 54.835135,
+          "publish": 0.126765,
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 811,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 294
+        }
+      }
+    ],
+    "group": [
+      {
+        "request": "group-0.json",
+        "root": "dcd52d089b104c06ab7ab4c0082b1c638518d64de87a451ac6b3c66ac914f102",
+        "prepare_ms": 921.35447,
+        "apply_ms": 816.657503,
+        "prepare_log": {
+          "chain": 19.252682,
+          "anchor": 0.027091,
+          "logic": 627.318556,
+          "worker": 49.208101,
+          "split": 167.1296,
+          "tree": 57.354215,
+          "verified_dependency_count": 40,
+          "verified_dependency_bytes": 295,
+          "changed_leaves": 44,
+          "new_objects": 44,
+          "additional_authenticated_bucket_bytes": 0
+        },
+        "apply_log": {
+          "chain": 19.006953,
+          "anchor": 0.043043,
+          "logic": 512.650288,
+          "worker": 39.422913,
+          "split": 179.815168,
+          "tree": 64.433005,
+          "publish": 0.091595,
+          "verified_dependency_count": 40,
+          "verified_dependency_bytes": 295,
+          "changed_leaves": 44,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 0
+        }
+      },
+      {
+        "request": "group-4.json",
+        "root": "6f1a7646cacba8de2b724891a0dcc3b83d8724fc5b797e8304e286dc2d175835",
+        "prepare_ms": 974.651908,
+        "apply_ms": 1005.368706,
+        "prepare_log": {
+          "chain": 20.02106,
+          "anchor": 0.031466,
+          "logic": 578.552159,
+          "worker": 59.698543,
+          "split": 260.472436,
+          "tree": 54.842053,
+          "verified_dependency_count": 41,
+          "verified_dependency_bytes": 2335,
+          "changed_leaves": 46,
+          "new_objects": 46,
+          "additional_authenticated_bucket_bytes": 469
+        },
+        "apply_log": {
+          "chain": 21.925572,
+          "anchor": 0.044379,
+          "logic": 606.393064,
+          "worker": 64.24778,
+          "split": 257.654515,
+          "tree": 53.419317,
+          "publish": 0.08633,
+          "verified_dependency_count": 41,
+          "verified_dependency_bytes": 2335,
+          "changed_leaves": 46,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 469
+        }
+      },
+      {
+        "request": "group-8.json",
+        "root": "d3d020ebcd76dd3dab23dd2b812e93289bb20698884b27cf204e38083ba53b88",
+        "prepare_ms": 1108.490173,
+        "apply_ms": 1143.610268,
+        "prepare_log": {
+          "chain": 22.81955,
+          "anchor": 0.03096,
+          "logic": 645.128809,
+          "worker": 55.520384,
+          "split": 320.261546,
+          "tree": 63.624476,
+          "verified_dependency_count": 41,
+          "verified_dependency_bytes": 1409,
+          "changed_leaves": 45,
+          "new_objects": 45,
+          "additional_authenticated_bucket_bytes": 857
+        },
+        "apply_log": {
+          "chain": 15.255073,
+          "anchor": 0.041534,
+          "logic": 691.822007,
+          "worker": 52.37667,
+          "split": 332.230727,
+          "tree": 50.417984,
+          "publish": 0.181101,
+          "verified_dependency_count": 41,
+          "verified_dependency_bytes": 1409,
+          "changed_leaves": 45,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 857
+        }
+      },
+      {
+        "request": "group-12.json",
+        "root": "fa095fa139e506cc67f9f94824298b63097b72d551cbbe94cab5c7595154fa67",
+        "prepare_ms": 1233.20217,
+        "apply_ms": 1093.00218,
+        "prepare_log": {
+          "chain": 19.510802,
+          "anchor": 0.027998,
+          "logic": 675.456087,
+          "worker": 93.801567,
+          "split": 370.037511,
+          "tree": 73.155802,
+          "verified_dependency_count": 41,
+          "verified_dependency_bytes": 3092,
+          "changed_leaves": 46,
+          "new_objects": 46,
+          "additional_authenticated_bucket_bytes": 950
+        },
+        "apply_log": {
+          "chain": 27.555397,
+          "anchor": 0.045356,
+          "logic": 637.402545,
+          "worker": 54.244737,
+          "split": 316.575774,
+          "tree": 55.940185,
+          "publish": 0.102822,
+          "verified_dependency_count": 41,
+          "verified_dependency_bytes": 3092,
+          "changed_leaves": 46,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 950
+        }
+      }
+    ]
+  },
+  "bulk": {
+    "individual": [
+      {
+        "request": "order-0.json",
+        "root": "e63cdf5d0b692da1bdfddc7365f6626d0aeac81a4d467bb947c2911f34c52720",
+        "prepare_ms": 179.113268,
+        "apply_ms": 173.172393,
+        "prepare_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 295,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 0
+        },
+        "apply_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 295,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 0
+        }
+      },
+      {
+        "request": "order-1.json",
+        "root": "7a033d4c8c00dd96547a6fda7b205ff3352ec3181cb77f2a8929547f1f47fc18",
+        "prepare_ms": 224.448782,
+        "apply_ms": 179.408301,
+        "prepare_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 733,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 45
+        },
+        "apply_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 733,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 45
+        }
+      },
+      {
+        "request": "order-2.json",
+        "root": "a3927f016760b5d722a82dbac2e4c9955ea43b3bec403a34fb2223a794830239",
+        "prepare_ms": 185.187182,
+        "apply_ms": 198.769672,
+        "prepare_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1080,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 0
+        },
+        "apply_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1080,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 0
+        }
+      },
+      {
+        "request": "order-3.json",
+        "root": "16c1ce1b26a0b625727b025418b7578e11f919764c43469838fa10c485d2dfef",
+        "prepare_ms": 226.434926,
+        "apply_ms": 242.373185,
+        "prepare_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1472,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 0
+        },
+        "apply_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1472,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 0
+        }
+      },
+      {
+        "request": "order-4.json",
+        "root": "9042b23b131e304b346e4916d03336273edc4ccd67accf198d19fe94f9e35829",
+        "prepare_ms": 227.474635,
+        "apply_ms": 254.916572,
+        "prepare_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1972,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 106
+        },
+        "apply_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1972,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 106
+        }
+      },
+      {
+        "request": "order-5.json",
+        "root": "2e092cb33532adc1ebc957aeadfae9f52bf8e65915ffe9c48fc9c7941ff47f97",
+        "prepare_ms": 263.64165,
+        "apply_ms": 269.215085,
+        "prepare_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2364,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 106
+        },
+        "apply_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2364,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 106
+        }
+      },
+      {
+        "request": "order-6.json",
+        "root": "59dc35c9866acceb42bb2e53e434abaec88dcfcf46c16ec567fe2b1be52f5f93",
+        "prepare_ms": 256.142448,
+        "apply_ms": 265.365318,
+        "prepare_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2756,
+          "changed_leaves": 13,
+          "new_objects": 13,
+          "additional_authenticated_bucket_bytes": 106
+        },
+        "apply_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2756,
+          "changed_leaves": 13,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 106
+        }
+      },
+      {
+        "request": "order-7.json",
+        "root": "1a17af75af9a82ba85be351818e58414bf62c8ff98455896911c3f50fc9b1bee",
+        "prepare_ms": 274.803557,
+        "apply_ms": 344.11885,
+        "prepare_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 308,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 151
+        },
+        "apply_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 308,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 151
+        }
+      },
+      {
+        "request": "order-8.json",
+        "root": "ff6292f2329efd2b8989707d34b3dd9fbdcf84bfbf69d63118009e60f3677aa3",
+        "prepare_ms": 296.732922,
+        "apply_ms": 239.431158,
+        "prepare_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 800,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 248
+        },
+        "apply_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 800,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 248
+        }
+      },
+      {
+        "request": "order-9.json",
+        "root": "d333cb67e7a407773ed1d9167fc9f3fe9240f678e366f10512f1c63d717208bd",
+        "prepare_ms": 293.72256,
+        "apply_ms": 231.369363,
+        "prepare_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1147,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 203
+        },
+        "apply_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1147,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 203
+        }
+      },
+      {
+        "request": "order-10.json",
+        "root": "d19f6346a43b4f3afeac5e4ee8b2c301e0b81271c8691ae0b6ed4648b6b4a0cb",
+        "prepare_ms": 264.950684,
+        "apply_ms": 260.908042,
+        "prepare_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1539,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 203
+        },
+        "apply_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1539,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 203
+        }
+      },
+      {
+        "request": "order-11.json",
+        "root": "07881fd093fbe2cbf6d3af9ee9234edd1d5ece88589d7ff42bfb17124947098a",
+        "prepare_ms": 303.745345,
+        "apply_ms": 269.287404,
+        "prepare_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1943,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 203
+        },
+        "apply_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 1943,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 203
+        }
+      },
+      {
+        "request": "order-12.json",
+        "root": "1e5419bac4465f14b2c703a50e352c269b930bd0a66e050d72fc2d5062933ebe",
+        "prepare_ms": 311.691413,
+        "apply_ms": 307.829734,
+        "prepare_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2345,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 203
+        },
+        "apply_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2345,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 203
+        }
+      },
+      {
+        "request": "order-13.json",
+        "root": "fe68886d6e15faa0fba9d8d1d0d4608419795013217d9077008c625f41d3d739",
+        "prepare_ms": 347.1958,
+        "apply_ms": 285.334323,
+        "prepare_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2747,
+          "changed_leaves": 13,
+          "new_objects": 13,
+          "additional_authenticated_bucket_bytes": 203
+        },
+        "apply_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 2747,
+          "changed_leaves": 13,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 203
+        }
+      },
+      {
+        "request": "order-14.json",
+        "root": "6022bd6ef54774f31784c9fef942c374ce8abd26d5196d4b8a1030d39954e306",
+        "prepare_ms": 260.901558,
+        "apply_ms": 275.295306,
+        "prepare_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 362,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 250
+        },
+        "apply_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 362,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 250
+        }
+      },
+      {
+        "request": "order-15.json",
+        "root": "7409d95253dc929e60ccf3c574738200ab7eae7bcf755dc8519c8cd2363ce43a",
+        "prepare_ms": 296.731697,
+        "apply_ms": 294.040564,
+        "prepare_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 811,
+          "changed_leaves": 12,
+          "new_objects": 12,
+          "additional_authenticated_bucket_bytes": 294
+        },
+        "apply_log": {
+          "verified_dependency_count": 11,
+          "verified_dependency_bytes": 811,
+          "changed_leaves": 12,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 294
+        }
+      }
+    ],
+    "group": [
+      {
+        "request": "group-0.json",
+        "root": "dcd52d089b104c06ab7ab4c0082b1c638518d64de87a451ac6b3c66ac914f102",
+        "prepare_ms": 804.93319,
+        "apply_ms": 712.167986,
+        "prepare_log": {
+          "verified_dependency_count": 40,
+          "verified_dependency_bytes": 295,
+          "changed_leaves": 44,
+          "new_objects": 44,
+          "additional_authenticated_bucket_bytes": 0
+        },
+        "apply_log": {
+          "verified_dependency_count": 40,
+          "verified_dependency_bytes": 295,
+          "changed_leaves": 44,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 0
+        }
+      },
+      {
+        "request": "group-4.json",
+        "root": "6f1a7646cacba8de2b724891a0dcc3b83d8724fc5b797e8304e286dc2d175835",
+        "prepare_ms": 1026.097687,
+        "apply_ms": 973.371011,
+        "prepare_log": {
+          "verified_dependency_count": 41,
+          "verified_dependency_bytes": 2335,
+          "changed_leaves": 46,
+          "new_objects": 46,
+          "additional_authenticated_bucket_bytes": 469
+        },
+        "apply_log": {
+          "verified_dependency_count": 41,
+          "verified_dependency_bytes": 2335,
+          "changed_leaves": 46,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 469
+        }
+      },
+      {
+        "request": "group-8.json",
+        "root": "d3d020ebcd76dd3dab23dd2b812e93289bb20698884b27cf204e38083ba53b88",
+        "prepare_ms": 1090.603775,
+        "apply_ms": 1054.212113,
+        "prepare_log": {
+          "verified_dependency_count": 41,
+          "verified_dependency_bytes": 1409,
+          "changed_leaves": 45,
+          "new_objects": 45,
+          "additional_authenticated_bucket_bytes": 857
+        },
+        "apply_log": {
+          "verified_dependency_count": 41,
+          "verified_dependency_bytes": 1409,
+          "changed_leaves": 45,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 857
+        }
+      },
+      {
+        "request": "group-12.json",
+        "root": "fa095fa139e506cc67f9f94824298b63097b72d551cbbe94cab5c7595154fa67",
+        "prepare_ms": 1119.179574,
+        "apply_ms": 1118.983187,
+        "prepare_log": {
+          "verified_dependency_count": 41,
+          "verified_dependency_bytes": 3092,
+          "changed_leaves": 46,
+          "new_objects": 46,
+          "additional_authenticated_bucket_bytes": 950
+        },
+        "apply_log": {
+          "verified_dependency_count": 41,
+          "verified_dependency_bytes": 3092,
+          "changed_leaves": 46,
+          "new_objects": 0,
+          "additional_authenticated_bucket_bytes": 950
+        }
+      }
+    ]
+  },
+  "bulk_summary": {
+    "individual": {
+      "p50_ms": 529.358,
+      "p95_ms": 632.53,
+      "total_ms": 8303.754,
+      "orders_per_second": 1.927
+    },
+    "group": {
+      "p50_ms": 2072.142,
+      "p95_ms": 2238.163,
+      "total_ms": 7899.549,
+      "orders_per_second": 2.025
+    }
+  },
+  "qualification": {
+    "proofs": {
+      "individual": 127,
+      "group": 127
+    },
+    "cuts": {
+      "1": {
+        "before_repair": false
+      },
+      "2": {
+        "before_repair": false
+      },
+      "3": {
+        "before_repair": false
+      },
+      "4": {
+        "before_repair": false
+      },
+      "5": {
+        "before_repair": false
+      },
+      "6": {
+        "before_repair": false
+      },
+      "7": {
+        "before_repair": false
+      },
+      "8": {
+        "before_repair": true
+      },
+      "9": {
+        "before_repair": true
+      },
+      "10": {
+        "before_repair": false
+      }
+    },
+    "rejects": [
+      "wrong_expected_pin",
+      "invalid_observation",
+      "duplicate",
+      "invalid",
+      "truncated",
+      "too-many",
+      "out-of-range"
+    ],
+    "mixed_fallback": true
+  },
+  "exact_roots": 20,
+  "exact_receipts": 32,
+  "legacy_mode_retained": true,
+  "native_bad_protocol_fixture_all_five_rejected": true,
+  "corrupt_descriptor_rejected": true,
+  "authenticated_existing_leaf_missing_and_corrupt_rejected": true,
+  "qemu_nbd_power": {
+    "4": {
+      "cut": {
+        "writes": 160,
+        "flushes": 125,
+        "dropped_bytes": 0,
+        "durable_bytes": 770048
+      },
+      "recover": {
+        "writes": 146,
+        "flushes": 96,
+        "dropped_bytes": 88064,
+        "durable_bytes": 591872
+      },
+      "visible_before_retry": "old",
+      "exact_proof": true
+    },
+    "8": {
+      "cut": {
+        "writes": 165,
+        "flushes": 129,
+        "dropped_bytes": 0,
+        "durable_bytes": 783360
+      },
+      "recover": {
+        "writes": 144,
+        "flushes": 94,
+        "dropped_bytes": 121856,
+        "durable_bytes": 582656
+      },
+      "visible_before_retry": "old",
+      "exact_proof": true
+    },
+    "10": {
+      "cut": {
+        "writes": 149,
+        "flushes": 117,
+        "dropped_bytes": 0,
+        "durable_bytes": 735232
+      },
+      "recover": {
+        "writes": 157,
+        "flushes": 100,
+        "dropped_bytes": 5120,
+        "durable_bytes": 1149952
+      },
+      "visible_before_retry": "old",
+      "exact_proof": true
+    },
+    "ack": {
+      "cut": {
+        "writes": 167,
+        "flushes": 131,
+        "dropped_bytes": 0,
+        "durable_bytes": 794624
+      },
+      "recover": {
+        "writes": 106,
+        "flushes": 60,
+        "dropped_bytes": 78848,
+        "durable_bytes": 464896
+      },
+      "visible_before_retry": "new",
+      "exact_proof": true
+    }
+  }
+}
