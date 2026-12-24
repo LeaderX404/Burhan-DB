@@ -1,0 +1,149 @@
+{
+  "small": {
+    "0": {
+      "exact": true,
+      "query": "SELECT sign,count(*),sum(event_id) FROM proof_events WHERE subject=X'd8b9d8b1d8a8d98ad99100f09f9880090a253039' AND generation=23 GROUP BY sign ORDER BY sign",
+      "new_seconds_concurrent": 0.05054294200090226,
+      "reference_seconds_concurrent": 0.061842356000852305
+    },
+    "1": {
+      "exact": true,
+      "query": "SELECT kind,complete,sign,count(*),sum(event_id) FROM proof_events WHERE subject=X'd8b9d8b1d8a8d98ad99100f09f9880090a253039' AND generation=23 GROUP BY kind,complete,sign ORDER BY sign DESC,kind,complete",
+      "new_seconds_concurrent": 0.05425637600274058,
+      "reference_seconds_concurrent": 0.06140145099925576
+    },
+    "2": {
+      "exact": true,
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject=X'd8b9d8b1d8a8d98ad99100f09f9880090a253039' AND generation=23 AND event_id >= 100 AND event_id <= 900",
+      "new_seconds_concurrent": 0.05381065900292015,
+      "reference_seconds_concurrent": 0.06735109000146622
+    },
+    "3": {
+      "exact": true,
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject=X'd8b9d8b1d8a8d98ad99100f09f9880090a253039' AND generation=23 AND kind='O' AND sign='-' AND complete=true",
+      "new_seconds_concurrent": 0.04780752700025914,
+      "reference_seconds_concurrent": 0.05909861000691308
+    },
+    "4": {
+      "exact": true,
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject=X'd8b9d8b1d8a8d98ad99100f09f9880090a253039' AND generation=23 AND kind='R'",
+      "new_seconds_concurrent": 0.04610754599707434,
+      "reference_seconds_concurrent": 0.05884033600159455
+    },
+    "5": {
+      "exact": true,
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject=X'd8b9d8b1d8a8d98ad99100f09f9880090a253039' AND generation=23 AND complete=false",
+      "new_seconds_concurrent": 0.04605557199829491,
+      "reference_seconds_concurrent": 0.060520879000250716
+    },
+    "6": {
+      "exact": true,
+      "query": "SELECT sign,count(*),sum(event_id) FROM proof_events WHERE subject=X'd8b9d8b1d8a8d98ad99100f09f9880090a253039' AND generation=23 GROUP BY sign ORDER BY sign DESC LIMIT 1 OFFSET 1",
+      "new_seconds_concurrent": 0.04679252800269751,
+      "reference_seconds_concurrent": 0.06245311800012132
+    },
+    "7": {
+      "exact": true,
+      "query": "SELECT event_id,sign FROM proof_events WHERE subject=X'd8b9d8b1d8a8d98ad99100f09f9880090a253039' AND generation=23 ORDER BY event_id LIMIT 3 OFFSET 1",
+      "new_seconds_concurrent": 0.061385790999338496,
+      "reference_seconds_concurrent": 0.0636570610004128
+    },
+    "mixed": {
+      "exact": true,
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject=X'd8b9d8b1d8a8d98ad99100f09f9880090a253039' AND generation=24 GROUP BY kind ORDER BY kind",
+      "new_seconds_concurrent": 1.143932904000394,
+      "reference_seconds_concurrent": 1.2002347640009248
+    },
+    "missing": {
+      "exact": true,
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='غير-موجود-مؤكد' AND generation=23",
+      "new_seconds_concurrent": 0.013547094000387006,
+      "reference_seconds_concurrent": 0.013863397995010018
+    },
+    "small": {
+      "exact": true,
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='عربيّ' AND generation=23",
+      "new_seconds_concurrent": 0.021168054998270236,
+      "reference_seconds_concurrent": 0.025298579996160697
+    },
+    "signed_binary_exact": true,
+    "compact_rows": 514,
+    "compact_bytes": 2586
+  },
+  "large": {
+    "selected_rows": 16385,
+    "compact_protocol_bytes": 81941,
+    "original_json_bytes": 3127751,
+    "protocol_exact": true,
+    "protocol_sha256": "4cb254728ecb5498acf0167c8064d8a0dbc7c232e8995cf781811af865790fbb",
+    "protocol_seconds": 14.688380499996128,
+    "pairs": [
+      {
+        "reference": 12.957326248004392,
+        "compact": 12.55337811899517
+      },
+      {
+        "compact": 12.671917209001549,
+        "reference": 12.777381344996684
+      },
+      {
+        "reference": 12.5784940789963,
+        "compact": 12.268170327995904
+      }
+    ],
+    "late_corruption_no_stdout": true,
+    "expired_during_query_no_stdout": true,
+    "signed_sql_exact": true
+  },
+  "sampled_resources": {
+    "full": {
+      "bytes": 150,
+      "sha256": "a45c1e3059ef709422544ecc72fcb5553470255f87843c25ec4db160c6379cdf",
+      "first_stdout_observed_seconds_upper_bound": 16.454376515997865,
+      "completion_observed_seconds_upper_bound": 16.454376515997865,
+      "peak_sampled_group_pss_bytes": 2117632,
+      "peak_sampled_group_rss_bytes": 2117632,
+      "peak_sampled_unique_memfd_allocated_bytes": 3129344,
+      "peak_sampled_unique_memfd_logical_bytes": 3127751,
+      "peak_sampled_process_count": 3,
+      "max_sampled_missing_proc_entries": 0,
+      "samples": 163,
+      "sample_interval_minimum_seconds": 0.1,
+      "cgroup_available": false,
+      "not_combined_memory_peak": true
+    },
+    "compact": {
+      "bytes": 150,
+      "sha256": "a45c1e3059ef709422544ecc72fcb5553470255f87843c25ec4db160c6379cdf",
+      "first_stdout_observed_seconds_upper_bound": 12.740606231003767,
+      "completion_observed_seconds_upper_bound": 12.740606231003767,
+      "peak_sampled_group_pss_bytes": 2125824,
+      "peak_sampled_group_rss_bytes": 2125824,
+      "peak_sampled_unique_memfd_allocated_bytes": 81920,
+      "peak_sampled_unique_memfd_logical_bytes": 81586,
+      "peak_sampled_process_count": 3,
+      "max_sampled_missing_proc_entries": 0,
+      "samples": 126,
+      "sample_interval_minimum_seconds": 0.1,
+      "cgroup_available": false,
+      "not_combined_memory_peak": true
+    },
+    "limitations": "100ms+ sampled process group PSS/RSS and allocated unique memfd blocks separately; not cgroup peak, not additive, excludes unsampled allocations/file cache."
+  },
+  "native_actual": "PASS exact native compact O rows; last sign corruption refused",
+  "malformed_parser": {
+    "malformed_cases": {
+      "header": "رأس قناة O المضغوطة مختلف.",
+      "truncated": "طول قناة O المضغوطة غير صالح.",
+      "duplicate": "صف O المضغوط غير قانوني.",
+      "decreasing": "صف O المضغوط غير قانوني.",
+      "zero": "صف O المضغوط غير قانوني.",
+      "negative": "صف O المضغوط غير قانوني.",
+      "invalid-sign": "صف O المضغوط غير قانوني.",
+      "trailing": "طول قناة O المضغوطة غير صالح."
+    },
+    "all_refused_no_stdout": true,
+    "synthetic_valid_control": true,
+    "scope": "synthetic test worker only, not cryptographic proof"
+  }
+}
