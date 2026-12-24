@@ -1,0 +1,234 @@
+{
+  "environment": {
+    "qemu": "10.0.13",
+    "guest_kernel": "6.12.117+deb13-cloud-amd64",
+    "accelerator": "TCG",
+    "filesystem": "ext4",
+    "image_bytes": 67108864,
+    "vcpus": 1,
+    "memory_mib": 512,
+    "network": "none"
+  },
+  "failure_model": "private virtual block backend drops writes not covered by FLUSH/FUA after abrupt QEMU termination",
+  "fixture": {
+    "events_before": 3,
+    "events_after": 4,
+    "old_head": "2c67eff49cb74ab93bc2209100cc3c38d78c9273535ea37e317c57e17a103909",
+    "new_head": "a6282b14097ee785f006f3e85763856b19f9fdf4c2284d23212228bf5a2a42bd"
+  },
+  "results": {
+    "control": {
+      "writes": 1,
+      "flushes": 0,
+      "dropped_bytes": 4096,
+      "durable_bytes": 0
+    },
+    "2": {
+      "cut": {
+        "writes": 53,
+        "flushes": 39,
+        "dropped_bytes": 0,
+        "durable_bytes": 962560
+      },
+      "recover": {
+        "writes": 39,
+        "flushes": 28,
+        "dropped_bytes": 0,
+        "durable_bytes": 646144
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "1": {
+      "cut": {
+        "writes": 50,
+        "flushes": 37,
+        "dropped_bytes": 0,
+        "durable_bytes": 956416
+      },
+      "recover": {
+        "writes": 38,
+        "flushes": 28,
+        "dropped_bytes": 0,
+        "durable_bytes": 646144
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "3": {
+      "cut": {
+        "writes": 55,
+        "flushes": 41,
+        "dropped_bytes": 0,
+        "durable_bytes": 967680
+      },
+      "recover": {
+        "writes": 39,
+        "flushes": 28,
+        "dropped_bytes": 0,
+        "durable_bytes": 650240
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "4": {
+      "cut": {
+        "writes": 55,
+        "flushes": 42,
+        "dropped_bytes": 0,
+        "durable_bytes": 967680
+      },
+      "recover": {
+        "writes": 39,
+        "flushes": 28,
+        "dropped_bytes": 0,
+        "durable_bytes": 650240
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "5": {
+      "cut": {
+        "writes": 57,
+        "flushes": 44,
+        "dropped_bytes": 0,
+        "durable_bytes": 977920
+      },
+      "recover": {
+        "writes": 23,
+        "flushes": 16,
+        "dropped_bytes": 0,
+        "durable_bytes": 605184
+      },
+      "visible_before_retry": "new",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "6": {
+      "cut": {
+        "writes": 48,
+        "flushes": 35,
+        "dropped_bytes": 0,
+        "durable_bytes": 951296
+      },
+      "recover": {
+        "writes": 68,
+        "flushes": 48,
+        "dropped_bytes": 0,
+        "durable_bytes": 1147904
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "7": {
+      "cut": {
+        "writes": 50,
+        "flushes": 37,
+        "dropped_bytes": 0,
+        "durable_bytes": 956416
+      },
+      "recover": {
+        "writes": 39,
+        "flushes": 28,
+        "dropped_bytes": 0,
+        "durable_bytes": 647168
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "8": {
+      "cut": {
+        "writes": 48,
+        "flushes": 35,
+        "dropped_bytes": 0,
+        "durable_bytes": 951296
+      },
+      "recover": {
+        "writes": 68,
+        "flushes": 48,
+        "dropped_bytes": 0,
+        "durable_bytes": 1147904
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "9": {
+      "cut": {
+        "writes": 34,
+        "flushes": 25,
+        "dropped_bytes": 0,
+        "durable_bytes": 710656
+      },
+      "recover": {
+        "writes": 68,
+        "flushes": 48,
+        "dropped_bytes": 0,
+        "durable_bytes": 1147904
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "10": {
+      "cut": {
+        "writes": 48,
+        "flushes": 35,
+        "dropped_bytes": 0,
+        "durable_bytes": 951296
+      },
+      "recover": {
+        "writes": 67,
+        "flushes": 48,
+        "dropped_bytes": 0,
+        "durable_bytes": 1145856
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "ack": {
+      "cut": {
+        "writes": 57,
+        "flushes": 44,
+        "dropped_bytes": 0,
+        "durable_bytes": 977920
+      },
+      "recover": {
+        "writes": 23,
+        "flushes": 16,
+        "dropped_bytes": 0,
+        "durable_bytes": 605184
+      },
+      "visible_before_retry": "new",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "full_disk": {
+      "cut": {
+        "writes": 84,
+        "flushes": 29,
+        "dropped_bytes": 0,
+        "durable_bytes": 56796160
+      },
+      "recover": {
+        "writes": 76,
+        "flushes": 48,
+        "dropped_bytes": 0,
+        "durable_bytes": 1324032
+      },
+      "visible_before_retry": "old",
+      "full_disk": true,
+      "no_ack": true,
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    }
+  },
+  "scope": "single-host lab; no production qualification or speed claim"
+}
