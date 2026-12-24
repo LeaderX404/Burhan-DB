@@ -1,0 +1,26 @@
+[
+  {
+    "case": "archive-w6-corrupt",
+    "no_output": true,
+    "head_unchanged": true,
+    "error": "جيل WAL6 المؤرشف ليس أصل ترقية WAL7."
+  },
+  {
+    "case": "source-w6-corrupt",
+    "no_output": true,
+    "head_unchanged": true,
+    "error": "أصل ترقية WAL7 لا يطابق المرساة."
+  },
+  {
+    "case": "source-w6-missing",
+    "no_output": true,
+    "head_unchanged": true,
+    "error": "تعذر فحص ملف المخزن."
+  },
+  {
+    "case": "archive-w7-forged",
+    "no_output": true,
+    "head_unchanged": true,
+    "error": "نسخة دليل الالتزام مختلفة."
+  }
+]
