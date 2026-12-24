@@ -1,0 +1,39 @@
+{
+  "actual": {
+    "dense_rows": 24576,
+    "dense_reply_bytes": 8011419,
+    "dense_sha256": "b789a63a72ee06a924ab2304e86585dc797b4d6533224e97650f723773593578",
+    "dense_seconds": 5.919366178997734,
+    "dense_quorum_exact": true,
+    "binary_rows": 514,
+    "binary_reply_bytes": 162173,
+    "binary_sha256": "30ce3a87e09cccf8c23a25374778ce6a42837a22f19e7df82b106ff77c0b10bd",
+    "binary_seconds": 0.1342755740042776,
+    "binary_quorum_exact": true,
+    "cap_1000000_rejected_no_stdout": true,
+    "other_pending_survived": true,
+    "cut_no_stdout_and_consumed": true,
+    "wrong_trust_rejected": true,
+    "invalid_budget_refusals": 4
+  },
+  "signed": {
+    "signed_vote": true,
+    "signed_barriers": 2,
+    "binary_proof_exact": true,
+    "one_use": true,
+    "no_early_proof": true
+  },
+  "minimum": {
+    "actual_signed_write": true,
+    "two_signed_barriers": true,
+    "wrong_minimum_zero_output": true,
+    "correct_minimum_proof_exact": true
+  },
+  "corruption": {
+    "late_anchored_object_corruption_no_public_header_or_proof": true,
+    "consumed_after_failure": true
+  },
+  "native_test": "dense PASS WAL8 sealed quorum read, exact streaming proof and one-use\nbinary PASS WAL8 sealed quorum read, exact streaming proof and one-use",
+  "legacy_native_test": "PASS WAL8 overlapping read barriers, quorum, cancellation, exact out-of-order proofs, one-use",
+  "scope": "single physical host, separate local stores; no production certification"
+}
