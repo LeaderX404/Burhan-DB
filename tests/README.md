@@ -165,3 +165,15 @@
 ```
 
 النتيجة `PASS WAL4 object import cuts 1/2/3/4, exact retry and proof`. يختبر آخر وسيطين موضوعًا وجيلًا صالحين في العينة. لا تستعمل الاختبار على مخزن حقيقي. أعد اختبارات كاتب WAL4 وWAL3 السابقة بأداة الختم الجديدة للتحقق من عدم الانحدار.
+
+### قبول كاتب كائنات WAL4
+
+أعد بناء `فهرس_مصادق_أصلي.burhan` والاختبار بالنواة والمغلف، و`منطق_كاتب_مفهرس.burhan` و`تدقيق_مقطع_صفحي.burhan` و`استخرج_طلبات_مقطع4.burhan` بالبذرة. استعمل نسخة جديدة قابلة للتغيير من مصدر WAL4 مختبري وطلبًا صحيحًا يخلق معاملة جديدة. الاختبار ينشئ مخزن كائنات وأب أجيال خاصين، ويقطع الكاتب قبل نشر الجيل وبعده وبعد اسم رأس السجل، ثم يستعيد المرساة من إعادة اشتقاق المقطع ويطابق الإيصال المعاد والتدقيق الكامل.
+
+```text
+/tmp/bdb-test-core < tests/كاتب_كائنات4.burhan > /tmp/bdb-compact-writer-test.hex
+/tmp/bdb-test-packer /tmp/bdb-compact-writer-test.hex /tmp/bdb-compact-writer-test
+/tmp/bdb-compact-writer-test /absolute/فهرس_مصادق_أصلي /isolated/mutable-source /isolated/flat-index /isolated/seal <trusted-full-head-sha256> /absolute/منطق_كاتب_مفهرس /absolute/تدقيق_مقطع_صفحي /absolute/توزيع_دلتا_أصلي /absolute/استخرج_طلبات_مقطع4 /absolute/تدقيق_دلو_صفحي /absolute/new-request.json /tmp/compact-test-new
+```
+
+النتيجة `PASS compact WAL4 writer cuts 1/3/8, derived recovery, full audit and exact replay`. لا تستخدم مصدرًا حقيقيًا؛ الاختبار يغير الرأس.
