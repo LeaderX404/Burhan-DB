@@ -1,0 +1,82 @@
+{
+  "local": {
+    "clock_monotonic_kernel": true,
+    "no_client_time": true,
+    "predeadline_no_campaign": true,
+    "election_term1": true,
+    "leader_tick_outbound": 3,
+    "duplicate_and_older_append_no_deadline_extension": true,
+    "valid_new_append_deadline_refresh": true,
+    "partition_new_leader_term2": true,
+    "old_leader_no_read_and_steps_down": true,
+    "boot_change_resets": true,
+    "invalid_missing_config_no_state_change": true
+  },
+  "regression": {
+    "prior_archived_quorum_native_test_passed": true,
+    "actual_target_report_exact": true,
+    "empty_target_report_silent": true,
+    "malformed_target_report_refusals": 3
+  },
+  "automatic_virtual_network": {
+    "three_virtual_guests_one_host": true,
+    "authenticated_ssh": true,
+    "only_tick_rounds_no_manual_election_push": true,
+    "initial_no_message": true,
+    "automatic_election": true,
+    "automatic_heartbeats": true,
+    "minority_read_refusal": true,
+    "automatic_failover": true,
+    "exact_receipts_after_heal": true,
+    "fresh_read_exact_native_proof": true,
+    "head1": "374df5b50c34d49cb748d054b660180402018f967eac011e37f4f5f547b7192b",
+    "head2": "4e1ea5878270ba344e03af091a20e6d20e6b412a6c722162b27789ee89971a92",
+    "network": {
+      "frames": 946,
+      "dropped": 223
+    },
+    "round_calls": 15
+  },
+  "slow_peer_virtual_network": {
+    "single_host_three_guests": true,
+    "delay_after_authenticated_forced_command_seconds": 60,
+    "durable_receipt_before_slow_round_completion": true,
+    "observed_slow_entered_seconds": 6.148301294000703,
+    "first_durable_receipt_seconds": 20.458619065000676,
+    "observed_slow_finished_seconds": 74.18398719299876,
+    "observed_round_completion_seconds": 74.20488250299968,
+    "healthy_only_ticks_during_slow": 5,
+    "all_term_1_before_partition": true,
+    "leader_unavailable_old_read_refused": true,
+    "partition_to_observed_leader_seconds": 45.15898216400092,
+    "partition_to_write_receipt_seconds": 81.49670404999779,
+    "partition_to_latest_read_seconds": 118.72403271099756,
+    "exact_proof_and_receipts_after_heal": true,
+    "observer_clock": "single host monotonic",
+    "timer_windows_seconds": {
+      "11": [
+        4,
+        6,
+        1
+      ],
+      "23": [
+        45,
+        50,
+        2
+      ],
+      "37": [
+        60,
+        70,
+        2
+      ]
+    },
+    "prior_9_to_11_second_control_unexpected_election": true,
+    "network": {
+      "frames": 1095,
+      "dropped": 217
+    },
+    "round_calls": 36,
+    "scope": "explicit concurrent healthy-peer scheduling, not proof that a serial all-peer scheduler avoids stalls"
+  },
+  "native_test": "PASS kernel monotonic election tick, no premature or client-clock campaign"
+}
