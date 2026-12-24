@@ -70,7 +70,28 @@
   "exact_replay_both": true,
   "independent_chain_hashes": true,
   "recovery_previous_pin": true,
-  "scope": "private single-host native process test; power pending",
+  "scope": "private single-host native process tests; power results are recorded separately",
   "native_burhan_acceptance": "PASS WAL4 sealed writer cuts 9/7/4, previous pin recovery, exact replay and proof",
-  "legacy_wal3_regression": "PASS sealed COW, cuts 9/7/4, previous pin recovery and exact replay/root/proof"
+  "legacy_wal3_regression": "PASS sealed COW, cuts 9/7/4, previous pin recovery and exact replay/root/proof",
+  "page_boundary": {
+    "real_events_before": 63,
+    "real_events_after": 65,
+    "segments_before": 4,
+    "segments_after": 5,
+    "old_head": "691089ca0397f2c3008532b8002b0293d875b3f10c2409124efcf87334b5dfa3",
+    "new_head": "286fb063ec2bd7970740535c0c1c6667b15a7e5cf8d454935bae2c121f281dcf",
+    "full_rebuild_seal_equal": true,
+    "full_index_files_equal": true,
+    "proofs_equal": 4,
+    "recovery_exact": true
+  },
+  "partial_file": {
+    "limit_bytes": 32768,
+    "partial_tree_bytes": 32768,
+    "expected_tree_bytes": 65536,
+    "no_ack": true,
+    "old_head_verified": true,
+    "retry_exact": true,
+    "error": "توقف منطق المعاملة؛ لم يسلّم الناشر إيصالًا.\n"
+  }
 }

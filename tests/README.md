@@ -141,3 +141,15 @@
 ```
 
 النتيجة `PASS WAL4 migration cuts 1/2/3, recovery, full verification, reject wrong pin`. يحاكي الاختبار قطع العملية؛ تأهيل القرص الافتراضي مستقل، راجع [رأس WAL4](../docs/رأس-WAL4.md).
+
+### قبول كاتب WAL4
+
+استعمل نفس أدوات اختبار كاتب الدلتا المختوم، بما فيها موزع الدلتا المتناثر، بعد إعادة بنائها جميعًا من الفرع نفسه. اختبار `tests/كاتب_رأس4.burhan` ينشئ مصدرًا جديدًا، ويرقي رأسه، ويقطع الكاتب قبل الختم وبعد اسم الجيل وبعد رأس المصدر، ثم يستعيد الرأس ويطابق الإيصال المعاد ويقرأ البرهان.
+
+```text
+/tmp/bdb-test-core < tests/كاتب_رأس4.burhan > /tmp/bdb-wal4-writer-test.hex
+/tmp/bdb-test-packer /tmp/bdb-wal4-writer-test.hex /tmp/bdb-wal4-writer-test
+/tmp/bdb-wal4-writer-test /absolute/مقاطع_أصلي /absolute/مقاطع_منطق /absolute/بناء_فهرس_برهاني_أصلي /absolute/قراءة_فهرس_دلتا_أصلي /absolute/مقاطع_فحص_بنية /absolute/تدقيق_مقطع_صفحي /absolute/توزيع_دلاء_أصلي /absolute/تدقيق_دلو_صفحي /absolute/كاتب_دلتا_مختوم /absolute/منطق_كاتب_مفهرس /absolute/بناء_فهرس_دلتا_متناثر /tmp/wal4-writer-new /absolute/توزيع_دلتا_أصلي /absolute/فهرس_مصادق_أصلي
+```
+
+النتيجة `PASS WAL4 sealed writer cuts 9/7/4, previous pin recovery, exact replay and proof`. يعاد الاختبار السابق `tests/كاتب_دلتا_مختوم.burhan` بأدوات البناء نفسها للتحقق من عدم كسر WAL3.
