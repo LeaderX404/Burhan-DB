@@ -1,0 +1,359 @@
+{
+  "native_matrix": {
+    "six_process_cuts": [
+      {
+        "cut": 1,
+        "visible": "old",
+        "exact_retry": true
+      },
+      {
+        "cut": 2,
+        "visible": "old",
+        "exact_retry": true
+      },
+      {
+        "cut": 3,
+        "visible": "old",
+        "exact_retry": true
+      },
+      {
+        "cut": 4,
+        "visible": "old",
+        "exact_retry": true
+      },
+      {
+        "cut": 5,
+        "visible": "new",
+        "exact_retry": true
+      },
+      {
+        "cut": 6,
+        "visible": "new",
+        "exact_retry": true
+      }
+    ],
+    "negative": {
+      "wrong_pin": "واصف الشجرة لا يطابق المرساة الخارجية.",
+      "duplicate": "طلب تحديث غير مرتب أو مكرر أو مبتور.",
+      "unsorted": "طلب تحديث غير مرتب أو مكرر أو مبتور.",
+      "bad_type": "فضاء شجرة غير معروف.",
+      "bad_bucket": "مفتاح خارج فضاء الشجرة.",
+      "overflow": "عدد دلو غير معياري.",
+      "truncated": "طلب تحديث غير مرتب أو مكرر أو مبتور.",
+      "empty_digest": "حذف ورقة ليس ضمن عقد الإلحاق الحالي.",
+      "older_pin": "المرساة ليست سابقة مباشرة لهذا الرأس.",
+      "wrong_recovery_request": "طلب الاسترداد لا ينتج رأسًا لاحقًا.",
+      "branch_corrupt": "عقدة الرزمة لا تطابق بصمتي ابنيها.",
+      "locator_corrupt": "موضع عقدة فرعية خارج مجال الرزم.",
+      "missing_pack": "تعذر فحص ملف المخزن.",
+      "missing_recovery_pack": "تعذر فحص ملف المخزن.",
+      "symlink_pack": "تعذر فحص ملف المخزن.",
+      "corrupt_root": "واصف الشجرة لا يطابق المرساة الخارجية."
+    },
+    "old_root_survives_update": true,
+    "max_signed_key": 2147483647,
+    "empty_lookup": true,
+    "exact_recovery": true,
+    "scope": "standalone experimental authenticated radix tree; no database integration yet"
+  },
+  "large_tree": {
+    "scope": "standalone persistent authenticated sparse tree prototype, not database capacity or real transaction benchmark; generation keys synthetic batched",
+    "generation_keys": 20481,
+    "page_keys": 5,
+    "highest_page_key": 2147483647,
+    "root_count": 43,
+    "samples": [
+      {
+        "batch": 1,
+        "generation_keys": 512,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 627909875,
+        "head_sha256": "c7db3d8222e0843d9a8ab7b2cc5e1f32e9ef390343e0c8d00fb1df42c6c66943"
+      },
+      {
+        "batch": 2,
+        "generation_keys": 1024,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 1561562001,
+        "head_sha256": "b3cfb63e8abcc1dafe78aed301a26263f73117f9951fad07369a8c1a230d0d3c"
+      },
+      {
+        "batch": 3,
+        "generation_keys": 1536,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 1607458878,
+        "head_sha256": "fe2ccc644145e4238d3da68101ca055626cb8d737f0a29312b4f662cf496f941"
+      },
+      {
+        "batch": 4,
+        "generation_keys": 2048,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 816537068,
+        "head_sha256": "a7bdab96f4d57274c9987dc546e3a96a52a04e93ecd862ba021c9f1cd748279e"
+      },
+      {
+        "batch": 5,
+        "generation_keys": 2560,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 1096435931,
+        "head_sha256": "7ba9f10913c6b6ede98c83d07fc78a0bcf3237aad65de949622b1d01a6224597"
+      },
+      {
+        "batch": 6,
+        "generation_keys": 3072,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 841532904,
+        "head_sha256": "01cc7acd6437d29946933048f9a4ff095eb2b12a938b813ddba62ada5827acd6"
+      },
+      {
+        "batch": 7,
+        "generation_keys": 3584,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 1844950076,
+        "head_sha256": "ed91943870124186d6f2f5ba3aefadca30293bab018fbcb1544509ee0960eb64"
+      },
+      {
+        "batch": 8,
+        "generation_keys": 4096,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 1169399508,
+        "head_sha256": "6832b51cc759635606831b8746186597bc9c040c87941d0800f3e7adc72d1dab"
+      },
+      {
+        "batch": 9,
+        "generation_keys": 4608,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 1536630839,
+        "head_sha256": "7f9b1af812c66cb3d5a86b708d8b88baaff49f169596ee1854e0bd2710689c71"
+      },
+      {
+        "batch": 10,
+        "generation_keys": 5120,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 886281071,
+        "head_sha256": "2498b31d0fc078867aeaba55995f359d83da981a0d48f0a3c91d4bb4e73ca377"
+      },
+      {
+        "batch": 11,
+        "generation_keys": 5632,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 682144636,
+        "head_sha256": "64ad0f7df1b0b9e953d25a649f677a4993e77325e7917f6f9ab12ba465d92554"
+      },
+      {
+        "batch": 12,
+        "generation_keys": 6144,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 991079492,
+        "head_sha256": "fb4e309bcc9da7e37513f2d2c3e6b66cec7f6046b72502b1af394399dde59b8b"
+      },
+      {
+        "batch": 13,
+        "generation_keys": 6656,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 665554397,
+        "head_sha256": "af7fad5b71c0a6a46ffc69bf4ddd6cda032d726763a6ae3834ee2bf735c3ba05"
+      },
+      {
+        "batch": 14,
+        "generation_keys": 7168,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 547955861,
+        "head_sha256": "dfa8bcce24af71219818720e95db24bec9c04ab8cb87dc24fc27c8883d639db0"
+      },
+      {
+        "batch": 15,
+        "generation_keys": 7680,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 954756107,
+        "head_sha256": "bdd3a8c19a0737d7936a0d7ac29b4320c6fd4901912b62ceaf7951e967f61922"
+      },
+      {
+        "batch": 16,
+        "generation_keys": 8192,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 694815323,
+        "head_sha256": "16c35c8eec5ad66484a163e6684751867354824602acd0cdd7a131b92205c8e7"
+      },
+      {
+        "batch": 17,
+        "generation_keys": 8704,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 924356948,
+        "head_sha256": "e6df50cb3a7c0226d9c26acf375b4c3cd157343306b70515727a832162b11976"
+      },
+      {
+        "batch": 18,
+        "generation_keys": 9216,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 403034485,
+        "head_sha256": "90624ec0c5dec773da0a1a074c93bb0ea3bf4b27bb5fa745d8f82b7d1445c8e0"
+      },
+      {
+        "batch": 19,
+        "generation_keys": 9728,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 958676597,
+        "head_sha256": "c07c8e9692a7cac29a28c5bc70f58777c109b3268ce5a488650e6619b109582e"
+      },
+      {
+        "batch": 20,
+        "generation_keys": 10240,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 401933688,
+        "head_sha256": "c73f7a2de67fdf48cf10c3f949fcd6cf76a41ca25b974e71362744e7a76d0287"
+      },
+      {
+        "batch": 21,
+        "generation_keys": 10752,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 731962760,
+        "head_sha256": "864147d84cef7e4a6b1f8fdc3270c59ed7e3705fce5f0161a543385eab64f5e1"
+      },
+      {
+        "batch": 22,
+        "generation_keys": 11264,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 1008282942,
+        "head_sha256": "d778727a921a283a691f482df0e3f188f089b9b43842b50a7986a615fab5c5d2"
+      },
+      {
+        "batch": 23,
+        "generation_keys": 11776,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 427416524,
+        "head_sha256": "13979ae01c27bf86c38efc9ccbeae463a3f076d18531e98a5733c80118f0a9d0"
+      },
+      {
+        "batch": 24,
+        "generation_keys": 12288,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 806578370,
+        "head_sha256": "0c11c261b8fc0ee84a26a53da1c28ef4b8263301080c781ac6a5dfadac0c2e5f"
+      },
+      {
+        "batch": 25,
+        "generation_keys": 12800,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 838808383,
+        "head_sha256": "1615a2d72603444cb228f11d76e57b6200e70a412bc9f66f090db0517a7dbc28"
+      },
+      {
+        "batch": 26,
+        "generation_keys": 13312,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 1273958013,
+        "head_sha256": "205b57095d1e797d07b386f087a1a88d7da1ee740dac760ddb369388421e410f"
+      },
+      {
+        "batch": 27,
+        "generation_keys": 13824,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 1532062732,
+        "head_sha256": "8fb82b3651a41257470f45faf8c23e6699e0057b05a6c9af74a0e1f64e8b4d30"
+      },
+      {
+        "batch": 28,
+        "generation_keys": 14336,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 444349439,
+        "head_sha256": "31da7a8544fc0051512cc374c630ceb6338a9f64925b1593b9d8738335d41a3e"
+      },
+      {
+        "batch": 29,
+        "generation_keys": 14848,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 523243051,
+        "head_sha256": "87703bc869aa781082f3b2df1fcf5d7693bfde86237b80008f0f1ea3f40b150b"
+      },
+      {
+        "batch": 30,
+        "generation_keys": 15360,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 1971575686,
+        "head_sha256": "76da4396abb2814c8139c94816f101690f177ed32ae004e256320565d43825cf"
+      },
+      {
+        "batch": 31,
+        "generation_keys": 15872,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 440208949,
+        "head_sha256": "a4be3db32afac71943e39167445380c0c30fbc1430bbed11fefb17f8d0a69218"
+      },
+      {
+        "batch": 32,
+        "generation_keys": 16384,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 531077215,
+        "head_sha256": "6b5379243c1ecc70e22b3c60c724b1db3d3e5c440e951506b9369eef421538ac"
+      },
+      {
+        "batch": 33,
+        "generation_keys": 16896,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 392120608,
+        "head_sha256": "49215e04f86b9399d20ba9ea9c7fcdd038ca23313d5dde3290df90b589b15a62"
+      },
+      {
+        "batch": 34,
+        "generation_keys": 17408,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 398880524,
+        "head_sha256": "b65e709a404726ed80c15228c9b4be76d0a1928d5c2614fd4c4a0ab157d3e915"
+      },
+      {
+        "batch": 35,
+        "generation_keys": 17920,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 1288628668,
+        "head_sha256": "c2af0c65f64493414f799c78e11ba389b06f77169fe1f3a4c7b60f58e4eaaa4c"
+      },
+      {
+        "batch": 36,
+        "generation_keys": 18432,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 409040397,
+        "head_sha256": "fb57fe36085b8a3d89719d62d802593b97af5a19e5cdf78046ad4b63ca4553e4"
+      },
+      {
+        "batch": 37,
+        "generation_keys": 18944,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 423559297,
+        "head_sha256": "57cd62527c64f532d653d1ca2f2ab93c13091db882dbd19b33ec2dc68cd421f3"
+      },
+      {
+        "batch": 38,
+        "generation_keys": 19456,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 401043347,
+        "head_sha256": "9309f0a931785bd9bcb3441d1f4e20ed4fd0668f54a03b5b3051dae511d15e30"
+      },
+      {
+        "batch": 39,
+        "generation_keys": 19968,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 426027832,
+        "head_sha256": "85dc18f16f65b13cac57f7605fa8efbeaab26993922048aca0262e7708e1866e"
+      },
+      {
+        "batch": 40,
+        "generation_keys": 20480,
+        "pack_bytes": 1777664,
+        "elapsed_ns": 429712373,
+        "head_sha256": "fb56dc0047244815edf7b2afe53e68d8c093f00ce3a25078ef775c740a31a736"
+      }
+    ],
+    "all_root_hashes_match_independent_reference": true,
+    "sampled_leaf_queries": 106,
+    "old_root_reads": 2,
+    "missing_reads": 1,
+    "last_four_leaf_update_pack_bytes": 8736,
+    "last_four_leaf_update_nodes": 78,
+    "root_descriptor_bytes": 208,
+    "exact_recovery": true,
+    "idempotent_no_new_pack": true
+  },
+  "native_burhan_acceptance": "PASS persistent radix cuts 1/2/3/4/5, derived recovery, historical root and high key",
+  "scope": "standalone persistent authenticated sparse tree, not integrated into database WAL4 or WAL5; separate power qualification"
+}

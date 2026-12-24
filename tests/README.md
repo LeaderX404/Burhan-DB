@@ -177,3 +177,15 @@
 ```
 
 النتيجة `PASS compact WAL4 writer cuts 1/3/8, derived recovery, full audit and exact replay`. لا تستخدم مصدرًا حقيقيًا؛ الاختبار يغير الرأس.
+
+### قبول الشجرة المستمرة المستقلة
+
+```text
+/tmp/bdb-test-core < شجرة_مستمرة_أصلي.burhan > /tmp/bdb-radix.hex
+/tmp/bdb-test-packer /tmp/bdb-radix.hex /tmp/bdb-radix
+/tmp/bdb-test-core < tests/شجرة_مستمرة.burhan > /tmp/bdb-radix-test.hex
+/tmp/bdb-test-packer /tmp/bdb-radix-test.hex /tmp/bdb-radix-test
+/tmp/bdb-radix-test /tmp/bdb-radix /tmp/radix-test-new
+```
+
+النتيجة `PASS persistent radix cuts 1/2/3/4/5, derived recovery, historical root and high key`. الاختبار ينشئ مخزنًا جديدًا خاصًا، ولا يفتح رأس WAL4.
