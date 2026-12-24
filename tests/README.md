@@ -153,3 +153,15 @@
 ```
 
 النتيجة `PASS WAL4 sealed writer cuts 9/7/4, previous pin recovery, exact replay and proof`. يعاد الاختبار السابق `tests/كاتب_دلتا_مختوم.burhan` بأدوات البناء نفسها للتحقق من عدم كسر WAL3.
+
+### قبول استيراد كائنات WAL4
+
+أعد بناء `فهرس_مصادق_أصلي.burhan` واختبار برهان، ثم استعمل مصدر WAL4 مختبريًا مثبتًا وفهرسه وختمه. ينشئ الاختبار مخزن كائنات جديدًا ويقطع استيراده في أربع نقاط، ثم يطابق إعادة الاستيراد والبرهان المرجعي.
+
+```text
+/tmp/bdb-test-core < tests/كائنات4.burhan > /tmp/bdb-object-test.hex
+/tmp/bdb-test-packer /tmp/bdb-object-test.hex /tmp/bdb-object-test
+/tmp/bdb-object-test /absolute/فهرس_مصادق_أصلي /isolated/source /isolated/index /isolated/seal <trusted-full-head-sha256> /absolute/تدقيق_دلو_صفحي /tmp/object-test-new جاهز 1
+```
+
+النتيجة `PASS WAL4 object import cuts 1/2/3/4, exact retry and proof`. يختبر آخر وسيطين موضوعًا وجيلًا صالحين في العينة. لا تستعمل الاختبار على مخزن حقيقي. أعد اختبارات كاتب WAL4 وWAL3 السابقة بأداة الختم الجديدة للتحقق من عدم الانحدار.

@@ -1,0 +1,118 @@
+{
+  "environment": {
+    "qemu": "10.0.13",
+    "kernel": "6.12.117+deb13-cloud-amd64",
+    "accelerator": "TCG",
+    "filesystem": "ext4",
+    "disk_bytes": 67108864,
+    "vcpus": 1,
+    "memory_mib": 512,
+    "network": "none"
+  },
+  "fixture": {
+    "events": 3,
+    "objects": 514,
+    "head_sha256": "2c67eff49cb74ab93bc2209100cc3c38d78c9273535ea37e317c57e17a103909"
+  },
+  "results": {
+    "control": {
+      "writes": 1,
+      "flushes": 0,
+      "dropped_bytes": 4096,
+      "durable_bytes": 0
+    },
+    "1": {
+      "cut": {
+        "writes": 5,
+        "flushes": 3,
+        "dropped_bytes": 135168,
+        "durable_bytes": 141312
+      },
+      "recover": {
+        "writes": 1421,
+        "flushes": 1336,
+        "dropped_bytes": 0,
+        "durable_bytes": 6569984
+      },
+      "exact_proof_sha256": "03640c76509b83194c3d6404673e5617d3da18660e9fea6bf61506eec61e9a80",
+      "final_objects": 514,
+      "verified_before_retry": false
+    },
+    "2": {
+      "cut": {
+        "writes": 7,
+        "flushes": 5,
+        "dropped_bytes": 0,
+        "durable_bytes": 293888
+      },
+      "recover": {
+        "writes": 1426,
+        "flushes": 1336,
+        "dropped_bytes": 0,
+        "durable_bytes": 6579200
+      },
+      "exact_proof_sha256": "03640c76509b83194c3d6404673e5617d3da18660e9fea6bf61506eec61e9a80",
+      "final_objects": 514,
+      "verified_before_retry": false
+    },
+    "3": {
+      "cut": {
+        "writes": 7,
+        "flushes": 5,
+        "dropped_bytes": 0,
+        "durable_bytes": 293888
+      },
+      "recover": {
+        "writes": 1426,
+        "flushes": 1336,
+        "dropped_bytes": 0,
+        "durable_bytes": 6579200
+      },
+      "exact_proof_sha256": "03640c76509b83194c3d6404673e5617d3da18660e9fea6bf61506eec61e9a80",
+      "final_objects": 514,
+      "verified_before_retry": false
+    },
+    "4": {
+      "cut": {
+        "writes": 1416,
+        "flushes": 1331,
+        "dropped_bytes": 0,
+        "durable_bytes": 6427648
+      },
+      "recover": {
+        "writes": 1108,
+        "flushes": 1036,
+        "dropped_bytes": 0,
+        "durable_bytes": 3185664
+      },
+      "exact_proof_sha256": "03640c76509b83194c3d6404673e5617d3da18660e9fea6bf61506eec61e9a80",
+      "final_objects": 514,
+      "verified_before_retry": false
+    },
+    "ack": {
+      "cut": {
+        "writes": 1418,
+        "flushes": 1333,
+        "dropped_bytes": 0,
+        "durable_bytes": 6432768
+      },
+      "recover": {
+        "writes": 1099,
+        "flushes": 1031,
+        "dropped_bytes": 0,
+        "durable_bytes": 3169280
+      },
+      "exact_proof_sha256": "03640c76509b83194c3d6404673e5617d3da18660e9fea6bf61506eec61e9a80",
+      "final_objects": 514,
+      "verified_before_retry": true
+    }
+  },
+  "ack_recovery_new_objects": 0,
+  "ack_recovery_reused_objects": 514,
+  "earlier_per_object_barrier_ack": {
+    "flushes": 2565,
+    "durable_bytes": 8100864,
+    "scope": "earlier v2 import only, one QEMU run; its ack recovery proof exact and all objects reused, harness count included .publish-lock created before retry"
+  },
+  "scope": "virtual power cuts and grouped import barriers; no writer speed comparison"
+}
