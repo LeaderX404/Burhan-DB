@@ -541,7 +541,7 @@
             نهاية
             توقع_رمز_SQL(61)
             إن كلمة_SQL("x")
-                إن كلمة(788544064) != 3 و كلمة(788544064) != 4 و كلمة(788544064) != 5
+                إن كلمة(788544064) != 3 و كلمة(788544064) != 4 و كلمة(788544064) != 5 و كلمة(788544064) != 6
                     ارفض_أصلي("الموضوع السداسي يتطلب المسار الصفحي الأصلي.")
                 نهاية
                 اجعل ن = نص_SQL(788670000، 320)
@@ -643,7 +643,9 @@
     اجعل برنامج = كلمة(وسائط + 8)
     ضع(788536000، برنامج)
     ضع(788536008، "اسأل8-كائن")
-    إن كلمة(788544064) == 5
+    إن كلمة(788544064) == 6
+        ضع(788536008، "اسأل8-صفحات-سريعة")
+    وإلا إن كلمة(788544064) == 5
         ضع(788536008، "اسأل8-صفحات-دفعي")
     وإلا إن كلمة(788544064) == 4
         ضع(788536008، "اسأل8-صفحات-واسعة")
@@ -661,7 +663,9 @@
     نهاية
     إن كلمة(788544068)
         ضع(788536008، "اسأل8-موضوع-سداسي")
-        إن كلمة(788544064) == 5
+        إن كلمة(788544064) == 6
+            ضع(788536008، "اسأل8-موضوع-سداسي-سريعة")
+        وإلا إن كلمة(788544064) == 5
             ضع(788536008، "اسأل8-موضوع-سداسي-دفعي")
         وإلا إن كلمة(788544064) == 4
             ضع(788536008، "اسأل8-موضوع-سداسي-واسع")
@@ -1668,8 +1672,10 @@
 
 دالة مدخل(وسائط)
     # مسار معلن لا يتحول إلى وضع المختبر عند نسيان وسيط تفويض.
-    إن كلمة(وسائط) >= 2 و (اسم(كلمة(وسائط + 8)، "--authorized") أو اسم(كلمة(وسائط + 8)، "--authorized-stream") أو اسم(كلمة(وسائط + 8)، "--authorized-paged-stream") أو اسم(كلمة(وسائط + 8)، "--authorized-native-paged-stream") أو اسم(كلمة(وسائط + 8)، "--authorized-wide-paged-stream") أو اسم(كلمة(وسائط + 8)، "--authorized-batched-paged-stream"))
-        إن اسم(كلمة(وسائط + 8)، "--authorized-batched-paged-stream")
+    إن كلمة(وسائط) >= 2 و (اسم(كلمة(وسائط + 8)، "--authorized") أو اسم(كلمة(وسائط + 8)، "--authorized-stream") أو اسم(كلمة(وسائط + 8)، "--authorized-paged-stream") أو اسم(كلمة(وسائط + 8)، "--authorized-native-paged-stream") أو اسم(كلمة(وسائط + 8)، "--authorized-wide-paged-stream") أو اسم(كلمة(وسائط + 8)، "--authorized-batched-paged-stream") أو اسم(كلمة(وسائط + 8)، "--authorized-sha-paged-stream"))
+        إن اسم(كلمة(وسائط + 8)، "--authorized-sha-paged-stream")
+            ضع(788544064، 6)
+        وإلا إن اسم(كلمة(وسائط + 8)، "--authorized-batched-paged-stream")
             ضع(788544064، 5)
         وإلا إن اسم(كلمة(وسائط + 8)، "--authorized-wide-paged-stream")
             ضع(788544064، 4)
@@ -1691,11 +1697,13 @@
             اجعل ف = ف + 4
         نهاية
         اجعل وسائط = 788546000
-    وإلا إن كلمة(وسائط) >= 2 و (اسم(كلمة(وسائط + 8)، "--stream") أو اسم(كلمة(وسائط + 8)، "--paged-stream") أو اسم(كلمة(وسائط + 8)، "--native-paged-stream") أو اسم(كلمة(وسائط + 8)، "--wide-paged-stream") أو اسم(كلمة(وسائط + 8)، "--batched-paged-stream"))
+    وإلا إن كلمة(وسائط) >= 2 و (اسم(كلمة(وسائط + 8)، "--stream") أو اسم(كلمة(وسائط + 8)، "--paged-stream") أو اسم(كلمة(وسائط + 8)، "--native-paged-stream") أو اسم(كلمة(وسائط + 8)، "--wide-paged-stream") أو اسم(كلمة(وسائط + 8)، "--batched-paged-stream") أو اسم(كلمة(وسائط + 8)، "--sha-paged-stream"))
         إن كلمة(وسائط) != 11
             ارفض_أصلي("وضع التدفق يحتاج وسائط الاستعلام كاملة.")
         نهاية
-        إن اسم(كلمة(وسائط + 8)، "--batched-paged-stream")
+        إن اسم(كلمة(وسائط + 8)، "--sha-paged-stream")
+            ضع(788544064، 6)
+        وإلا إن اسم(كلمة(وسائط + 8)، "--batched-paged-stream")
             ضع(788544064، 5)
         وإلا إن اسم(كلمة(وسائط + 8)، "--wide-paged-stream")
             ضع(788544064، 4)
@@ -1715,7 +1723,7 @@
         نهاية
         اجعل وسائط = 788546000
     وإلا إن كلمة(وسائط) != 10
-        ارفض_أصلي("استعمال: SQL [--authorized أو --stream أو --authorized-stream أو --paged-stream أو --authorized-paged-stream أو --native-paged-stream أو --authorized-native-paged-stream أو --wide-paged-stream أو --authorized-wide-paged-stream أو --batched-paged-stream أو --authorized-batched-paged-stream] /فهرس /source /objects /tree /radix مرساة /bucket /new-stage /query.sql [وسائط التفويض الخمسة]")
+        ارفض_أصلي("استعمال: SQL [--authorized أو --stream أو --authorized-stream أو --paged-stream أو --authorized-paged-stream أو --native-paged-stream أو --authorized-native-paged-stream أو --wide-paged-stream أو --authorized-wide-paged-stream أو --batched-paged-stream أو --authorized-batched-paged-stream أو --sha-paged-stream أو --authorized-sha-paged-stream] /فهرس /source /objects /tree /radix مرساة /bucket /new-stage /query.sql [وسائط التفويض الخمسة]")
     نهاية
     اجعل ف = 8
     طالما ف <= 40
