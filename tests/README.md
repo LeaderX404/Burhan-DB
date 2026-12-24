@@ -127,3 +127,17 @@
 ### عقد المشاهدات النصية الأصلية
 
 [دليل بناء وتشغيل اختبار المشاهدات](../docs/مشاهدات-أصلية.md): 133 جوابًا بايتًا ببايت (حتى 64 مصدرًا)، 2048 جوابًا إضافيًا، 13 إطار رفض بلا خرج JSON، ورفض لقطة غير موسومة قبل الجاهزية.
+
+### قبول رأس WAL4
+
+أعد بناء المساعد واختبار برهان الأصلي، ثم شغله على **نسخة مختبرية قابلة للتغيير من WAL3** مع فهرس وختم مطابقين ومرساة الختم مثبتة مستقلًا. لا تستخدم مصدرًا حقيقيًا.
+
+```text
+/tmp/bdb-test-core < فهرس_مصادق_أصلي.burhan > /tmp/bdb-wal4.hex
+/tmp/bdb-test-packer /tmp/bdb-wal4.hex /tmp/bdb-wal4
+/tmp/bdb-test-core < tests/رأس4.burhan > /tmp/bdb-wal4-test.hex
+/tmp/bdb-test-packer /tmp/bdb-wal4-test.hex /tmp/bdb-wal4-test
+/tmp/bdb-wal4-test /tmp/bdb-wal4 /isolated/source /isolated/index /isolated/seal <trusted-old-seal-root> /tmp/wal4-new-test
+```
+
+النتيجة `PASS WAL4 migration cuts 1/2/3, recovery, full verification, reject wrong pin`. يحاكي الاختبار قطع العملية؛ تأهيل القرص الافتراضي مستقل، راجع [رأس WAL4](../docs/رأس-WAL4.md).

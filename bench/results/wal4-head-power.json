@@ -1,0 +1,108 @@
+{
+  "environment": {
+    "qemu": "10.0.13",
+    "guest_kernel": "6.12.117+deb13-cloud-amd64",
+    "accelerator": "TCG",
+    "filesystem": "ext4",
+    "image_bytes": 67108864,
+    "network": "none",
+    "vcpus": 1,
+    "memory_mib": 512
+  },
+  "failure_model": "private virtual block backend discards writes not covered by FLUSH/FUA after abrupt QEMU termination; no host installation or real power loss",
+  "fixture": {
+    "segments": 1,
+    "events": 3,
+    "types": [
+      "O",
+      "R",
+      "D"
+    ],
+    "pinned_head_sha256": "2c67eff49cb74ab93bc2209100cc3c38d78c9273535ea37e317c57e17a103909"
+  },
+  "results": {
+    "control": {
+      "writes": 1,
+      "flushes": 0,
+      "dropped_bytes": 4096,
+      "durable_bytes": 0
+    },
+    "1": {
+      "cut": {
+        "writes": 5,
+        "flushes": 3,
+        "dropped_bytes": 135168,
+        "durable_bytes": 141312
+      },
+      "recover": {
+        "writes": 13,
+        "flushes": 10,
+        "dropped_bytes": 0,
+        "durable_bytes": 568320
+      },
+      "proof_sha256": "03640c76509b83194c3d6404673e5617d3da18660e9fea6bf61506eec61e9a80"
+    },
+    "2": {
+      "cut": {
+        "writes": 8,
+        "flushes": 5,
+        "dropped_bytes": 0,
+        "durable_bytes": 421888
+      },
+      "recover": {
+        "writes": 17,
+        "flushes": 10,
+        "dropped_bytes": 0,
+        "durable_bytes": 574464
+      },
+      "proof_sha256": "03640c76509b83194c3d6404673e5617d3da18660e9fea6bf61506eec61e9a80"
+    },
+    "3": {
+      "cut": {
+        "writes": 8,
+        "flushes": 5,
+        "dropped_bytes": 0,
+        "durable_bytes": 421888
+      },
+      "recover": {
+        "writes": 17,
+        "flushes": 10,
+        "dropped_bytes": 0,
+        "durable_bytes": 575488
+      },
+      "proof_sha256": "03640c76509b83194c3d6404673e5617d3da18660e9fea6bf61506eec61e9a80"
+    },
+    "ack": {
+      "cut": {
+        "writes": 10,
+        "flushes": 7,
+        "dropped_bytes": 0,
+        "durable_bytes": 431104
+      },
+      "recover": {
+        "writes": 16,
+        "flushes": 8,
+        "dropped_bytes": 0,
+        "durable_bytes": 561152
+      },
+      "proof_sha256": "03640c76509b83194c3d6404673e5617d3da18660e9fea6bf61506eec61e9a80"
+    },
+    "ack_pre_retry": {
+      "cut": {
+        "writes": 10,
+        "flushes": 7,
+        "dropped_bytes": 0,
+        "durable_bytes": 431104
+      },
+      "recover": {
+        "writes": 15,
+        "flushes": 8,
+        "dropped_bytes": 0,
+        "durable_bytes": 561152
+      },
+      "proof_sha256": "03640c76509b83194c3d6404673e5617d3da18660e9fea6bf61506eec61e9a80",
+      "verified_before_retry": true
+    }
+  },
+  "scope": "migration/read only; no WAL4 transactional writer or production qualification"
+}
