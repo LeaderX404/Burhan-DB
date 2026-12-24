@@ -1,0 +1,165 @@
+{
+  "environment": {
+    "qemu": "10.0.13",
+    "kernel": "6.12.117+deb13-cloud-amd64",
+    "accelerator": "TCG",
+    "filesystem": "ext4",
+    "disk_bytes": 67108864,
+    "vcpus": 1,
+    "memory_mib": 512,
+    "network": "none"
+  },
+  "selective": {
+    "control": {
+      "writes": 1,
+      "flushes": 0,
+      "dropped_bytes": 4096,
+      "durable_bytes": 0
+    },
+    "8": {
+      "cut": {
+        "writes": 63,
+        "flushes": 43,
+        "dropped_bytes": 0,
+        "durable_bytes": 796672
+      },
+      "recover": {
+        "writes": 60,
+        "flushes": 40,
+        "dropped_bytes": 0,
+        "durable_bytes": 1020928
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "1": {
+      "cut": {
+        "writes": 53,
+        "flushes": 35,
+        "dropped_bytes": 0,
+        "durable_bytes": 768000
+      },
+      "recover": {
+        "writes": 68,
+        "flushes": 44,
+        "dropped_bytes": 0,
+        "durable_bytes": 1121280
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "9": {
+      "cut": {
+        "writes": 65,
+        "flushes": 45,
+        "dropped_bytes": 0,
+        "durable_bytes": 805888
+      },
+      "recover": {
+        "writes": 46,
+        "flushes": 35,
+        "dropped_bytes": 1024,
+        "durable_bytes": 994304
+      },
+      "visible_before_retry": "new",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "ack": {
+      "cut": {
+        "writes": 65,
+        "flushes": 45,
+        "dropped_bytes": 0,
+        "durable_bytes": 805888
+      },
+      "recover": {
+        "writes": 46,
+        "flushes": 35,
+        "dropped_bytes": 1024,
+        "durable_bytes": 994304
+      },
+      "visible_before_retry": "new",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "full": {
+      "cut": {
+        "writes": 59,
+        "flushes": 9,
+        "dropped_bytes": 0,
+        "durable_bytes": 56139776
+      },
+      "recover": {
+        "writes": 85,
+        "flushes": 50,
+        "dropped_bytes": 0,
+        "durable_bytes": 1437696
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    }
+  },
+  "strict": {
+    "control": {
+      "writes": 1,
+      "flushes": 0,
+      "dropped_bytes": 4096,
+      "durable_bytes": 0
+    },
+    "9": {
+      "cut": {
+        "writes": 65,
+        "flushes": 45,
+        "dropped_bytes": 0,
+        "durable_bytes": 994304
+      },
+      "recover": {
+        "writes": 46,
+        "flushes": 35,
+        "dropped_bytes": 1024,
+        "durable_bytes": 994304
+      },
+      "visible_before_retry": "new",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "1": {
+      "cut": {
+        "writes": 53,
+        "flushes": 35,
+        "dropped_bytes": 0,
+        "durable_bytes": 956416
+      },
+      "recover": {
+        "writes": 68,
+        "flushes": 44,
+        "dropped_bytes": 0,
+        "durable_bytes": 1121280
+      },
+      "visible_before_retry": "old",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    },
+    "ack": {
+      "cut": {
+        "writes": 65,
+        "flushes": 45,
+        "dropped_bytes": 0,
+        "durable_bytes": 994304
+      },
+      "recover": {
+        "writes": 46,
+        "flushes": 35,
+        "dropped_bytes": 1024,
+        "durable_bytes": 994304
+      },
+      "visible_before_retry": "new",
+      "exact_reply_sha256": "131a4a1c310669022a8676cb1f8393e61641cfd00d7089ee00e6310934b35186",
+      "exact_proof_sha256": "796dd6298c9ae3c655fa00d966648c5a0e6ad693d444b42d56f1097acd3590ce"
+    }
+  },
+  "scope": "targeted virtual power interruption regression after unified streaming audit; full process cut matrices for both modes in separate native result; no production"
+}
