@@ -1,0 +1,29 @@
+{
+  "three_virtual_guests_one_host": true,
+  "authenticated_ssh": true,
+  "parallel_vote_and_write": true,
+  "one_failed_peer_other_commits": true,
+  "isolated_read_unavailable": true,
+  "new_leader_with_failed_peer": true,
+  "duplicate_config_rejected_before_state_change": true,
+  "original_receipts_exact_after_heal": true,
+  "fresh_read_exact_native_proof": true,
+  "head1": "374df5b50c34d49cb748d054b660180402018f967eac011e37f4f5f547b7192b",
+  "head2": "4e1ea5878270ba344e03af091a20e6d20e6b412a6c722162b27789ee89971a92",
+  "network": {
+    "frames": 968,
+    "dropped": 435
+  },
+  "round_calls": 15,
+  "actual_rounds": 14,
+  "invalid_config_rounds": 1,
+  "successful_peer_exchanges": 18,
+  "failed_peer_exchanges": 10,
+  "native_acceptance": "هوية نظير مكررة في الدورة.\nوجهة نقل غير قانونية.\nهوية أو منفذ غير معياري.\nيلزم مسار مطلق مختصر لإعداد دورة النصاب.\nPASS round rejects invalid configuration before staging or mutation",
+  "follower_reject": {
+    "nonleader_push_failed_before_transport": true,
+    "state_unchanged": true,
+    "zero_public_output": true
+  },
+  "scope": "isolated virtual SSH network, one physical host; no production availability claim"
+}
