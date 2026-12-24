@@ -1,0 +1,140 @@
+{
+  "environment": {
+    "qemu": "10.0.13",
+    "kernel": "6.12.117+deb13-cloud-amd64",
+    "accelerator": "TCG",
+    "filesystem": "ext4",
+    "disk_bytes": 33554432,
+    "memory_mib": 512,
+    "vcpus": 1,
+    "network": "none"
+  },
+  "results": {
+    "control": {
+      "writes": 1,
+      "flushes": 0,
+      "dropped_bytes": 4096,
+      "durable_bytes": 0
+    },
+    "1": {
+      "cut": {
+        "writes": 8,
+        "flushes": 5,
+        "dropped_bytes": 0,
+        "durable_bytes": 25600
+      },
+      "recover": {
+        "writes": 23,
+        "flushes": 14,
+        "dropped_bytes": 0,
+        "durable_bytes": 59392
+      },
+      "visible_before_retry": "old",
+      "verified_leaf_digest": "0000000000000000000000000000000000000000000000000000000000000003",
+      "old_empty_digest": "8a331fdde7032f33a71e1b2e257d80166e348e00fcb17914f48bdb57a1c63007"
+    },
+    "3": {
+      "cut": {
+        "writes": 10,
+        "flushes": 7,
+        "dropped_bytes": 0,
+        "durable_bytes": 30720
+      },
+      "recover": {
+        "writes": 25,
+        "flushes": 16,
+        "dropped_bytes": 0,
+        "durable_bytes": 63488
+      },
+      "visible_before_retry": "old",
+      "verified_leaf_digest": "0000000000000000000000000000000000000000000000000000000000000003",
+      "old_empty_digest": "8a331fdde7032f33a71e1b2e257d80166e348e00fcb17914f48bdb57a1c63007"
+    },
+    "5": {
+      "cut": {
+        "writes": 16,
+        "flushes": 11,
+        "dropped_bytes": 0,
+        "durable_bytes": 49152
+      },
+      "recover": {
+        "writes": 23,
+        "flushes": 16,
+        "dropped_bytes": 0,
+        "durable_bytes": 56320
+      },
+      "visible_before_retry": "old",
+      "verified_leaf_digest": "0000000000000000000000000000000000000000000000000000000000000003",
+      "old_empty_digest": "8a331fdde7032f33a71e1b2e257d80166e348e00fcb17914f48bdb57a1c63007"
+    },
+    "4": {
+      "cut": {
+        "writes": 16,
+        "flushes": 11,
+        "dropped_bytes": 0,
+        "durable_bytes": 49152
+      },
+      "recover": {
+        "writes": 23,
+        "flushes": 16,
+        "dropped_bytes": 0,
+        "durable_bytes": 56320
+      },
+      "visible_before_retry": "old",
+      "verified_leaf_digest": "0000000000000000000000000000000000000000000000000000000000000003",
+      "old_empty_digest": "8a331fdde7032f33a71e1b2e257d80166e348e00fcb17914f48bdb57a1c63007"
+    },
+    "ack": {
+      "cut": {
+        "writes": 16,
+        "flushes": 11,
+        "dropped_bytes": 0,
+        "durable_bytes": 49152
+      },
+      "recover": {
+        "writes": 19,
+        "flushes": 14,
+        "dropped_bytes": 0,
+        "durable_bytes": 50176
+      },
+      "visible_before_retry": "old",
+      "verified_leaf_digest": "0000000000000000000000000000000000000000000000000000000000000003",
+      "old_empty_digest": "8a331fdde7032f33a71e1b2e257d80166e348e00fcb17914f48bdb57a1c63007"
+    },
+    "6": {
+      "cut": {
+        "writes": 16,
+        "flushes": 11,
+        "dropped_bytes": 0,
+        "durable_bytes": 49152
+      },
+      "recover": {
+        "writes": 23,
+        "flushes": 16,
+        "dropped_bytes": 0,
+        "durable_bytes": 56320
+      },
+      "visible_before_retry": "old",
+      "verified_leaf_digest": "0000000000000000000000000000000000000000000000000000000000000003",
+      "old_empty_digest": "8a331fdde7032f33a71e1b2e257d80166e348e00fcb17914f48bdb57a1c63007"
+    },
+    "full": {
+      "cut": {
+        "writes": 39,
+        "flushes": 7,
+        "dropped_bytes": 5120,
+        "durable_bytes": 25780224
+      },
+      "recover": {
+        "writes": 33,
+        "flushes": 16,
+        "dropped_bytes": 0,
+        "durable_bytes": 91136
+      },
+      "visible_before_retry": "old",
+      "verified_leaf_digest": "0000000000000000000000000000000000000000000000000000000000000003",
+      "old_empty_digest": "8a331fdde7032f33a71e1b2e257d80166e348e00fcb17914f48bdb57a1c63007"
+    }
+  },
+  "scope": "candidate-only publication; no source head or database integration"
+}

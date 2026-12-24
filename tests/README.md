@@ -189,3 +189,13 @@
 ```
 
 النتيجة `PASS persistent radix cuts 1/2/3/4/5, derived recovery, historical root and high key`. الاختبار ينشئ مخزنًا جديدًا خاصًا، ولا يفتح رأس WAL4.
+
+### قبول مرشح الشجرة غير المنشور
+
+```text
+/tmp/bdb-test-core < tests/مرشح_شجرة.burhan > /tmp/bdb-radix-candidate-test.hex
+/tmp/bdb-test-packer /tmp/bdb-radix-candidate-test.hex /tmp/bdb-radix-candidate-test
+/tmp/bdb-radix-candidate-test /tmp/bdb-radix /tmp/radix-candidate-new
+```
+
+النتيجة `PASS bulk candidate cuts 1/2/3/4/5/6, unchanged live head and exact retry`. أعد بناء أداة الشجرة من النسخة نفسها أولًا.
