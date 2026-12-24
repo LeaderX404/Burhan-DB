@@ -1,0 +1,76 @@
+{
+  "p0": "2c67eff49cb74ab93bc2209100cc3c38d78c9273535ea37e317c57e17a103909",
+  "p1": "a6282b14097ee785f006f3e85763856b19f9fdf4c2284d23212228bf5a2a42bd",
+  "p2": "ee44e85649f464ea129a0a64f254528f6dec3b7d8790f6d1aeb0a9507d6f07fe",
+  "cuts": [
+    {
+      "cut": 1,
+      "visible": "old",
+      "exact_replay": true
+    },
+    {
+      "cut": 2,
+      "visible": "old",
+      "exact_replay": true
+    },
+    {
+      "cut": 3,
+      "visible": "old",
+      "exact_replay": true
+    },
+    {
+      "cut": 4,
+      "visible": "new",
+      "exact_replay": true
+    },
+    {
+      "cut": 5,
+      "visible": "new",
+      "exact_replay": true
+    },
+    {
+      "cut": 6,
+      "visible": "old",
+      "exact_replay": true
+    },
+    {
+      "cut": 7,
+      "visible": "old",
+      "exact_replay": true
+    },
+    {
+      "cut": 8,
+      "visible": "old",
+      "exact_replay": true
+    },
+    {
+      "cut": 9,
+      "visible": "old",
+      "exact_replay": true
+    },
+    {
+      "cut": 10,
+      "visible": "old",
+      "exact_replay": true
+    }
+  ],
+  "negative": {
+    "wrong_pin": "بصمة رأس WAL4 الخارجية مختلفة.\nمساعد الختم رفض المرساة أو الجيل.",
+    "legacy_writer": "ترويسة رأس مقطعي غير صحيحة.",
+    "old_pin": "المرساة ليست سابقة الرأس المباشرة.",
+    "current_pin": "المرساة ليست سابقة الرأس المباشرة.",
+    "current_copy": "نسخة الرأس الثابتة مختلفة.",
+    "prior_copy": "بصمة رأس WAL4 الخارجية مختلفة.",
+    "same_adler": "سلسلة المصدر لا تطابق مرساة الكاتب.\nمساعد الختم رفض المرساة أو الجيل.",
+    "orphan_copy": "نسخة الرأس الثابتة مختلفة.\nمساعد الختم رفض المرساة أو الجيل.",
+    "index_corrupt": "صفحة مشتقة تالفة."
+  },
+  "full_checks": true,
+  "two_commits": true,
+  "exact_replay_both": true,
+  "independent_chain_hashes": true,
+  "recovery_previous_pin": true,
+  "scope": "private single-host native process test; power pending",
+  "native_burhan_acceptance": "PASS WAL4 sealed writer cuts 9/7/4, previous pin recovery, exact replay and proof",
+  "legacy_wal3_regression": "PASS sealed COW, cuts 9/7/4, previous pin recovery and exact replay/root/proof"
+}
