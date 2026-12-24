@@ -1,0 +1,60 @@
+{
+  "local": {
+    "overlapping_barriers": 12,
+    "legacy_pending_migrated": true,
+    "early_unavailable": 12,
+    "cancelled": 1,
+    "exact_complete": 12,
+    "duplicate_complete_only_once": true,
+    "cut_durable_consumption": true,
+    "other_pending_survived_cut": true,
+    "old_term_discarded": true,
+    "head": "374df5b50c34d49cb748d054b660180402018f967eac011e37f4f5f547b7192b",
+    "proof_bytes": 175123,
+    "proof_sha256": "b0e343e4754ffc8b12412a6d7609eda688fe3c4d2204b70a4a37807fb7319094",
+    "concurrent_client_workers": 8
+  },
+  "budget": {
+    "pending_budget_bytes": 32768,
+    "accepted_before_refusal": 117,
+    "pending_json_bytes": 32544,
+    "refused_no_output_and_no_state_change": true,
+    "cancel_releases_budget": true,
+    "formerly_refused_id_can_retry": true
+  },
+  "rejections": {
+    "malformed_pending_state_rejected": [
+      "queue-type",
+      "row-type",
+      "duplicate-id",
+      "duplicate-position",
+      "future-term",
+      "past-log",
+      "conflicting-legacy",
+      "incomplete-minimum"
+    ],
+    "zero_stdout_and_unchanged": true
+  },
+  "signed": {
+    "ed25519_signed_vote_and_data": true,
+    "signed_quorum_read_barriers": 2,
+    "no_pre_quorum_response": true,
+    "out_of_order_exact_complete": true
+  },
+  "signed_transport": {
+    "real_ed25519": true,
+    "signed_vote": true,
+    "signed_data_request": true,
+    "bad_sig_no_admission": true,
+    "signed_wrong_raw_no_admission_or_poison": true,
+    "wrong_raw_existing_body_rejected": true,
+    "exact_receipt_both_nodes": true,
+    "body": "7a6e8829993d0737c6f1f23cab530c0c962f7bc9ae1e8e6b202e560def6cf6ec",
+    "head": "374df5b50c34d49cb748d054b660180402018f967eac011e37f4f5f547b7192b"
+  },
+  "native_test": {
+    "passed": true,
+    "stdout": "PASS WAL8 overlapping read barriers, quorum, cancellation, exact out-of-order proofs, one-use"
+  },
+  "qualification_scope": "local independent stores on single host; not multi-host production"
+}
