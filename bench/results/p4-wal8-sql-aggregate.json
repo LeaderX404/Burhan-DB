@@ -1,0 +1,1916 @@
+{
+  "sqlite_version": "3.55.0",
+  "fixtures": [
+    {
+      "subject": "موضوع-المفتاح-الساخن",
+      "generation": 13,
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "proof_rows": 580
+    },
+    {
+      "subject": "موضوع-المفتاح-الساخن",
+      "generation": 1,
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "proof_rows": 64
+    },
+    {
+      "subject": "اختبار-نتيجة",
+      "generation": 14,
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "proof_rows": 5
+    },
+    {
+      "subject": "غائب 'اختبار'",
+      "generation": 14,
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "proof_rows": 0
+    },
+    {
+      "subject": "موضوع-المفتاح-الساخن",
+      "generation": 1,
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "proof_rows": 64
+    },
+    {
+      "subject": "فعلي-نهائي-31",
+      "generation": 16432,
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "proof_rows": 1
+    },
+    {
+      "subject": "موضوع-المفتاح-الساخن",
+      "generation": 16,
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "proof_rows": 1024
+    },
+    {
+      "subject": "موضوع-المفتاح-الساخن",
+      "generation": 32,
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "proof_rows": 2048
+    },
+    {
+      "subject": "موضوع-المفتاح-الساخن",
+      "generation": 48,
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "proof_rows": 3072
+    }
+  ],
+  "materialized_proof_rows": 6858,
+  "matched_queries": 252,
+  "returned_groups_or_rows": 214,
+  "json_bytes": 35757,
+  "query_samples": [
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 GROUP BY kind",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1268.1556,
+      "sqlite_materialized_ms": 0.400747,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 GROUP BY kind ORDER BY kind DESC LIMIT 4 OFFSET 1",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1287.8705,
+      "sqlite_materialized_ms": 0.392587,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 AND complete=true AND event_id>=1 GROUP BY kind ORDER BY kind",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1252.4179,
+      "sqlite_materialized_ms": 0.366608,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 GROUP BY sign",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1276.8414,
+      "sqlite_materialized_ms": 0.418975,
+      "rows": 2
+    },
+    {
+      "query": "SELECT sign,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 GROUP BY sign ORDER BY sign DESC LIMIT 4 OFFSET 1",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1282.5803,
+      "sqlite_materialized_ms": 0.354151,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),sign FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 AND complete=true AND event_id>=1 GROUP BY sign ORDER BY sign",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1252.6504,
+      "sqlite_materialized_ms": 0.332843,
+      "rows": 2
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 GROUP BY complete",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1373.3598,
+      "sqlite_materialized_ms": 0.949575,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 GROUP BY complete ORDER BY complete DESC LIMIT 4 OFFSET 1",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1344.3883,
+      "sqlite_materialized_ms": 0.402153,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 AND complete=true AND event_id>=1 GROUP BY complete ORDER BY complete",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1266.4352,
+      "sqlite_materialized_ms": 0.27929,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 GROUP BY sign, kind",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1242.5896,
+      "sqlite_materialized_ms": 0.561817,
+      "rows": 2
+    },
+    {
+      "query": "SELECT sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 GROUP BY sign, kind ORDER BY sign DESC, kind ASC LIMIT 4 OFFSET 1",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1306.4527,
+      "sqlite_materialized_ms": 0.420593,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),sign, kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 AND complete=true AND event_id>=1 GROUP BY sign, kind ORDER BY kind, sign",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1321.7652,
+      "sqlite_materialized_ms": 0.405454,
+      "rows": 2
+    },
+    {
+      "query": "SELECT complete, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 GROUP BY complete, kind",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1355.2148,
+      "sqlite_materialized_ms": 0.407632,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 GROUP BY complete, kind ORDER BY complete DESC, kind ASC LIMIT 4 OFFSET 1",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1345.2942,
+      "sqlite_materialized_ms": 1.602993,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete, kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 AND complete=true AND event_id>=1 GROUP BY complete, kind ORDER BY kind, complete",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1294.8684,
+      "sqlite_materialized_ms": 0.577179,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign, complete,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 GROUP BY sign, complete",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1295.9536,
+      "sqlite_materialized_ms": 0.362279,
+      "rows": 2
+    },
+    {
+      "query": "SELECT sign, complete,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 GROUP BY sign, complete ORDER BY sign DESC, complete ASC LIMIT 4 OFFSET 1",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1263.7912,
+      "sqlite_materialized_ms": 0.530971,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),sign, complete FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 AND complete=true AND event_id>=1 GROUP BY sign, complete ORDER BY sign, complete",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1295.4566,
+      "sqlite_materialized_ms": 0.387373,
+      "rows": 2
+    },
+    {
+      "query": "SELECT complete, sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 GROUP BY complete, sign, kind",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1246.5874,
+      "sqlite_materialized_ms": 0.462873,
+      "rows": 2
+    },
+    {
+      "query": "SELECT complete, sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 GROUP BY complete, sign, kind ORDER BY complete DESC, sign ASC, kind DESC LIMIT 4 OFFSET 1",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1242.6733,
+      "sqlite_materialized_ms": 0.452377,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete, sign, kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 AND complete=true AND event_id>=1 GROUP BY complete, sign, kind ORDER BY kind, sign, complete",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1355.1105,
+      "sqlite_materialized_ms": 0.433023,
+      "rows": 2
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1274.107,
+      "sqlite_materialized_ms": 0.238815,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1257.4346,
+      "sqlite_materialized_ms": 0.272845,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sum(event_id),count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 AND event_id<0",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1244.3626,
+      "sqlite_materialized_ms": 0.237853,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 LIMIT 0",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1328.9737,
+      "sqlite_materialized_ms": 0.392627,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 LIMIT 1 OFFSET 1",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1321.1002,
+      "sqlite_materialized_ms": 0.235496,
+      "rows": 0
+    },
+    {
+      "query": "SELECT COUNT(*),kind,kind,SUM(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 AND kind='O' GROUP BY kind ORDER BY kind",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1263.0438,
+      "sqlite_materialized_ms": 0.787075,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 GROUP BY kind,sign ORDER BY kind DESC,sign",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1357.899,
+      "sqlite_materialized_ms": 0.924926,
+      "rows": 2
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 GROUP BY kind,sign,complete ORDER BY complete DESC,kind,sign LIMIT 20",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1291.7356,
+      "sqlite_materialized_ms": 0.542018,
+      "rows": 2
+    },
+    {
+      "query": "SELECT kind,count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 AND event_id>=2147483647 GROUP BY kind ORDER BY kind",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1299.6467,
+      "sqlite_materialized_ms": 0.292867,
+      "rows": 0
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 AND sign='-' GROUP BY complete ORDER BY complete",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1238.6955,
+      "sqlite_materialized_ms": 0.505456,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 GROUP BY kind LIMIT 0",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1258.4465,
+      "sqlite_materialized_ms": 0.17941,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 1304.1613,
+      "sqlite_materialized_ms": 0.732107,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY kind",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 165.5026,
+      "sqlite_materialized_ms": 0.334953,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY kind ORDER BY kind DESC LIMIT 4 OFFSET 1",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 160.9183,
+      "sqlite_materialized_ms": 0.244379,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND complete=true AND event_id>=1 GROUP BY kind ORDER BY kind",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 170.8379,
+      "sqlite_materialized_ms": 0.242604,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY sign",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 165.1834,
+      "sqlite_materialized_ms": 0.244031,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY sign ORDER BY sign DESC LIMIT 4 OFFSET 1",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 161.859,
+      "sqlite_materialized_ms": 0.2653,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),sign FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND complete=true AND event_id>=1 GROUP BY sign ORDER BY sign",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 158.5153,
+      "sqlite_materialized_ms": 0.248699,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY complete",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 159.1589,
+      "sqlite_materialized_ms": 0.428204,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY complete ORDER BY complete DESC LIMIT 4 OFFSET 1",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 171.2137,
+      "sqlite_materialized_ms": 0.280282,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND complete=true AND event_id>=1 GROUP BY complete ORDER BY complete",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 164.7671,
+      "sqlite_materialized_ms": 0.229224,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY sign, kind",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 189.1934,
+      "sqlite_materialized_ms": 0.911809,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY sign, kind ORDER BY sign DESC, kind ASC LIMIT 4 OFFSET 1",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 161.0242,
+      "sqlite_materialized_ms": 0.380642,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),sign, kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND complete=true AND event_id>=1 GROUP BY sign, kind ORDER BY kind, sign",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 163.792,
+      "sqlite_materialized_ms": 0.260581,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY complete, kind",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 163.2559,
+      "sqlite_materialized_ms": 0.304346,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY complete, kind ORDER BY complete DESC, kind ASC LIMIT 4 OFFSET 1",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 165.2713,
+      "sqlite_materialized_ms": 0.255201,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete, kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND complete=true AND event_id>=1 GROUP BY complete, kind ORDER BY kind, complete",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 161.3166,
+      "sqlite_materialized_ms": 0.377893,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign, complete,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY sign, complete",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 171.1299,
+      "sqlite_materialized_ms": 0.298607,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign, complete,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY sign, complete ORDER BY sign DESC, complete ASC LIMIT 4 OFFSET 1",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 156.6039,
+      "sqlite_materialized_ms": 0.258067,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),sign, complete FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND complete=true AND event_id>=1 GROUP BY sign, complete ORDER BY sign, complete",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 160.2579,
+      "sqlite_materialized_ms": 0.28727,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete, sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY complete, sign, kind",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 164.5111,
+      "sqlite_materialized_ms": 0.316689,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete, sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY complete, sign, kind ORDER BY complete DESC, sign ASC, kind DESC LIMIT 4 OFFSET 1",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 175.0794,
+      "sqlite_materialized_ms": 0.26144,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete, sign, kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND complete=true AND event_id>=1 GROUP BY complete, sign, kind ORDER BY kind, sign, complete",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 167.7114,
+      "sqlite_materialized_ms": 0.268332,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 183.2967,
+      "sqlite_materialized_ms": 0.447822,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 167.6963,
+      "sqlite_materialized_ms": 0.215106,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sum(event_id),count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND event_id<0",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 163.1784,
+      "sqlite_materialized_ms": 0.246025,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 LIMIT 0",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 159.0057,
+      "sqlite_materialized_ms": 0.226412,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 LIMIT 1 OFFSET 1",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 162.1785,
+      "sqlite_materialized_ms": 0.194245,
+      "rows": 0
+    },
+    {
+      "query": "SELECT COUNT(*),kind,kind,SUM(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND kind='O' GROUP BY kind ORDER BY kind",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 178.55,
+      "sqlite_materialized_ms": 0.242038,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY kind,sign ORDER BY kind DESC,sign",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 159.3662,
+      "sqlite_materialized_ms": 0.241254,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY kind,sign,complete ORDER BY complete DESC,kind,sign LIMIT 20",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 152.5223,
+      "sqlite_materialized_ms": 0.376269,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND event_id>=2147483647 GROUP BY kind ORDER BY kind",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 163.5114,
+      "sqlite_materialized_ms": 0.247842,
+      "rows": 0
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND sign='-' GROUP BY complete ORDER BY complete",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 165.4635,
+      "sqlite_materialized_ms": 0.269452,
+      "rows": 0
+    },
+    {
+      "query": "SELECT kind,count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY kind LIMIT 0",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 159.0292,
+      "sqlite_materialized_ms": 0.508441,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1",
+      "head": "a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da",
+      "native_ms": 160.5823,
+      "sqlite_materialized_ms": 0.213904,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 GROUP BY kind",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 24.2967,
+      "sqlite_materialized_ms": 0.163584,
+      "rows": 4
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 GROUP BY kind ORDER BY kind DESC LIMIT 4 OFFSET 1",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 21.8894,
+      "sqlite_materialized_ms": 0.146712,
+      "rows": 3
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),kind FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 AND complete=true AND event_id>=1 GROUP BY kind ORDER BY kind",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 22.4336,
+      "sqlite_materialized_ms": 0.187812,
+      "rows": 3
+    },
+    {
+      "query": "SELECT sign,count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 GROUP BY sign",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 19.9311,
+      "sqlite_materialized_ms": 0.235061,
+      "rows": 2
+    },
+    {
+      "query": "SELECT sign,count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 GROUP BY sign ORDER BY sign DESC LIMIT 4 OFFSET 1",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 42.3833,
+      "sqlite_materialized_ms": 1.158675,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),sign FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 AND complete=true AND event_id>=1 GROUP BY sign ORDER BY sign",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 27.6046,
+      "sqlite_materialized_ms": 0.166169,
+      "rows": 2
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 GROUP BY complete",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 20.1737,
+      "sqlite_materialized_ms": 0.181568,
+      "rows": 2
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 GROUP BY complete ORDER BY complete DESC LIMIT 4 OFFSET 1",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 19.8398,
+      "sqlite_materialized_ms": 0.162259,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 AND complete=true AND event_id>=1 GROUP BY complete ORDER BY complete",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 22.0384,
+      "sqlite_materialized_ms": 0.565986,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 GROUP BY sign, kind",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 21.9682,
+      "sqlite_materialized_ms": 0.190432,
+      "rows": 5
+    },
+    {
+      "query": "SELECT sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 GROUP BY sign, kind ORDER BY sign DESC, kind ASC LIMIT 4 OFFSET 1",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 23.321,
+      "sqlite_materialized_ms": 0.128884,
+      "rows": 4
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),sign, kind FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 AND complete=true AND event_id>=1 GROUP BY sign, kind ORDER BY kind, sign",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 18.7745,
+      "sqlite_materialized_ms": 0.159051,
+      "rows": 4
+    },
+    {
+      "query": "SELECT complete, kind,count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 GROUP BY complete, kind",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 19.7121,
+      "sqlite_materialized_ms": 0.127602,
+      "rows": 4
+    },
+    {
+      "query": "SELECT complete, kind,count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 GROUP BY complete, kind ORDER BY complete DESC, kind ASC LIMIT 4 OFFSET 1",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 20.9771,
+      "sqlite_materialized_ms": 0.225795,
+      "rows": 3
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete, kind FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 AND complete=true AND event_id>=1 GROUP BY complete, kind ORDER BY kind, complete",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 20.7722,
+      "sqlite_materialized_ms": 0.13029,
+      "rows": 3
+    },
+    {
+      "query": "SELECT sign, complete,count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 GROUP BY sign, complete",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 19.3742,
+      "sqlite_materialized_ms": 0.117729,
+      "rows": 3
+    },
+    {
+      "query": "SELECT sign, complete,count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 GROUP BY sign, complete ORDER BY sign DESC, complete ASC LIMIT 4 OFFSET 1",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 25.5894,
+      "sqlite_materialized_ms": 0.123327,
+      "rows": 2
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),sign, complete FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 AND complete=true AND event_id>=1 GROUP BY sign, complete ORDER BY sign, complete",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 21.2725,
+      "sqlite_materialized_ms": 0.125229,
+      "rows": 2
+    },
+    {
+      "query": "SELECT complete, sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 GROUP BY complete, sign, kind",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 20.1732,
+      "sqlite_materialized_ms": 0.174687,
+      "rows": 5
+    },
+    {
+      "query": "SELECT complete, sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 GROUP BY complete, sign, kind ORDER BY complete DESC, sign ASC, kind DESC LIMIT 4 OFFSET 1",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 19.9836,
+      "sqlite_materialized_ms": 0.134153,
+      "rows": 4
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete, sign, kind FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 AND complete=true AND event_id>=1 GROUP BY complete, sign, kind ORDER BY kind, sign, complete",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 19.1335,
+      "sqlite_materialized_ms": 0.137336,
+      "rows": 4
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 19.3298,
+      "sqlite_materialized_ms": 0.098617,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 21.034,
+      "sqlite_materialized_ms": 0.097537,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sum(event_id),count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 AND event_id<0",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 21.3783,
+      "sqlite_materialized_ms": 0.105331,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 LIMIT 0",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 18.7983,
+      "sqlite_materialized_ms": 0.088716,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 LIMIT 1 OFFSET 1",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 18.4562,
+      "sqlite_materialized_ms": 0.09655,
+      "rows": 0
+    },
+    {
+      "query": "SELECT COUNT(*),kind,kind,SUM(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 AND kind='O' GROUP BY kind ORDER BY kind",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 20.3546,
+      "sqlite_materialized_ms": 0.10901,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 GROUP BY kind,sign ORDER BY kind DESC,sign",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 19.7642,
+      "sqlite_materialized_ms": 0.10321,
+      "rows": 5
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 GROUP BY kind,sign,complete ORDER BY complete DESC,kind,sign LIMIT 20",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 21.7635,
+      "sqlite_materialized_ms": 0.143454,
+      "rows": 5
+    },
+    {
+      "query": "SELECT kind,count(*) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 AND event_id>=2147483647 GROUP BY kind ORDER BY kind",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 19.628,
+      "sqlite_materialized_ms": 0.10423,
+      "rows": 0
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 AND sign='-' GROUP BY complete ORDER BY complete",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 19.1849,
+      "sqlite_materialized_ms": 0.115895,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 GROUP BY kind LIMIT 0",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 21.6412,
+      "sqlite_materialized_ms": 0.087307,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 22.2686,
+      "sqlite_materialized_ms": 0.096575,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 GROUP BY kind",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 13.357,
+      "sqlite_materialized_ms": 0.099149,
+      "rows": 0
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 GROUP BY kind ORDER BY kind DESC LIMIT 4 OFFSET 1",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 8.7828,
+      "sqlite_materialized_ms": 0.202446,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),kind FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 AND complete=true AND event_id>=1 GROUP BY kind ORDER BY kind",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 13.0147,
+      "sqlite_materialized_ms": 0.14746,
+      "rows": 0
+    },
+    {
+      "query": "SELECT sign,count(*),sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 GROUP BY sign",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 9.3809,
+      "sqlite_materialized_ms": 0.152994,
+      "rows": 0
+    },
+    {
+      "query": "SELECT sign,count(*),sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 GROUP BY sign ORDER BY sign DESC LIMIT 4 OFFSET 1",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 9.2563,
+      "sqlite_materialized_ms": 0.118535,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),sign FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 AND complete=true AND event_id>=1 GROUP BY sign ORDER BY sign",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 9.5931,
+      "sqlite_materialized_ms": 0.107357,
+      "rows": 0
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 GROUP BY complete",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 10.5762,
+      "sqlite_materialized_ms": 0.103055,
+      "rows": 0
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 GROUP BY complete ORDER BY complete DESC LIMIT 4 OFFSET 1",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 16.2351,
+      "sqlite_materialized_ms": 0.145633,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 AND complete=true AND event_id>=1 GROUP BY complete ORDER BY complete",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 9.955,
+      "sqlite_materialized_ms": 0.104755,
+      "rows": 0
+    },
+    {
+      "query": "SELECT sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 GROUP BY sign, kind",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 16.1024,
+      "sqlite_materialized_ms": 0.109663,
+      "rows": 0
+    },
+    {
+      "query": "SELECT sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 GROUP BY sign, kind ORDER BY sign DESC, kind ASC LIMIT 4 OFFSET 1",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 9.1733,
+      "sqlite_materialized_ms": 0.112138,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),sign, kind FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 AND complete=true AND event_id>=1 GROUP BY sign, kind ORDER BY kind, sign",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 8.796,
+      "sqlite_materialized_ms": 0.109746,
+      "rows": 0
+    },
+    {
+      "query": "SELECT complete, kind,count(*),sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 GROUP BY complete, kind",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 9.9847,
+      "sqlite_materialized_ms": 0.098238,
+      "rows": 0
+    },
+    {
+      "query": "SELECT complete, kind,count(*),sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 GROUP BY complete, kind ORDER BY complete DESC, kind ASC LIMIT 4 OFFSET 1",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 9.6793,
+      "sqlite_materialized_ms": 0.102504,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete, kind FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 AND complete=true AND event_id>=1 GROUP BY complete, kind ORDER BY kind, complete",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 9.3513,
+      "sqlite_materialized_ms": 0.109573,
+      "rows": 0
+    },
+    {
+      "query": "SELECT sign, complete,count(*),sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 GROUP BY sign, complete",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 8.4498,
+      "sqlite_materialized_ms": 0.102779,
+      "rows": 0
+    },
+    {
+      "query": "SELECT sign, complete,count(*),sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 GROUP BY sign, complete ORDER BY sign DESC, complete ASC LIMIT 4 OFFSET 1",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 8.3839,
+      "sqlite_materialized_ms": 0.099151,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),sign, complete FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 AND complete=true AND event_id>=1 GROUP BY sign, complete ORDER BY sign, complete",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 8.8092,
+      "sqlite_materialized_ms": 0.10895,
+      "rows": 0
+    },
+    {
+      "query": "SELECT complete, sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 GROUP BY complete, sign, kind",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 8.6202,
+      "sqlite_materialized_ms": 0.118107,
+      "rows": 0
+    },
+    {
+      "query": "SELECT complete, sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 GROUP BY complete, sign, kind ORDER BY complete DESC, sign ASC, kind DESC LIMIT 4 OFFSET 1",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 8.9735,
+      "sqlite_materialized_ms": 0.135815,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete, sign, kind FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 AND complete=true AND event_id>=1 GROUP BY complete, sign, kind ORDER BY kind, sign, complete",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 10.4436,
+      "sqlite_materialized_ms": 0.111809,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 8.6091,
+      "sqlite_materialized_ms": 0.09857,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 8.5477,
+      "sqlite_materialized_ms": 0.185226,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sum(event_id),count(*),sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 AND event_id<0",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 9.2102,
+      "sqlite_materialized_ms": 0.092994,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 LIMIT 0",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 9.4249,
+      "sqlite_materialized_ms": 0.090256,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 LIMIT 1 OFFSET 1",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 9.7624,
+      "sqlite_materialized_ms": 0.094849,
+      "rows": 0
+    },
+    {
+      "query": "SELECT COUNT(*),kind,kind,SUM(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 AND kind='O' GROUP BY kind ORDER BY kind",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 8.7997,
+      "sqlite_materialized_ms": 0.096035,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 GROUP BY kind,sign ORDER BY kind DESC,sign",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 9.3074,
+      "sqlite_materialized_ms": 0.121358,
+      "rows": 0
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 GROUP BY kind,sign,complete ORDER BY complete DESC,kind,sign LIMIT 20",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 9.9166,
+      "sqlite_materialized_ms": 0.142703,
+      "rows": 0
+    },
+    {
+      "query": "SELECT kind,count(*) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 AND event_id>=2147483647 GROUP BY kind ORDER BY kind",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 11.347,
+      "sqlite_materialized_ms": 0.10605,
+      "rows": 0
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 AND sign='-' GROUP BY complete ORDER BY complete",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 10.3517,
+      "sqlite_materialized_ms": 0.113909,
+      "rows": 0
+    },
+    {
+      "query": "SELECT kind,count(*) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14 GROUP BY kind LIMIT 0",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 9.2323,
+      "sqlite_materialized_ms": 0.100246,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*) FROM proof_events WHERE subject='غائب ''اختبار''' AND generation=14",
+      "head": "a46cc191cb1faee34cdcd7ccbdb23977114d24985d1cbca389b19d533f0e7d15",
+      "native_ms": 10.8546,
+      "sqlite_materialized_ms": 0.09486,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 327.9701,
+      "sqlite_materialized_ms": 0.569838,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY kind ORDER BY kind DESC LIMIT 4 OFFSET 1",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 328.4741,
+      "sqlite_materialized_ms": 0.645883,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND complete=true AND event_id>=1 GROUP BY kind ORDER BY kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 317.4345,
+      "sqlite_materialized_ms": 0.707271,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY sign",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 376.1597,
+      "sqlite_materialized_ms": 0.765595,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY sign ORDER BY sign DESC LIMIT 4 OFFSET 1",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 322.4354,
+      "sqlite_materialized_ms": 0.561346,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),sign FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND complete=true AND event_id>=1 GROUP BY sign ORDER BY sign",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 319.5968,
+      "sqlite_materialized_ms": 0.566883,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY complete",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 320.393,
+      "sqlite_materialized_ms": 0.691874,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY complete ORDER BY complete DESC LIMIT 4 OFFSET 1",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 326.6536,
+      "sqlite_materialized_ms": 0.923444,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND complete=true AND event_id>=1 GROUP BY complete ORDER BY complete",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 350.934,
+      "sqlite_materialized_ms": 0.531179,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY sign, kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 377.3254,
+      "sqlite_materialized_ms": 1.166557,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY sign, kind ORDER BY sign DESC, kind ASC LIMIT 4 OFFSET 1",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 342.2828,
+      "sqlite_materialized_ms": 0.583871,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),sign, kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND complete=true AND event_id>=1 GROUP BY sign, kind ORDER BY kind, sign",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 350.5952,
+      "sqlite_materialized_ms": 1.01474,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY complete, kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 317.1567,
+      "sqlite_materialized_ms": 0.624155,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY complete, kind ORDER BY complete DESC, kind ASC LIMIT 4 OFFSET 1",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 310.8709,
+      "sqlite_materialized_ms": 0.546731,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete, kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND complete=true AND event_id>=1 GROUP BY complete, kind ORDER BY kind, complete",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 320.5306,
+      "sqlite_materialized_ms": 0.905164,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign, complete,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY sign, complete",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 351.7051,
+      "sqlite_materialized_ms": 1.217476,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign, complete,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY sign, complete ORDER BY sign DESC, complete ASC LIMIT 4 OFFSET 1",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 323.5353,
+      "sqlite_materialized_ms": 0.772446,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),sign, complete FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND complete=true AND event_id>=1 GROUP BY sign, complete ORDER BY sign, complete",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 324.5367,
+      "sqlite_materialized_ms": 0.59822,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete, sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY complete, sign, kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 326.6806,
+      "sqlite_materialized_ms": 0.781149,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete, sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY complete, sign, kind ORDER BY complete DESC, sign ASC, kind DESC LIMIT 4 OFFSET 1",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 318.7011,
+      "sqlite_materialized_ms": 0.629385,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete, sign, kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND complete=true AND event_id>=1 GROUP BY complete, sign, kind ORDER BY kind, sign, complete",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 313.6571,
+      "sqlite_materialized_ms": 0.753184,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 347.0426,
+      "sqlite_materialized_ms": 0.907715,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 317.6388,
+      "sqlite_materialized_ms": 0.559909,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sum(event_id),count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND event_id<0",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 319.0206,
+      "sqlite_materialized_ms": 0.522603,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 LIMIT 0",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 327.265,
+      "sqlite_materialized_ms": 0.327756,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 LIMIT 1 OFFSET 1",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 311.1342,
+      "sqlite_materialized_ms": 0.51748,
+      "rows": 0
+    },
+    {
+      "query": "SELECT COUNT(*),kind,kind,SUM(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND kind='O' GROUP BY kind ORDER BY kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 311.1902,
+      "sqlite_materialized_ms": 0.561461,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY kind,sign ORDER BY kind DESC,sign",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 323.03,
+      "sqlite_materialized_ms": 0.569909,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY kind,sign,complete ORDER BY complete DESC,kind,sign LIMIT 20",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 370.2979,
+      "sqlite_materialized_ms": 1.079468,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND event_id>=2147483647 GROUP BY kind ORDER BY kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 334.0441,
+      "sqlite_materialized_ms": 0.577773,
+      "rows": 0
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 AND sign='-' GROUP BY complete ORDER BY complete",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 344.5056,
+      "sqlite_materialized_ms": 0.562858,
+      "rows": 0
+    },
+    {
+      "query": "SELECT kind,count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1 GROUP BY kind LIMIT 0",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 315.7879,
+      "sqlite_materialized_ms": 0.210126,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=1",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 322.7603,
+      "sqlite_materialized_ms": 0.520952,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 GROUP BY kind",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 126.5739,
+      "sqlite_materialized_ms": 0.185478,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 GROUP BY kind ORDER BY kind DESC LIMIT 4 OFFSET 1",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 126.6612,
+      "sqlite_materialized_ms": 0.353873,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),kind FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 AND complete=true AND event_id>=1 GROUP BY kind ORDER BY kind",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 173.4127,
+      "sqlite_materialized_ms": 1.389667,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign,count(*),sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 GROUP BY sign",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 144.0558,
+      "sqlite_materialized_ms": 0.183815,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign,count(*),sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 GROUP BY sign ORDER BY sign DESC LIMIT 4 OFFSET 1",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 133.5538,
+      "sqlite_materialized_ms": 0.214448,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),sign FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 AND complete=true AND event_id>=1 GROUP BY sign ORDER BY sign",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 133.126,
+      "sqlite_materialized_ms": 0.185428,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 GROUP BY complete",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 122.778,
+      "sqlite_materialized_ms": 0.216564,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 GROUP BY complete ORDER BY complete DESC LIMIT 4 OFFSET 1",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 128.2203,
+      "sqlite_materialized_ms": 0.191022,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 AND complete=true AND event_id>=1 GROUP BY complete ORDER BY complete",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 130.3861,
+      "sqlite_materialized_ms": 0.244674,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 GROUP BY sign, kind",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 128.6075,
+      "sqlite_materialized_ms": 0.183468,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 GROUP BY sign, kind ORDER BY sign DESC, kind ASC LIMIT 4 OFFSET 1",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 126.078,
+      "sqlite_materialized_ms": 0.200843,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),sign, kind FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 AND complete=true AND event_id>=1 GROUP BY sign, kind ORDER BY kind, sign",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 129.7502,
+      "sqlite_materialized_ms": 0.208975,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete, kind,count(*),sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 GROUP BY complete, kind",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 137.5394,
+      "sqlite_materialized_ms": 0.192202,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete, kind,count(*),sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 GROUP BY complete, kind ORDER BY complete DESC, kind ASC LIMIT 4 OFFSET 1",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 129.1409,
+      "sqlite_materialized_ms": 0.187634,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete, kind FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 AND complete=true AND event_id>=1 GROUP BY complete, kind ORDER BY kind, complete",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 124.877,
+      "sqlite_materialized_ms": 0.19338,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign, complete,count(*),sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 GROUP BY sign, complete",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 125.9747,
+      "sqlite_materialized_ms": 0.189154,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sign, complete,count(*),sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 GROUP BY sign, complete ORDER BY sign DESC, complete ASC LIMIT 4 OFFSET 1",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 126.0747,
+      "sqlite_materialized_ms": 0.185238,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),sign, complete FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 AND complete=true AND event_id>=1 GROUP BY sign, complete ORDER BY sign, complete",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 130.4815,
+      "sqlite_materialized_ms": 0.221966,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete, sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 GROUP BY complete, sign, kind",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 151.2071,
+      "sqlite_materialized_ms": 1.234023,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete, sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 GROUP BY complete, sign, kind ORDER BY complete DESC, sign ASC, kind DESC LIMIT 4 OFFSET 1",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 149.6592,
+      "sqlite_materialized_ms": 0.241594,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete, sign, kind FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 AND complete=true AND event_id>=1 GROUP BY complete, sign, kind ORDER BY kind, sign, complete",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 130.3405,
+      "sqlite_materialized_ms": 0.218571,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 136.8778,
+      "sqlite_materialized_ms": 0.286567,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 128.8815,
+      "sqlite_materialized_ms": 0.17824,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sum(event_id),count(*),sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 AND event_id<0",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 129.7912,
+      "sqlite_materialized_ms": 0.181959,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 LIMIT 0",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 133.2879,
+      "sqlite_materialized_ms": 0.177119,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 LIMIT 1 OFFSET 1",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 126.6737,
+      "sqlite_materialized_ms": 0.371063,
+      "rows": 0
+    },
+    {
+      "query": "SELECT COUNT(*),kind,kind,SUM(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 AND kind='O' GROUP BY kind ORDER BY kind",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 130.8869,
+      "sqlite_materialized_ms": 0.184271,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 GROUP BY kind,sign ORDER BY kind DESC,sign",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 148.8627,
+      "sqlite_materialized_ms": 0.186143,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 GROUP BY kind,sign,complete ORDER BY complete DESC,kind,sign LIMIT 20",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 134.3063,
+      "sqlite_materialized_ms": 0.234289,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 AND event_id>=2147483647 GROUP BY kind ORDER BY kind",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 133.6255,
+      "sqlite_materialized_ms": 0.19579,
+      "rows": 0
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 AND sign='-' GROUP BY complete ORDER BY complete",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 132.0769,
+      "sqlite_materialized_ms": 0.175432,
+      "rows": 0
+    },
+    {
+      "query": "SELECT kind,count(*) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432 GROUP BY kind LIMIT 0",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 127.877,
+      "sqlite_materialized_ms": 0.190411,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*) FROM proof_events WHERE subject='فعلي-نهائي-31' AND generation=16432",
+      "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+      "native_ms": 122.5124,
+      "sqlite_materialized_ms": 0.163473,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=16 GROUP BY kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 2704.7476,
+      "sqlite_materialized_ms": 1.032031,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=16 GROUP BY kind ORDER BY kind DESC LIMIT 4 OFFSET 1",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 2451.242,
+      "sqlite_materialized_ms": 0.672216,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=16 AND complete=true AND event_id>=1 GROUP BY kind ORDER BY kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 2562.3268,
+      "sqlite_materialized_ms": 1.385196,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete, sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=16 GROUP BY complete, sign, kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 2574.5116,
+      "sqlite_materialized_ms": 0.884806,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete, sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=16 GROUP BY complete, sign, kind ORDER BY complete DESC, sign ASC, kind DESC LIMIT 4 OFFSET 1",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 2405.575,
+      "sqlite_materialized_ms": 1.05892,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete, sign, kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=16 AND complete=true AND event_id>=1 GROUP BY complete, sign, kind ORDER BY kind, sign, complete",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 2533.1939,
+      "sqlite_materialized_ms": 1.508129,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=16",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 2387.4548,
+      "sqlite_materialized_ms": 1.011543,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=16",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 2455.6847,
+      "sqlite_materialized_ms": 0.68077,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sum(event_id),count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=16 AND event_id<0",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 3140.2241,
+      "sqlite_materialized_ms": 1.052122,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=16 LIMIT 0",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 2402.0386,
+      "sqlite_materialized_ms": 0.336994,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=16 LIMIT 1 OFFSET 1",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 2393.9175,
+      "sqlite_materialized_ms": 1.167631,
+      "rows": 0
+    },
+    {
+      "query": "SELECT COUNT(*),kind,kind,SUM(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=16 AND kind='O' GROUP BY kind ORDER BY kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 2746.1223,
+      "sqlite_materialized_ms": 0.726998,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=16 GROUP BY kind,sign ORDER BY kind DESC,sign",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 2378.866,
+      "sqlite_materialized_ms": 0.850149,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=16 GROUP BY kind,sign,complete ORDER BY complete DESC,kind,sign LIMIT 20",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 2582.6685,
+      "sqlite_materialized_ms": 0.889414,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=16 AND event_id>=2147483647 GROUP BY kind ORDER BY kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 2620.8087,
+      "sqlite_materialized_ms": 1.383192,
+      "rows": 0
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=16 AND sign='-' GROUP BY complete ORDER BY complete",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 2537.7551,
+      "sqlite_materialized_ms": 0.939191,
+      "rows": 0
+    },
+    {
+      "query": "SELECT kind,count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=16 GROUP BY kind LIMIT 0",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 2505.2052,
+      "sqlite_materialized_ms": 0.294882,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=16",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 2479.3111,
+      "sqlite_materialized_ms": 0.514135,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=32 GROUP BY kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 4879.7384,
+      "sqlite_materialized_ms": 1.566994,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=32 GROUP BY kind ORDER BY kind DESC LIMIT 4 OFFSET 1",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 4772.3993,
+      "sqlite_materialized_ms": 1.409861,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=32 AND complete=true AND event_id>=1 GROUP BY kind ORDER BY kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 4832.3762,
+      "sqlite_materialized_ms": 1.515974,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete, sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=32 GROUP BY complete, sign, kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 4827.3803,
+      "sqlite_materialized_ms": 1.366837,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete, sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=32 GROUP BY complete, sign, kind ORDER BY complete DESC, sign ASC, kind DESC LIMIT 4 OFFSET 1",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 4720.4485,
+      "sqlite_materialized_ms": 1.211575,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete, sign, kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=32 AND complete=true AND event_id>=1 GROUP BY complete, sign, kind ORDER BY kind, sign, complete",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 4695.7697,
+      "sqlite_materialized_ms": 1.21318,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=32",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 4816.7198,
+      "sqlite_materialized_ms": 1.032622,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=32",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 4963.1412,
+      "sqlite_materialized_ms": 0.86712,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sum(event_id),count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=32 AND event_id<0",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 4836.5074,
+      "sqlite_materialized_ms": 0.83872,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=32 LIMIT 0",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 5081.9749,
+      "sqlite_materialized_ms": 0.324327,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=32 LIMIT 1 OFFSET 1",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 5118.0454,
+      "sqlite_materialized_ms": 0.721568,
+      "rows": 0
+    },
+    {
+      "query": "SELECT COUNT(*),kind,kind,SUM(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=32 AND kind='O' GROUP BY kind ORDER BY kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 4860.8594,
+      "sqlite_materialized_ms": 2.031573,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=32 GROUP BY kind,sign ORDER BY kind DESC,sign",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 5003.3213,
+      "sqlite_materialized_ms": 1.962655,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=32 GROUP BY kind,sign,complete ORDER BY complete DESC,kind,sign LIMIT 20",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 4988.3775,
+      "sqlite_materialized_ms": 1.587307,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=32 AND event_id>=2147483647 GROUP BY kind ORDER BY kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 4845.248,
+      "sqlite_materialized_ms": 0.674266,
+      "rows": 0
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=32 AND sign='-' GROUP BY complete ORDER BY complete",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 5391.96,
+      "sqlite_materialized_ms": 0.64789,
+      "rows": 0
+    },
+    {
+      "query": "SELECT kind,count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=32 GROUP BY kind LIMIT 0",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 4991.9641,
+      "sqlite_materialized_ms": 0.215968,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=32",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 4874.0125,
+      "sqlite_materialized_ms": 0.702157,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=48 GROUP BY kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 7336.1179,
+      "sqlite_materialized_ms": 1.002659,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=48 GROUP BY kind ORDER BY kind DESC LIMIT 4 OFFSET 1",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 7407.9174,
+      "sqlite_materialized_ms": 1.57229,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=48 AND complete=true AND event_id>=1 GROUP BY kind ORDER BY kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 7427.2572,
+      "sqlite_materialized_ms": 1.535356,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete, sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=48 GROUP BY complete, sign, kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 7724.1686,
+      "sqlite_materialized_ms": 1.649337,
+      "rows": 1
+    },
+    {
+      "query": "SELECT complete, sign, kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=48 GROUP BY complete, sign, kind ORDER BY complete DESC, sign ASC, kind DESC LIMIT 4 OFFSET 1",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 7527.3384,
+      "sqlite_materialized_ms": 2.002538,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id),complete, sign, kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=48 AND complete=true AND event_id>=1 GROUP BY complete, sign, kind ORDER BY kind, sign, complete",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 7371.2362,
+      "sqlite_materialized_ms": 1.74388,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=48",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 8128.3957,
+      "sqlite_materialized_ms": 0.852369,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=48",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 7493.7604,
+      "sqlite_materialized_ms": 1.840594,
+      "rows": 1
+    },
+    {
+      "query": "SELECT sum(event_id),count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=48 AND event_id<0",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 7395.666,
+      "sqlite_materialized_ms": 0.589461,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=48 LIMIT 0",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 7648.2998,
+      "sqlite_materialized_ms": 0.534265,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=48 LIMIT 1 OFFSET 1",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 7491.1472,
+      "sqlite_materialized_ms": 0.876424,
+      "rows": 0
+    },
+    {
+      "query": "SELECT COUNT(*),kind,kind,SUM(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=48 AND kind='O' GROUP BY kind ORDER BY kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 7550.3008,
+      "sqlite_materialized_ms": 1.27802,
+      "rows": 1
+    },
+    {
+      "query": "SELECT count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=48 GROUP BY kind,sign ORDER BY kind DESC,sign",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 7378.0535,
+      "sqlite_materialized_ms": 1.650418,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=48 GROUP BY kind,sign,complete ORDER BY complete DESC,kind,sign LIMIT 20",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 7462.7654,
+      "sqlite_materialized_ms": 1.782362,
+      "rows": 1
+    },
+    {
+      "query": "SELECT kind,count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=48 AND event_id>=2147483647 GROUP BY kind ORDER BY kind",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 7501.7492,
+      "sqlite_materialized_ms": 0.579755,
+      "rows": 0
+    },
+    {
+      "query": "SELECT complete,count(*),sum(event_id) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=48 AND sign='-' GROUP BY complete ORDER BY complete",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 7416.0137,
+      "sqlite_materialized_ms": 1.037362,
+      "rows": 0
+    },
+    {
+      "query": "SELECT kind,count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=48 GROUP BY kind LIMIT 0",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 7334.7115,
+      "sqlite_materialized_ms": 0.451421,
+      "rows": 0
+    },
+    {
+      "query": "SELECT count(*) FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=48",
+      "head": "9366645b8cb9f7b55f96bddf90d7c7f737025713ff3056bc75dcdd812841f814",
+      "native_ms": 8550.799,
+      "sqlite_materialized_ms": 0.973139,
+      "rows": 1
+    }
+  ],
+  "syntax_rejections": 22,
+  "late_proof_rejections": 5,
+  "pin_source_rejections": 2,
+  "synthetic_sum_64": 6442450938,
+  "large_version_attempts": [
+    16,
+    32,
+    48
+  ],
+  "known_4225_source_full_closure_rejected_by_old_worker": true,
+  "legacy_differential": {
+    "sqlite_version": "3.55.0",
+    "materialized_proof_rows": 649,
+    "decision_partitions": 4,
+    "differential_queries": 56,
+    "differential_returned_rows": 725,
+    "differential_json_bytes": 172721,
+    "mixed_actual_events": 5,
+    "mixed_proof_types": [
+      "O",
+      "R",
+      "D",
+      "V"
+    ],
+    "mixed_proof_event_ids": [
+      581,
+      582,
+      583,
+      584,
+      585
+    ],
+    "native_rows_acceptance_queries": 6,
+    "native_rows_rejections": 6,
+    "additional_rejections": 20,
+    "pinned_source_rejections": 2,
+    "legacy_decisions_acceptance_and_rejections": 12,
+    "restored_source_match": true
+  },
+  "legacy_native": {
+    "decision_accept": 6,
+    "decision_reject": 6,
+    "proof_rows_accept": 6,
+    "proof_rows_reject": 6,
+    "authorization_rotation_pass": true
+  },
+  "native_aggregate_accept": 6,
+  "native_aggregate_reject": 6,
+  "authorization": {
+    "authorized_matches": true,
+    "reject_before_stage": [
+      "wrong-head",
+      "wrong-audience",
+      "expired",
+      "bad-syntax",
+      "changed-query",
+      "changed-signature"
+    ],
+    "expiry_after_engine_start": true
+  },
+  "synthetic_wide": {
+    "synthetic_proof_rows": 8192,
+    "rows": [
+      [
+        "+",
+        4096,
+        16777216
+      ],
+      [
+        "-",
+        4096,
+        16781312
+      ]
+    ],
+    "seconds": 1.1234309090032184,
+    "not_actual_proof_engine": true
+  },
+  "actual_larger_closure_attempt": {
+    "source_events": 4225,
+    "successful_real_proof_rows": [
+      64,
+      1024,
+      2048,
+      3072
+    ],
+    "generation_67_full_closure_legacy_worker": "rejected before SQL output: تجاوز مخزن تشغيل برهان"
+  },
+  "comparison_scope": "SQLite 3.55.0 materialized authenticated proof rows by exact pinned root; native end-to-end includes cryptographic proof; concurrent qualification and different data access; no speed-equivalence claim."
+}
