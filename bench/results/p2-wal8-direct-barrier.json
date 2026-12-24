@@ -1,0 +1,84 @@
+{
+  "actual_historical_barriers": 384,
+  "archive_base": 384,
+  "committed": 389,
+  "archived_pending_index": 325,
+  "pairs": [
+    {
+      "mode": "old",
+      "pair": 0,
+      "start_seconds": 1.1439674029970774,
+      "completion_seconds": 0.7361060030016233,
+      "start_authenticated_reads": 15,
+      "completion_authenticated_reads": 11,
+      "proof_sha256": "fb54c6a35bf31a8ee535e2ea31356b1fbdd02c54aa21971fbe9ea3b95930eb66",
+      "state_sha256": "2e18645e1b2a4b299912ceeedf213343b7629498a4da5a09ab858f4d670bc423",
+      "answer_bytes": 175208
+    },
+    {
+      "mode": "new",
+      "pair": 0,
+      "start_seconds": 0.9359726140028215,
+      "completion_seconds": 0.5740489119998529,
+      "start_authenticated_reads": 11,
+      "completion_authenticated_reads": 7,
+      "proof_sha256": "fb54c6a35bf31a8ee535e2ea31356b1fbdd02c54aa21971fbe9ea3b95930eb66",
+      "state_sha256": "2e18645e1b2a4b299912ceeedf213343b7629498a4da5a09ab858f4d670bc423",
+      "answer_bytes": 175208
+    },
+    {
+      "mode": "new",
+      "pair": 1,
+      "start_seconds": 1.0460989239945775,
+      "completion_seconds": 0.434140290999494,
+      "start_authenticated_reads": 11,
+      "completion_authenticated_reads": 7,
+      "proof_sha256": "fb54c6a35bf31a8ee535e2ea31356b1fbdd02c54aa21971fbe9ea3b95930eb66",
+      "state_sha256": "d3236e83a2438296df095e51306ea9a15148c47af5cd7040e4e8db67ef34023c",
+      "answer_bytes": 175208
+    },
+    {
+      "mode": "old",
+      "pair": 1,
+      "start_seconds": 1.0649002709978959,
+      "completion_seconds": 0.6180715910013532,
+      "start_authenticated_reads": 15,
+      "completion_authenticated_reads": 11,
+      "proof_sha256": "fb54c6a35bf31a8ee535e2ea31356b1fbdd02c54aa21971fbe9ea3b95930eb66",
+      "state_sha256": "d3236e83a2438296df095e51306ea9a15148c47af5cd7040e4e8db67ef34023c",
+      "answer_bytes": 175208
+    },
+    {
+      "mode": "old",
+      "pair": 2,
+      "start_seconds": 1.1290781809948385,
+      "completion_seconds": 0.7725121449984726,
+      "start_authenticated_reads": 15,
+      "completion_authenticated_reads": 11,
+      "proof_sha256": "fb54c6a35bf31a8ee535e2ea31356b1fbdd02c54aa21971fbe9ea3b95930eb66",
+      "state_sha256": "0e077f71d5bd1c174838e1ce34cdf7075f5629e7d4947a1d928f79ee47898f16",
+      "answer_bytes": 175208
+    },
+    {
+      "mode": "new",
+      "pair": 2,
+      "start_seconds": 0.9877314289988135,
+      "completion_seconds": 0.5147886470003868,
+      "start_authenticated_reads": 11,
+      "completion_authenticated_reads": 7,
+      "proof_sha256": "fb54c6a35bf31a8ee535e2ea31356b1fbdd02c54aa21971fbe9ea3b95930eb66",
+      "state_sha256": "0e077f71d5bd1c174838e1ce34cdf7075f5629e7d4947a1d928f79ee47898f16",
+      "answer_bytes": 175208
+    }
+  ],
+  "archived_duplicate_refused": true,
+  "pending_position_mismatch_refused": true,
+  "exact_proofs_and_state": true,
+  "native": {
+    "native_archive_exact_and_one_use": true,
+    "actual_archive_corruption_rejected": true,
+    "old_generic_barrier_idempotent": true
+  },
+  "regression_native": "dense PASS WAL8 sealed quorum read, exact streaming proof and one-use\nbinary PASS WAL8 sealed quorum read, exact streaming proof and one-use",
+  "scope": "single physical host; concurrent separate fixture build; no production claim"
+}
