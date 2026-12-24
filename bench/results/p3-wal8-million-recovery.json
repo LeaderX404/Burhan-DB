@@ -1,0 +1,166 @@
+{
+  "events": 1048624,
+  "synthetic_events": 1048576,
+  "prior_actual_commitments": 48,
+  "generations": 16432,
+  "segments": 528,
+  "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+  "old_wal7_head": "68399bdfe47a0eafd814d6c2dacc386c3a8603cf3d5ccb62a9e6e36d00b3c522",
+  "backup_wall_seconds_log": 45,
+  "restore_wall_seconds": 53.223,
+  "original_wal7_retained": true,
+  "redundant_generated_wal8_source_removed_before_restore": true,
+  "source_count": {
+    "files": 42799,
+    "bytes": 256838424,
+    "allocated_bytes": 358158336
+  },
+  "backup_count": {
+    "files": 41532,
+    "bytes": 250774018,
+    "allocated_bytes": 347766784
+  },
+  "restored_count": {
+    "files": 41532,
+    "bytes": 250774018,
+    "allocated_bytes": 347766784
+  },
+  "backup_and_restored_reachable_content_exact": 41531,
+  "all_original_segment_hashes_match": true,
+  "proofs": [
+    {
+      "subject": "موضوع-0",
+      "generation": 1,
+      "source_seconds": 0.203,
+      "backup_seconds": 0.194,
+      "sha256": "2f1bca03ecd51cf83000bc7c5690e2f57b3afb370fe7b2561a2661a3457783b5",
+      "restored_seconds": 0.252,
+      "exact": true
+    },
+    {
+      "subject": "فعلي-نهائي-31",
+      "generation": 16432,
+      "source_seconds": 0.141,
+      "backup_seconds": 0.133,
+      "sha256": "34e91fb3719449dcdc4797294899a84190037927f2c77cd58a6fcd1820dbaa28",
+      "restored_seconds": 0.164,
+      "exact": true
+    }
+  ],
+  "backup_health": {
+    "status": "verified",
+    "scope": "pinned-wal8",
+    "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+    "segments": 528,
+    "generation": 16432,
+    "events": 1048624,
+    "verified_segment_bytes": 84646734,
+    "verified_object_reads": 40857,
+    "verified_object_read_bytes": 160598832,
+    "authenticated_space_leaves": [
+      3944,
+      4096,
+      16385,
+      16432,
+      0,
+      0
+    ],
+    "elapsed_seconds": 21,
+    "elapsed_nanoseconds": 996864814,
+    "verifier_peak_rss_kib": 11776,
+    "child_peak_rss_kib": 388,
+    "min_available_percent": null,
+    "disk_gate": null,
+    "filesystems": {
+      "source": {
+        "device": 39,
+        "fragment_size": 4096,
+        "total_blocks": 1275805,
+        "free_blocks": 49320,
+        "available_blocks": 49320,
+        "total_inodes": 1275805,
+        "free_inodes": 679968
+      },
+      "objects": {
+        "device": 39,
+        "fragment_size": 4096,
+        "total_blocks": 1275805,
+        "free_blocks": 49320,
+        "available_blocks": 49320,
+        "total_inodes": 1275805,
+        "free_inodes": 679968
+      },
+      "tree": {
+        "device": 39,
+        "fragment_size": 4096,
+        "total_blocks": 1275805,
+        "free_blocks": 49320,
+        "available_blocks": 49320,
+        "total_inodes": 1275805,
+        "free_inodes": 679968
+      }
+    }
+  },
+  "restored_health": {
+    "status": "verified",
+    "scope": "pinned-wal8",
+    "head": "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+    "segments": 528,
+    "generation": 16432,
+    "events": 1048624,
+    "verified_segment_bytes": 84646734,
+    "verified_object_reads": 40857,
+    "verified_object_read_bytes": 160598832,
+    "authenticated_space_leaves": [
+      3944,
+      4096,
+      16385,
+      16432,
+      0,
+      0
+    ],
+    "elapsed_seconds": 24,
+    "elapsed_nanoseconds": 649141973,
+    "verifier_peak_rss_kib": 38948,
+    "child_peak_rss_kib": 388,
+    "min_available_percent": null,
+    "disk_gate": null,
+    "filesystems": {
+      "source": {
+        "device": 39,
+        "fragment_size": 4096,
+        "total_blocks": 1275805,
+        "free_blocks": 51812,
+        "available_blocks": 51812,
+        "total_inodes": 1275805,
+        "free_inodes": 681204
+      },
+      "objects": {
+        "device": 39,
+        "fragment_size": 4096,
+        "total_blocks": 1275805,
+        "free_blocks": 51812,
+        "available_blocks": 51812,
+        "total_inodes": 1275805,
+        "free_inodes": 681204
+      },
+      "tree": {
+        "device": 39,
+        "fragment_size": 4096,
+        "total_blocks": 1275805,
+        "free_blocks": 51812,
+        "available_blocks": 51812,
+        "total_inodes": 1275805,
+        "free_inodes": 681204
+      }
+    }
+  },
+  "scope": "local pinned verification; not production RTO/RPO",
+  "native_million_health_and_two_proofs_acceptance": true,
+  "read_only_snapshot_marker_matches": true,
+  "backup_time_log": [
+    "started 2026-12-24T16:12:26Z 6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+    "6c720c01f9a2de99afaedbe25abe3cb83f5872a8250cd2c11692ab44fe121c86",
+    "exit 0 2026-12-24T16:13:11Z"
+  ]
+}
