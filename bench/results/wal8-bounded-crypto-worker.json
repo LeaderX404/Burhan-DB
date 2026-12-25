@@ -1,0 +1,285 @@
+{
+  "base_commit": "b7f376cbea08a4f02d34c90ea8c593923f8388fd",
+  "environment": {
+    "qemu": "TCG, one guest, 1 vCPU, 1024 MiB, no NIC",
+    "client": "psql 17.12 Unix socket",
+    "fixture": "23 generations, 22 other events, 3 COUNTs/session",
+    "checkpoint": "same native SHA-256 from PR143 in both paths",
+    "policy_small_bytes": 225,
+    "policy_large_bytes": 3900225,
+    "large_policy_digests": 60000,
+    "qualification": "3 alternating sessions per path/size; no TPC or production claim"
+  },
+  "runs": [
+    {
+      "name": "small-plain-1",
+      "policy_bytes": 225,
+      "query_ms": [
+        1282.944,
+        1190.436,
+        1152.665
+      ],
+      "client_us": 3929361,
+      "results": [
+        22,
+        22,
+        22
+      ]
+    },
+    {
+      "name": "small-native-1",
+      "policy_bytes": 225,
+      "query_ms": [
+        1154.983,
+        1186.743,
+        1152.01
+      ],
+      "client_us": 3697694,
+      "results": [
+        22,
+        22,
+        22
+      ]
+    },
+    {
+      "name": "small-native-2",
+      "policy_bytes": 225,
+      "query_ms": [
+        1153.001,
+        1132.375,
+        1127.49
+      ],
+      "client_us": 3601414,
+      "results": [
+        22,
+        22,
+        22
+      ]
+    },
+    {
+      "name": "small-plain-2",
+      "policy_bytes": 225,
+      "query_ms": [
+        1142.961,
+        1155.009,
+        1091.882
+      ],
+      "client_us": 3590776,
+      "results": [
+        22,
+        22,
+        22
+      ]
+    },
+    {
+      "name": "small-plain-3",
+      "policy_bytes": 225,
+      "query_ms": [
+        1198.382,
+        1147.336,
+        1231.377
+      ],
+      "client_us": 3763074,
+      "results": [
+        22,
+        22,
+        22
+      ]
+    },
+    {
+      "name": "small-native-3",
+      "policy_bytes": 225,
+      "query_ms": [
+        1318.629,
+        1248.144,
+        1235.377
+      ],
+      "client_us": 4010805,
+      "results": [
+        22,
+        22,
+        22
+      ]
+    },
+    {
+      "name": "large-native-1",
+      "policy_bytes": 3900225,
+      "query_ms": [
+        1658.758,
+        1684.083,
+        1832.925
+      ],
+      "client_us": 5980624,
+      "results": [
+        22,
+        22,
+        22
+      ]
+    },
+    {
+      "name": "large-plain-1",
+      "policy_bytes": 3900225,
+      "query_ms": [
+        1715.968,
+        1780.251,
+        1705.798
+      ],
+      "client_us": 6014024,
+      "results": [
+        22,
+        22,
+        22
+      ]
+    },
+    {
+      "name": "large-plain-2",
+      "policy_bytes": 3900225,
+      "query_ms": [
+        1669.745,
+        2231.564,
+        1648.747
+      ],
+      "client_us": 6376014,
+      "results": [
+        22,
+        22,
+        22
+      ]
+    },
+    {
+      "name": "large-native-2",
+      "policy_bytes": 3900225,
+      "query_ms": [
+        1610.998,
+        1499.301,
+        1561.834
+      ],
+      "client_us": 5475069,
+      "results": [
+        22,
+        22,
+        22
+      ]
+    },
+    {
+      "name": "large-native-3",
+      "policy_bytes": 3900225,
+      "query_ms": [
+        1508.025,
+        1515.421,
+        1544.583
+      ],
+      "client_us": 5284249,
+      "results": [
+        22,
+        22,
+        22
+      ]
+    },
+    {
+      "name": "large-plain-3",
+      "policy_bytes": 3900225,
+      "query_ms": [
+        1517.126,
+        1498.825,
+        1455.941
+      ],
+      "client_us": 5186950,
+      "results": [
+        22,
+        22,
+        22
+      ]
+    }
+  ],
+  "summary": {
+    "small": {
+      "plain": {
+        "sessions": 3,
+        "first_ms": 1198.382,
+        "steady_ms": 1153.837,
+        "session_ms": 3763.074
+      },
+      "native": {
+        "sessions": 3,
+        "first_ms": 1154.983,
+        "steady_ms": 1169.3764999999999,
+        "session_ms": 3697.694
+      },
+      "delta_percent": {
+        "first_ms": -3.6214662770302053,
+        "steady_ms": 1.3467673510209728,
+        "session_ms": -1.7374093626646754
+      }
+    },
+    "large": {
+      "plain": {
+        "sessions": 3,
+        "first_ms": 1669.745,
+        "steady_ms": 1677.2725,
+        "session_ms": 6014.024
+      },
+      "native": {
+        "sessions": 3,
+        "first_ms": 1610.998,
+        "steady_ms": 1553.2085000000002,
+        "session_ms": 5475.069
+      },
+      "delta_percent": {
+        "first_ms": -3.5183216598941662,
+        "steady_ms": -7.396770649968913,
+        "session_ms": -8.961637000450944
+      }
+    }
+  },
+  "cross_update": {
+    "offered": 2,
+    "completed": 1,
+    "denied": 1,
+    "timeouts": 0,
+    "new_epoch": 8,
+    "actual_pg_worker": true,
+    "signed_policy_revokes_pg": true,
+    "direct_byte_parity": true
+  },
+  "total": {
+    "offered": 38,
+    "completed": 37,
+    "denied": 1,
+    "timeouts": 0
+  },
+  "fault_guest": {
+    "direct_pre_timeout_s": 30,
+    "http_403_timeout_s": 31,
+    "parent_kill_stopped_child_terminated": true,
+    "forced_pidfd_unavailable_large_signed_policy_bytes": 3900225,
+    "fallback_timeout_s": 30,
+    "fallback_retry_parity": true,
+    "actual_post_worker_policy_update_timeout_s": 39,
+    "post_epoch_before_retry": 7,
+    "post_epoch_after_successful_retry": 8,
+    "no_false_ack_and_retry_parity": true,
+    "pg_auth_timeout_s": 30,
+    "resp_auth_timeout_s": 30,
+    "pg_resp_no_data": true
+  },
+  "native_regression": {
+    "reference_hashes": 138,
+    "extra_seal_reference": 1,
+    "unsealed_rejected": true,
+    "policy_cases": 43,
+    "receipt_cases": 19,
+    "known_policy_cases": 19,
+    "durable_verifier_cases": 14,
+    "direct_parity": 11,
+    "direct_denials": 16,
+    "durable_parity": 12,
+    "durable_denials": 13,
+    "paged_aggregate_count": 480,
+    "paged_aggregate_sum": 115440
+  },
+  "transport_qualification": {
+    "http_resp": true,
+    "postgresql": true
+  }
+}
