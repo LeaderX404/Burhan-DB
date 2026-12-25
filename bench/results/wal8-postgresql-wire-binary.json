@@ -1,0 +1,41 @@
+{
+  "protocol": "PostgreSQL v3 binary Bind for text/int4/int8/bool, text OID25 result formats",
+  "client": "native Burhan frame client; actual psql17.12 text regression",
+  "environment": "fresh offline QEMU 10.0.13 Linux 6.12.122 x86_64 guest, no NIC",
+  "reconstructed_seed_sha256": "f35f71b8fcb29ff8908a5dad80ac323d0db5e39dfcee281314a5ff57b62d0255",
+  "source_archive_sha256": "49aa0785273ee97ba8c52b604fc0a5e8e032070aa0056d6c0b478a1a9af10d71",
+  "fixture_synthetic_events": 23,
+  "fixture_generations": 23,
+  "fixture_reproduced_byte_exact_segment_and_WAL3_anchors": true,
+  "fixture_WAL8_head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+  "binary_query_executions": 5,
+  "binary_tests": [
+    "int8 23, uniform binary result",
+    "UTF8 text in binary format with int8",
+    "int4 23, per-column binary/text formats",
+    "bool true, COUNT=1",
+    "bool false, COUNT=0",
+    "statement Describe format zero while portal binary"
+  ],
+  "negative_tests": [
+    "int8 negative",
+    "int8 high32 nonzero",
+    "int4 wrong length",
+    "int4 negative",
+    "invalid format code",
+    "result format count mismatch",
+    "invalid bool octet"
+  ],
+  "sync_recovery": true,
+  "psql_actual_simple_extended": true,
+  "named_metadata_and_malformed_native_regression": true,
+  "wrong_user_database_refusal": true,
+  "source_head_unchanged": true,
+  "clean_stages_and_sockets": true,
+  "server_binary_sha256": "7c2556d51772f514d69a27149b9488c4f39ce6d8f5198314d4631e93bf25c863",
+  "native_client_binary_sha256": "829df165a5af68f8a9461726fd1a6a8e04fa4b240116e77fb83d968f0cbdeca1",
+  "sql_binary_sha256": "56bcccee98cb0f80d233ec973a99bc4916a292659d68d6a33a246872a86684af",
+  "guest_log_sha256": "40e780c3884ac58eeafb4c821cf05a27d5b97d12453fb794a2f2a7d0f7c771c3",
+  "production_qualified": false,
+  "official_tpc": false
+}
