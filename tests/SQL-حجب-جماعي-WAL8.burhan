@@ -1,0 +1,331 @@
+# تأهيل اتحاد أثر بذور الحجب.
+دالة خدمة_آلة(رمز)
+    أرجع 0
+نهاية
+
+دالة حجم(أ)
+    اجعل ن = 0
+    طالما بايت(أ + ن) != 0
+        اجعل ن = ن + 1
+    نهاية
+    أرجع ن
+نهاية
+
+دالة ماثل(أ، ب، ن)
+    اجعل ف = 0
+    طالما ف < ن
+        إن بايت(أ + ف) != بايت(ب + ف)
+            أرجع 0
+        نهاية
+        اجعل ف = ف + 1
+    نهاية
+    أرجع 1
+نهاية
+
+دالة اكتب(واصف، أ، ن)
+    طالما ن > 0
+        اجعل ح = نداء(1، واصف، أ، ن)
+        إن ح == -4
+            تابع
+        نهاية
+        إن ح <= 0
+            نداء(60، 2، 0، 0)
+        نهاية
+        اجعل أ = أ + ح
+        اجعل ن = ن - ح
+    نهاية
+نهاية
+
+دالة اشترط(شرط، نصه)
+    إن ليس شرط
+        اكتب(2، نصه، حجم(نصه))
+        ضع_بايت(788529660، 10)
+        اكتب(2، 788529660، 1)
+        نداء(60، 1، 0، 0)
+    نهاية
+نهاية
+
+دالة مسار(قاعدة، اسم، خرج)
+    اجعل ن = حجم(قاعدة)
+    اشترط(ن + حجم(اسم) < 1023، "مسار اختبار طويل.")
+    انسخ(خرج، قاعدة، ن)
+    ضع_بايت(خرج + ن، 47)
+    انسخ(خرج + ن + 1، اسم، حجم(اسم) + 1)
+نهاية
+
+دالة عينة(مسار، نصه)
+    اجعل واصف = نداء(2، مسار، 193، 384)
+    اشترط(واصف >= 0، "تعذر إنشاء طلب الاختبار.")
+    اجعل ف = 0
+    طالما ف < حجم(نصه)
+        اجعل ح = بايت(نصه + ف)
+        إن ح == 94
+            اجعل ح = 34
+        وإلا إن ح == 126
+            اجعل ح = 10
+        نهاية
+        ضع_بايت(789577728 + ف، ح)
+        اجعل ف = ف + 1
+    نهاية
+    اكتب(واصف، 789577728، ف)
+    نداء(3، واصف، 0، 0)
+نهاية
+
+دالة محتوى(مسار، خرج)
+    اجعل واصف = نداء(2، مسار، 0، 0)
+    اشترط(واصف >= 0، "تعذر فتح سجل اختبار المعاملات.")
+    اجعل ن = 0
+    طالما ن < 65536
+        اجعل ح = نداء(0، واصف، خرج + ن، 65536 - ن)
+        إن ح == -4
+            تابع
+        نهاية
+        اشترط(ح >= 0، "تعذرت قراءة سجل اختبار المعاملات.")
+        إن ح == 0
+            نداء(3، واصف، 0، 0)
+            أرجع ن
+        نهاية
+        اجعل ن = ن + ح
+    نهاية
+    اشترط(0، "سجل اختبار أكبر من الحد.")
+    أرجع 0
+نهاية
+
+دالة نفذ_أداة(برنامج، وسيط1، وسيط2، وسيط3، وسيط4، وسيط5، وسيط6، وسيط7، وسيط8، وسيط9، وسيط10، وسيط11، وسيط12، وسيط13، وسيط14، وسيط15، وسيط16)
+    ضع(788530176، برنامج)
+    ضع(788530184، وسيط1)
+    ضع(788530192، وسيط2)
+    ضع(788530200، وسيط3)
+    ضع(788530208، وسيط4)
+    ضع(788530216، وسيط5)
+    ضع(788530224، وسيط6)
+    ضع(788530232، وسيط7)
+    ضع(788530240، وسيط8)
+    ضع(788530248، وسيط9)
+    ضع(788530256، وسيط10)
+    ضع(788530264، وسيط11)
+    ضع(788530272، وسيط12)
+    ضع(788530280، وسيط13)
+    ضع(788530288، وسيط14)
+    ضع(788530296، وسيط15)
+    ضع(788530304، وسيط16)
+    ضع(788530312، 0)
+    اجعل ح = نداء(57، 0، 0، 0)
+    اشترط(ح >= 0، "فشل بدء أداة الشهادة.")
+    إن ح == 0
+        اجعل واصف = نداء(2، "reply"، 577، 384)
+        إن واصف < 0 أو نداء(33، واصف، 1، 0) < 0
+            نداء(60، 126، 0، 0)
+        نهاية
+        نداء(3، واصف، 0، 0)
+        نداء(59، برنامج، 788530176، 788529640)
+        نداء(60، 126، 0، 0)
+    نهاية
+    اجعل ع = -4
+    طالما ع == -4
+        اجعل ع = نداء_أربعة(61، ح، 788529632، 0، 0)
+    نهاية
+    اشترط(ع == ح، "تعذر انتظار أداة الشهادة.")
+    أرجع كلمة(788529632)
+نهاية
+
+
+
+
+دالة استعلم_عامل(وسائط، عامل، اسم_مرحلة، طلب، متوقع)
+    مسار(كلمة(وسائط + 40)، اسم_مرحلة، 788540000)
+    مسار(كلمة(وسائط + 40)، "query.sql"، 788541024)
+    نداء(87، 788541024، 0، 0)
+    عينة(788541024، طلب)
+    اجعل ح = نفذ_أداة(كلمة(وسائط + 8)، "--summary-aggregate"، عامل، كلمة(وسائط + 16)، كلمة(وسائط + 20)، كلمة(وسائط + 24)، كلمة(وسائط + 28)، كلمة(وسائط + 32)، كلمة(وسائط + 36)، 788540000، 788541024، 0، 0، 0، 0، 0، 0)
+    اجعل ن = محتوى("reply"، 790000000)
+    إن متوقع == 0
+        اشترط(ح != 0 و ن == 0، "رفض SQL أعاد نتيجة أو نجاحًا.")
+        اشترط(نداء(2، 788540000، 720896، 0) == -2، "تعليمة SQL مرفوضة بدأت مرحلة.")
+    وإلا إن متوقع == -1
+        اشترط(ح != 0 و ن == 0، "فشل ذراع المجموعات أعاد نتيجة أو نجاحًا.")
+    وإلا
+        اشترط(ح == 0، "فشل SQL المدعوم.")
+        اجعل ف = 0
+        طالما ف < حجم(متوقع)
+            اجعل ج = بايت(متوقع + ف)
+            إن ج == 94
+                اجعل ج = 34
+            نهاية
+            اشترط(بايت(790000000 + ف) == ج، "نتيجة SQL مخالفة.")
+            اجعل ف = ف + 1
+        نهاية
+        اشترط(ن == ف + 1 و بايت(790000000 + ف) == 10، "خرج SQL غير كامل.")
+    نهاية
+نهاية
+
+دالة استعلم(وسائط، اسم_مرحلة، طلب، متوقع)
+    استعلم_عامل(وسائط، كلمة(وسائط + 12)، اسم_مرحلة، طلب، متوقع)
+نهاية
+
+دالة اختبر_جماعي_حقيقي(وسائط)
+    اشترط(نداء(80، كلمة(وسائط + 40)، 0، 0) == 0، "تعذر دخول المختبر.")
+    استعلم(وسائط، "actual-0"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (11,15)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[^متناقض^,^صحيح^,[13,18,69,70,71,72],[],[19,21],[],[11,15],[]]]}")
+    استعلم(وسائط، "actual-1"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (11,15)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-2"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (11,15) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-3"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (15,11)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[^متناقض^,^صحيح^,[13,18,69,70,71,72],[],[19,21],[],[11,15],[]]]}")
+    استعلم(وسائط، "actual-4"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (15,11)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-5"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (15,11) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-6"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (7,11,15)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[^متناقض^,^مجهول^,[],[],[],[13,18,69,70,71,72],[11,15],[19,21]]]}")
+    استعلم(وسائط، "actual-7"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (7,11,15)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-8"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (7,11,15) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-9"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (15,7,11)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[^متناقض^,^مجهول^,[],[],[],[13,18,69,70,71,72],[11,15],[19,21]]]}")
+    استعلم(وسائط، "actual-10"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (15,7,11)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-11"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (15,7,11) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-12"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (9,20)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[^متناقض^,^متناقض^,[18],[11,15],[19,21],[13,69,70,71,72],[],[]]]}")
+    استعلم(وسائط، "actual-13"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (9,20)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-14"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (9,20) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-15"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (20,9)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[^متناقض^,^متناقض^,[18],[11,15],[19,21],[13,69,70,71,72],[],[]]]}")
+    استعلم(وسائط، "actual-16"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (20,9)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-17"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (20,9) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-18"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (14,11)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[^متناقض^,^متناقض^,[13,18,69,70,71,72],[15],[19,21],[],[11],[]]]}")
+    استعلم(وسائط، "actual-19"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (14,11)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-20"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (14,11) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-21"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (7,9)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[^متناقض^,^باطل^,[],[11,15],[],[13,18,69,70,71,72],[],[19,21]]]}")
+    استعلم(وسائط، "actual-22"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (7,9)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-23"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (7,9) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-24"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (11,2147483647)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-25"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (11,2147483647)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-26"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (11,2147483647) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-27"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (2147483647,11)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-28"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (2147483647,11)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-29"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (2147483647,11) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-30"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (9)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[^متناقض^,^متناقض^,[18,69,72],[11,15],[19,21],[13,70,71],[],[]]]}")
+    استعلم(وسائط، "actual-31"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (9)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-32"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (9) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-33"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (7)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[^متناقض^,^باطل^,[],[11,15],[],[13,18,69,70,71,72],[],[19,21]]]}")
+    استعلم(وسائط، "actual-34"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (7)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-35"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (7) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-36"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=7 AND seed IN (14,11)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[^متناقض^,^متناقض^,[13,18,69],[15],[19,21],[14],[11],[]]]}")
+    استعلم(وسائط، "actual-37"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=7 AND seed IN (14,11)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-38"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=7 AND seed IN (14,11) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-39"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=7 AND seed IN (70,9)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-40"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=7 AND seed IN (70,9)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-41"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=7 AND seed IN (70,9) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-42"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-دليل' AND generation=8 AND seed IN (7,11)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-43"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='اختبار-دليل' AND generation=8 AND seed IN (7,11)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-44"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-دليل' AND generation=8 AND seed IN (7,11) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-45"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-دليل' AND generation=8 AND seed IN (7)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[^صحيح^,^مجهول^,[],[],[],[7],[],[]]]}")
+    استعلم(وسائط، "actual-46"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='اختبار-دليل' AND generation=8 AND seed IN (7)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-47"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-دليل' AND generation=8 AND seed IN (7) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-48"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='unknown' AND generation=8 AND seed IN (7,11)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-49"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='unknown' AND generation=8 AND seed IN (7,11)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-50"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='unknown' AND generation=8 AND seed IN (7,11) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    اجعل تقرير = "PASS actual collective withholding (51 accept)"
+    اكتب(1، تقرير، حجم(تقرير))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
+دالة اختبر_حالات_جماعي(وسائط)
+    اشترط(نداء(80، كلمة(وسائط + 40)، 0، 0) == 0، "تعذر دخول المختبر.")
+    استعلم(وسائط، "actual-0"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='حجب-معلق' AND generation=10 AND seed IN (74,76)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[^صحيح^,^مجهول^,[],[],[],[76],[],[75]]]}")
+    استعلم(وسائط، "actual-1"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='حجب-معلق' AND generation=10 AND seed IN (74,76)"، "{^columns^:[^count^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-2"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='حجب-معلق' AND generation=10 AND seed IN (74,76) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-3"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='حجب-معلق' AND generation=10 AND seed IN (76,74)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[^صحيح^,^مجهول^,[],[],[],[76],[],[75]]]}")
+    استعلم(وسائط، "actual-4"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='حجب-معلق' AND generation=10 AND seed IN (76,74)"، "{^columns^:[^count^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-5"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='حجب-معلق' AND generation=10 AND seed IN (76,74) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-6"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='حجب-معلق' AND generation=10 AND seed IN (75,76)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[^صحيح^,^مجهول^,[],[],[],[76],[],[75]]]}")
+    استعلم(وسائط، "actual-7"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='حجب-معلق' AND generation=10 AND seed IN (75,76)"، "{^columns^:[^count^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-8"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='حجب-معلق' AND generation=10 AND seed IN (75,76) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-9"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='حجب-معلق' AND generation=10 AND seed IN (74,75)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[^صحيح^,^صحيح^,[76],[],[],[],[],[75]]]}")
+    استعلم(وسائط، "actual-10"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='حجب-معلق' AND generation=10 AND seed IN (74,75)"، "{^columns^:[^count^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-11"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='حجب-معلق' AND generation=10 AND seed IN (74,75) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-12"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='حجب-معلق' AND generation=10 AND seed IN (76,73)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-13"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='حجب-معلق' AND generation=10 AND seed IN (76,73)"، "{^columns^:[^count^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-14"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='حجب-معلق' AND generation=10 AND seed IN (76,73) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-15"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='حجب-معلق' AND generation=9 AND seed IN (74,75)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[^معلّق^,^مجهول^,[],[],[],[],[],[75]]]}")
+    استعلم(وسائط، "actual-16"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='حجب-معلق' AND generation=9 AND seed IN (74,75)"، "{^columns^:[^count^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-17"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='حجب-معلق' AND generation=9 AND seed IN (74,75) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-18"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='حجب-معلق' AND generation=9 AND seed IN (74,76)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-19"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='حجب-معلق' AND generation=9 AND seed IN (74,76)"، "{^columns^:[^count^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-20"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='حجب-معلق' AND generation=9 AND seed IN (74,76) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-21"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='حجب-باطل' AND generation=9 AND seed IN (73,74)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-22"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='حجب-باطل' AND generation=9 AND seed IN (73,74)"، "{^columns^:[^count^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-23"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='حجب-باطل' AND generation=9 AND seed IN (73,74) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-24"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='حجب-باطل' AND generation=9 AND seed IN (73)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[^باطل^,^مجهول^,[],[],[],[],[73],[]]]}")
+    استعلم(وسائط، "actual-25"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='حجب-باطل' AND generation=9 AND seed IN (73)"، "{^columns^:[^count^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-26"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='حجب-باطل' AND generation=9 AND seed IN (73) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    اجعل تقرير = "PASS actual collective withholding (27 accept)"
+    اكتب(1، تقرير، حجم(تقرير))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
+دالة مدخل(وسائط)
+    إن كلمة(وسائط) == 12 و ماثل(كلمة(وسائط + 48)، "impact"، 7)
+        اختبر_جماعي_حقيقي(وسائط)
+    نهاية
+    إن كلمة(وسائط) == 12 و ماثل(كلمة(وسائط + 48)، "states"، 7)
+        اختبر_حالات_جماعي(وسائط)
+    نهاية
+    اشترط(كلمة(وسائط) == 11، "اختبار /sql /index /source /objects /tree /radix head /bucket /lab /عامل")
+    اشترط(نداء(80، كلمة(وسائط + 40)، 0، 0) == 0، "تعذر دخول المختبر.")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-0"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-mixed' AND generation=1 AND seed IN (1,2)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[^متناقض^,^معلّق^,[],[],[3],[1],[2],[]]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-1"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='withhold-mixed' AND generation=1 AND seed IN (1,2)"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-2"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-mixed' AND generation=1 AND seed IN (1,2) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-3"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-mixed' AND generation=1 AND seed IN (2,1)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[^متناقض^,^معلّق^,[],[],[3],[1],[2],[]]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-4"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='withhold-mixed' AND generation=1 AND seed IN (2,1)"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-5"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-mixed' AND generation=1 AND seed IN (2,1) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-6"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-mixed' AND generation=1 AND seed IN (3,1,2)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[^متناقض^,^مجهول^,[],[],[],[1],[2],[3]]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-7"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='withhold-mixed' AND generation=1 AND seed IN (3,1,2)"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-8"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-mixed' AND generation=1 AND seed IN (3,1,2) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-9"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-mixed' AND generation=1 AND seed IN (1,3)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[^متناقض^,^باطل^,[],[2],[],[1],[],[3]]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-10"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='withhold-mixed' AND generation=1 AND seed IN (1,3)"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-11"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-mixed' AND generation=1 AND seed IN (1,3) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-12"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-replaced' AND generation=1 AND seed IN (1,2)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[^صحيح^,^مجهول^,[],[],[],[2],[],[]]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-13"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='withhold-replaced' AND generation=1 AND seed IN (1,2)"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-14"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-replaced' AND generation=1 AND seed IN (1,2) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-15"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-mixed' AND generation=1 AND seed IN (1,2147483647)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-16"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='withhold-mixed' AND generation=1 AND seed IN (1,2147483647)"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[0]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-17"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-mixed' AND generation=1 AND seed IN (1,2147483647) LIMIT 0"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-18"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='collective-chain' AND generation=65536 AND seed IN (32768,16384)"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-19"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='collective-chain' AND generation=65536 AND seed IN (32768,16384) LIMIT 0"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-20"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='collective-diamond' AND generation=65536 AND seed IN (16384,32768)"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-21"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='collective-diamond' AND generation=65536 AND seed IN (16384,32768) LIMIT 0"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-22"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='collective-chain' AND generation=65536 AND seed IN (1,65536,65537)"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[0]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-23"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='collective-chain' AND generation=65536 AND seed IN (1,65536,65537) LIMIT 0"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-24"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='withhold-wide' AND generation=65536 AND seed IN (65536,32768,1)"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-25"، "SELECT COUNT(*) FROM proof_withholding WHERE subject='withhold-wide' AND generation=65536 AND seed IN (65536,32768,1) LIMIT 0"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-0"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-bad-duplicate' AND generation=65536 AND seed IN (1,2) LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-1"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-bad-duplicate' AND generation=65536 AND seed IN (1,2147483647) LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-2"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-bad-missing' AND generation=65536 AND seed IN (1,2) LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-3"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-bad-missing' AND generation=65536 AND seed IN (1,2147483647) LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-4"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-bad-state' AND generation=65536 AND seed IN (1,2) LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-5"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-bad-state' AND generation=65536 AND seed IN (1,2147483647) LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-6"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-bad-replaced' AND generation=65536 AND seed IN (1,2) LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-7"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-bad-replaced' AND generation=65536 AND seed IN (1,2147483647) LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-8"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-bad-omitted' AND generation=65536 AND seed IN (1,2) LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-9"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-bad-omitted' AND generation=65536 AND seed IN (1,2147483647) LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-10"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-wide-bad' AND generation=65536 AND seed IN (1,2) LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-11"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='withhold-wide-bad' AND generation=65536 AND seed IN (1,2147483647) LIMIT 0"، -1)
+    استعلم(وسائط، "reject-syntax-12"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='other' AND generation=1 AND seed IN ()"، 0)
+    استعلم(وسائط، "reject-syntax-13"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='other' AND generation=1 AND seed IN (0,1)"، 0)
+    استعلم(وسائط، "reject-syntax-14"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='other' AND generation=1 AND seed IN (-1,2)"، 0)
+    استعلم(وسائط، "reject-syntax-15"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='other' AND generation=1 AND seed IN (2147483648,1)"، 0)
+    استعلم(وسائط، "reject-syntax-16"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='other' AND generation=1 AND seed IN (1,1)"، 0)
+    استعلم(وسائط، "reject-syntax-17"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='other' AND generation=1 AND seed IN (4,2,4)"، 0)
+    استعلم(وسائط، "reject-syntax-18"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='other' AND generation=1 AND seed IN (1,2,1) LIMIT 0"، 0)
+    استعلم(وسائط، "reject-syntax-19"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='other' AND generation=1 AND seed IN (1,)"، 0)
+    استعلم(وسائط، "reject-syntax-20"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='other' AND generation=1 AND seed IN (,1)"، 0)
+    استعلم(وسائط، "reject-syntax-21"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='other' AND generation=1 AND seed IN (1,,2)"، 0)
+    استعلم(وسائط، "reject-syntax-22"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='other' AND generation=1 AND seed IN (1 2)"، 0)
+    استعلم(وسائط، "reject-syntax-23"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='other' AND generation=1 AND seed IN (1,2"، 0)
+    استعلم(وسائط، "reject-syntax-24"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='other' AND generation=1 AND seed IN (1,2))"، 0)
+    استعلم(وسائط، "reject-syntax-25"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='other' AND generation=1 AND seed IN (1,2) AND seed=3"، 0)
+    استعلم(وسائط، "reject-syntax-26"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='other' AND generation=1 AND seed IN (1,2); DELETE FROM decisions"، 0)
+    استعلم(وسائط، "reject-syntax-27"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='other' AND generation=1 AND seed IN (1,2147483647,1)"، 0)
+    استعلم(وسائط، "reject-syntax-28"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='other' AND generation=1 AND seed IN (1) ORDER BY event_id"، 0)
+    استعلم(وسائط، "reject-syntax-29"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='other' AND generation=1 AND seed IN (+1,2)"، 0)
+    استعلم(وسائط، "reject-syntax-30"، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='other' AND generation=1 AND seed IN (1.0,2)"، 0)
+    اجعل تقرير = "PASS collective synthetic (26 accept, 31 refuse)"
+    اكتب(1، تقرير، حجم(تقرير))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
