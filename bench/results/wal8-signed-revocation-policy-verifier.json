@@ -1,0 +1,49 @@
+{
+  "interface": "standalone revocation policy verifier, wire enforcement not activated",
+  "domain": "BURHAN-REVOCATION-POLICY/1",
+  "environment": "native host and offline QEMU Linux 6.12.122 with OpenSSL 3.5.10, ephemeral Ed25519 keys",
+  "test_cases": {
+    "total": 43,
+    "accepted": 15,
+    "refused": 28,
+    "all_stdout_empty": true,
+    "actual_capability_domains": 9,
+    "individual_revocation": true,
+    "different_capability_not_revoked": true,
+    "bulk_not_before_floor": true,
+    "epoch_below_external_floor_refused": true,
+    "zero_external_floor_refused": true,
+    "expired_future_zero_window_refused": true,
+    "wrong_audience_pin_signer_domain_refused": true,
+    "missing_policy_signature_refused": true,
+    "tamper_refused": true,
+    "duplicate_unsorted_malformed_refused_even_when_signed": true,
+    "policy_public_key_reused_from_authenticated_capability_bytes": true
+  },
+  "large_authenticated_policy": {
+    "accepted_entries": 60000,
+    "accepted_policy_bytes": 3900225,
+    "late_invalid_digest_refused": true,
+    "oversized_entries": 65000,
+    "oversized_policy_bytes": 4225225,
+    "maximum_policy_bytes": 4194304,
+    "oversized_refused_without_truncation": true
+  },
+  "regression": {
+    "template_verifier_29_cases": true,
+    "signed_Query": true,
+    "signed_Bound": true,
+    "signed_dual_Template_psql_and_usql": true,
+    "signed_HTTP": true,
+    "signed_RESP2": true,
+    "signed_SQL": true,
+    "unsigned_PostgreSQL": true
+  },
+  "limitations": {
+    "trusted_external_minimum_epoch_required": true,
+    "observed_epoch_persistence": false,
+    "same_epoch_split_policy_detection": false,
+    "automatic_wire_enforcement": false,
+    "production_certification": false
+  }
+}
