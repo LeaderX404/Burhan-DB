@@ -1,0 +1,150 @@
+{
+  "local_final": {
+    "pre_vote_no_term_or_vote_change": true,
+    "isolated_repeated_pre_vote_no_term_growth": true,
+    "stale_prevote_does_not_disrupt_leader": true,
+    "fresh_contact_rejects_pre_vote": true,
+    "leader_failover_via_prevote": true
+  },
+  "signed_final": {
+    "signed_prevote_request_and_response": true,
+    "invalid_signature_no_mutation": true,
+    "wrong_round_signed_reply_no_mutation": true,
+    "vote_term_unchanged_until_real_campaign": true,
+    "signed_real_election": true
+  },
+  "cancel_final": {
+    "real_same_term_vote_cancels_ready_prevote": true,
+    "explicit_resume_cancels_round": true,
+    "no_election_after_reset": true
+  },
+  "legacy_final": {
+    "three_ticks_preserved_pending_sequence": true,
+    "late_valid_response_accepted": true,
+    "six_invalid_busy_requests_no_mutation": true,
+    "unblocked_peer_next_sequence": true
+  },
+  "joint_local_final": {
+    "joint_old_only_pre_vote_refused": true,
+    "joint_real_vote_old_only_refused": true,
+    "joint_both_majorities_elect": true
+  },
+  "prototype_four_qemu": {
+    "four_continuous_schedulers": true,
+    "pre_vote_no_stale_term_growth": true,
+    "all_peers_same_term_after_heal": true,
+    "learner_initial_election_refused": true,
+    "learner_matched_before_joint": true,
+    "old_only_majority_joint_not_committed": true,
+    "joint_committed_with_both_majorities": true,
+    "final_committed": true,
+    "removed_election_refused": true,
+    "new_only_majority_write_and_read": true,
+    "exact_heads_receipts_after_heal": true,
+    "all_four_stopped_clean": true,
+    "initial_election_seconds": 97.38969246999477,
+    "joint_commit_seconds_from_partition": 47.65802869899926,
+    "final_commit_seconds_from_partition": 155.62483848899865,
+    "new_write_seconds": 76.27833959900454,
+    "new_read_seconds": 152.16666603400517,
+    "network": {
+      "frames": 1784,
+      "dropped": 1135
+    },
+    "single_physical_host": true,
+    "native_scheduler_logs": {
+      "11": {
+        "lines": 119,
+        "mode": "all"
+      },
+      "23": {
+        "lines": 19,
+        "mode": "partial"
+      },
+      "37": {
+        "lines": 3,
+        "mode": "idle"
+      },
+      "59": {
+        "lines": 3,
+        "mode": "idle"
+      }
+    },
+    "receipt_b_sha256": "ccaa431b3e19be9c3bf47d44d5b55389372875e9c7691b0e30f1f59a5f2bb40c",
+    "head_b_sha256": "4e1ea5878270ba344e03af091a20e6d20e6b412a6c722162b27789ee89971a92"
+  },
+  "build_regression_binaries": 28,
+  "binary_bytes": {
+    "logic-prevote": 362799,
+    "logic-prevote-final": 363062,
+    "parser-prevote": 303632
+  },
+  "native_trace_checks": {
+    "signed_final": true,
+    "joint_local_final": true,
+    "prototype_scheduler_all_four": true,
+    "partial_requires_attempt": true,
+    "strict_requires_each_peer": true,
+    "final_scheduler_all_four": true
+  },
+  "production_qualified": false,
+  "official_tpc": false,
+  "final_four_qemu": {
+    "four_continuous_schedulers": true,
+    "pre_vote_no_stale_term_growth": true,
+    "all_peers_same_term_after_heal": true,
+    "learner_initial_election_refused": true,
+    "learner_matched_before_joint": true,
+    "old_only_majority_joint_not_committed": true,
+    "joint_committed_with_both_majorities": true,
+    "final_committed": true,
+    "removed_election_refused": true,
+    "new_only_majority_write_and_read": true,
+    "exact_heads_receipts_after_heal": true,
+    "exact_proofs_after_heal": true,
+    "proof_sha256": "b6ad8dcd0a9a8c493c07db378d922efaff07d77f3c5e0092eab8dc9a18ae3a2e",
+    "native_final_binary": true,
+    "all_four_stopped_clean": true,
+    "initial_election_seconds": 100.32183588400221,
+    "joint_commit_seconds_from_partition": 45.300746540000546,
+    "final_commit_seconds_from_partition": 128.66563246199803,
+    "new_write_seconds": 41.94013000200357,
+    "new_read_seconds": 128.26010336600302,
+    "network": {
+      "frames": 2655,
+      "dropped": 1045
+    },
+    "single_physical_host": true,
+    "native_scheduler_logs": {
+      "11": {
+        "lines": 157,
+        "mode": "all",
+        "peers": [
+          "23",
+          "37",
+          "59"
+        ]
+      },
+      "23": {
+        "lines": 15,
+        "mode": "partial",
+        "peers": [
+          "11",
+          "37"
+        ]
+      },
+      "37": {
+        "lines": 3,
+        "mode": "idle",
+        "peers": []
+      },
+      "59": {
+        "lines": 3,
+        "mode": "idle",
+        "peers": []
+      }
+    },
+    "head_b_sha256": "4e1ea5878270ba344e03af091a20e6d20e6b412a6c722162b27789ee89971a92",
+    "receipt_b_sha256": "ccaa431b3e19be9c3bf47d44d5b55389372875e9c7691b0e30f1f59a5f2bb40c"
+  }
+}
