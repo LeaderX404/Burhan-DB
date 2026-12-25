@@ -1,0 +1,33 @@
+{
+  "protocol": "PostgreSQL v3 named prepared statements, one unnamed portal",
+  "client": "native Burhan protocol client; psql 17.12 regression",
+  "test_environment": "offline single QEMU Linux x86_64 guest, no NIC",
+  "named_slots": 8,
+  "unnamed_slots": 1,
+  "name_length_bytes": 63,
+  "native_named_tests": [
+    "two independently prepared subject and count queries",
+    "reuse across Sync",
+    "retention across simple Query",
+    "duplicate name refused without replacement",
+    "close name and rebind refusal",
+    "reuse closed slot",
+    "all eight slots occupied",
+    "ninth slot refused without mutation",
+    "capacity recovered by closing one slot",
+    "new connection cannot bind existing prior-session name",
+    "same name can be prepared independently after reconnect"
+  ],
+  "actual_named_executions": 8,
+  "psql_simple_and_extended_regression": true,
+  "wrong_pin_no_rows": true,
+  "peer_uid_refusal": true,
+  "old_pinned_root_unchanged": true,
+  "clean_stages_and_sockets": true,
+  "server_binary_sha256": "5e4c1bfb7dd312dcbba83ad653b71ec5614c4fda8c75bcadc7fbbdc3b41d3d9e",
+  "native_client_binary_sha256": "36ac0bb8eca9dcc39a95b95839a4653bbea0f12b78f581078dbce4eed4481e42",
+  "guest_log_sha256": "87e43af733afd0fd062a06ebde1df0802d23555366b5e276690fb15e4785785c",
+  "statement_description_supported": false,
+  "production_qualified": false,
+  "official_tpc": false
+}
