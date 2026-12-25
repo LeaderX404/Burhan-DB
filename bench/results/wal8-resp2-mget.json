@@ -1,0 +1,130 @@
+{
+  "interface": "native RESP2 MGET local Unix socket, unified WAL8 proof pipeline",
+  "environment": "QEMU 10.0.13 Linux 6.12.122 no NIC; actual redis-cli 8.0.2 and native Burhan",
+  "max_keys_per_mget": 7,
+  "ordered_duplicate_key_results": [
+    {
+      "fixture": "main",
+      "generation": 22,
+      "event_ceiling": 22,
+      "state": "مجهول",
+      "sha256": "7b60d12dbd78b5aa594ca24f1a8d8884aa9bfdb81832720f2310fb13bd1b876c",
+      "byte_exact": true
+    },
+    {
+      "fixture": "main",
+      "generation": 23,
+      "event_ceiling": 23,
+      "state": "صحيح",
+      "sha256": "09156791307befdf9c095dea471d4c2b71fdebdfa145bffa99b641c926b0d0ab",
+      "byte_exact": true
+    },
+    {
+      "fixture": "main",
+      "generation": 22,
+      "event_ceiling": 22,
+      "state": "مجهول",
+      "sha256": "7b60d12dbd78b5aa594ca24f1a8d8884aa9bfdb81832720f2310fb13bd1b876c",
+      "byte_exact": true
+    },
+    {
+      "fixture": "multi",
+      "generation": 2,
+      "event_ceiling": 4,
+      "state": "مجهول",
+      "sha256": "dce50878e0714e0cc9ab3e998eb5cb93ce1399b94ab451c2505bef582b903b98",
+      "byte_exact": true
+    },
+    {
+      "fixture": "multi",
+      "generation": 3,
+      "event_ceiling": 6,
+      "state": "متناقض",
+      "sha256": "84c6f4ff59b0984a42af9cf3c1fc841991ca6cdc060357c6a3069a4fcea35820",
+      "byte_exact": true
+    },
+    {
+      "fixture": "multi",
+      "generation": 2,
+      "event_ceiling": 4,
+      "state": "مجهول",
+      "sha256": "dce50878e0714e0cc9ab3e998eb5cb93ce1399b94ab451c2505bef582b903b98",
+      "byte_exact": true
+    }
+  ],
+  "native_network_tests": {
+    "single_array": true,
+    "three_ordered_duplicate": true,
+    "seven_keys": true,
+    "late_key_refusal": true,
+    "late_future_refusal": true,
+    "empty_arity_refused": true,
+    "recovery": true,
+    "prior_get_and_frame_tests": true,
+    "incomplete_frame_deadline_seconds": 30,
+    "different_uid_refused": true
+  },
+  "redis_cli_refusals": [
+    "late key invalid",
+    "late future generation",
+    "wrong pin",
+    "late corruption of authenticated G",
+    "late corruption of authenticated O",
+    "six valid proofs over wire budget",
+    "eight keys outside frame limit"
+  ],
+  "direct_request_validator_no_outputs": [
+    "late noncanonical key",
+    "zero count",
+    "eight keys",
+    "missing key"
+  ],
+  "direct_response_validator_no_outputs": [
+    "late wrong head",
+    "late wrong generation",
+    "late wrong bound",
+    "late wrong state",
+    "missing last envelope"
+  ],
+  "budget": {
+    "max_keys_per_process": 256,
+    "native_reserved_keys": [
+      224,
+      28,
+      4
+    ],
+    "refused_five_when_four_left": true,
+    "get_after_quota_refused": true,
+    "engine_evaluations_during_quota_test": 0,
+    "max_wire_bytes": 65536,
+    "fixture_head": "8e80cfc7c24fcab8768f82bf1526c4f114b30fdcedb1a1dbbd0e7501b5a882bd",
+    "synthetic_events": 60,
+    "proof_event_count": 40,
+    "one_envelope_bytes": 11312,
+    "five_expected_wire_bytes": 56614,
+    "five_redis_cli_stdout_bytes": 56565,
+    "five_redis_cli_stdout_sha256": "7ee1bc1fc74262338ffb7f4f66d8bea552d3a1fe836eb5497ac68a56c0111086",
+    "six_expected_wire_bytes": 67936,
+    "six_refused_without_array": true,
+    "successful_get_after_overbudget": true,
+    "engine_evaluations_budget_fixture": 12
+  },
+  "source_heads_unchanged": true,
+  "stages_cleaned": true,
+  "http_previous_sql_single_batch_regression_passed": true,
+  "server_binary_sha256": "3ae62c38e263d22e076b9c87b247fe7df042950b73da91ab29c0589efc8394b3",
+  "client_binary_sha256": "703ff87f0a969c8a99d8763f1ec1836be6738f68ab1a066a2c1754860b98bbaa",
+  "proof_validator_binary_sha256": "e4eec6246e6b23688a6eed7f254444ea42886127f5b6b6a56b7165e399d0a26e",
+  "main_guest_log_sha256": "854a53b00aed15ca0d423879737456c9ff18be97785bcb9020647eb89525d30b",
+  "budget_guest_log_sha256": "81729b5f35513199455613daf5bfbd16e760746ba0713908c79f9dd739b37eb5",
+  "production_qualified": false,
+  "redis_general_compatibility": false,
+  "official_tpc": false,
+  "direct_validator_exact_wire_check_bytes": 1368,
+  "http_batch_budget_regression": {
+    "five_reply_bytes": 56332,
+    "eight_reply_refused": true,
+    "exact_prior_hashes": true,
+    "guest_log_sha256": "1a02f9fde945f40e237671bc2980c2ae5939eca3bc6e845469de808595ba3f93"
+  }
+}
