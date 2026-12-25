@@ -1,0 +1,70 @@
+{
+  "protocol": "PostgreSQL v3 simple query",
+  "client": "psql 17.12 Debian",
+  "test_environment": "offline single QEMU Linux x86_64 guest, no NIC; host AF_UNIX restricted",
+  "pinned_decision_root": "909d5fafde0e67b4f29ae569790242494b6597c4cd51b4d7ef4feed9f781e685",
+  "decision_rows": [
+    [
+      "عربيّ",
+      "23",
+      "باطل",
+      null
+    ]
+  ],
+  "event_rows": [
+    [
+      "582",
+      "O",
+      "true",
+      "[]"
+    ]
+  ],
+  "count": "1",
+  "zero_rows": true,
+  "multi_root": "08ac6b3b73791c82e5c8d15d0d891808cdb1e13a38b97f6b12010fbc29bebf67",
+  "multi_rows": [
+    [
+      "577",
+      "O",
+      "true"
+    ],
+    [
+      "576",
+      "O",
+      "true"
+    ],
+    [
+      "575",
+      "O",
+      "true"
+    ]
+  ],
+  "same_session_after_delete_and_multiple_statement_refusal": true,
+  "wrong_user_database_pin_refused": true,
+  "public_parent_refused": true,
+  "different_uid_peer_refused_after_permission_relaxation": true,
+  "native_malformed_frame_tests": [
+    "SSL refusal",
+    "fragmentation",
+    "empty query",
+    "embedded NUL",
+    "oversize length",
+    "Parse unsupported",
+    "protocol version",
+    "truncated disconnect and later successful query"
+  ],
+  "converter_negative_tests": [
+    "wrong head",
+    "row width",
+    "NUL text",
+    "extra field",
+    "oversized JSON"
+  ],
+  "clean_normal_stop": true,
+  "source_head_unchanged": true,
+  "server_binary_sha256": "a899167dd4d9019323ebb1123878d904545f443f8a316c21b4ea79e7c13ad4c4",
+  "converter_binary_sha256": "b5b2cc1d9351847fc5f10408d317b430fd227ec5964ddc318767b3cc434aab69",
+  "guest_log_sha256": "7165906ba61a0ff4979386d035066f1cef40c310857eefedf5e6b2e53585c56b",
+  "production_qualified": false,
+  "official_tpc": false
+}
