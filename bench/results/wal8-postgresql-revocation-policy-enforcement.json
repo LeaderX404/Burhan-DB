@@ -1,0 +1,62 @@
+{
+  "interface": "PostgreSQL explicit pg-authorized-policy mode on a private Unix socket",
+  "environment": "Linux 6.12.122, QEMU 10.0.13, no NIC, OpenSSL 3.5.10, ephemeral keys",
+  "receipt_verifier": {
+    "cases": 19,
+    "allow_receipt": 4,
+    "revoke_receipt": 6,
+    "refusal_no_new_receipt": 9,
+    "state_bytes": 240,
+    "dual_same_policy_snapshot": true,
+    "trusted_epoch_digest_equal_epoch_conflict_refused": true,
+    "stdout_empty": true
+  },
+  "running_policy_change": {
+    "native_connections": 7,
+    "rc": 0,
+    "rows_before_template_revocation": 3,
+    "additional_rows_after_revocation": 0,
+    "statement_metadata_after_revocation": false,
+    "engine_evaluations_for_all_native_connections": 3,
+    "rollback_refused_before_any_allowed_operation_in_new_epoch": true,
+    "other_unrevoked_bound_capability_rows": 22,
+    "revoked_dual_authentication_refused": true,
+    "same_epoch_signed_conflict_refused": true,
+    "higher_epoch_recovery_rows": 22,
+    "missing_signature_refused": true
+  },
+  "restart": {
+    "external_epoch_and_digest_supplied": true,
+    "older_policy_refused": true,
+    "automatic_durable_highwater": false
+  },
+  "cold_policy_updates": {
+    "description_worker_entered_before_policy_update": true,
+    "description_no_metadata": true,
+    "query_worker_entered_before_policy_update": true,
+    "query_actual_engine_evaluations": 1,
+    "query_no_rows": true,
+    "rc_each": 0
+  },
+  "actual_psql_performance": {
+    "queries": 3,
+    "count_each": 22,
+    "small_policy_bytes": 225,
+    "large_policy_bytes": 3900225,
+    "large_policy_entries": 60000,
+    "first_round_small_seconds": 5,
+    "first_round_large_seconds": 31,
+    "second_round_small_seconds": 8,
+    "second_round_large_seconds": 22,
+    "unit": "coarse wall-clock seconds including connection and verification, two sequential rounds on one shared QEMU host",
+    "not_normalized_throughput": true
+  },
+  "interfaces": {
+    "PostgreSQL_policy_required": true,
+    "HTTP_policy_required": false,
+    "RESP_policy_required": false,
+    "direct_SQL_policy_required": false
+  },
+  "fixture_head_unchanged": true,
+  "production_certification": false
+}
