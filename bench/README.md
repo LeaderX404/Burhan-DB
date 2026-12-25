@@ -85,4 +85,4 @@ The penultimate argument is the optional directory for relocated PostgreSQL libr
 
 [واجهة PostgreSQL المحلية](../docs/واجهة-PostgreSQL-محلية-P3.md): جلسات psql 17.12 حقيقية في ضيف معزول، مع اختبار التأطير والرفض وتنظيف المراحل؛ [البسيط](results/wal8-postgresql-wire.json) و[الممتد ذو المعلمات](results/wal8-postgresql-wire-extended.json) و[العبارات المسماة](results/wal8-postgresql-wire-prepared.json) و[وصف العبارات](results/wal8-postgresql-wire-describe.json) و[الصيغ الثنائية](results/wal8-postgresql-wire-binary.json) و[البوابات المتعددة](results/wal8-postgresql-wire-portals.json) و[الإرسال المتدرج](results/wal8-postgresql-wire-suspension.json) و[عميل pgbench المستقل](results/wal8-postgresql-wire-pgbench.json).
 
-[HTTP المحلي للقراءة](../docs/واجهة-HTTP-محلية-P3.md): curl8.14.1 وعميل برهان الأصلي في ضيف بلا NIC. [النتائج](results/wal8-http-local.json).
+[HTTP المحلي للقراءة](../docs/واجهة-HTTP-محلية-P3.md): curl8.14.1 وعميل برهان الأصلي في ضيف بلا NIC. [النتائج](results/wal8-http-local.json) و[استرجاع البرهان](results/wal8-http-proof.json).
