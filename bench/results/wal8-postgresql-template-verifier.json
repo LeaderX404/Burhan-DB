@@ -1,0 +1,36 @@
+{
+  "interface": "standalone PostgreSQL signed Template descriptor verifier, not enabled on wire",
+  "domain": "BURHAN-PG-TEMPLATE-CAPABILITY/1",
+  "descriptor": "u32 BE SQL length + exact SQL bytes + u16 BE resolved parameter count + count * u32 BE OID",
+  "maximum_descriptor_bytes": 65536,
+  "maximum_parameters": 32,
+  "supported_resolved_oids": [16, 20, 23, 25],
+  "native_test": {
+    "host_exit": 0,
+    "offline_qemu_exit": 0,
+    "cases": 29,
+    "accepted": 5,
+    "refused": 24,
+    "signed_malformed_descriptors_refused": 9,
+    "all_stdout_empty": true,
+    "template_only_grants_data": false,
+    "new_wire_mode": false
+  },
+  "old_wire_regression": {
+    "environment": "Linux 6.12.122, QEMU 10.0.13, no NIC, OpenSSL 3.5.10",
+    "signed_query_native_client_rc": 0,
+    "signed_bound_native_client_rc": 0,
+    "signed_bound_interleaved_rows": 44,
+    "psql_bound_exact_effective_sql_count": 22,
+    "pgbench_17_12_extended_transactions": 5,
+    "pgbench_17_12_prepared_transactions": 5,
+    "cached_bound_expiry_no_additional_rows": true,
+    "cold_bound_expiry_no_rows": true,
+    "signed_http_native_client_rc": 0,
+    "signed_resp_native_client_rc": 0,
+    "sql_authorized_host_successes": 3,
+    "sql_authorized_host_refusals": 11,
+    "unchanged_wire_server": true
+  },
+  "production_certification": false
+}
