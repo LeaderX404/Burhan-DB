@@ -1,0 +1,147 @@
+{
+  "base_commit": "f686ff4bb45819c709beb4d8ce0bbf445d5d604f",
+  "scope": "local Unix sockets only; sequential listeners, not production, not TPC",
+  "idle_final": {
+    "idle_s": 65,
+    "signed_requests_per_listener_before_and_after": 2,
+    "byte_parity": true,
+    "stop_s": 1,
+    "only_marker": true
+  },
+  "unsigned_volume_final": {
+    "qemu_vcpu": 3,
+    "ram_mib": 1024,
+    "concurrent_clients_distinct_listeners": true,
+    "pg": {
+      "connections": 5,
+      "evaluations": 270,
+      "queries_per_connection": 54,
+      "seconds": 361
+    },
+    "http": {
+      "connections": 270,
+      "evaluations": 270,
+      "seconds": 406
+    },
+    "resp": {
+      "connections": 40,
+      "successful_mget_requests": 39,
+      "proof_ids": 273,
+      "keys_per_mget": 7,
+      "eight_key_frame_refused": true,
+      "seconds": 160
+    },
+    "clean_stop": true
+  },
+  "signed_lifetime_final": {
+    "qemu_vcpu": 3,
+    "ram_mib": 1024,
+    "per_listener_initial_connections": 257,
+    "per_listener_initial_authenticated_evaluations": 257,
+    "milestones": [
+      255,
+      256,
+      257
+    ],
+    "same_pids": true,
+    "per_listener_seconds": {
+      "pg": 545,
+      "http": 477,
+      "resp": 353
+    },
+    "resources": {
+      "pg": {
+        "before": {
+          "pid": 216,
+          "open_fds": 4,
+          "children": 0,
+          "rss_kib": 4176
+        },
+        "after257": {
+          "pid": 216,
+          "open_fds": 4,
+          "children": 0,
+          "rss_kib": 10320
+        },
+        "final": {
+          "pid": 216,
+          "open_fds": 4,
+          "children": 0,
+          "rss_kib": 10320
+        }
+      },
+      "http": {
+        "before": {
+          "pid": 218,
+          "open_fds": 4,
+          "children": 0,
+          "rss_kib": 4160
+        },
+        "after257": {
+          "pid": 218,
+          "open_fds": 4,
+          "children": 0,
+          "rss_kib": 6212
+        },
+        "final": {
+          "pid": 218,
+          "open_fds": 4,
+          "children": 0,
+          "rss_kib": 6212
+        }
+      },
+      "resp": {
+        "before": {
+          "pid": 217,
+          "open_fds": 4,
+          "children": 0,
+          "rss_kib": 4164
+        },
+        "after257": {
+          "pid": 217,
+          "open_fds": 4,
+          "children": 0,
+          "rss_kib": 6212
+        },
+        "final": {
+          "pid": 217,
+          "open_fds": 4,
+          "children": 0,
+          "rss_kib": 6212
+        }
+      }
+    },
+    "idle_stages_only_socket": true,
+    "partial_frame_disconnect_and_valid_retry": true,
+    "policy_epoch_after_update": 8,
+    "old_capability_refused_each": true,
+    "unaffected_capability_valid_each": true,
+    "stop_clean": true
+  },
+  "rollover_test_only_seed": {
+    "seed": 2147483599,
+    "actual_stage_ids_per_interface": [
+      2147483600,
+      1
+    ],
+    "signed_policy_advance_and_revocation": true,
+    "unaffected_recovery": true,
+    "rollback_refusal_after_restart": true,
+    "stage_collision_failed_closed_preserved_sentinel": true,
+    "invalid_stop_markers": [
+      "symlink",
+      "mode",
+      "full",
+      "fifo",
+      "hardlink"
+    ]
+  },
+  "finite_mode": {
+    "pg_64_evaluations_65th_refused_next_connection_ok": true,
+    "pg_connections_limit_2": true,
+    "http_resp_connection_limit_2": true,
+    "stages_and_sockets_clean": true,
+    "ordinary_signed_transport_regression_pg_http_resp": true
+  },
+  "qualification_notes": "Durations are observed real elapsed within concurrent QEMU lab qualification, not benchmark comparisons. Preliminary 8-key MGET trial rejected because frame arity intentionally remains eight including the command; final volume uses seven keys."
+}
