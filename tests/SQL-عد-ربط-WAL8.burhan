@@ -1,0 +1,256 @@
+# تأهيل COUNT(*) لربط الإغلاقات؛ حساب دقيق فوق 32 بت.
+دالة خدمة_آلة(رمز)
+    أرجع 0
+نهاية
+
+دالة حجم(أ)
+    اجعل ن = 0
+    طالما بايت(أ + ن) != 0
+        اجعل ن = ن + 1
+    نهاية
+    أرجع ن
+نهاية
+
+دالة ماثل(أ، ب، ن)
+    اجعل ف = 0
+    طالما ف < ن
+        إن بايت(أ + ف) != بايت(ب + ف)
+            أرجع 0
+        نهاية
+        اجعل ف = ف + 1
+    نهاية
+    أرجع 1
+نهاية
+
+دالة اكتب(واصف، أ، ن)
+    طالما ن > 0
+        اجعل ح = نداء(1، واصف، أ، ن)
+        إن ح == -4
+            تابع
+        نهاية
+        إن ح <= 0
+            نداء(60، 2، 0، 0)
+        نهاية
+        اجعل أ = أ + ح
+        اجعل ن = ن - ح
+    نهاية
+نهاية
+
+دالة اشترط(شرط، نصه)
+    إن ليس شرط
+        اكتب(2، نصه، حجم(نصه))
+        ضع_بايت(788529660، 10)
+        اكتب(2، 788529660، 1)
+        نداء(60، 1، 0، 0)
+    نهاية
+نهاية
+
+دالة مسار(قاعدة، اسم، خرج)
+    اجعل ن = حجم(قاعدة)
+    اشترط(ن + حجم(اسم) < 1023، "مسار اختبار طويل.")
+    انسخ(خرج، قاعدة، ن)
+    ضع_بايت(خرج + ن، 47)
+    انسخ(خرج + ن + 1، اسم، حجم(اسم) + 1)
+نهاية
+
+دالة عينة(مسار، نصه)
+    اجعل واصف = نداء(2، مسار، 193، 384)
+    اشترط(واصف >= 0، "تعذر إنشاء طلب الاختبار.")
+    اجعل ف = 0
+    طالما ف < حجم(نصه)
+        اجعل ح = بايت(نصه + ف)
+        إن ح == 94
+            اجعل ح = 34
+        وإلا إن ح == 126
+            اجعل ح = 10
+        نهاية
+        ضع_بايت(789577728 + ف، ح)
+        اجعل ف = ف + 1
+    نهاية
+    اكتب(واصف، 789577728، ف)
+    نداء(3، واصف، 0، 0)
+نهاية
+
+دالة محتوى(مسار، خرج)
+    اجعل واصف = نداء(2، مسار، 0، 0)
+    اشترط(واصف >= 0، "تعذر فتح سجل اختبار المعاملات.")
+    اجعل ن = 0
+    طالما ن < 65536
+        اجعل ح = نداء(0، واصف، خرج + ن، 65536 - ن)
+        إن ح == -4
+            تابع
+        نهاية
+        اشترط(ح >= 0، "تعذرت قراءة سجل اختبار المعاملات.")
+        إن ح == 0
+            نداء(3، واصف، 0، 0)
+            أرجع ن
+        نهاية
+        اجعل ن = ن + ح
+    نهاية
+    اشترط(0، "سجل اختبار أكبر من الحد.")
+    أرجع 0
+نهاية
+
+دالة نفذ_أداة(برنامج، وسيط1، وسيط2، وسيط3، وسيط4، وسيط5، وسيط6، وسيط7، وسيط8، وسيط9، وسيط10، وسيط11، وسيط12، وسيط13، وسيط14، وسيط15، وسيط16)
+    ضع(788530176، برنامج)
+    ضع(788530184، وسيط1)
+    ضع(788530192، وسيط2)
+    ضع(788530200، وسيط3)
+    ضع(788530208، وسيط4)
+    ضع(788530216، وسيط5)
+    ضع(788530224، وسيط6)
+    ضع(788530232، وسيط7)
+    ضع(788530240، وسيط8)
+    ضع(788530248، وسيط9)
+    ضع(788530256، وسيط10)
+    ضع(788530264، وسيط11)
+    ضع(788530272، وسيط12)
+    ضع(788530280، وسيط13)
+    ضع(788530288، وسيط14)
+    ضع(788530296، وسيط15)
+    ضع(788530304، وسيط16)
+    ضع(788530312، 0)
+    اجعل ح = نداء(57، 0، 0، 0)
+    اشترط(ح >= 0، "فشل بدء أداة الشهادة.")
+    إن ح == 0
+        اجعل واصف = نداء(2، "reply"، 577، 384)
+        إن واصف < 0 أو نداء(33، واصف، 1، 0) < 0
+            نداء(60، 126، 0، 0)
+        نهاية
+        نداء(3، واصف، 0، 0)
+        نداء(59، برنامج، 788530176، 788529640)
+        نداء(60، 126، 0، 0)
+    نهاية
+    اجعل ع = -4
+    طالما ع == -4
+        اجعل ع = نداء_أربعة(61، ح، 788529632، 0، 0)
+    نهاية
+    اشترط(ع == ح، "تعذر انتظار أداة الشهادة.")
+    أرجع كلمة(788529632)
+نهاية
+
+
+
+
+دالة استعلم_عامل(وسائط، عامل، اسم_مرحلة، طلب، متوقع)
+    مسار(كلمة(وسائط + 40)، اسم_مرحلة، 788540000)
+    مسار(كلمة(وسائط + 40)، "query.sql"، 788541024)
+    نداء(87، 788541024، 0، 0)
+    عينة(788541024، طلب)
+    اجعل ح = نفذ_أداة(كلمة(وسائط + 8)، "--summary-aggregate"، عامل، كلمة(وسائط + 16)، كلمة(وسائط + 20)، كلمة(وسائط + 24)، كلمة(وسائط + 28)، كلمة(وسائط + 32)، كلمة(وسائط + 36)، 788540000، 788541024، 0، 0، 0، 0، 0، 0)
+    اجعل ن = محتوى("reply"، 790000000)
+    إن متوقع == 0
+        اشترط(ح != 0 و ن == 0، "رفض SQL أعاد نتيجة أو نجاحًا.")
+        اشترط(نداء(2، 788540000، 720896، 0) == -2، "تعليمة SQL مرفوضة بدأت مرحلة.")
+    وإلا إن متوقع == -1
+        اشترط(ح != 0 و ن == 0، "فشل ذراع المجموعات أعاد نتيجة أو نجاحًا.")
+        اجعل م = نداء(2، 788540000، 720896، 0)
+        اشترط(م >= 0، "الخلل المتأخر لم يصل مرحلة التنفيذ.")
+        نداء(3، م، 0، 0)
+    وإلا
+        اشترط(ح == 0، "فشل SQL المدعوم.")
+        اجعل ف = 0
+        طالما ف < حجم(متوقع)
+            اجعل ج = بايت(متوقع + ف)
+            إن ج == 94
+                اجعل ج = 34
+            نهاية
+            اشترط(بايت(790000000 + ف) == ج، "نتيجة SQL مخالفة.")
+            اجعل ف = ف + 1
+        نهاية
+        اشترط(ن == ف + 1 و بايت(790000000 + ف) == 10، "خرج SQL غير كامل.")
+        إن عامل == كلمة(وسائط + 12)
+            مسار(788540000، "left"، 788542100)
+            مسار(788540000، "right"، 788543200)
+            اجعل أ = نداء(2، 788542100، 720896، 0)
+            اجعل ب = نداء(2، 788543200، 720896، 0)
+            اشترط(أ >= 0 و ب >= 0، "ذراعا البرهان لا يملكان مرحلتين مستقلتين.")
+            نداء(3، أ، 0، 0)
+            نداء(3، ب، 0، 0)
+        نهاية
+    نهاية
+نهاية
+
+دالة استعلم(وسائط، اسم_مرحلة، طلب، متوقع)
+    استعلم_عامل(وسائط، كلمة(وسائط + 12)، اسم_مرحلة، طلب، متوقع)
+نهاية
+
+دالة اختبر_مختلط(وسائط)
+    اشترط(نداء(80، كلمة(وسائط + 40)، 0، 0) == 0، "تعذر دخول المختبر.")
+    استعلم(وسائط، "mixed-kind"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-دليل' AND generation=4) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS r ON l.kind=r.kind"، "{^columns^:[^pair_count^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[2]]}")
+    استعلم(وسائط، "mixed-kind-sign"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-دليل' AND generation=4) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS r ON l.kind=r.kind AND l.sign=r.sign"، "{^columns^:[^pair_count^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[1]]}")
+    استعلم(وسائط، "mixed-sign"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-دليل' AND generation=4) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS r ON l.sign=r.sign"، "{^columns^:[^pair_count^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[4]]}")
+    استعلم(وسائط، "mixed-reverse"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-دليل' AND generation=4) AS r ON l.kind=r.kind"، "{^columns^:[^pair_count^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[2]]}")
+    استعلم(وسائط، "mixed-empty"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-دليل' AND generation=4 AND sign='-') AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS r ON l.sign=r.sign"، "{^columns^:[^pair_count^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[0]]}")
+    استعلم(وسائط، "mixed-zero-limit"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-دليل' AND generation=4) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS r ON l.kind=r.kind LIMIT 0"، "{^columns^:[^pair_count^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[]}")
+    اجعل تقرير = "PASS actual mixed proof join count (6 accept)"
+    اكتب(1، تقرير، حجم(تقرير))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
+
+دالة مدخل(وسائط)
+    إن كلمة(وسائط) == 12 و ماثل(كلمة(وسائط + 48)، "mixed"، 6)
+        اختبر_مختلط(وسائط)
+    نهاية
+    اشترط(كلمة(وسائط) == 11، "اختبار /sql /index /source /objects /tree /radix head /bucket /lab /عامل-اصطناعي [mixed]")
+    اشترط(نداء(80، كلمة(وسائط + 40)، 0، 0) == 0، "تعذر دخول المختبر.")
+    استعلم(وسائط، "six-pairs"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[6]]}")
+    استعلم(وسائط، "summary-both"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.kind=r.kind"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[484]]}")
+    استعلم(وسائط، "summary-multi-key"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.kind=r.kind AND l.sign=r.sign AND l.complete=r.complete"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[484]]}")
+    استعلم(وسائط، "compact-one-summary"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23) AS r ON l.kind=r.kind"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[44]]}")
+    استعلم(وسائط، "summary-one-compact"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[66]]}")
+    استعلم(وسائط، "empty-summary-left"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='unknown' AND generation=23) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23) AS r ON l.kind=r.kind"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[0]]}")
+    استعلم(وسائط، "empty-right"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='unknown' AND generation=23) AS r ON l.kind=r.kind"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[0]]}")
+    استعلم(وسائط، "sign-isolation"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND sign='+') AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND sign='-') AS r ON l.kind=r.kind"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[0]]}")
+    استعلم(وسائط، "kind-isolation"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND kind='O') AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND kind='R') AS r ON l.kind=r.kind"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[0]]}")
+    استعلم(وسائط، "complete-isolation"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND complete=true) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND complete=false) AS r ON l.kind=r.kind"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[0]]}")
+    استعلم(وسائط، "limit-one"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind LIMIT 1"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[6]]}")
+    استعلم(وسائط، "limit-zero"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind LIMIT 0"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم(وسائط، "offset-one"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind LIMIT 7 OFFSET 1"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم(وسائط، "offset-zero"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind LIMIT 1 OFFSET 0"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[6]]}")
+    استعلم(وسائط، "limit-max"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind LIMIT 2147483647"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[6]]}")
+    استعلم(وسائط، "cross-topic"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='عربيّ' AND generation=23) AS r ON l.kind=r.kind"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[2]]}")
+    استعلم(وسائط، "plain-join"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[6]]}")
+    استعلم(وسائط، "reject-outer-order"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind ORDER BY l.event_id,r.event_id"، 0)
+    استعلم(وسائط، "reject-alias"، "SELECT COUNT(*) AS wrong FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind"، 0)
+    استعلم(وسائط، "reject-other-count"، "SELECT COUNT(l.event_id) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind"، 0)
+    استعلم(وسائط، "reject-mixed-projection"، "SELECT COUNT(*) AS pair_count,l.event_id AS left_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind"، 0)
+    استعلم(وسائط، "reject-outer-left-join"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l LEFT JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind"، 0)
+    استعلم(وسائط، "reject-inner-order"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5 ORDER BY event_id) AS r ON l.kind=r.kind"، 0)
+    استعلم(وسائط، "reject-inner-limit"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2 LIMIT 1) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind"، 0)
+    استعلم(وسائط، "reject-key"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.sign"، 0)
+    استعلم(وسائط، "reject-repeated"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind AND l.kind=r.kind"، 0)
+    استعلم(وسائط، "reject-or"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind OR l.sign=r.sign"، 0)
+    استعلم(وسائط، "reject-third"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS t ON l.kind=t.kind"، 0)
+    استعلم(وسائط، "reject-trailing"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind; SELECT COUNT(*) FROM proof_events WHERE subject='other' AND generation=23"، 0)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "400m-raw"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-left' AND generation=30000) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-right' AND generation=30000) AS r ON l.kind=r.kind"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[400000000]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "400m-hidden"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-left' AND generation=30000) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-right' AND generation=30000) AS r ON l.kind=r.kind LIMIT 0"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "huge-exact"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='ratio-stress' AND generation=2147483647) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='ratio-stress' AND generation=2147483647) AS r ON l.kind=r.kind"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[288230375077969921]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "huge-sign"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='ratio-stress' AND generation=2147483647) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='ratio-stress' AND generation=2147483647) AS r ON l.sign=r.sign"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[144115187538984961]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "huge-sign-different"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='ratio-stress' AND generation=2147483647 AND sign='+') AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='ratio-stress' AND generation=2147483647 AND sign='-') AS r ON l.sign=r.sign"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[0]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "huge-cross-signs-kind"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='ratio-stress' AND generation=2147483647 AND sign='+') AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='ratio-stress' AND generation=2147483647 AND sign='-') AS r ON l.kind=r.kind"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[72057593769492480]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "huge-hidden"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='ratio-stress' AND generation=2147483647) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='ratio-stress' AND generation=2147483647) AS r ON l.kind=r.kind LIMIT 0"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "huge-offset"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='ratio-stress' AND generation=2147483647) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='ratio-stress' AND generation=2147483647) AS r ON l.kind=r.kind LIMIT 1 OFFSET 1"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "all-16-category-count"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='categories-left' AND generation=48) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='categories-right' AND generation=48) AS r ON l.kind=r.kind AND l.sign=r.sign AND l.complete=r.complete"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[96]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "kind-category-count"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='categories-left' AND generation=48) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='categories-right' AND generation=48) AS r ON l.kind=r.kind"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[384]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "two-category-count"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='categories-left' AND generation=48) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='categories-right' AND generation=48) AS r ON l.sign=r.sign AND l.complete=r.complete"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[384]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "late-bad-summary-count"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='one' AND generation=1) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='bad-summary-count' AND generation=2147483647) AS r ON l.kind=r.kind LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "late-bad-summary-total"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='one' AND generation=1) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='bad-summary-total' AND generation=2147483647) AS r ON l.kind=r.kind LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "late-bad-summary-sum"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='one' AND generation=1) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='bad-summary-sum' AND generation=2147483647) AS r ON l.kind=r.kind LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "late-bad-summary-low"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='one' AND generation=1) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='bad-summary-low' AND generation=2147483647) AS r ON l.kind=r.kind LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "late-bad-summary-zero"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='one' AND generation=1) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='bad-summary-zero' AND generation=2147483647) AS r ON l.kind=r.kind LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "late-bad-summary-short"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='one' AND generation=1) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='bad-summary-short' AND generation=2147483647) AS r ON l.kind=r.kind LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "hidden-bad-summary"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='one' AND generation=1) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='bad-summary-filtered' AND generation=2147483647 AND sign='+') AS r ON l.kind=r.kind LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "summary-not-allowed-with-range"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='one' AND generation=1) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='ratio-stress' AND generation=2147483647 AND event_id<=10) AS r ON l.kind=r.kind"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "late-worker-fail"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='one' AND generation=1) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='fail-second' AND generation=1) AS r ON l.kind=r.kind LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "late-worker-duplicate"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-left' AND generation=30000) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-bad-last' AND generation=30000) AS r ON l.kind=r.kind LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "late-worker-kind"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='one' AND generation=1) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='unknown-kind' AND generation=2) AS r ON l.kind=r.kind LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "first-bad-summary"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='bad-summary-count' AND generation=1) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='one' AND generation=1) AS r ON l.kind=r.kind"، -1)
+    اجعل تقرير = "PASS proof JOIN COUNT (28 accept, 24 refuse; exact wide count)"
+    اكتب(1، تقرير، حجم(تقرير))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
