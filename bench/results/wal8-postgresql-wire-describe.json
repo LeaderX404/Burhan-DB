@@ -1,0 +1,138 @@
+{
+  "protocol": "PostgreSQL v3 Statement Describe and ParameterDescription",
+  "client": "native Burhan protocol client; real psql 17.12 regression",
+  "test_environment": "offline single QEMU Linux x86_64 guest no NIC; native parser-only host tests",
+  "parser_shape_cases": [
+    {
+      "query": "SELECT subject, generation, state, confidence FROM decisions WHERE subject = $1 AND generation = $2;",
+      "signature": "ti",
+      "columns": [
+        "subject",
+        "generation",
+        "state",
+        "confidence"
+      ],
+      "exit": 0
+    },
+    {
+      "query": "SELECT COUNT(*) FROM proof_events WHERE subject = $1 AND generation = $2;",
+      "signature": "ti",
+      "columns": [
+        "count"
+      ],
+      "exit": 0
+    },
+    {
+      "query": "SELECT kind, COUNT(*) FROM proof_events WHERE subject = $1 AND generation = $2 GROUP BY kind ORDER BY kind DESC;",
+      "signature": "ti",
+      "columns": [
+        "kind",
+        "count"
+      ],
+      "exit": 0
+    },
+    {
+      "query": "SELECT event_id FROM proof_events WHERE subject = $1 AND generation = $2 AND complete = $3 ORDER BY event_id LIMIT $4;",
+      "signature": "tibi",
+      "columns": [
+        "event_id"
+      ],
+      "exit": 0
+    },
+    {
+      "query": "SELECT subject FROM decisions WHERE subject = '$1' AND generation = 23;",
+      "signature": "",
+      "columns": [
+        "subject"
+      ],
+      "exit": 0
+    },
+    {
+      "query": "SELECT subject FROM decisions WHERE subject = $1 AND generation = 23 AND state = $1;",
+      "signature": "t",
+      "columns": [
+        "subject"
+      ],
+      "exit": 0
+    },
+    {
+      "query": "SELECT subject FROM decisions WHERE subject = $1 AND generation = $2",
+      "signature": "it",
+      "columns": null,
+      "exit": 1
+    },
+    {
+      "query": "SELECT subject FROM decisions WHERE subject = $1 AND generation = $3",
+      "signature": "tii",
+      "columns": null,
+      "exit": 1
+    },
+    {
+      "query": "SELECT subject FROM decisions WHERE subject = $1 AND generation = $2",
+      "signature": "tii",
+      "columns": null,
+      "exit": 1
+    },
+    {
+      "query": "SELECT nonexistent FROM decisions WHERE subject = $1 AND generation = $2",
+      "signature": "ti",
+      "columns": null,
+      "exit": 1
+    },
+    {
+      "query": "SELECT subject FROM decisions WHERE subject = $1 AND generation = $2; DELETE FROM decisions;",
+      "signature": "ti",
+      "columns": null,
+      "exit": 1
+    },
+    {
+      "query": "SELECT subject FROM decisions WHERE subject = $1 AND generation = $1",
+      "signature": "t",
+      "columns": null,
+      "exit": 1
+    },
+    {
+      "query": "SELECT subject FROM decisions WHERE subject = $01 AND generation = 23",
+      "signature": "t",
+      "columns": null,
+      "exit": 1
+    },
+    {
+      "query": "SELECT subject FROM decisions WHERE subject = '$1' AND generation = 23;",
+      "signature": "t",
+      "columns": null,
+      "exit": 1
+    },
+    {
+      "query": "SELECT subject FROM decisions WHERE subject = $1 AND generation = $2",
+      "signature": "tx",
+      "columns": null,
+      "exit": 1
+    }
+  ],
+  "parser_accepted": 6,
+  "parser_refused": 9,
+  "parser_requires_no_data_paths": true,
+  "native_statement_description_tests": [
+    "explicit OID 25 and 20 preserved",
+    "inferred OID 25 and 23",
+    "zero parameter statement",
+    "boolean OID 16",
+    "two byte-for-byte statement/portal RowDescription comparisons",
+    "describing statement after portal evaluation preserves cached row",
+    "unsupported column refusal before ParameterDescription",
+    "closed statement refusal and Sync recovery"
+  ],
+  "previous_named_and_simple_extended_regressions": true,
+  "wrong_pin_no_rows": true,
+  "peer_uid_refusal": true,
+  "source_head_unchanged": true,
+  "clean_stages_and_sockets": true,
+  "server_binary_sha256": "c5f7d44827b4551544ee9d47766dd27d5a96674d936a4e3158190589e4abac3e",
+  "native_client_binary_sha256": "2aa40541aa431bb2693c3d483e05059be17c82aa986fb5805bdcedb9d2637322",
+  "native_sql_binary_sha256": "56bcccee98cb0f80d233ec973a99bc4916a292659d68d6a33a246872a86684af",
+  "guest_log_sha256": "3215b78bce9d6f0163f31aa9109e3aeb4341a39d47ef965e1f36cefe79d2c60e",
+  "parse_only_metadata_not_data_proof": true,
+  "production_qualified": false,
+  "official_tpc": false
+}
