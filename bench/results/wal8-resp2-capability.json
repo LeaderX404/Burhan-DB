@@ -1,0 +1,139 @@
+{
+  "interface": "signed local RESP2 AUTH admission, then exact-frame GET/MGET Ed25519 capability verification",
+  "environment": "offline QEMU 10.0.13 Linux 6.12.122 no NIC; real redis-cli 8.0.2 OpenSSL 3.5.10; native direct verifier regressions on host",
+  "domains": [
+    "BURHAN-RESP-GET-CAPABILITY/1",
+    "BURHAN-RESP-MGET-CAPABILITY/1"
+  ],
+  "fixture_head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+  "canonical_frame_sha256": {
+    "GET": "6eec56c7bea8ab8c461aff6d995106e4187420d48f160c90f0b6e4f8580b12b6",
+    "MGET": "c4e61ebc14845e6019a629a57c0fa1e2b461289e4e5431bb148f58c62d31c875"
+  },
+  "real_redis_cli_byte_exact_envelopes": [
+    {
+      "case": "signed-get",
+      "generation": 23,
+      "bytes": 538,
+      "sha256": "09156791307befdf9c095dea471d4c2b71fdebdfa145bffa99b641c926b0d0ab",
+      "byte_exact": true
+    },
+    {
+      "case": "signed-mget",
+      "generation": 22,
+      "bytes": 260,
+      "sha256": "7b60d12dbd78b5aa594ca24f1a8d8884aa9bfdb81832720f2310fb13bd1b876c",
+      "byte_exact": true
+    },
+    {
+      "case": "signed-mget",
+      "generation": 23,
+      "bytes": 538,
+      "sha256": "09156791307befdf9c095dea471d4c2b71fdebdfa145bffa99b641c926b0d0ab",
+      "byte_exact": true
+    },
+    {
+      "case": "signed-mget",
+      "generation": 22,
+      "bytes": 260,
+      "sha256": "7b60d12dbd78b5aa594ca24f1a8d8884aa9bfdb81832720f2310fb13bd1b876c",
+      "byte_exact": true
+    },
+    {
+      "case": "rotated-new",
+      "generation": 23,
+      "bytes": 538,
+      "sha256": "09156791307befdf9c095dea471d4c2b71fdebdfa145bffa99b641c926b0d0ab",
+      "byte_exact": true
+    }
+  ],
+  "real_redis_cli_refusals_without_results": [
+    "unauth-get",
+    "wrong-key",
+    "wrong-domain",
+    "signed-write",
+    "wrong-order",
+    "wrong-signature",
+    "wrong-audience",
+    "wrong-head",
+    "wrong-pin",
+    "expired",
+    "future",
+    "wrong-http-domain",
+    "rotated-old",
+    "expiry-in-flight",
+    "authorized-wrong-root"
+  ],
+  "native_auth": {
+    "exact_replay": true,
+    "case_key_route_order_refusal": true,
+    "failed_auth_clears_previous": true,
+    "wrong_arity_auth_clears_previous": true,
+    "new_session_requires_auth": true,
+    "duplicate_order_exact": true
+  },
+  "main_actual_engine_evaluations": 10,
+  "unauthorized_engine_evaluations": 0,
+  "standalone_verifier": {
+    "accepted_token_and_full_frame_two_domains": true,
+    "changed_case_refused_full_frame": true,
+    "token_only_no_stdout": true,
+    "cross_domain_no_stdout": true,
+    "twenty_token_refusals_no_stdout": [
+      "HTTP domain",
+      "SQL domain",
+      "unknown domain",
+      "head",
+      "digest nonhex",
+      "digest short",
+      "audience",
+      "issuer pin",
+      "signer",
+      "expired",
+      "future",
+      "zero window",
+      "CRLF",
+      "extra byte",
+      "invalid signature",
+      "short signature",
+      "public mode",
+      "symlink",
+      "wrong issuer",
+      "relative path"
+    ]
+  },
+  "no_unsigned_downgrade": {
+    "auth_refused_and_connection_closed": true,
+    "engine_evaluations": 0
+  },
+  "expiry_in_flight": {
+    "capability_validity_seconds": 5,
+    "test_index_delay_seconds": 8,
+    "elapsed_seconds": 9,
+    "actual_proof_verified": true,
+    "result_refused": true
+  },
+  "signed_budget": {
+    "five_redis_cli_stdout_bytes": 56565,
+    "five_stdout_exact_sha256": "7ee1bc1fc74262338ffb7f4f66d8bea552d3a1fe836eb5497ac68a56c0111086",
+    "six_expected_wire_bytes": 67936,
+    "six_refused_no_array": true,
+    "actual_engine_evaluations": 11
+  },
+  "late_corrupt_g_and_o_no_array": true,
+  "source_heads_unchanged": true,
+  "stages_cleaned": true,
+  "previous_http_signed_sql_and_unsigned_regressions_passed": true,
+  "sql_authorized_native_small_successes": 3,
+  "sql_authorized_native_small_refusals": 11,
+  "server_binary_sha256": "655955d40461e942f4cf0d0693226098b3e0517ab3216562046ec1d2efd0d83b",
+  "sql_verifier_binary_sha256": "b28a601cdc83175584f2f9ccfdc211030514954f1a9c2f4d0eb93f12a82ff19d",
+  "native_client_binary_sha256": "1bcba5ee2f939318396dfe1ae71c65e8825afb65836b65276e5630c77a771adf",
+  "signed_guest_log_sha256": "ed940ed5099b92852a6f744f9936cb255791fa0400e6cb339984dc60e544fa22",
+  "boundary_guest_log_sha256": "b59f4515ea5b0a0f65fff7a2d3828d13b89b4c1f83837ee11afc6069ab0d03ea",
+  "http_signed_regression_log_sha256": "92f7ae2e4dc51343b8ac3b4a7b323ff5e02852f181558e8b40a29c25b1024549",
+  "unsigned_regression_log_sha256": "e2784a180adefb40d089f6d9db6e51bc06a4b49b3b5ebb28798d2621ea64d731",
+  "sql_native_regression_log_sha256": "4c2b431c8838ca695aadacd85e5d909412e094b0c6392e0b2a307e3219490ac9",
+  "production_qualified": false,
+  "redis_general_compatibility": false
+}
