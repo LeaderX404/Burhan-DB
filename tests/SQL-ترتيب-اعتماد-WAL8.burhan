@@ -1,0 +1,344 @@
+# تأهيل ترتيب الاعتماد من الجذور المسجلة.
+دالة خدمة_آلة(رمز)
+    أرجع 0
+نهاية
+
+دالة حجم(أ)
+    اجعل ن = 0
+    طالما بايت(أ + ن) != 0
+        اجعل ن = ن + 1
+    نهاية
+    أرجع ن
+نهاية
+
+دالة ماثل(أ، ب، ن)
+    اجعل ف = 0
+    طالما ف < ن
+        إن بايت(أ + ف) != بايت(ب + ف)
+            أرجع 0
+        نهاية
+        اجعل ف = ف + 1
+    نهاية
+    أرجع 1
+نهاية
+
+دالة اكتب(واصف، أ، ن)
+    طالما ن > 0
+        اجعل ح = نداء(1، واصف، أ، ن)
+        إن ح == -4
+            تابع
+        نهاية
+        إن ح <= 0
+            نداء(60، 2، 0، 0)
+        نهاية
+        اجعل أ = أ + ح
+        اجعل ن = ن - ح
+    نهاية
+نهاية
+
+دالة اشترط(شرط، نصه)
+    إن ليس شرط
+        اكتب(2، نصه، حجم(نصه))
+        ضع_بايت(788529660، 10)
+        اكتب(2، 788529660، 1)
+        نداء(60، 1، 0، 0)
+    نهاية
+نهاية
+
+دالة مسار(قاعدة، اسم، خرج)
+    اجعل ن = حجم(قاعدة)
+    اشترط(ن + حجم(اسم) < 1023، "مسار اختبار طويل.")
+    انسخ(خرج، قاعدة، ن)
+    ضع_بايت(خرج + ن، 47)
+    انسخ(خرج + ن + 1، اسم، حجم(اسم) + 1)
+نهاية
+
+دالة عينة(مسار، نصه)
+    اجعل واصف = نداء(2، مسار، 193، 384)
+    اشترط(واصف >= 0، "تعذر إنشاء طلب الاختبار.")
+    اجعل ف = 0
+    طالما ف < حجم(نصه)
+        اجعل ح = بايت(نصه + ف)
+        إن ح == 94
+            اجعل ح = 34
+        وإلا إن ح == 126
+            اجعل ح = 10
+        نهاية
+        ضع_بايت(789577728 + ف، ح)
+        اجعل ف = ف + 1
+    نهاية
+    اكتب(واصف، 789577728، ف)
+    نداء(3، واصف، 0، 0)
+نهاية
+
+دالة محتوى(مسار، خرج)
+    اجعل واصف = نداء(2، مسار، 0، 0)
+    اشترط(واصف >= 0، "تعذر فتح سجل اختبار المعاملات.")
+    اجعل ن = 0
+    طالما ن < 65536
+        اجعل ح = نداء(0، واصف، خرج + ن، 65536 - ن)
+        إن ح == -4
+            تابع
+        نهاية
+        اشترط(ح >= 0، "تعذرت قراءة سجل اختبار المعاملات.")
+        إن ح == 0
+            نداء(3، واصف، 0، 0)
+            أرجع ن
+        نهاية
+        اجعل ن = ن + ح
+    نهاية
+    اشترط(0، "سجل اختبار أكبر من الحد.")
+    أرجع 0
+نهاية
+
+دالة نفذ_أداة(برنامج، وسيط1، وسيط2، وسيط3، وسيط4، وسيط5، وسيط6، وسيط7، وسيط8، وسيط9، وسيط10، وسيط11، وسيط12، وسيط13، وسيط14، وسيط15، وسيط16)
+    ضع(788530176، برنامج)
+    ضع(788530184، وسيط1)
+    ضع(788530192، وسيط2)
+    ضع(788530200، وسيط3)
+    ضع(788530208، وسيط4)
+    ضع(788530216، وسيط5)
+    ضع(788530224، وسيط6)
+    ضع(788530232، وسيط7)
+    ضع(788530240، وسيط8)
+    ضع(788530248، وسيط9)
+    ضع(788530256، وسيط10)
+    ضع(788530264، وسيط11)
+    ضع(788530272، وسيط12)
+    ضع(788530280، وسيط13)
+    ضع(788530288، وسيط14)
+    ضع(788530296، وسيط15)
+    ضع(788530304، وسيط16)
+    ضع(788530312، 0)
+    اجعل ح = نداء(57، 0، 0، 0)
+    اشترط(ح >= 0، "فشل بدء أداة الشهادة.")
+    إن ح == 0
+        اجعل واصف = نداء(2، "reply"، 577، 384)
+        إن واصف < 0 أو نداء(33، واصف، 1، 0) < 0
+            نداء(60، 126، 0، 0)
+        نهاية
+        نداء(3، واصف، 0، 0)
+        نداء(59، برنامج، 788530176، 788529640)
+        نداء(60، 126، 0، 0)
+    نهاية
+    اجعل ع = -4
+    طالما ع == -4
+        اجعل ع = نداء_أربعة(61، ح، 788529632، 0، 0)
+    نهاية
+    اشترط(ع == ح، "تعذر انتظار أداة الشهادة.")
+    أرجع كلمة(788529632)
+نهاية
+
+
+
+
+دالة استعلم_عامل(وسائط، عامل، اسم_مرحلة، طلب، متوقع)
+    مسار(كلمة(وسائط + 40)، اسم_مرحلة، 788540000)
+    مسار(كلمة(وسائط + 40)، "query.sql"، 788541024)
+    نداء(87، 788541024، 0، 0)
+    عينة(788541024، طلب)
+    اجعل ح = نفذ_أداة(كلمة(وسائط + 8)، "--summary-aggregate"، عامل، كلمة(وسائط + 16)، كلمة(وسائط + 20)، كلمة(وسائط + 24)، كلمة(وسائط + 28)، كلمة(وسائط + 32)، كلمة(وسائط + 36)، 788540000، 788541024، 0، 0، 0، 0، 0، 0)
+    اجعل ن = محتوى("reply"، 790000000)
+    إن متوقع == 0
+        اشترط(ح != 0 و ن == 0، "رفض SQL أعاد نتيجة أو نجاحًا.")
+        اشترط(نداء(2، 788540000، 720896، 0) == -2، "تعليمة SQL مرفوضة بدأت مرحلة.")
+    وإلا إن متوقع == -1
+        اشترط(ح != 0 و ن == 0، "فشل ذراع المجموعات أعاد نتيجة أو نجاحًا.")
+    وإلا
+        اشترط(ح == 0، "فشل SQL المدعوم.")
+        اجعل ف = 0
+        طالما ف < حجم(متوقع)
+            اجعل ج = بايت(متوقع + ف)
+            إن ج == 94
+                اجعل ج = 34
+            نهاية
+            اشترط(بايت(790000000 + ف) == ج، "نتيجة SQL مخالفة.")
+            اجعل ف = ف + 1
+        نهاية
+        اشترط(ن == ف + 1 و بايت(790000000 + ف) == 10، "خرج SQL غير كامل.")
+    نهاية
+نهاية
+
+دالة استعلم(وسائط، اسم_مرحلة، طلب، متوقع)
+    استعلم_عامل(وسائط، كلمة(وسائط + 12)، اسم_مرحلة، طلب، متوقع)
+نهاية
+
+دالة اختبر_اعتماد_حقيقي(وسائط)
+    اشترط(نداء(80، كلمة(وسائط + 40)، 0، 0) == 0، "تعذر دخول المختبر.")
+    استعلم(وسائط، "actual-0"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=8"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[7,6,0,2,^باطل^],[8,3,0,0,^متناقض^],[9,3,0,0,^متناقض^],[10,0,0,0,^متناقض^],[11,0,1,0,^متناقض^],[12,3,0,0,^متناقض^],[13,3,0,0,^متناقض^],[14,0,0,0,^متناقض^],[15,0,1,0,^متناقض^],[16,3,0,0,^متناقض^],[17,3,0,2,^متناقض^],[18,3,0,0,^متناقض^],[19,0,0,2,^متناقض^],[20,2,0,0,^متناقض^],[21,0,0,1,^متناقض^],[22,2,0,0,^متناقض^],[23,2,0,0,^متناقض^],[24,2,0,0,^متناقض^],[25,2,0,0,^متناقض^],[26,2,0,0,^متناقض^],[27,2,0,0,^متناقض^],[28,2,0,0,^متناقض^],[29,2,0,0,^متناقض^],[30,2,0,0,^متناقض^],[31,2,0,0,^متناقض^],[32,2,0,0,^متناقض^],[33,2,0,0,^متناقض^],[34,2,0,0,^متناقض^],[35,2,0,0,^متناقض^],[36,2,0,0,^متناقض^],[37,2,0,0,^متناقض^],[38,2,0,0,^متناقض^],[39,2,0,0,^متناقض^],[40,2,0,0,^متناقض^],[41,2,0,0,^متناقض^],[42,2,0,0,^متناقض^],[43,2,0,0,^متناقض^],[44,2,0,0,^متناقض^],[45,2,0,0,^متناقض^],[46,2,0,0,^متناقض^],[47,2,0,0,^متناقض^],[48,2,0,0,^متناقض^],[49,2,0,0,^متناقض^],[50,2,0,0,^متناقض^],[51,2,0,0,^متناقض^],[52,2,0,0,^متناقض^],[53,2,0,0,^متناقض^],[54,2,0,0,^متناقض^],[55,2,0,0,^متناقض^],[56,2,0,0,^متناقض^],[57,2,0,0,^متناقض^],[58,2,0,0,^متناقض^],[59,2,0,0,^متناقض^],[60,2,0,0,^متناقض^],[61,2,0,0,^متناقض^],[62,2,0,0,^متناقض^],[63,2,0,0,^متناقض^],[64,2,0,0,^متناقض^],[65,2,0,0,^متناقض^],[66,2,0,0,^متناقض^],[67,2,0,0,^متناقض^],[68,2,0,0,^متناقض^],[69,2,0,0,^متناقض^],[70,2,0,0,^متناقض^],[71,1,0,0,^متناقض^],[72,1,0,0,^متناقض^]]}")
+    استعلم(وسائط، "actual-1"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=8 ORDER BY event_id DESC LIMIT 5"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[72,1,0,0,^متناقض^],[71,1,0,0,^متناقض^],[70,2,0,0,^متناقض^],[69,2,0,0,^متناقض^],[68,2,0,0,^متناقض^]]}")
+    استعلم(وسائط، "actual-2"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=8 LIMIT 0"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-3"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=8"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[66]]}")
+    استعلم(وسائط، "actual-4"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=8 LIMIT 0"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-5"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=8 ORDER BY affected_support_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[11,0,1,0,^متناقض^],[14,0,0,0,^متناقض^],[15,0,1,0,^متناقض^],[19,0,0,2,^متناقض^],[21,0,0,1,^متناقض^]]}")
+    استعلم(وسائط، "actual-6"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=8 ORDER BY affected_support_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[8,3,0,0,^متناقض^],[9,3,0,0,^متناقض^],[12,3,0,0,^متناقض^],[13,3,0,0,^متناقض^],[16,3,0,0,^متناقض^]]}")
+    استعلم(وسائط، "actual-7"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=8 ORDER BY affected_refute_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[8,3,0,0,^متناقض^],[9,3,0,0,^متناقض^],[10,0,0,0,^متناقض^],[12,3,0,0,^متناقض^],[13,3,0,0,^متناقض^]]}")
+    استعلم(وسائط، "actual-8"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=8 ORDER BY affected_refute_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[15,0,1,0,^متناقض^],[7,6,0,2,^باطل^],[8,3,0,0,^متناقض^],[9,3,0,0,^متناقض^],[10,0,0,0,^متناقض^]]}")
+    استعلم(وسائط، "actual-9"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=8 ORDER BY affected_pending_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[9,3,0,0,^متناقض^],[10,0,0,0,^متناقض^],[11,0,1,0,^متناقض^],[12,3,0,0,^متناقض^],[13,3,0,0,^متناقض^]]}")
+    استعلم(وسائط، "actual-10"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=8 ORDER BY affected_pending_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[17,3,0,2,^متناقض^],[19,0,0,2,^متناقض^],[21,0,0,1,^متناقض^],[8,3,0,0,^متناقض^],[9,3,0,0,^متناقض^]]}")
+    استعلم(وسائط، "actual-11"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=7"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[7,4,0,2,^باطل^],[8,2,0,0,^متناقض^],[9,2,0,0,^متناقض^],[10,0,0,0,^متناقض^],[11,0,1,0,^متناقض^],[12,1,0,0,^متناقض^],[13,1,0,0,^متناقض^],[14,1,0,0,^متناقض^],[15,0,1,0,^متناقض^],[16,2,0,0,^متناقض^],[17,2,0,2,^متناقض^],[18,2,0,0,^متناقض^],[19,0,0,2,^متناقض^],[20,1,0,0,^متناقض^],[21,0,0,1,^متناقض^],[22,1,0,0,^متناقض^],[23,1,0,0,^متناقض^],[24,1,0,0,^متناقض^],[25,1,0,0,^متناقض^],[26,1,0,0,^متناقض^],[27,1,0,0,^متناقض^],[28,1,0,0,^متناقض^],[29,1,0,0,^متناقض^],[30,1,0,0,^متناقض^],[31,1,0,0,^متناقض^],[32,1,0,0,^متناقض^],[33,1,0,0,^متناقض^],[34,1,0,0,^متناقض^],[35,1,0,0,^متناقض^],[36,1,0,0,^متناقض^],[37,1,0,0,^متناقض^],[38,1,0,0,^متناقض^],[39,1,0,0,^متناقض^],[40,1,0,0,^متناقض^],[41,1,0,0,^متناقض^],[42,1,0,0,^متناقض^],[43,1,0,0,^متناقض^],[44,1,0,0,^متناقض^],[45,1,0,0,^متناقض^],[46,1,0,0,^متناقض^],[47,1,0,0,^متناقض^],[48,1,0,0,^متناقض^],[49,1,0,0,^متناقض^],[50,1,0,0,^متناقض^],[51,1,0,0,^متناقض^],[52,1,0,0,^متناقض^],[53,1,0,0,^متناقض^],[54,1,0,0,^متناقض^],[55,1,0,0,^متناقض^],[56,1,0,0,^متناقض^],[57,1,0,0,^متناقض^],[58,1,0,0,^متناقض^],[59,1,0,0,^متناقض^],[60,1,0,0,^متناقض^],[61,1,0,0,^متناقض^],[62,1,0,0,^متناقض^],[63,1,0,0,^متناقض^],[64,1,0,0,^متناقض^],[65,1,0,0,^متناقض^],[66,1,0,0,^متناقض^],[67,1,0,0,^متناقض^],[68,1,0,0,^متناقض^],[69,1,0,0,^متناقض^]]}")
+    استعلم(وسائط، "actual-12"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=7 ORDER BY event_id DESC LIMIT 5"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[69,1,0,0,^متناقض^],[68,1,0,0,^متناقض^],[67,1,0,0,^متناقض^],[66,1,0,0,^متناقض^],[65,1,0,0,^متناقض^]]}")
+    استعلم(وسائط، "actual-13"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=7 LIMIT 0"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-14"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=7"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[63]]}")
+    استعلم(وسائط، "actual-15"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=7 LIMIT 0"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-16"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=7 ORDER BY affected_support_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[11,0,1,0,^متناقض^],[15,0,1,0,^متناقض^],[19,0,0,2,^متناقض^],[21,0,0,1,^متناقض^],[12,1,0,0,^متناقض^]]}")
+    استعلم(وسائط، "actual-17"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=7 ORDER BY affected_support_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[8,2,0,0,^متناقض^],[9,2,0,0,^متناقض^],[16,2,0,0,^متناقض^],[17,2,0,2,^متناقض^],[18,2,0,0,^متناقض^]]}")
+    استعلم(وسائط، "actual-18"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=7 ORDER BY affected_refute_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[8,2,0,0,^متناقض^],[9,2,0,0,^متناقض^],[10,0,0,0,^متناقض^],[12,1,0,0,^متناقض^],[13,1,0,0,^متناقض^]]}")
+    استعلم(وسائط، "actual-19"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=7 ORDER BY affected_refute_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[15,0,1,0,^متناقض^],[7,4,0,2,^باطل^],[8,2,0,0,^متناقض^],[9,2,0,0,^متناقض^],[10,0,0,0,^متناقض^]]}")
+    استعلم(وسائط، "actual-20"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=7 ORDER BY affected_pending_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[9,2,0,0,^متناقض^],[10,0,0,0,^متناقض^],[11,0,1,0,^متناقض^],[12,1,0,0,^متناقض^],[13,1,0,0,^متناقض^]]}")
+    استعلم(وسائط، "actual-21"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=7 ORDER BY affected_pending_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[17,2,0,2,^متناقض^],[19,0,0,2,^متناقض^],[21,0,0,1,^متناقض^],[8,2,0,0,^متناقض^],[9,2,0,0,^متناقض^]]}")
+    استعلم(وسائط، "actual-22"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-دليل' AND generation=8"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[7,1,0,0,^مجهول^]]}")
+    استعلم(وسائط، "actual-23"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-دليل' AND generation=8 ORDER BY event_id DESC LIMIT 5"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[7,1,0,0,^مجهول^]]}")
+    استعلم(وسائط، "actual-24"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-دليل' AND generation=8 LIMIT 0"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-25"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='اختبار-دليل' AND generation=8"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-26"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='اختبار-دليل' AND generation=8 LIMIT 0"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-27"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-دليل' AND generation=8 ORDER BY affected_support_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-28"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-دليل' AND generation=8 ORDER BY affected_support_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-29"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-دليل' AND generation=8 ORDER BY affected_refute_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-30"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-دليل' AND generation=8 ORDER BY affected_refute_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-31"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-دليل' AND generation=8 ORDER BY affected_pending_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-32"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-دليل' AND generation=8 ORDER BY affected_pending_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-33"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='unknown' AND generation=8"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-34"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='unknown' AND generation=8 ORDER BY event_id DESC LIMIT 5"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-35"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='unknown' AND generation=8 LIMIT 0"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-36"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='unknown' AND generation=8"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-37"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='unknown' AND generation=8 LIMIT 0"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-38"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='unknown' AND generation=8 ORDER BY affected_support_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-39"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='unknown' AND generation=8 ORDER BY affected_support_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-40"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='unknown' AND generation=8 ORDER BY affected_refute_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-41"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='unknown' AND generation=8 ORDER BY affected_refute_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-42"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='unknown' AND generation=8 ORDER BY affected_pending_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-43"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='unknown' AND generation=8 ORDER BY affected_pending_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    اجعل تقرير = "PASS actual dependency rank (44 accept)"
+    اكتب(1، تقرير، حجم(تقرير))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
+دالة اختبر_حالات_اعتماد(وسائط)
+    اشترط(نداء(80، كلمة(وسائط + 40)، 0، 0) == 0، "تعذر دخول المختبر.")
+    استعلم(وسائط، "actual-0"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=10"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[74,0,0,1,^صحيح^],[75,0,0,1,^صحيح^],[76,1,0,0,^معلّق^]]}")
+    استعلم(وسائط، "actual-1"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=10 ORDER BY event_id DESC LIMIT 5"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[76,1,0,0,^معلّق^],[75,0,0,1,^صحيح^],[74,0,0,1,^صحيح^]]}")
+    استعلم(وسائط، "actual-2"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=10 LIMIT 0"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-3"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='حجب-معلق' AND generation=10"، "{^columns^:[^count^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[3]]}")
+    استعلم(وسائط، "actual-4"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='حجب-معلق' AND generation=10 LIMIT 0"، "{^columns^:[^count^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-5"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=10 ORDER BY affected_support_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[75,0,0,1,^صحيح^],[76,1,0,0,^معلّق^]]}")
+    استعلم(وسائط، "actual-6"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=10 ORDER BY affected_support_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[74,0,0,1,^صحيح^],[75,0,0,1,^صحيح^]]}")
+    استعلم(وسائط، "actual-7"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=10 ORDER BY affected_refute_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[75,0,0,1,^صحيح^],[76,1,0,0,^معلّق^]]}")
+    استعلم(وسائط، "actual-8"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=10 ORDER BY affected_refute_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[75,0,0,1,^صحيح^],[76,1,0,0,^معلّق^]]}")
+    استعلم(وسائط، "actual-9"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=10 ORDER BY affected_pending_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[74,0,0,1,^صحيح^],[75,0,0,1,^صحيح^]]}")
+    استعلم(وسائط، "actual-10"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=10 ORDER BY affected_pending_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[75,0,0,1,^صحيح^],[76,1,0,0,^معلّق^]]}")
+    استعلم(وسائط، "actual-11"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=9"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[74,0,0,1,^مجهول^],[75,0,0,1,^مجهول^]]}")
+    استعلم(وسائط، "actual-12"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=9 ORDER BY event_id DESC LIMIT 5"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[75,0,0,1,^مجهول^],[74,0,0,1,^مجهول^]]}")
+    استعلم(وسائط، "actual-13"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=9 LIMIT 0"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-14"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='حجب-معلق' AND generation=9"، "{^columns^:[^count^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[2]]}")
+    استعلم(وسائط، "actual-15"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='حجب-معلق' AND generation=9 LIMIT 0"، "{^columns^:[^count^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-16"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=9 ORDER BY affected_support_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[75,0,0,1,^مجهول^]]}")
+    استعلم(وسائط، "actual-17"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=9 ORDER BY affected_support_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[75,0,0,1,^مجهول^]]}")
+    استعلم(وسائط، "actual-18"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=9 ORDER BY affected_refute_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[75,0,0,1,^مجهول^]]}")
+    استعلم(وسائط، "actual-19"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=9 ORDER BY affected_refute_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[75,0,0,1,^مجهول^]]}")
+    استعلم(وسائط، "actual-20"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=9 ORDER BY affected_pending_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[75,0,0,1,^مجهول^]]}")
+    استعلم(وسائط، "actual-21"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=9 ORDER BY affected_pending_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[75,0,0,1,^مجهول^]]}")
+    استعلم(وسائط، "actual-22"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-باطل' AND generation=9"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[73,0,1,0,^مجهول^]]}")
+    استعلم(وسائط، "actual-23"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-باطل' AND generation=9 ORDER BY event_id DESC LIMIT 5"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[73,0,1,0,^مجهول^]]}")
+    استعلم(وسائط، "actual-24"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-باطل' AND generation=9 LIMIT 0"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-25"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='حجب-باطل' AND generation=9"، "{^columns^:[^count^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-26"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='حجب-باطل' AND generation=9 LIMIT 0"، "{^columns^:[^count^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-27"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-باطل' AND generation=9 ORDER BY affected_support_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-28"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-باطل' AND generation=9 ORDER BY affected_support_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-29"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-باطل' AND generation=9 ORDER BY affected_refute_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-30"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-باطل' AND generation=9 ORDER BY affected_refute_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-31"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-باطل' AND generation=9 ORDER BY affected_pending_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-32"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-باطل' AND generation=9 ORDER BY affected_pending_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-33"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=8"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-34"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=8 ORDER BY event_id DESC LIMIT 5"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-35"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=8 LIMIT 0"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-36"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='حجب-معلق' AND generation=8"، "{^columns^:[^count^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-37"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='حجب-معلق' AND generation=8 LIMIT 0"، "{^columns^:[^count^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-38"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=8 ORDER BY affected_support_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-39"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=8 ORDER BY affected_support_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-40"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=8 ORDER BY affected_refute_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-41"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=8 ORDER BY affected_refute_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-42"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=8 ORDER BY affected_pending_count ASC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    استعلم(وسائط، "actual-43"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='حجب-معلق' AND generation=8 ORDER BY affected_pending_count DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6^,^rows^:[]}")
+    اجعل تقرير = "PASS actual dependency rank (44 accept)"
+    اكتب(1، تقرير، حجم(تقرير))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
+دالة مدخل(وسائط)
+    إن كلمة(وسائط) == 12 و ماثل(كلمة(وسائط + 48)، "impact"، 7)
+        اختبر_اعتماد_حقيقي(وسائط)
+    نهاية
+    إن كلمة(وسائط) == 12 و ماثل(كلمة(وسائط + 48)، "states"، 7)
+        اختبر_حالات_اعتماد(وسائط)
+    نهاية
+    اشترط(كلمة(وسائط) == 11، "اختبار /sql /index /source /objects /tree /radix head /bucket /lab /عامل")
+    اشترط(نداء(80، كلمة(وسائط + 40)، 0، 0) == 0، "تعذر دخول المختبر.")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-0"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-mixed' AND generation=1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,1,0,0,^باطل^],[2,0,1,0,^صحيح^],[3,0,0,1,^متناقض^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-1"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-mixed' AND generation=1 ORDER BY affected_support_count DESC LIMIT 3"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,1,0,0,^باطل^],[2,0,1,0,^صحيح^],[3,0,0,1,^متناقض^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-2"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-mixed' AND generation=1 ORDER BY affected_refute_count ASC LIMIT 2 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[3,0,0,1,^متناقض^],[2,0,1,0,^صحيح^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-3"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='withhold-mixed' AND generation=1"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[3]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-4"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-mixed' AND generation=1 LIMIT 0"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-5"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-replaced' AND generation=1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,1,0,0,^مجهول^],[2,1,0,0,^مجهول^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-6"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-replaced' AND generation=1 ORDER BY affected_support_count DESC LIMIT 3"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,1,0,0,^مجهول^],[2,1,0,0,^مجهول^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-7"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-replaced' AND generation=1 ORDER BY affected_refute_count ASC LIMIT 2 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[2,1,0,0,^مجهول^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-8"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='withhold-replaced' AND generation=1"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[2]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-9"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-replaced' AND generation=1 LIMIT 0"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-10"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-positive' AND generation=1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,1,0,0,^مجهول^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-11"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-positive' AND generation=1 ORDER BY affected_support_count DESC LIMIT 3"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,1,0,0,^مجهول^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-12"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-positive' AND generation=1 ORDER BY affected_refute_count ASC LIMIT 2 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-13"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='withhold-positive' AND generation=1"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-14"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-positive' AND generation=1 LIMIT 0"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-15"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-negative' AND generation=1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,0,1,0,^مجهول^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-16"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-negative' AND generation=1 ORDER BY affected_support_count DESC LIMIT 3"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,0,1,0,^مجهول^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-17"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-negative' AND generation=1 ORDER BY affected_refute_count ASC LIMIT 2 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-18"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='withhold-negative' AND generation=1"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-19"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-negative' AND generation=1 LIMIT 0"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-20"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-pending' AND generation=1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,0,0,1,^مجهول^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-21"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-pending' AND generation=1 ORDER BY affected_support_count DESC LIMIT 3"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,0,0,1,^مجهول^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-22"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-pending' AND generation=1 ORDER BY affected_refute_count ASC LIMIT 2 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-23"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='withhold-pending' AND generation=1"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-24"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-pending' AND generation=1 LIMIT 0"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-25"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='dependency-diamond-small' AND generation=1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,8,0,0,^مجهول^],[2,7,0,0,^صحيح^],[3,6,0,0,^صحيح^],[4,5,0,0,^صحيح^],[5,4,0,0,^صحيح^],[6,3,0,0,^صحيح^],[7,2,0,0,^صحيح^],[8,1,0,0,^صحيح^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-26"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='dependency-diamond-small' AND generation=1 ORDER BY affected_support_count DESC LIMIT 3"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,8,0,0,^مجهول^],[2,7,0,0,^صحيح^],[3,6,0,0,^صحيح^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-27"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='dependency-diamond-small' AND generation=1 ORDER BY affected_refute_count ASC LIMIT 2 OFFSET 1"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[2,7,0,0,^صحيح^],[3,6,0,0,^صحيح^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-28"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='dependency-diamond-small' AND generation=1"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[8]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-29"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='dependency-diamond-small' AND generation=1 LIMIT 0"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-30"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-wide' AND generation=65536 ORDER BY affected_support_count DESC LIMIT 3"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,1,0,0,^صحيح^],[2,1,0,0,^صحيح^],[3,1,0,0,^صحيح^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-31"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='withhold-wide' AND generation=65536"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[65536]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-32"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='collective-chain' AND generation=65536 ORDER BY affected_support_count DESC LIMIT 3"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,65536,0,0,^مجهول^],[2,65535,0,0,^صحيح^],[3,65534,0,0,^صحيح^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-33"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='collective-chain' AND generation=65536"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[65536]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-34"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='dependency-diamond-tail' AND generation=65536 ORDER BY affected_support_count ASC LIMIT 3"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[65536,1,0,0,^صحيح^],[65535,2,0,0,^صحيح^],[65534,3,0,0,^صحيح^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-35"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='dependency-diamond-tail' AND generation=65536"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[65536]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-0"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-bad-duplicate' AND generation=65536 LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-1"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='withhold-bad-duplicate' AND generation=65536"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-2"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-bad-missing' AND generation=65536 LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-3"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='withhold-bad-missing' AND generation=65536"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-4"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-bad-state' AND generation=65536 LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-5"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='withhold-bad-state' AND generation=65536"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-6"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-bad-replaced' AND generation=65536 LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-7"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='withhold-bad-replaced' AND generation=65536"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-8"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-bad-omitted' AND generation=65536 LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-9"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='withhold-bad-omitted' AND generation=65536"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-10"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-bad-subject' AND generation=65536 LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-11"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='withhold-bad-subject' AND generation=65536"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-12"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='withhold-wide-bad' AND generation=65536 LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-root-13"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='withhold-wide-bad' AND generation=65536"، -1)
+    استعلم(وسائط، "reject-syntax-14"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='other' AND generation=1 ORDER BY made_up"، 0)
+    استعلم(وسائط، "reject-syntax-15"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='other' AND generation=1 ORDER BY event_id"، 0)
+    استعلم(وسائط، "reject-syntax-16"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='other' AND generation=1 ORDER BY affected_support_count DESC,event_id"، 0)
+    استعلم(وسائط، "reject-syntax-17"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='other' AND generation=1 AND seed=3"، 0)
+    استعلم(وسائط، "reject-syntax-18"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='other' AND generation=1; DELETE FROM decisions"، 0)
+    استعلم(وسائط، "reject-syntax-19"، "SELECT event_id FROM proof_dependency WHERE subject='other' AND generation=1"، 0)
+    استعلم(وسائط، "reject-syntax-20"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='other' AND generation=1 LIMIT -1"، 0)
+    استعلم(وسائط، "reject-syntax-21"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='other' AND generation=1 OFFSET 1"، 0)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "blocks-0"، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='dependency-diamond-blocks' AND generation=65536 ORDER BY affected_support_count DESC LIMIT 3"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,4,0,0,^صحيح^],[5,4,0,0,^صحيح^],[9,4,0,0,^صحيح^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "blocks-1"، "SELECT COUNT(*) FROM proof_dependency WHERE subject='dependency-diamond-blocks' AND generation=65536"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[65536]]}")
+    اجعل تقرير = "PASS dependency synthetic (38 accept, 22 refuse)"
+    اكتب(1، تقرير، حجم(تقرير))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
