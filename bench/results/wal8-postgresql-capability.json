@@ -1,0 +1,215 @@
+{
+  "interface": "explicit signed PostgreSQL 3.0 simple Query over Unix socket only; burhan_signed database, capability through PasswordMessage",
+  "environment": "offline QEMU 10.0.13 Linux 6.12.122 without NIC; psql 17.12 and OpenSSL 3.5.10; native verifier tests also on host",
+  "domain": "BURHAN-PG-QUERY-CAPABILITY/1",
+  "head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+  "psql_cases": [
+    {
+      "case": "valid",
+      "client_rc": 0,
+      "rows_rendered": [
+        "22"
+      ],
+      "match_direct_native_values": true
+    },
+    {
+      "case": "replay",
+      "client_rc": 0,
+      "rows_rendered": [
+        "22",
+        "22"
+      ],
+      "match_direct_native_values": true
+    },
+    {
+      "case": "arabic-decision",
+      "client_rc": 0,
+      "rows_rendered": [
+        "عربيّ|23|صحيح|"
+      ],
+      "match_direct_native_values": true
+    },
+    {
+      "case": "rotated-new",
+      "client_rc": 0,
+      "rows_rendered": [
+        "22"
+      ],
+      "match_direct_native_values": true
+    },
+    {
+      "case": "wrong-body",
+      "client_rc": 1,
+      "no_rows": true
+    },
+    {
+      "case": "missing",
+      "client_rc": 2,
+      "no_rows": true
+    },
+    {
+      "case": "wrong-domain",
+      "client_rc": 2,
+      "no_rows": true
+    },
+    {
+      "case": "wrong-signer",
+      "client_rc": 2,
+      "no_rows": true
+    },
+    {
+      "case": "wrong-audience",
+      "client_rc": 2,
+      "no_rows": true
+    },
+    {
+      "case": "wrong-pin",
+      "client_rc": 2,
+      "no_rows": true
+    },
+    {
+      "case": "expired",
+      "client_rc": 2,
+      "no_rows": true
+    },
+    {
+      "case": "future",
+      "client_rc": 2,
+      "no_rows": true
+    },
+    {
+      "case": "wrong-database",
+      "client_rc": 2,
+      "no_rows": true
+    },
+    {
+      "case": "signed-write",
+      "client_rc": 1,
+      "no_rows": true
+    },
+    {
+      "case": "extended",
+      "client_rc": 3,
+      "no_rows": true
+    },
+    {
+      "case": "no-downgrade",
+      "client_rc": 2,
+      "no_rows": true
+    },
+    {
+      "case": "rotated-old",
+      "client_rc": 2,
+      "no_rows": true
+    },
+    {
+      "case": "expiry-in-flight",
+      "client_rc": 1,
+      "no_rows": true
+    },
+    {
+      "case": "authorized-wrong-root",
+      "client_rc": 1,
+      "no_rows": true
+    }
+  ],
+  "native_connections": 6,
+  "native_replay_rows": 2,
+  "native_refusals": [
+    "altered SQL",
+    "subsequent query after invalidation",
+    "Parse",
+    "query after Parse invalidation",
+    "altered signature",
+    "malformed credential",
+    "wrong startup database",
+    "comment-only Query",
+    "subsequent query after comment refusal"
+  ],
+  "main_actual_engine_evaluations": 6,
+  "unauthorized_engine_evaluations": 0,
+  "reference_count_json_sha256": "51ea42e02dd9d98e37480cf18689ac1477ec517a34d9ccfa3f14d836c34f56ac",
+  "reference_decision_json_sha256": "21dbf5f6f5af41ebf62bf443200b69214ab38b46d03e66fb6d49f628803cf859",
+  "no_unsigned_downgrade_engine_evaluations": 0,
+  "expiry": {
+    "token_validity_seconds": 5,
+    "real_sql_test_delay_seconds": 8,
+    "elapsed_seconds": 9,
+    "actual_query_verified": true,
+    "no_rows_released": true
+  },
+  "standalone_verifier": {
+    "valid_token_and_exact_query": true,
+    "cross_resp_token_refused": true,
+    "21_refusals": [
+      "HTTP domain",
+      "SQL domain",
+      "RESP domain",
+      "head",
+      "nonhex digest",
+      "short digest",
+      "audience",
+      "pin",
+      "wrong signer",
+      "expired",
+      "future",
+      "zero window",
+      "CRLF",
+      "extra byte",
+      "invalid signature",
+      "short signature",
+      "public mode",
+      "symlink",
+      "wrong issuer",
+      "relative path",
+      "altered query"
+    ],
+    "no_stdout": true
+  },
+  "sql_authorized_native_small_successes": 3,
+  "sql_authorized_native_small_refusals": 11,
+  "regressions": {
+    "unsigned_pg": {
+      "passed": true,
+      "guest_log_sha256": "2f6ae503613fadb1460f9a11776d06dda9a4712429ad0f7ac668aa7296286114"
+    },
+    "signed_http": {
+      "passed": true,
+      "guest_log_sha256": "61417f99afaa8a724cd45bf27cf1b90d9d4864a7c4fdb5477921a78fae4019d2"
+    },
+    "signed_resp": {
+      "passed": true,
+      "guest_log_sha256": "b426d9490fd3c7cedb37fbab490b418943214768a5b201cb7caa647b83174a9d"
+    },
+    "pgbench": {
+      "passed": true,
+      "guest_log_sha256": "e7f9a8aa2f6dff8f15de4a04ae4f99dfb78655243f1380399af3656a4744d92f"
+    },
+    "usql": {
+      "passed": true,
+      "guest_log_sha256": "a6ba237efab960ecd686535ab550270467c28150435f9858ea10c5b7b52ddd05"
+    }
+  },
+  "pgbench_unsigned_modes_transactions": [
+    5,
+    5,
+    5
+  ],
+  "pgbench_negative_rc": 2,
+  "usql_unsigned_counts": [
+    22,
+    1
+  ],
+  "source_head_unchanged": true,
+  "stages_cleaned": true,
+  "signed_extended_supported": false,
+  "server_binary_sha256": "22e35e5cf70886cc37b04a069130497de893c9c726e069f71c46b5a2f1d2db5d",
+  "sql_verifier_binary_sha256": "0b133a835ed43c6de990cf2674858bb796198ba0ecbf75993d9d3ad7b590c891",
+  "native_client_binary_sha256": "729d0726aa96caeae9e3282864dbdf8222b0144773c92fea5e8271510c60b21f",
+  "test_delay_binary_sha256": "70241ee3ebdc9776e573509f6fccb8e3115b3165bda1d29cd2408953b32c6690",
+  "signed_guest_log_sha256": "d1f06bdc2c4d9543cf1667c0af8ce80479f66a912c819db990dddc39a2e95051",
+  "sql_native_regression_log_sha256": "4c2b431c8838ca695aadacd85e5d909412e094b0c6392e0b2a307e3219490ac9",
+  "production_qualified": false,
+  "general_postgresql_compatibility": false,
+  "public_network_security": false
+}
