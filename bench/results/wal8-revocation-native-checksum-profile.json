@@ -1,0 +1,1294 @@
+{
+  "stage": "P3 native SHA-256 checkpoint checksum and revocation profile",
+  "date": "2026-12-25",
+  "hardware": "QEMU TCG 1 vCPU 1024 MiB no NIC; psql 17.12; local initramfs fixture+state",
+  "policy_bytes": {
+    "small": 225,
+    "large": 3900225
+  },
+  "fixture": {
+    "generations": 23,
+    "result_count": 22
+  },
+  "baseline_profile": {
+    "runs": [
+      {
+        "run": "small-plain-1",
+        "policy_bytes": 225,
+        "query_ms": [
+          2350.354,
+          2452.38,
+          2304.014
+        ],
+        "whole_client_us": 7715948,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {}
+      },
+      {
+        "run": "small-profile-1",
+        "policy_bytes": 225,
+        "query_ms": [
+          2272.017,
+          2336.944,
+          2326.851
+        ],
+        "whole_client_us": 7512387,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {
+          "checkpoint.hash": {
+            "count": 20,
+            "median_us": 36990.5,
+            "sum_us": 722451
+          },
+          "checkpoint.lock": {
+            "count": 20,
+            "median_us": 46.5,
+            "sum_us": 2073
+          },
+          "checkpoint.state": {
+            "count": 20,
+            "median_us": 37258.5,
+            "sum_us": 729411
+          },
+          "pg.auth": {
+            "count": 1,
+            "median_us": 520405,
+            "sum_us": 520405
+          },
+          "pg.engine-and-response": {
+            "count": 3,
+            "median_us": 1078926,
+            "sum_us": 3238618
+          },
+          "pg.policy": {
+            "count": 10,
+            "median_us": 314173.0,
+            "sum_us": 3135090
+          },
+          "pg.query": {
+            "count": 3,
+            "median_us": 1980881,
+            "sum_us": 5961019
+          },
+          "sql.capability": {
+            "count": 17,
+            "median_us": 94179,
+            "sum_us": 1730504
+          },
+          "sql.checkpoint-advance": {
+            "count": 10,
+            "median_us": 44771.5,
+            "sum_us": 456461
+          },
+          "sql.checkpoint-read": {
+            "count": 10,
+            "median_us": 47725.5,
+            "sum_us": 448849
+          },
+          "sql.engine": {
+            "count": 3,
+            "median_us": 999354,
+            "sum_us": 3023986
+          },
+          "sql.hash": {
+            "count": 43,
+            "median_us": 37015,
+            "sum_us": 1604120
+          },
+          "sql.policy-full": {
+            "count": 1,
+            "median_us": 125365,
+            "sum_us": 125365
+          },
+          "sql.policy-known": {
+            "count": 9,
+            "median_us": 91099,
+            "sum_us": 802201
+          },
+          "sql.signature": {
+            "count": 27,
+            "median_us": 48493,
+            "sum_us": 1312652
+          }
+        }
+      },
+      {
+        "run": "small-profile-2",
+        "policy_bytes": 225,
+        "query_ms": [
+          2401.467,
+          2650.101,
+          2388.509
+        ],
+        "whole_client_us": 7862364,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {
+          "checkpoint.hash": {
+            "count": 20,
+            "median_us": 39107.5,
+            "sum_us": 758075
+          },
+          "checkpoint.lock": {
+            "count": 20,
+            "median_us": 52.0,
+            "sum_us": 1464
+          },
+          "checkpoint.state": {
+            "count": 20,
+            "median_us": 39291.0,
+            "sum_us": 764643
+          },
+          "pg.auth": {
+            "count": 1,
+            "median_us": 380354,
+            "sum_us": 380354
+          },
+          "pg.engine-and-response": {
+            "count": 3,
+            "median_us": 1135281,
+            "sum_us": 3516364
+          },
+          "pg.policy": {
+            "count": 10,
+            "median_us": 330816.0,
+            "sum_us": 3292609
+          },
+          "pg.query": {
+            "count": 3,
+            "median_us": 2070297,
+            "sum_us": 6411965
+          },
+          "sql.capability": {
+            "count": 17,
+            "median_us": 97914,
+            "sum_us": 1791452
+          },
+          "sql.checkpoint-advance": {
+            "count": 10,
+            "median_us": 52573.0,
+            "sum_us": 511742
+          },
+          "sql.checkpoint-read": {
+            "count": 10,
+            "median_us": 44772.5,
+            "sum_us": 432960
+          },
+          "sql.engine": {
+            "count": 3,
+            "median_us": 1065760,
+            "sum_us": 3339091
+          },
+          "sql.hash": {
+            "count": 43,
+            "median_us": 41061,
+            "sum_us": 1690847
+          },
+          "sql.policy-full": {
+            "count": 1,
+            "median_us": 80646,
+            "sum_us": 80646
+          },
+          "sql.policy-known": {
+            "count": 9,
+            "median_us": 93392,
+            "sum_us": 828589
+          },
+          "sql.signature": {
+            "count": 27,
+            "median_us": 49343,
+            "sum_us": 1323309
+          }
+        }
+      },
+      {
+        "run": "small-plain-2",
+        "policy_bytes": 225,
+        "query_ms": [
+          1667.451,
+          1772.758,
+          1701.613
+        ],
+        "whole_client_us": 5523055,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {}
+      },
+      {
+        "run": "large-profile-1",
+        "policy_bytes": 3900225,
+        "query_ms": [
+          2007.793,
+          1925.797,
+          1920.988
+        ],
+        "whole_client_us": 6789043,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {
+          "checkpoint.hash": {
+            "count": 20,
+            "median_us": 26013.5,
+            "sum_us": 527143
+          },
+          "checkpoint.lock": {
+            "count": 20,
+            "median_us": 57.0,
+            "sum_us": 1291
+          },
+          "checkpoint.state": {
+            "count": 20,
+            "median_us": 26286.5,
+            "sum_us": 531151
+          },
+          "pg.auth": {
+            "count": 1,
+            "median_us": 894742,
+            "sum_us": 894742
+          },
+          "pg.engine-and-response": {
+            "count": 3,
+            "median_us": 752856,
+            "sum_us": 2279617
+          },
+          "pg.policy": {
+            "count": 10,
+            "median_us": 326848.5,
+            "sum_us": 3772503
+          },
+          "pg.query": {
+            "count": 3,
+            "median_us": 1593790,
+            "sum_us": 4838962
+          },
+          "sql.capability": {
+            "count": 17,
+            "median_us": 67985,
+            "sum_us": 1251178
+          },
+          "sql.checkpoint-advance": {
+            "count": 10,
+            "median_us": 32500.0,
+            "sum_us": 332310
+          },
+          "sql.checkpoint-read": {
+            "count": 10,
+            "median_us": 33549.0,
+            "sum_us": 327762
+          },
+          "sql.engine": {
+            "count": 3,
+            "median_us": 707766,
+            "sum_us": 2146961
+          },
+          "sql.hash": {
+            "count": 43,
+            "median_us": 26935,
+            "sum_us": 1638372
+          },
+          "sql.policy-full": {
+            "count": 1,
+            "median_us": 630723,
+            "sum_us": 630723
+          },
+          "sql.policy-known": {
+            "count": 9,
+            "median_us": 157934,
+            "sum_us": 1447116
+          },
+          "sql.signature": {
+            "count": 27,
+            "median_us": 38565,
+            "sum_us": 1308021
+          }
+        }
+      },
+      {
+        "run": "large-plain-1",
+        "policy_bytes": 3900225,
+        "query_ms": [
+          1931.509,
+          1980.43,
+          1961.937
+        ],
+        "whole_client_us": 6724516,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {}
+      },
+      {
+        "run": "large-plain-2",
+        "policy_bytes": 3900225,
+        "query_ms": [
+          1941.295,
+          1915.143,
+          1935.977
+        ],
+        "whole_client_us": 6680577,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {}
+      },
+      {
+        "run": "large-profile-2",
+        "policy_bytes": 3900225,
+        "query_ms": [
+          3479.744,
+          3431.756,
+          3502.597
+        ],
+        "whole_client_us": 11587879,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {
+          "checkpoint.hash": {
+            "count": 20,
+            "median_us": 47938.0,
+            "sum_us": 959743
+          },
+          "checkpoint.lock": {
+            "count": 20,
+            "median_us": 51.5,
+            "sum_us": 1358
+          },
+          "checkpoint.state": {
+            "count": 20,
+            "median_us": 48528.0,
+            "sum_us": 965968
+          },
+          "pg.auth": {
+            "count": 1,
+            "median_us": 1119295,
+            "sum_us": 1119295
+          },
+          "pg.engine-and-response": {
+            "count": 3,
+            "median_us": 1354804,
+            "sum_us": 4043403
+          },
+          "pg.policy": {
+            "count": 10,
+            "median_us": 598888.0,
+            "sum_us": 6260065
+          },
+          "pg.query": {
+            "count": 3,
+            "median_us": 2872991,
+            "sum_us": 8676208
+          },
+          "sql.capability": {
+            "count": 17,
+            "median_us": 123025,
+            "sum_us": 2190189
+          },
+          "sql.checkpoint-advance": {
+            "count": 10,
+            "median_us": 60870.5,
+            "sum_us": 614970
+          },
+          "sql.checkpoint-read": {
+            "count": 10,
+            "median_us": 55643.0,
+            "sum_us": 558642
+          },
+          "sql.engine": {
+            "count": 3,
+            "median_us": 1296177,
+            "sum_us": 3832330
+          },
+          "sql.hash": {
+            "count": 43,
+            "median_us": 49887,
+            "sum_us": 2827268
+          },
+          "sql.policy-full": {
+            "count": 1,
+            "median_us": 800030,
+            "sum_us": 800030
+          },
+          "sql.policy-known": {
+            "count": 9,
+            "median_us": 292173,
+            "sum_us": 2530683
+          },
+          "sql.signature": {
+            "count": 27,
+            "median_us": 67489,
+            "sum_us": 2224390
+          }
+        }
+      }
+    ],
+    "cross": {
+      "offered": 2,
+      "completed": 1,
+      "denied": 1,
+      "timeout": 0,
+      "signed_updates": 1,
+      "exact_direct_parity": true,
+      "direct_client_us": 2412289,
+      "pg_client_us": 11696321,
+      "pg_query_ms": 10296.977,
+      "delay_in_pg_worker_intentional": true,
+      "nested_stage_metrics": {
+        "checkpoint.hash": {
+          "count": 12,
+          "median_us": 37239.0,
+          "sum_us": 444816
+        },
+        "checkpoint.lock": {
+          "count": 11,
+          "median_us": 53,
+          "sum_us": 1140
+        },
+        "checkpoint.state": {
+          "count": 11,
+          "median_us": 35385,
+          "sum_us": 407625
+        },
+        "checkpoint.write": {
+          "count": 1,
+          "median_us": 43092,
+          "sum_us": 43092
+        },
+        "pg.auth": {
+          "count": 1,
+          "median_us": 1355132,
+          "sum_us": 1355132
+        },
+        "pg.engine-and-response": {
+          "count": 1,
+          "median_us": 9002923,
+          "sum_us": 9002923
+        },
+        "pg.policy": {
+          "count": 4,
+          "median_us": 428331.5,
+          "sum_us": 2255049
+        },
+        "pg.query": {
+          "count": 1,
+          "median_us": 9842823,
+          "sum_us": 9842823
+        },
+        "sql.capability": {
+          "count": 8,
+          "median_us": 111148.5,
+          "sum_us": 852255
+        },
+        "sql.checkpoint-advance": {
+          "count": 5,
+          "median_us": 43727,
+          "sum_us": 252768
+        },
+        "sql.checkpoint-read": {
+          "count": 6,
+          "median_us": 50953.5,
+          "sum_us": 303072
+        },
+        "sql.engine": {
+          "count": 2,
+          "median_us": 4973249.0,
+          "sum_us": 9946498
+        },
+        "sql.hash": {
+          "count": 21,
+          "median_us": 39203,
+          "sum_us": 1113371
+        },
+        "sql.policy-full": {
+          "count": 2,
+          "median_us": 852242.0,
+          "sum_us": 1704484
+        },
+        "sql.policy-known": {
+          "count": 3,
+          "median_us": 200028,
+          "sum_us": 603291
+        },
+        "sql.signature": {
+          "count": 13,
+          "median_us": 69526,
+          "sum_us": 923226
+        }
+      }
+    }
+  },
+  "paired_optimization": {
+    "runs": [
+      {
+        "run": "small-plain-1",
+        "policy_bytes": 225,
+        "query_ms": [
+          2987.833,
+          2595.292,
+          3571.486
+        ],
+        "whole_client_us": 9819341,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {}
+      },
+      {
+        "run": "small-native-1",
+        "policy_bytes": 225,
+        "query_ms": [
+          2057.106,
+          1901.859,
+          1910.914
+        ],
+        "whole_client_us": 6299050,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {}
+      },
+      {
+        "run": "small-native-2",
+        "policy_bytes": 225,
+        "query_ms": [
+          1981.087,
+          2148.829,
+          2238.362
+        ],
+        "whole_client_us": 6692956,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {}
+      },
+      {
+        "run": "small-plain-2",
+        "policy_bytes": 225,
+        "query_ms": [
+          2229.506,
+          2117.134,
+          2112.927
+        ],
+        "whole_client_us": 6915163,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {}
+      },
+      {
+        "run": "small-plain-3",
+        "policy_bytes": 225,
+        "query_ms": [
+          2022.742,
+          2236.763,
+          2287.293
+        ],
+        "whole_client_us": 6939780,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {}
+      },
+      {
+        "run": "small-native-3",
+        "policy_bytes": 225,
+        "query_ms": [
+          1945.0,
+          1990.488,
+          2059.08
+        ],
+        "whole_client_us": 6414017,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {}
+      },
+      {
+        "run": "small-profile-1",
+        "policy_bytes": 225,
+        "query_ms": [
+          2145.79,
+          2072.005,
+          1981.479
+        ],
+        "whole_client_us": 6729186,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {
+          "checkpoint.hash": {
+            "count": 20,
+            "median_us": 31788.0,
+            "sum_us": 648220
+          },
+          "checkpoint.lock": {
+            "count": 20,
+            "median_us": 47.5,
+            "sum_us": 1635
+          },
+          "checkpoint.state": {
+            "count": 20,
+            "median_us": 31909.5,
+            "sum_us": 652762
+          },
+          "pg.auth": {
+            "count": 1,
+            "median_us": 464045,
+            "sum_us": 464045
+          },
+          "pg.engine-and-response": {
+            "count": 3,
+            "median_us": 987924,
+            "sum_us": 2903763
+          },
+          "pg.policy": {
+            "count": 10,
+            "median_us": 276675.5,
+            "sum_us": 2844632
+          },
+          "pg.query": {
+            "count": 3,
+            "median_us": 1797185,
+            "sum_us": 5295083
+          },
+          "sql.capability": {
+            "count": 17,
+            "median_us": 88340,
+            "sum_us": 1577770
+          },
+          "sql.checkpoint-advance": {
+            "count": 10,
+            "median_us": 39803.5,
+            "sum_us": 406641
+          },
+          "sql.checkpoint-read": {
+            "count": 10,
+            "median_us": 37836.5,
+            "sum_us": 415972
+          },
+          "sql.engine": {
+            "count": 3,
+            "median_us": 917342,
+            "sum_us": 2685757
+          },
+          "sql.hash": {
+            "count": 43,
+            "median_us": 32873,
+            "sum_us": 1370779
+          },
+          "sql.policy-full": {
+            "count": 1,
+            "median_us": 95007,
+            "sum_us": 95007
+          },
+          "sql.policy-known": {
+            "count": 9,
+            "median_us": 72012,
+            "sum_us": 632734
+          },
+          "sql.signature": {
+            "count": 27,
+            "median_us": 45805,
+            "sum_us": 1213269
+          }
+        }
+      },
+      {
+        "run": "small-profile-native-1",
+        "policy_bytes": 225,
+        "query_ms": [
+          2017.489,
+          1880.39,
+          1768.233
+        ],
+        "whole_client_us": 6037994,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {
+          "checkpoint.hash": {
+            "count": 20,
+            "median_us": 142.0,
+            "sum_us": 6352
+          },
+          "checkpoint.lock": {
+            "count": 20,
+            "median_us": 54.0,
+            "sum_us": 2304
+          },
+          "checkpoint.state": {
+            "count": 20,
+            "median_us": 259.0,
+            "sum_us": 9714
+          },
+          "pg.auth": {
+            "count": 1,
+            "median_us": 319063,
+            "sum_us": 319063
+          },
+          "pg.engine-and-response": {
+            "count": 3,
+            "median_us": 955368,
+            "sum_us": 2898212
+          },
+          "pg.policy": {
+            "count": 10,
+            "median_us": 219350.0,
+            "sum_us": 2257745
+          },
+          "pg.query": {
+            "count": 3,
+            "median_us": 1635562,
+            "sum_us": 5001486
+          },
+          "sql.capability": {
+            "count": 17,
+            "median_us": 82530,
+            "sum_us": 1483799
+          },
+          "sql.checkpoint-advance": {
+            "count": 10,
+            "median_us": 7093.5,
+            "sum_us": 81108
+          },
+          "sql.checkpoint-read": {
+            "count": 10,
+            "median_us": 8545.0,
+            "sum_us": 91232
+          },
+          "sql.engine": {
+            "count": 3,
+            "median_us": 908439,
+            "sum_us": 2726689
+          },
+          "sql.hash": {
+            "count": 43,
+            "median_us": 31975,
+            "sum_us": 1390831
+          },
+          "sql.policy-full": {
+            "count": 1,
+            "median_us": 85826,
+            "sum_us": 85826
+          },
+          "sql.policy-known": {
+            "count": 9,
+            "median_us": 83508,
+            "sum_us": 735816
+          },
+          "sql.signature": {
+            "count": 27,
+            "median_us": 41885,
+            "sum_us": 1173585
+          }
+        }
+      },
+      {
+        "run": "large-native-1",
+        "policy_bytes": 3900225,
+        "query_ms": [
+          2500.257,
+          2253.854,
+          2421.786
+        ],
+        "whole_client_us": 8145745,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {}
+      },
+      {
+        "run": "large-plain-1",
+        "policy_bytes": 3900225,
+        "query_ms": [
+          2553.787,
+          2489.755,
+          2533.467
+        ],
+        "whole_client_us": 8544401,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {}
+      },
+      {
+        "run": "large-plain-2",
+        "policy_bytes": 3900225,
+        "query_ms": [
+          3736.696,
+          3531.175,
+          3426.879
+        ],
+        "whole_client_us": 12003931,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {}
+      },
+      {
+        "run": "large-native-2",
+        "policy_bytes": 3900225,
+        "query_ms": [
+          2436.907,
+          2381.909,
+          2681.553
+        ],
+        "whole_client_us": 8536833,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {}
+      },
+      {
+        "run": "large-native-3",
+        "policy_bytes": 3900225,
+        "query_ms": [
+          2625.541,
+          3068.914,
+          2320.708
+        ],
+        "whole_client_us": 9081807,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {}
+      },
+      {
+        "run": "large-plain-3",
+        "policy_bytes": 3900225,
+        "query_ms": [
+          2680.326,
+          2768.243,
+          2646.553
+        ],
+        "whole_client_us": 9375532,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {}
+      },
+      {
+        "run": "large-profile-native-1",
+        "policy_bytes": 3900225,
+        "query_ms": [
+          2489.35,
+          2246.07,
+          2386.908
+        ],
+        "whole_client_us": 8157151,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {
+          "checkpoint.hash": {
+            "count": 20,
+            "median_us": 154.5,
+            "sum_us": 4917
+          },
+          "checkpoint.lock": {
+            "count": 20,
+            "median_us": 55.5,
+            "sum_us": 1631
+          },
+          "checkpoint.state": {
+            "count": 20,
+            "median_us": 301.0,
+            "sum_us": 9176
+          },
+          "pg.auth": {
+            "count": 1,
+            "median_us": 989795,
+            "sum_us": 989795
+          },
+          "pg.engine-and-response": {
+            "count": 3,
+            "median_us": 992421,
+            "sum_us": 3031629
+          },
+          "pg.policy": {
+            "count": 10,
+            "median_us": 368218.0,
+            "sum_us": 4151340
+          },
+          "pg.query": {
+            "count": 3,
+            "median_us": 2016145,
+            "sum_us": 5986895
+          },
+          "sql.capability": {
+            "count": 17,
+            "median_us": 96650,
+            "sum_us": 1688237
+          },
+          "sql.checkpoint-advance": {
+            "count": 10,
+            "median_us": 9638.5,
+            "sum_us": 93755
+          },
+          "sql.checkpoint-read": {
+            "count": 10,
+            "median_us": 7938.0,
+            "sum_us": 87151
+          },
+          "sql.engine": {
+            "count": 3,
+            "median_us": 931449,
+            "sum_us": 2853402
+          },
+          "sql.hash": {
+            "count": 43,
+            "median_us": 36125,
+            "sum_us": 2090264
+          },
+          "sql.policy-full": {
+            "count": 1,
+            "median_us": 734814,
+            "sum_us": 734814
+          },
+          "sql.policy-known": {
+            "count": 9,
+            "median_us": 216331,
+            "sum_us": 1897899
+          },
+          "sql.signature": {
+            "count": 27,
+            "median_us": 57762,
+            "sum_us": 1792639
+          }
+        }
+      },
+      {
+        "run": "large-profile-1",
+        "policy_bytes": 3900225,
+        "query_ms": [
+          2728.128,
+          2790.297,
+          2498.259
+        ],
+        "whole_client_us": 9157296,
+        "offered": 3,
+        "completed": 3,
+        "denied": 0,
+        "timeouts": 0,
+        "nested_stage_metrics": {
+          "checkpoint.hash": {
+            "count": 20,
+            "median_us": 37868.5,
+            "sum_us": 757606
+          },
+          "checkpoint.lock": {
+            "count": 20,
+            "median_us": 58.0,
+            "sum_us": 6628
+          },
+          "checkpoint.state": {
+            "count": 20,
+            "median_us": 38111.0,
+            "sum_us": 762559
+          },
+          "pg.auth": {
+            "count": 1,
+            "median_us": 1095674,
+            "sum_us": 1095674
+          },
+          "pg.engine-and-response": {
+            "count": 3,
+            "median_us": 1095334,
+            "sum_us": 3157391
+          },
+          "pg.policy": {
+            "count": 10,
+            "median_us": 448332.5,
+            "sum_us": 5032538
+          },
+          "pg.query": {
+            "count": 3,
+            "median_us": 2293421,
+            "sum_us": 6698383
+          },
+          "sql.capability": {
+            "count": 17,
+            "median_us": 99781,
+            "sum_us": 1692157
+          },
+          "sql.checkpoint-advance": {
+            "count": 10,
+            "median_us": 44652.0,
+            "sum_us": 467370
+          },
+          "sql.checkpoint-read": {
+            "count": 10,
+            "median_us": 50423.5,
+            "sum_us": 488283
+          },
+          "sql.engine": {
+            "count": 3,
+            "median_us": 1037202,
+            "sum_us": 2983184
+          },
+          "sql.hash": {
+            "count": 43,
+            "median_us": 39837,
+            "sum_us": 2153789
+          },
+          "sql.policy-full": {
+            "count": 1,
+            "median_us": 798398,
+            "sum_us": 798398
+          },
+          "sql.policy-known": {
+            "count": 9,
+            "median_us": 203332,
+            "sum_us": 1881961
+          },
+          "sql.signature": {
+            "count": 27,
+            "median_us": 57932,
+            "sum_us": 1751393
+          }
+        }
+      }
+    ],
+    "cross": {
+      "offered": 2,
+      "completed": 1,
+      "denied": 1,
+      "timeout": 0,
+      "signed_updates": 1,
+      "exact_direct_parity": true,
+      "direct_client_us": 2278902,
+      "pg_client_us": 11478757,
+      "pg_query_ms": 10482.921,
+      "delay_in_pg_worker_intentional": true,
+      "nested_stage_metrics": {
+        "checkpoint.hash": {
+          "count": 12,
+          "median_us": 145.0,
+          "sum_us": 1873
+        },
+        "checkpoint.lock": {
+          "count": 11,
+          "median_us": 108,
+          "sum_us": 2431
+        },
+        "checkpoint.state": {
+          "count": 11,
+          "median_us": 269,
+          "sum_us": 3279
+        },
+        "checkpoint.write": {
+          "count": 1,
+          "median_us": 1688,
+          "sum_us": 1688
+        },
+        "pg.auth": {
+          "count": 1,
+          "median_us": 952923,
+          "sum_us": 952923
+        },
+        "pg.engine-and-response": {
+          "count": 1,
+          "median_us": 9264566,
+          "sum_us": 9264566
+        },
+        "pg.policy": {
+          "count": 4,
+          "median_us": 386935.0,
+          "sum_us": 1784086
+        },
+        "pg.query": {
+          "count": 1,
+          "median_us": 10058622,
+          "sum_us": 10058622
+        },
+        "sql.capability": {
+          "count": 8,
+          "median_us": 98863.5,
+          "sum_us": 835411
+        },
+        "sql.checkpoint-advance": {
+          "count": 5,
+          "median_us": 9706,
+          "sum_us": 52292
+        },
+        "sql.checkpoint-read": {
+          "count": 6,
+          "median_us": 8323.0,
+          "sum_us": 52538
+        },
+        "sql.engine": {
+          "count": 2,
+          "median_us": 5136237.5,
+          "sum_us": 10272475
+        },
+        "sql.hash": {
+          "count": 21,
+          "median_us": 40043,
+          "sum_us": 1135583
+        },
+        "sql.policy-full": {
+          "count": 2,
+          "median_us": 703490.5,
+          "sum_us": 1406981
+        },
+        "sql.policy-known": {
+          "count": 3,
+          "median_us": 239195,
+          "sum_us": 684121
+        },
+        "sql.signature": {
+          "count": 13,
+          "median_us": 58440,
+          "sum_us": 887171
+        }
+      }
+    }
+  },
+  "paired_plain_session_summary": {
+    "small": {
+      "plain": {
+        "client_first_query_median_ms": 2229.506,
+        "client_steady_query_median_ms": 2262.0280000000002,
+        "whole_three_query_session_median_ms": 6939.78
+      },
+      "native": {
+        "client_first_query_median_ms": 1981.087,
+        "client_steady_query_median_ms": 2024.784,
+        "whole_three_query_session_median_ms": 6414.017
+      },
+      "reduction_percent": {
+        "client_first_query_median_ms": 11.142,
+        "client_steady_query_median_ms": 10.488,
+        "whole_three_query_session_median_ms": 7.576
+      }
+    },
+    "large": {
+      "plain": {
+        "client_first_query_median_ms": 2680.326,
+        "client_steady_query_median_ms": 2707.398,
+        "whole_three_query_session_median_ms": 9375.532
+      },
+      "native": {
+        "client_first_query_median_ms": 2500.257,
+        "client_steady_query_median_ms": 2401.8475,
+        "whole_three_query_session_median_ms": 8536.833
+      },
+      "reduction_percent": {
+        "client_first_query_median_ms": 6.718,
+        "client_steady_query_median_ms": 11.286,
+        "whole_three_query_session_median_ms": 8.946
+      }
+    }
+  },
+  "ext4_microbench": {
+    "runs": [
+      {
+        "run": "old-read-1",
+        "total_us": 1573149,
+        "count": 32
+      },
+      {
+        "run": "native-read-1",
+        "total_us": 197793,
+        "count": 32
+      },
+      {
+        "run": "native-read-2",
+        "total_us": 159575,
+        "count": 32
+      },
+      {
+        "run": "old-read-2",
+        "total_us": 1602826,
+        "count": 32
+      },
+      {
+        "run": "native-advance-1",
+        "total_us": 199790,
+        "count": 32
+      },
+      {
+        "run": "old-advance-1",
+        "total_us": 1651212,
+        "count": 32
+      },
+      {
+        "run": "old-advance-2",
+        "total_us": 1632736,
+        "count": 32
+      },
+      {
+        "run": "native-advance-2",
+        "total_us": 168848,
+        "count": 32
+      }
+    ],
+    "summary": {
+      "read": {
+        "old_mean_us_per_operation": 49624.609375,
+        "native_mean_us_per_operation": 5583.875,
+        "speedup": 8.88712755478946,
+        "reduction_percent": 88.74777036972898
+      },
+      "advance": {
+        "old_mean_us_per_operation": 51311.6875,
+        "native_mean_us_per_operation": 5759.96875,
+        "speedup": 8.908327410630482,
+        "reduction_percent": 88.77454819625645
+      }
+    },
+    "fsck_exit": 0,
+    "operation": "32 reads or 32 equal-epoch advances on shared 64 MiB journaled ext4, sealed receipt for advances"
+  },
+  "differential_checkpoint_hashes": 64,
+  "mixed_version_checkpoint_calls": 128,
+  "native_legacy_checkpoint_calls": 23,
+  "native_direct_comparisons": 12,
+  "native_direct_refusals": 13,
+  "native_verifier_cases": 14,
+  "production_or_tpc_qualified": false,
+  "native_checksum_journaled_power_regressions": {
+    "cases": 2,
+    "before_rename_recovered_epoch": 1,
+    "after_ack_recovered_epoch": 2,
+    "fsck_exit_zero": 2
+  },
+  "ordinary_psql_requests_total": 72,
+  "cross_requests_total": 4,
+  "all_measured_request_outcomes": {
+    "offered": 76,
+    "completed": 74,
+    "denied": 2,
+    "timeouts": 0
+  }
+}
