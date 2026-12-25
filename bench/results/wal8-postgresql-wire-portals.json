@@ -1,0 +1,38 @@
+{
+  "protocol": "PostgreSQL v3 named portals, complete authenticated result cache",
+  "client": "native Burhan frame client; actual psql17.12 text regression",
+  "environment": "offline QEMU 10.0.13 Linux 6.12.122 x86_64 guest no NIC",
+  "fixture_synthetic_events": 23,
+  "fixture_WAL8_head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+  "named_portal_slots": 8,
+  "unnamed_portal_slots": 1,
+  "slot_bytes": 330000,
+  "interleaved_describe_then_execute_order": [
+    "describe pa binary, pb text, pc text",
+    "statement Describe independent",
+    "execute pc count=1",
+    "execute pa Arabic subject",
+    "execute pb unknown subject"
+  ],
+  "native_lifecycle_tests": [
+    "close and reuse name",
+    "duplicate rejection",
+    "Sync destroys portals",
+    "eight named and one unnamed slots",
+    "ninth named slot refusal",
+    "statement Close removes dependent portal only",
+    "simple Query destroys implicit transaction portals",
+    "disconnect with live cached portal, next session cannot execute it"
+  ],
+  "psql_actual_simple_extended": true,
+  "named_metadata_binary_malformed_native_regression": true,
+  "wrong_user_database_refusal": true,
+  "source_head_unchanged": true,
+  "clean_stages_and_sockets": true,
+  "server_binary_sha256": "bf15bb8718dd5b05454c269c39658e10e9df685ca75ed3627c52b6eb2281eedf",
+  "native_client_binary_sha256": "ac0fa5f509b20dc230548043e15f0448648c0bb26a99afd6ddd26482d8aa8d6e",
+  "guest_log_sha256": "b9caa958bc2ba3ec871c2c3f40925237fd3bf183b12f3b70a09456d47103de17",
+  "execute_max_rows_zero_only": true,
+  "production_qualified": false,
+  "official_tpc": false
+}
