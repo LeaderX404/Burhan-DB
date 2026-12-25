@@ -1,0 +1,80 @@
+{
+  "interface": "HTTP/1.1 bounded read-only POST /v1/sql over same-UID Unix socket",
+  "client": "curl 8.14.1 Debian + native Burhan HTTP frame client",
+  "environment": "offline QEMU 10.0.13 Linux 6.12.122 no NIC",
+  "fixture_synthetic_events": 23,
+  "fixture_WAL8_head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+  "curl_successful_reads": [
+    {
+      "status": 200,
+      "count": 22
+    },
+    {
+      "status": 200,
+      "row": [
+        "عربيّ",
+        23,
+        "صحيح",
+        null
+      ]
+    }
+  ],
+  "curl_refusals": [
+    {
+      "status": 422,
+      "case": "write"
+    },
+    {
+      "status": 415,
+      "case": "media type"
+    },
+    {
+      "status": 422,
+      "case": "wrong pinned head"
+    }
+  ],
+  "native_client_successes": 3,
+  "native_client_refusals": 15,
+  "native_refusals": [
+    "duplicate Content-Length",
+    "Transfer-Encoding",
+    "duplicate Host",
+    "obsolete folded header",
+    "body over 64KiB",
+    "unsupported route/method",
+    "media type",
+    "truncated body",
+    "NUL body",
+    "write",
+    "bare LF",
+    "header over 16KiB",
+    "duplicate Content-Type",
+    "comma-separated Content-Length",
+    "multiple SQL statements"
+  ],
+  "native_successes": [
+    "fragmented body",
+    "extra bytes ignored as no second request",
+    "successful read after rejection"
+  ],
+  "validator_negative_cases": [
+    "wrong head",
+    "wrong row width",
+    "extra field",
+    "empty columns",
+    "duplicate JSON key",
+    "trailing non-JSON",
+    "over budget"
+  ],
+  "different_uid_refused": true,
+  "non_private_parent_refused": true,
+  "root_unchanged": true,
+  "all_socket_stages_clean": true,
+  "server_binary_sha256": "733ea5c92cebf3f14e548a2bb861e11113c6ffa69af457f42c39304490cb28f3",
+  "client_binary_sha256": "72f3d112933d9d5c06ee640a256df59dd60d1d64c41857b872af955637f3a2e3",
+  "validator_binary_sha256": "2bbf73b7f34c58716afac31c01cde06ab746447da1179634470ed640733bb6b7",
+  "curl_binary_sha256": "52e9ceef96bd7c7dd4c2c9d8ac4c5f466c563dc0d16817720518b430da7a94b7",
+  "guest_log_sha256": "ddd733568b24a1a30c4745a28280a9eb68d48e0e6275a0dd54e95822e4fd9e8d",
+  "production_qualified": false,
+  "official_tpc": false
+}
