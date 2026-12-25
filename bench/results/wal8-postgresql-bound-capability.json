@@ -1,0 +1,112 @@
+{
+  "interface": "signed PostgreSQL Bound capability, exact effective SQL after typed Bind; distinct from simple Query",
+  "environment": "offline QEMU 10.0.13 Linux 6.12.122 no NIC, actual psql/pgbench 17.12, OpenSSL 3.5.10; native verifier regressions on host",
+  "domain": "BURHAN-PG-BOUND-CAPABILITY/1",
+  "head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+  "actual_psql_bind": {
+    "plain_sql_no_trailing_space_rc": 3,
+    "sql_one_trailing_space_rc": 0,
+    "sql_trailing_newline_rc": 3,
+    "matching_count": 22,
+    "engine_evaluations": 1
+  },
+  "native_signed_portals": {
+    "connections": 4,
+    "interleaved_rows": 44,
+    "portals": 2,
+    "row_ids_each": "22..1 descending",
+    "data_batches": 4,
+    "text_and_binary_result_formats": true,
+    "actual_engine_evaluations_for_two_portals": 2,
+    "all_native_evaluations": 3,
+    "close_and_sync": true,
+    "wrong_bind_refused_before_bind_complete": true,
+    "cached_portal_invalidated_on_wrong_bind": true,
+    "simple_query_domain_refused": true,
+    "unbound_statement_description_refused_no_metadata": true
+  },
+  "expiry": {
+    "cached_portal": {
+      "initial_rows_delivered_while_valid": 3,
+      "resume_after_expiry_refused_no_additional_rows": true,
+      "engine_evaluations": 1,
+      "elapsed_seconds": 9
+    },
+    "in_flight_cold": {
+      "real_engine_evaluations": 1,
+      "rc": 3,
+      "no_rows": true,
+      "elapsed_seconds": 10
+    }
+  },
+  "real_pgbench": {
+    "extended_transactions": [
+      5,
+      5
+    ],
+    "prepared_transactions": [
+      5,
+      5
+    ],
+    "asserted_count_each_cycle": 22,
+    "prepared_P_0_once": true,
+    "engine_evaluations": 10,
+    "exact_effective_sql_trailing_space": true,
+    "incorrect_effective_sql_rejected_in_preliminary_test": true
+  },
+  "standalone_verifier": {
+    "bound_token_and_effective_sql_accepted": true,
+    "cross_query_domain_refused_no_stdout": true,
+    "additional_refusals_no_stdout": [
+      "query domain",
+      "RESP domain",
+      "HTTP domain",
+      "head",
+      "audience",
+      "pin",
+      "digest syntax",
+      "expired",
+      "future",
+      "zero window",
+      "wrong signer",
+      "CRLF",
+      "bad signature",
+      "altered body"
+    ]
+  },
+  "sql_authorized_native_regression": {
+    "successes": 3,
+    "refusals": 11
+  },
+  "regressions": {
+    "signed_query": {
+      "passed": true,
+      "guest_log_sha256": "1fa9ad32aa7bcf680ba5acc2533b8d99c432551d060a67dfffb65fa5a5da467a"
+    },
+    "unsigned_pg": {
+      "passed": true,
+      "guest_log_sha256": "4b47828e8b301fdd37a1b0cb4598ad1ac1e1abbdc893d3725801f4e5ad5a3dbe"
+    },
+    "signed_http": {
+      "passed": true,
+      "guest_log_sha256": "690fe405797a563b459bb2835305290a76ff5c8eb6d60ba1023a3e5311f9d05b"
+    },
+    "signed_resp": {
+      "passed": true,
+      "guest_log_sha256": "5a988d2f912a22313aede5c2ef5d318a04cc2861e3123669b4ea428fc09bb775"
+    }
+  },
+  "http_native_test_race_fixed": "complete frame assembled before write; production HTTP transport unchanged",
+  "source_head_unchanged": true,
+  "stages_cleaned": true,
+  "server_binary_sha256": "42d323e9bcefb074224ba0e9a2f5ab8eceea9633b46efb22dc0c0c178595e0cf",
+  "sql_verifier_binary_sha256": "4f1a67c9f9277fa531bd04eb767ac51e63522591cd13753db0e6cdc93334e66d",
+  "native_bound_client_binary_sha256": "1e33617738476ec89c2c881b217a91db45d2333ab9d34202c164b5b61eb0a0d4",
+  "delayed_sql_test_binary_sha256": "5e97c248755f5cb27b0cab0cf1fb4281e9b1ae366316e9087a19ac999de096a6",
+  "main_guest_log_sha256": "15913e38da5980947cbce700fdc713a11bf220ae5a5740ea5a11a71fb904b9bb",
+  "drivers_guest_log_sha256": "3c02185fa3e0e60da1d1e2443c3e0b609c9c5aec68657b874890f33a5a50e444",
+  "native_sql_regression_log_sha256": "4c2b431c8838ca695aadacd85e5d909412e094b0c6392e0b2a307e3219490ac9",
+  "production_qualified": false,
+  "signed_unbound_statement_describe_supported": false,
+  "general_postgresql_compatibility": false
+}

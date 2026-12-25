@@ -1801,7 +1801,7 @@
             ارفض_أصلي("مجال رمز RESP غير صالح.")
         نهاية
     وإلا إن ن == -1 و مجال != 0
-        إن ليس اسم(مجال، "BURHAN-PG-QUERY-CAPABILITY/1")
+        إن ليس اسم(مجال، "BURHAN-PG-QUERY-CAPABILITY/1") و ليس اسم(مجال، "BURHAN-PG-BOUND-CAPABILITY/1")
             ارفض_أصلي("مجال رمز PostgreSQL غير صالح.")
         نهاية
     وإلا إن ن <= 0 أو مجال == 0
@@ -1956,6 +1956,8 @@
         اجعل مجال = "BURHAN-RESP-MGET-CAPABILITY/1"
     وإلا إن نوع == 2 و اسم(مسلك، "Query")
         اجعل مجال = "BURHAN-PG-QUERY-CAPABILITY/1"
+    وإلا إن نوع == 2 و اسم(مسلك، "Bound")
+        اجعل مجال = "BURHAN-PG-BOUND-CAPABILITY/1"
     وإلا
         ارفض_أصلي("مسلك تفويض النقل غير معروف.")
     نهاية
@@ -2009,6 +2011,9 @@
     نهاية
     إن كلمة(وسائط) >= 2 و اسم(كلمة(وسائط + 8)، "--verify-pg-token")
         تحقق_رمز_نقل(وسائط، "BURHAN-PG-QUERY-CAPABILITY/1")
+    نهاية
+    إن كلمة(وسائط) >= 2 و اسم(كلمة(وسائط + 8)، "--verify-pg-bound-token")
+        تحقق_رمز_نقل(وسائط، "BURHAN-PG-BOUND-CAPABILITY/1")
     نهاية
     إن كلمة(وسائط) >= 2 و اسم(كلمة(وسائط + 8)، "--describe")
         وصف_عبارة_SQL(وسائط)
