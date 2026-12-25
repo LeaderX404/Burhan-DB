@@ -1,0 +1,54 @@
+{
+  "interface": "PostgreSQL explicit pg-authorized-policy, authenticated known-policy binary search",
+  "baseline": "PR132 0c552fa1c6c18c76f0b744d1806418d11863bf99",
+  "environment": "one offline QEMU 10.0.13 guest, Linux 6.12.122, 1 vCPU TCG, 1024 MiB, psql 17.12, OpenSSL 3.5.10; no concurrent QEMU tests",
+  "workload": "fresh gateway + one actual psql connection + three exact signed COUNT queries, each returns 22; three engine evaluations per trial",
+  "measure_clock": "guest clock_gettime CLOCK_MONOTONIC, microseconds; includes authentication and initial full canonical scan",
+  "timing_us": {
+    "small_225_bytes": {
+      "baseline": [5505988, 5191919],
+      "optimized": [5581805, 5287911],
+      "mean_baseline": 5348953.5,
+      "mean_optimized": 5434858,
+      "relative_change_percent": 1.606
+    },
+    "large_60000_entries_3900225_bytes": {
+      "baseline": [10800525, 11046042],
+      "optimized": [6974287, 6705070],
+      "mean_baseline": 10923283.5,
+      "mean_optimized": 6839678.5,
+      "relative_change_percent": -37.38,
+      "speedup": 1.597
+    }
+  },
+  "all_actual_counts": [22, 22, 22],
+  "all_engine_evaluations_per_trial": 3,
+  "additional_native_known_policy_cases": {
+    "total": 19,
+    "allowed": 5,
+    "revoked_with_receipt": 8,
+    "invalid_without_receipt": 6,
+    "hit_first_middle_last": true,
+    "large_absent": true,
+    "new_epoch_malformed_tail_after_hit_refused": true,
+    "same_epoch_different_signed_policy_refused": true,
+    "same_policy_bad_signature_missing_signature_and_expiry_refused": true,
+    "dual_either_capability_revoked": true
+  },
+  "wire_qualification": {
+    "first_pinned_malformed_policy_refused": true,
+    "higher_epoch_malformed_policy_refused": true,
+    "valid_same_epoch_after_malformed_accepted": true,
+    "cached_revocation_before_new_rows": true,
+    "description_and_cold_read_revocation_no_output": true,
+    "rollback_and_restart_external_pin_refused": true
+  },
+  "security": {
+    "full_scan_on_first_and_new_epoch": true,
+    "binary_search_only_prior_in_process_validated_epoch_digest": true,
+    "policy_bytes_read_sealed_hashed_and_signature_verified_each_use": true,
+    "capability_signatures_and_time_checked_each_use": true,
+    "automatic_durable_highwater": false,
+    "production_certification": false
+  }
+}
