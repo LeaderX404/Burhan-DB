@@ -1065,6 +1065,12 @@
         إن كلمة(788532052)
             ضع(788536008، "--verify-revocation-state-known")
         نهاية
+        إن كلمة(788532056)
+            ضع(788536008، "--verify-revocation-state-durable")
+            إن كلمة(788532052)
+                ضع(788536008، "--verify-revocation-state-known-durable")
+            نهاية
+        نهاية
         ضع(788536016، مجال)
         ضع(788536024، كلمة(وسائط + 36))
         ضع(788536032، 788570000)
@@ -1078,6 +1084,11 @@
         ضع(788536096، 788568100)
         ضع(788536104، 788572048)
         ضع(788536112، 0)
+        إن كلمة(788532056)
+            ضع(788536112، كلمة(وسائط + 88))
+            ضع(788536120، كلمة(وسائط + 92))
+            ضع(788536128، 0)
+        نهاية
         ضع(788529632، -1)
         اجعل مسموح = نفذ(كلمة(وسائط + 12)، -1)
         اجعل حالة = كلمة(788529632)
@@ -1633,18 +1644,32 @@
 نهاية
 
 دالة مدخل(وسائط)
-    إن كلمة(وسائط) != 12 و كلمة(وسائط) != 13 و كلمة(وسائط) != 14 و كلمة(وسائط) != 17 و كلمة(وسائط) != 21
-        فشل("خادم HTTP /دليل-خاص /SQL /index /source /objects /tree /radix head /bucket /validator عدد-اتصالات [/proof-validator [resp2 | http-authorized | resp2-authorized gateway-key pin audience | http-authorized-policy | resp2-authorized-policy gateway-key pin audience /policy /policy.sig epoch digest]]")
+    إن كلمة(وسائط) != 12 و كلمة(وسائط) != 13 و كلمة(وسائط) != 14 و كلمة(وسائط) != 17 و كلمة(وسائط) != 21 و كلمة(وسائط) != 23
+        فشل("خادم HTTP /دليل-خاص /SQL /index /source /objects /tree /radix head /bucket /validator عدد-اتصالات [/proof-validator [resp2 | http-authorized | resp2-authorized gateway-key pin audience | http-authorized-policy | resp2-authorized-policy gateway-key pin audience /policy /policy.sig epoch digest | http-authorized-policy-durable | resp2-authorized-policy-durable gateway-key pin audience /policy /policy.sig epoch digest /checkpoint-tool /checkpoint-dir]]")
     نهاية
     اجعل RESP = كلمة(وسائط) == 14
     ضع(788532024، 0)
     ضع(788532032، 0)
-    ضع(788532048، كلمة(وسائط) == 21)
+    ضع(788532048، كلمة(وسائط) >= 21)
     ضع(788532052، 0)
-    إن كلمة(وسائط) == 17 أو كلمة(وسائط) == 21
-        إن (ليس كلمة(788532048) و اسم(كلمة(وسائط + 56)، "http-authorized")) أو (كلمة(788532048) و اسم(كلمة(وسائط + 56)، "http-authorized-policy"))
+    ضع(788532056، كلمة(وسائط) == 23)
+    إن كلمة(وسائط) == 17 أو كلمة(وسائط) == 21 أو كلمة(وسائط) == 23
+        اجعل نمط_HTTP = "http-authorized"
+        اجعل نمط_RESP = "resp2-authorized"
+        إن كلمة(788532048)
+            اجعل نمط_HTTP = "http-authorized-policy"
+            اجعل نمط_RESP = "resp2-authorized-policy"
+        نهاية
+        إن كلمة(788532056)
+            اجعل نمط_HTTP = "http-authorized-policy-durable"
+            اجعل نمط_RESP = "resp2-authorized-policy-durable"
+            إن بايت(كلمة(وسائط + 88)) != 47 أو بايت(كلمة(وسائط + 92)) != 47
+                فشل("يلزم مسار مطلق لبرنامج مرساة الإبطال ودليلها.")
+            نهاية
+        نهاية
+        إن اسم(كلمة(وسائط + 56)، نمط_HTTP)
             ضع(788532024، 1)
-        وإلا إن (ليس كلمة(788532048) و اسم(كلمة(وسائط + 56)، "resp2-authorized")) أو (كلمة(788532048) و اسم(كلمة(وسائط + 56)، "resp2-authorized-policy"))
+        وإلا إن اسم(كلمة(وسائط + 56)، نمط_RESP)
             ضع(788532032، 1)
             اجعل RESP = 1
         وإلا
