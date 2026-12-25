@@ -1,0 +1,70 @@
+{
+  "client_versions": {
+    "pgbench": "17.12 Debian",
+    "psql": "17.12 Debian",
+    "usql": "0.21.4 pgx"
+  },
+  "environment": "offline QEMU 10.0.13 Linux 6.12.122 x86_64, no NIC; private Unix socket",
+  "fixture_synthetic_events": 23,
+  "fixture_WAL8_head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+  "expected_counts": {
+    "other": 22,
+    "عربيّ": 1
+  },
+  "psql_exact_counts": [
+    22,
+    1
+  ],
+  "pgbench_modes": {
+    "simple": {
+      "cycles": 5,
+      "queries": 10,
+      "failures": 0
+    },
+    "extended": {
+      "cycles": 5,
+      "queries": 10,
+      "failures": 0
+    },
+    "prepared": {
+      "cycles": 5,
+      "queries": 10,
+      "failures": 0
+    }
+  },
+  "prepared_statement_preparations": {
+    "P_0": 1,
+    "P_1": 1
+  },
+  "prepared_statement_executions": {
+    "P_0": 5,
+    "P_1": 5
+  },
+  "pgbench_negative_value_control_exit": 2,
+  "usql_pgx_original_exit": 1,
+  "usql_pgx_diagnostic_rejected_query": "-- ping",
+  "usql_pgx_after_empty_query_fix_exit": 0,
+  "usql_pgx_exact_counts": [
+    22,
+    1
+  ],
+  "usql_release_archive_sha256": "93537a7239737b3d0cd2f42b7a13766a455a40176be7c0896a3586cd698cf751",
+  "usql_pgx_binary_sha256": "2d49bf75e8d5d9f67cb00fb99834a2d83ec783b94520f013669ff4e2f2023436",
+  "pgbench_binary_sha256": "51373c6ad39e3e4be3485e7941f4496665d46f34c1ae630b1b9a4cb30b222a50",
+  "server_binary_sha256": "1762cef1e93fd10a580c52f8eeaaa54d816cb5fd0c9f2dc6ff352b0a3605b5a1",
+  "native_client_binary_sha256": "c5547234aca0ec96491d7f1f7a37e456418e5c67503ca08ee43b82eb41634292",
+  "native_log_checker_sha256": "319c46d6b47c52a6660594e39e8f85547368f34508b49fe13393db2c64c7969c",
+  "native_log_checker_rejects_modified_cycle_count": true,
+  "native_comment_only_and_regressions": true,
+  "source_head_unchanged": true,
+  "clean_stages_and_sockets": true,
+  "guest_logs_sha256": {
+    "pgbench": "ceadcf5bed2e066152e501a2d13a6632b73524873a5340f07e876251eb6496cf",
+    "usql": "aa175d0d447dfcb1493c401bd337f6e074a9dd82000934709648db836af76e97",
+    "usql_before": "d6dbac8ae29ee3dc11b8de9fe2e14254fc4821ac1818e8cab23b6b230a098695",
+    "usql_diagnostic": "b105c242ca45908d99b8cc385f5763f0faaaeee4a53cb39b8414f37bf37ad624",
+    "native_regression": "6e4ce01437930e4234cdd2700b8e2f82f6219d064694dcf1f2a32dfed578c43f"
+  },
+  "production_qualified": false,
+  "official_tpc": false
+}
