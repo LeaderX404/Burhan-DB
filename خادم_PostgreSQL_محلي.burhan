@@ -697,6 +697,18 @@
                 ضع(788536008، "--verify-dual-revocation-state-known")
             نهاية
         نهاية
+        إن كلمة(788532056)
+            ضع(788536008، "--verify-revocation-state-durable")
+            إن ثنائي
+                ضع(788536008، "--verify-dual-revocation-state-durable")
+            نهاية
+            إن كلمة(788532052)
+                ضع(788536008، "--verify-revocation-state-known-durable")
+                إن ثنائي
+                    ضع(788536008، "--verify-dual-revocation-state-known-durable")
+                نهاية
+            نهاية
+        نهاية
         ضع(788536016، "BURHAN-PG-QUERY-CAPABILITY/1")
         إن نوع == 2
             ضع(788536016، "BURHAN-PG-BOUND-CAPABILITY/1")
@@ -717,6 +729,12 @@
             ضع(788536112، 788571024)
             ضع(788536120، 788571536)
             ضع(788536128، 0)
+        نهاية
+        إن كلمة(788532056)
+            اجعل موضع = 788536112 + ثنائي * 16
+            ضع(موضع، كلمة(وسائط + 84))
+            ضع(موضع + 8، كلمة(وسائط + 88))
+            ضع(موضع + 16، 0)
         نهاية
         ضع(788529632، -1)
         ضع(788532020، الآن() + 120)
@@ -2088,14 +2106,25 @@
 نهاية
 
 دالة مدخل(وسائط)
-    إن كلمة(وسائط) != 12 و كلمة(وسائط) != 16 و كلمة(وسائط) != 20
-        فشل("خادم /دليل-خاص /SQL /index /source /objects /tree /radix head /bucket /converter عدد-اتصالات [pg-authorized /issuer.der fingerprint audience | pg-authorized-policy /issuer.der fingerprint audience /policy /policy.sig epoch digest]")
+    إن كلمة(وسائط) != 12 و كلمة(وسائط) != 16 و كلمة(وسائط) != 20 و كلمة(وسائط) != 22
+        فشل("خادم /دليل-خاص /SQL /index /source /objects /tree /radix head /bucket /converter عدد-اتصالات [pg-authorized /issuer.der fingerprint audience | pg-authorized-policy /issuer.der fingerprint audience /policy /policy.sig epoch digest | pg-authorized-policy-durable /issuer.der fingerprint audience /policy /policy.sig epoch digest /checkpoint-tool /checkpoint-dir]")
     نهاية
     ضع(788532032، كلمة(وسائط) >= 16)
-    ضع(788532048، كلمة(وسائط) == 20)
+    ضع(788532048، كلمة(وسائط) >= 20)
     ضع(788532052، 0)
+    ضع(788532056، كلمة(وسائط) == 22)
     إن كلمة(788532032)
-        إن (كلمة(788532048) و ليس اسم(كلمة(وسائط + 52)، "pg-authorized-policy")) أو (ليس كلمة(788532048) و ليس اسم(كلمة(وسائط + 52)، "pg-authorized")) أو بايت(كلمة(وسائط + 56)) != 47 أو حجم(كلمة(وسائط + 60)) != 64 أو حجم(كلمة(وسائط + 64)) != 64
+        اجعل نمط = "pg-authorized"
+        إن كلمة(788532048)
+            اجعل نمط = "pg-authorized-policy"
+        نهاية
+        إن كلمة(788532056)
+            اجعل نمط = "pg-authorized-policy-durable"
+            إن بايت(كلمة(وسائط + 84)) != 47 أو بايت(كلمة(وسائط + 88)) != 47
+                فشل("يلزم مسار مطلق لبرنامج مرساة الإبطال ودليلها.")
+            نهاية
+        نهاية
+        إن ليس اسم(كلمة(وسائط + 52)، نمط) أو بايت(كلمة(وسائط + 56)) != 47 أو حجم(كلمة(وسائط + 60)) != 64 أو حجم(كلمة(وسائط + 64)) != 64
             فشل("إعداد تفويض PostgreSQL غير صالح.")
         نهاية
         اجعل ف = 0
