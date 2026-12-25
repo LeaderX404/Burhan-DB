@@ -1,0 +1,1459 @@
+{
+  "scope": "تحقق مجموعة قطع مرشحة ضمن جذور الشهود الحالية؛ الأدنى من حيث الاشتمال لا الأقل عالميًا عددًا؛ لا تعديل أو استدلال جديد.",
+  "base_commit": "4277421809c6d2484bf1a59b22bc36db9eb930e0",
+  "engine_sha256": "0f8df6dbd7b14163182483c6807a7d16ecfa6cf2253f50e48892fa06007196a8",
+  "postgresql_gateway_sha256": "92b75da4816bb44db59dbb780d1ac28cb10bda77005c30f77205f3e50b7f8cc5",
+  "actual_original_head": "c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643",
+  "actual_state_fixture_head": "c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6",
+  "actual_generation8_examples": [
+    {
+      "target": "all",
+      "seeds": [
+        7,
+        11,
+        15
+      ],
+      "result": [
+        10,
+        10,
+        true,
+        true,
+        [
+          7,
+          11,
+          15
+        ],
+        [],
+        [],
+        [
+          [
+            7,
+            13
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            15,
+            15
+          ]
+        ]
+      ]
+    },
+    {
+      "target": "all",
+      "seeds": [
+        7,
+        9,
+        11,
+        15
+      ],
+      "result": [
+        10,
+        10,
+        true,
+        false,
+        [
+          7,
+          11,
+          15
+        ],
+        [
+          9
+        ],
+        [],
+        [
+          [
+            7,
+            18
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            15,
+            15
+          ]
+        ]
+      ]
+    },
+    {
+      "target": "refute",
+      "seeds": [
+        11,
+        15
+      ],
+      "result": [
+        2,
+        2,
+        true,
+        true,
+        [
+          11,
+          15
+        ],
+        [],
+        [],
+        [
+          [
+            11,
+            11
+          ],
+          [
+            15,
+            15
+          ]
+        ]
+      ]
+    },
+    {
+      "target": "support",
+      "seeds": [
+        9,
+        20
+      ],
+      "result": [
+        6,
+        5,
+        false,
+        false,
+        [
+          9,
+          20
+        ],
+        [],
+        [
+          18
+        ],
+        [
+          [
+            9,
+            13
+          ],
+          [
+            20,
+            69
+          ]
+        ]
+      ]
+    },
+    {
+      "target": "support",
+      "seeds": [
+        7,
+        9
+      ],
+      "result": [
+        6,
+        6,
+        true,
+        false,
+        [
+          7
+        ],
+        [
+          9
+        ],
+        [],
+        [
+          [
+            7,
+            18
+          ]
+        ]
+      ]
+    },
+    {
+      "target": "refute",
+      "seeds": [
+        14,
+        11
+      ],
+      "result": [
+        2,
+        1,
+        false,
+        false,
+        [
+          11
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ],
+        [
+          [
+            11,
+            11
+          ]
+        ]
+      ]
+    }
+  ],
+  "actual_generation10_examples": [
+    {
+      "target": "all",
+      "seeds": [
+        74,
+        76
+      ],
+      "result": [
+        2,
+        2,
+        true,
+        true,
+        [
+          74,
+          76
+        ],
+        [],
+        [],
+        [
+          [
+            74,
+            75
+          ],
+          [
+            76,
+            76
+          ]
+        ]
+      ]
+    },
+    {
+      "target": "all",
+      "seeds": [
+        74,
+        75,
+        76
+      ],
+      "result": [
+        2,
+        2,
+        true,
+        false,
+        [
+          76
+        ],
+        [
+          74,
+          75
+        ],
+        [],
+        [
+          [
+            76,
+            76
+          ]
+        ]
+      ]
+    },
+    {
+      "target": "refute",
+      "seeds": [
+        74,
+        76
+      ],
+      "result": [
+        0,
+        0,
+        false,
+        false,
+        [],
+        [
+          74,
+          76
+        ],
+        [],
+        []
+      ]
+    }
+  ],
+  "differential": {
+    "query_comparisons": 4512,
+    "removal_parity": 65,
+    "total": 4577,
+    "fixtures": [
+      {
+        "fixture": "impact-real.6mKm",
+        "head": "c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643",
+        "query_comparisons": 1840,
+        "removal_parity": 50,
+        "scopes": [
+          {
+            "subject": "اختبار-نتيجة",
+            "generation": 8,
+            "vertices": 66,
+            "comparisons": 518
+          },
+          {
+            "subject": "اختبار-نتيجة",
+            "generation": 7,
+            "vertices": 63,
+            "comparisons": 518
+          },
+          {
+            "subject": "اختبار-دليل",
+            "generation": 8,
+            "vertices": 1,
+            "comparisons": 444
+          },
+          {
+            "subject": "unknown",
+            "generation": 8,
+            "vertices": 0,
+            "comparisons": 360
+          }
+        ]
+      },
+      {
+        "fixture": "withhold-state-fixture.I1BJ",
+        "head": "c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6",
+        "query_comparisons": 1820,
+        "removal_parity": 15,
+        "scopes": [
+          {
+            "subject": "حجب-معلق",
+            "generation": 10,
+            "vertices": 3,
+            "comparisons": 510
+          },
+          {
+            "subject": "حجب-معلق",
+            "generation": 9,
+            "vertices": 2,
+            "comparisons": 506
+          },
+          {
+            "subject": "حجب-باطل",
+            "generation": 10,
+            "vertices": 1,
+            "comparisons": 444
+          },
+          {
+            "subject": "unknown",
+            "generation": 10,
+            "vertices": 0,
+            "comparisons": 360
+          }
+        ]
+      },
+      {
+        "fixture": "reach-real.tnpd",
+        "head": "c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48",
+        "query_comparisons": 168,
+        "removal_parity": 0,
+        "scopes": [
+          {
+            "subject": "اختبار-نتيجة",
+            "generation": 7,
+            "vertices": 63,
+            "comparisons": 52
+          },
+          {
+            "subject": "اختبار-نتيجة",
+            "generation": 6,
+            "vertices": 15,
+            "comparisons": 52
+          },
+          {
+            "subject": "اختبار-دليل",
+            "generation": 7,
+            "vertices": 1,
+            "comparisons": 40
+          },
+          {
+            "subject": "unknown",
+            "generation": 7,
+            "vertices": 0,
+            "comparisons": 24
+          }
+        ]
+      },
+      {
+        "fixture": "array-real.GED4",
+        "head": "64d91ee0e4c2306278d2a0a580ad1d466b2b5796c9836aec3781dd324c112501",
+        "query_comparisons": 168,
+        "removal_parity": 0,
+        "scopes": [
+          {
+            "subject": "اختبار-نتيجة",
+            "generation": 6,
+            "vertices": 15,
+            "comparisons": 52
+          },
+          {
+            "subject": "اختبار-نتيجة",
+            "generation": 5,
+            "vertices": 8,
+            "comparisons": 52
+          },
+          {
+            "subject": "دليل-ثان",
+            "generation": 6,
+            "vertices": 1,
+            "comparisons": 40
+          },
+          {
+            "subject": "unknown",
+            "generation": 6,
+            "vertices": 0,
+            "comparisons": 24
+          }
+        ]
+      },
+      {
+        "fixture": "causal-real-many.ezca",
+        "head": "d935faf6ff8248ebb7b513c65533c880571616275b887ea01c7c6fe7f820aaa8",
+        "query_comparisons": 140,
+        "removal_parity": 0,
+        "scopes": [
+          {
+            "subject": "نتيجة-سببية",
+            "generation": 4,
+            "vertices": 49,
+            "comparisons": 52
+          },
+          {
+            "subject": "نتيجة-سببية",
+            "generation": 3,
+            "vertices": 0,
+            "comparisons": 24
+          },
+          {
+            "subject": "أساس-سببي",
+            "generation": 4,
+            "vertices": 1,
+            "comparisons": 40
+          },
+          {
+            "subject": "unknown",
+            "generation": 4,
+            "vertices": 0,
+            "comparisons": 24
+          }
+        ]
+      },
+      {
+        "fixture": "lineage-real.mIMO",
+        "head": "056b0ea6aa604f8b8fc01f1d46f73ee628aae716e2de2aa48c5a58ba8648c628",
+        "query_comparisons": 168,
+        "removal_parity": 0,
+        "scopes": [
+          {
+            "subject": "اختبار-نتيجة",
+            "generation": 5,
+            "vertices": 8,
+            "comparisons": 52
+          },
+          {
+            "subject": "اختبار-نتيجة",
+            "generation": 4,
+            "vertices": 5,
+            "comparisons": 52
+          },
+          {
+            "subject": "اختبار-دليل",
+            "generation": 5,
+            "vertices": 1,
+            "comparisons": 40
+          },
+          {
+            "subject": "unknown",
+            "generation": 5,
+            "vertices": 0,
+            "comparisons": 24
+          }
+        ]
+      },
+      {
+        "fixture": "fixture-multiple",
+        "head": "27e0d4960bab7f7856ea92eb267e3e7f6162a88f4b015e06c3ce49f04cfb12e2",
+        "query_comparisons": 152,
+        "removal_parity": 0,
+        "scopes": [
+          {
+            "subject": "عربيّ",
+            "generation": 3,
+            "vertices": 2,
+            "comparisons": 52
+          },
+          {
+            "subject": "عربيّ",
+            "generation": 2,
+            "vertices": 0,
+            "comparisons": 24
+          },
+          {
+            "subject": "other",
+            "generation": 3,
+            "vertices": 4,
+            "comparisons": 52
+          },
+          {
+            "subject": "unknown",
+            "generation": 3,
+            "vertices": 0,
+            "comparisons": 24
+          }
+        ]
+      },
+      {
+        "fixture": "fixture-extrema-large-final-p4eO",
+        "head": "002043fa341a32c321a3111c6c95e85b4b1bbe6e5d5e526d03f3698cb0c7dd97",
+        "query_comparisons": 56,
+        "removal_parity": 0,
+        "scopes": [
+          {
+            "subject": "other",
+            "generation": 80,
+            "vertices": 5056,
+            "comparisons": 16
+          },
+          {
+            "subject": "other",
+            "generation": 79,
+            "vertices": 5056,
+            "comparisons": 16
+          },
+          {
+            "subject": "عربيّ",
+            "generation": 80,
+            "vertices": 64,
+            "comparisons": 16
+          },
+          {
+            "subject": "unknown",
+            "generation": 80,
+            "vertices": 0,
+            "comparisons": 8
+          }
+        ]
+      }
+    ],
+    "oracle": "SQLite recursive CTE and independent BFS per seed; root coverage set, exact exclusive witness and parity with collective withholding after each removal"
+  },
+  "native_qualification": {
+    "accepted": 111,
+    "refused": 28,
+    "suites": [
+      {
+        "suite": "impact",
+        "accept": 45,
+        "refuse": 0,
+        "result": "PASS actual proof cut (45 accept)"
+      },
+      {
+        "suite": "states",
+        "accept": 30,
+        "refuse": 0,
+        "result": "PASS actual proof cut (30 accept)"
+      },
+      {
+        "suite": "synthetic",
+        "accept": 36,
+        "refuse": 28,
+        "result": "PASS proof cut synthetic (36 accept, 28 refuse)"
+      }
+    ]
+  },
+  "synthetic_large_scope": [
+    {
+      "subject": "withhold-wide",
+      "target": "support",
+      "seed_count": 10000,
+      "vertices": 65536,
+      "suffix": "",
+      "count": false,
+      "wall_ms": 5475.38,
+      "stdout_bytes": 500166,
+      "returncode": 0,
+      "sha256": "dd4c39977463f3f4955fc703baec1e6f5543b6e5a4b838a2435005e616ea96a5",
+      "target_count": 65536,
+      "covered_count": 10000,
+      "is_cut": false,
+      "inclusion_minimal": false,
+      "essential_seed_count": 10000,
+      "redundant_seed_count": 0,
+      "uncovered_count": 55536,
+      "first_witnesses": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "subject": "collective-chain",
+      "target": "all",
+      "seed_count": 10000,
+      "vertices": 65536,
+      "suffix": "",
+      "count": false,
+      "wall_ms": 8325.95,
+      "stdout_bytes": 49167,
+      "returncode": 0,
+      "sha256": "dc86175a60fa9809c5da581d11dc50e2c60973322ba894f2779f6871c0107ad8",
+      "target_count": 65536,
+      "covered_count": 65536,
+      "is_cut": true,
+      "inclusion_minimal": false,
+      "essential_seed_count": 1,
+      "redundant_seed_count": 9999,
+      "uncovered_count": 0,
+      "first_witnesses": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "subject": "collective-chain",
+      "target": "all",
+      "seed_count": 1,
+      "vertices": 65536,
+      "suffix": "",
+      "count": false,
+      "wall_ms": 7798.8,
+      "stdout_bytes": 275,
+      "returncode": 0,
+      "sha256": "d95c6dd62a64c2298c6ef9c3172e79fcdffc4f2df4bf368a9278ded30f6dfb5c",
+      "target_count": 65536,
+      "covered_count": 65536,
+      "is_cut": true,
+      "inclusion_minimal": true,
+      "essential_seed_count": 1,
+      "redundant_seed_count": 0,
+      "uncovered_count": 0,
+      "first_witnesses": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "subject": "dependency-diamond-tail",
+      "target": "all",
+      "seed_count": 2,
+      "vertices": 65536,
+      "suffix": "",
+      "count": false,
+      "wall_ms": 11009.98,
+      "stdout_bytes": 265,
+      "returncode": 0,
+      "sha256": "3417d361b159be4e04fe037f7e701e8c07c9156530ad4a84037127534683a411",
+      "target_count": 4,
+      "covered_count": 4,
+      "is_cut": true,
+      "inclusion_minimal": false,
+      "essential_seed_count": 0,
+      "redundant_seed_count": 2,
+      "uncovered_count": 0,
+      "first_witnesses": []
+    },
+    {
+      "subject": "dependency-diamond-tail",
+      "target": "all",
+      "seed_count": 1,
+      "vertices": 65536,
+      "suffix": "",
+      "count": false,
+      "wall_ms": 9239.14,
+      "stdout_bytes": 271,
+      "returncode": 0,
+      "sha256": "543a8a841ade4dd458287852f818728e908f571290f986a12154c566d74556c1",
+      "target_count": 4,
+      "covered_count": 4,
+      "is_cut": true,
+      "inclusion_minimal": true,
+      "essential_seed_count": 1,
+      "redundant_seed_count": 0,
+      "uncovered_count": 0,
+      "first_witnesses": [
+        [
+          1,
+          65533
+        ]
+      ]
+    },
+    {
+      "subject": "dependency-diamond-blocks",
+      "target": "all",
+      "seed_count": 10000,
+      "vertices": 65536,
+      "suffix": "",
+      "count": false,
+      "wall_ms": 9776.42,
+      "stdout_bytes": 345150,
+      "returncode": 0,
+      "sha256": "9b92106830623dac28f9a9c0fb13d4ef59ba5124660ec2da6178a5ba7681a8b7",
+      "target_count": 65536,
+      "covered_count": 40000,
+      "is_cut": false,
+      "inclusion_minimal": false,
+      "essential_seed_count": 10000,
+      "redundant_seed_count": 0,
+      "uncovered_count": 25536,
+      "first_witnesses": [
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          17,
+          17
+        ]
+      ]
+    },
+    {
+      "subject": "dependency-diamond-blocks",
+      "target": "all",
+      "seed_count": 2,
+      "vertices": 65536,
+      "suffix": "",
+      "count": false,
+      "wall_ms": 9777.07,
+      "stdout_bytes": 382375,
+      "returncode": 0,
+      "sha256": "768f0a10c4c30d61f2269fb171e357ffd9cba115566bc90238592cffa567a2e7",
+      "target_count": 65536,
+      "covered_count": 4,
+      "is_cut": false,
+      "inclusion_minimal": false,
+      "essential_seed_count": 1,
+      "redundant_seed_count": 1,
+      "uncovered_count": 65532,
+      "first_witnesses": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "subject": "withhold-wide",
+      "target": "refute",
+      "seed_count": 2,
+      "vertices": 65536,
+      "suffix": "",
+      "count": false,
+      "wall_ms": 6103.8,
+      "stdout_bytes": 270,
+      "returncode": 0,
+      "sha256": "e525e4f4480e9cb0b22bd2158d4e84b81fbef4ffbba8db8febc9b656aec341ca",
+      "target_count": 0,
+      "covered_count": 0,
+      "is_cut": false,
+      "inclusion_minimal": false,
+      "essential_seed_count": 0,
+      "redundant_seed_count": 2,
+      "uncovered_count": 0,
+      "first_witnesses": []
+    },
+    {
+      "subject": "collective-chain",
+      "target": "all",
+      "seed_count": 2,
+      "vertices": 65536,
+      "suffix": "",
+      "count": true,
+      "wall_ms": 12087.73,
+      "stdout_bytes": 109,
+      "returncode": 0,
+      "sha256": "608c6a50ac7b6f76946c218fac562d86e19ec1246fccd71ae00f14f32424bcc2"
+    },
+    {
+      "subject": "collective-chain",
+      "target": "all",
+      "seed_count": 10000,
+      "vertices": 65536,
+      "suffix": " LIMIT 0",
+      "count": false,
+      "wall_ms": 11241.59,
+      "stdout_bytes": 234,
+      "returncode": 0,
+      "sha256": "07525588054d158fdbec8f070c4f899a8358b3e691eb590c3506dc3f811a5d61"
+    },
+    {
+      "subject": "withhold-wide-bad",
+      "target": "all",
+      "seed_count": 2,
+      "vertices": 65536,
+      "suffix": " LIMIT 0",
+      "count": false,
+      "wall_ms": 5307.95,
+      "stdout_bytes": 0,
+      "returncode": 1,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "subject": "withhold-wide",
+      "target": "all",
+      "seed_count": 10001,
+      "vertices": 65536,
+      "suffix": " LIMIT 0",
+      "count": false,
+      "wall_ms": 11.68,
+      "stdout_bytes": 0,
+      "returncode": 1,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "actual_repeated_vs_cut": {
+    "fixture_head": "c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643",
+    "seed_ids": [
+      7,
+      9,
+      11,
+      14,
+      15,
+      20,
+      69,
+      72
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "evaluation_plus_eight_removals_ms": 2896.2,
+        "single_cut_query_ms": 406.6,
+        "essential": [
+          7,
+          11,
+          15
+        ],
+        "redundant": [
+          9,
+          14,
+          20,
+          69,
+          72
+        ]
+      },
+      {
+        "round": 2,
+        "evaluation_plus_eight_removals_ms": 2026.18,
+        "single_cut_query_ms": 298.97,
+        "essential": [
+          7,
+          11,
+          15
+        ],
+        "redundant": [
+          9,
+          14,
+          20,
+          69,
+          72
+        ]
+      },
+      {
+        "round": 3,
+        "evaluation_plus_eight_removals_ms": 4601.2,
+        "single_cut_query_ms": 300.32,
+        "essential": [
+          7,
+          11,
+          15
+        ],
+        "redundant": [
+          9,
+          14,
+          20,
+          69,
+          72
+        ]
+      },
+      {
+        "round": 4,
+        "evaluation_plus_eight_removals_ms": 2923.48,
+        "single_cut_query_ms": 298.04,
+        "essential": [
+          7,
+          11,
+          15
+        ],
+        "redundant": [
+          9,
+          14,
+          20,
+          69,
+          72
+        ]
+      },
+      {
+        "round": 5,
+        "evaluation_plus_eight_removals_ms": 2708.05,
+        "single_cut_query_ms": 289.68,
+        "essential": [
+          7,
+          11,
+          15
+        ],
+        "redundant": [
+          9,
+          14,
+          20,
+          69,
+          72
+        ]
+      }
+    ],
+    "median_removals_ms": 2896.2,
+    "median_cut_ms": 298.97,
+    "ratio": 9.69,
+    "note": "Same actual 66-vertex closure and eight chosen seeds. One cut query versus nine individual collective withholding queries plus exact witness reconstruction; alternating runs under concurrent local lab load."
+  },
+  "actual_corruption": [
+    {
+      "corruption": "late_page",
+      "case": "unrelated_good",
+      "returncode": 0,
+      "stdout_bytes": 270,
+      "stderr": [
+        "verified_pages",
+        "1",
+        "verified_leaf_bytes",
+        "8078",
+        "cut_verified",
+        "1",
+        "cut_seeds",
+        "1",
+        "cut_present",
+        "1"
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "seed_late",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "seed_early",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "seed_missing",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "hidden_page",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "hidden_count",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "stage_preexisting",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "يلزم دليل مرحلة خاص جديد.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "restored",
+      "returncode": 0,
+      "stdout_bytes": 109,
+      "stderr": [
+        "verified_pages",
+        "2",
+        "verified_leaf_bytes",
+        "12685",
+        "cut_verified",
+        "66",
+        "cut_seeds",
+        "2",
+        "cut_present",
+        "2"
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "unrelated_good",
+      "returncode": 0,
+      "stdout_bytes": 270,
+      "stderr": [
+        "verified_pages",
+        "1",
+        "verified_leaf_bytes",
+        "8078",
+        "cut_verified",
+        "1",
+        "cut_seeds",
+        "1",
+        "cut_present",
+        "1"
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "seed_late",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "seed_early",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "seed_missing",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "hidden_page",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "hidden_count",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "stage_preexisting",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "يلزم دليل مرحلة خاص جديد.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "restored",
+      "returncode": 0,
+      "stdout_bytes": 109,
+      "stderr": [
+        "verified_pages",
+        "2",
+        "verified_leaf_bytes",
+        "12685",
+        "cut_verified",
+        "66",
+        "cut_seeds",
+        "2",
+        "cut_present",
+        "2"
+      ]
+    }
+  ],
+  "describe": [
+    {
+      "case": "valid-cut",
+      "returncode": 0,
+      "columns": [
+        "target_count",
+        "covered_count",
+        "is_cut",
+        "inclusion_minimal",
+        "essential_seeds",
+        "redundant_seeds",
+        "uncovered_roots",
+        "exclusive_witnesses"
+      ],
+      "stderr": ""
+    },
+    {
+      "case": "mixed",
+      "returncode": 0,
+      "columns": [
+        "count"
+      ],
+      "stderr": ""
+    },
+    {
+      "case": "literal",
+      "returncode": 0,
+      "columns": [
+        "target_count",
+        "covered_count",
+        "is_cut",
+        "inclusion_minimal",
+        "essential_seeds",
+        "redundant_seeds",
+        "uncovered_roots",
+        "exclusive_witnesses"
+      ],
+      "stderr": ""
+    },
+    {
+      "case": "single",
+      "returncode": 0,
+      "columns": [
+        "target_count",
+        "covered_count",
+        "is_cut",
+        "inclusion_minimal",
+        "essential_seeds",
+        "redundant_seeds",
+        "uncovered_roots",
+        "exclusive_witnesses"
+      ],
+      "stderr": ""
+    },
+    {
+      "case": "empty",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "يلزم عدد صحيح غير سالب.\n"
+    },
+    {
+      "case": "wrong-target-type",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "نوع المعلمة لا يطابق الموضع النحوي.\n"
+    },
+    {
+      "case": "wrong-seed-type",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "نوع المعلمة لا يطابق الموضع النحوي.\n"
+    },
+    {
+      "case": "unused-param",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "معلمة غير مستعملة في وصف SQL.\n"
+    },
+    {
+      "case": "duplicate-literal",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "معرف بذرة الحجب مكرر.\n"
+    },
+    {
+      "case": "zero-literal",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "بذرة الحجب يجب أن تكون معرفا موجبا.\n"
+    },
+    {
+      "case": "trailing",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "يلزم عدد صحيح غير سالب.\n"
+    },
+    {
+      "case": "second-statement",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "بقايا SQL بعد استعلام القطع.\n"
+    },
+    {
+      "case": "literal-target-invalid",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "هدف القطع غير مدعوم.\n"
+    }
+  ],
+  "signed_virtual_lab": {
+    "psql_curl": "PASS",
+    "template_bound_target_and_multiple_seeds": "PASS",
+    "changed_target_and_seed": "refused",
+    "authorized_reordered_seeds": "PG and HTTP byte-identical",
+    "authorized_duplicate_bound": "query refused by native SQL",
+    "revocation": "durable epoch 8; actual delayed worker completed cut_verified then refused LIMIT0, no output",
+    "direct_two_modes": "byte-identical",
+    "pg_regression": "GUEST_DONE",
+    "http_resp_regression": "GUEST_DONE"
+  },
+  "prior_native_regression": {
+    "accepted": 1009,
+    "refused": 337,
+    "suites": [
+      {
+        "suite": "cut-reg-test-proof-array-array",
+        "accept": 45,
+        "refuse": 0,
+        "result": "PASS real membership (45 accept)"
+      },
+      {
+        "suite": "cut-reg-test-proof-array-synthetic",
+        "accept": 30,
+        "refuse": 34,
+        "result": "PASS membership synthetic (30 accept, 34 refuse)"
+      },
+      {
+        "suite": "cut-reg-test-proof-causal-qualified-many",
+        "accept": 6,
+        "refuse": 0,
+        "result": "PASS actual 16 rule causal join (6 accept)"
+      },
+      {
+        "suite": "cut-reg-test-proof-causal-qualified-mixed",
+        "accept": 9,
+        "refuse": 0,
+        "result": "PASS actual mixed causal join (9 accept)"
+      },
+      {
+        "suite": "cut-reg-test-proof-causal-qualified-synthetic",
+        "accept": 24,
+        "refuse": 17,
+        "result": "PASS causal radix join (24 accept, 17 refuse)"
+      },
+      {
+        "suite": "cut-reg-test-proof-descendants-desc",
+        "accept": 42,
+        "refuse": 0,
+        "result": "PASS real descendants (42 accept)"
+      },
+      {
+        "suite": "cut-reg-test-proof-descendants-synthetic",
+        "accept": 25,
+        "refuse": 22,
+        "result": "PASS descendants synthetic (25 accept, 22 refuse)"
+      },
+      {
+        "suite": "cut-reg-test-proof-impact-impact",
+        "accept": 75,
+        "refuse": 0,
+        "result": "PASS real dual impact (75 accept)"
+      },
+      {
+        "suite": "cut-reg-test-proof-impact-synthetic",
+        "accept": 28,
+        "refuse": 14,
+        "result": "PASS synthetic dual impact (28 accept, 14 refuse)"
+      },
+      {
+        "suite": "cut-reg-test-proof-join-categories-final-mixed",
+        "accept": 6,
+        "refuse": 0,
+        "result": "PASS actual mixed proof join (6 accept)"
+      },
+      {
+        "suite": "cut-reg-test-proof-join-categories-final-synthetic",
+        "accept": 26,
+        "refuse": 23,
+        "result": "PASS proof INNER JOIN (26 accept, 23 refuse; 400M logical pairs)"
+      },
+      {
+        "suite": "cut-reg-test-proof-join-count-final-mixed",
+        "accept": 6,
+        "refuse": 0,
+        "result": "PASS actual mixed proof join count (6 accept)"
+      },
+      {
+        "suite": "cut-reg-test-proof-join-count-final-synthetic",
+        "accept": 28,
+        "refuse": 24,
+        "result": "PASS proof JOIN COUNT (28 accept, 24 refuse; exact wide count)"
+      },
+      {
+        "suite": "cut-reg-test-proof-labels-labels",
+        "accept": 76,
+        "refuse": 0,
+        "result": "PASS real typed paths (76 accept)"
+      },
+      {
+        "suite": "cut-reg-test-proof-labels-synthetic",
+        "accept": 29,
+        "refuse": 21,
+        "result": "PASS typed path synthetic (29 accept, 21 refuse)"
+      },
+      {
+        "suite": "cut-reg-test-proof-lineage-lineage",
+        "accept": 24,
+        "refuse": 0,
+        "result": "PASS real lineage (24 accept)"
+      },
+      {
+        "suite": "cut-reg-test-proof-lineage-synthetic",
+        "accept": 24,
+        "refuse": 16,
+        "result": "PASS lineage synthetic (24 accept, 16 refuse)"
+      },
+      {
+        "suite": "cut-reg-test-proof-path-path",
+        "accept": 51,
+        "refuse": 0,
+        "result": "PASS real deterministic paths (51 accept)"
+      },
+      {
+        "suite": "cut-reg-test-proof-path-synthetic",
+        "accept": 34,
+        "refuse": 23,
+        "result": "PASS deterministic path synthetic (34 accept, 23 refuse)"
+      },
+      {
+        "suite": "cut-reg-test-proof-reach-final-reach",
+        "accept": 36,
+        "refuse": 0,
+        "result": "PASS real recursive reachability (36 accept)"
+      },
+      {
+        "suite": "cut-reg-test-proof-reach-final-synthetic",
+        "accept": 21,
+        "refuse": 23,
+        "result": "PASS recursive synthetic (21 accept, 23 refuse)"
+      },
+      {
+        "suite": "cut-reg-test-proof-set-final-mixed",
+        "accept": 8,
+        "refuse": 0,
+        "result": "PASS proof set actual cross-subject shared causal event (8 accept)"
+      },
+      {
+        "suite": "cut-reg-test-proof-set-final-synthetic",
+        "accept": 21,
+        "refuse": 17,
+        "result": "PASS proof set algebra (21 accept, 17 refuse; wide synthetic and late worker faults included)"
+      },
+      {
+        "suite": "cut-reg-withholding-impact",
+        "accept": 27,
+        "refuse": 0,
+        "result": "PASS actual withholding (27 accept)"
+      },
+      {
+        "suite": "cut-reg-withholding-states",
+        "accept": 10,
+        "refuse": 0,
+        "result": "PASS actual state changes (10 accept)"
+      },
+      {
+        "suite": "cut-reg-withholding-synthetic",
+        "accept": 31,
+        "refuse": 32,
+        "result": "PASS synthetic withholding (31 accept, 32 refuse)"
+      },
+      {
+        "suite": "cut-reg-collective-impact",
+        "accept": 51,
+        "refuse": 0,
+        "result": "PASS actual collective withholding (51 accept)"
+      },
+      {
+        "suite": "cut-reg-collective-states",
+        "accept": 27,
+        "refuse": 0,
+        "result": "PASS actual collective withholding (27 accept)"
+      },
+      {
+        "suite": "cut-reg-collective-synthetic",
+        "accept": 26,
+        "refuse": 31,
+        "result": "PASS collective synthetic (26 accept, 31 refuse)"
+      },
+      {
+        "suite": "cut-reg-dependency-impact",
+        "accept": 44,
+        "refuse": 0,
+        "result": "PASS actual dependency rank (44 accept)"
+      },
+      {
+        "suite": "cut-reg-dependency-states",
+        "accept": 44,
+        "refuse": 0,
+        "result": "PASS actual dependency rank (44 accept)"
+      },
+      {
+        "suite": "cut-reg-dependency-synthetic",
+        "accept": 38,
+        "refuse": 22,
+        "result": "PASS dependency synthetic (38 accept, 22 refuse)"
+      },
+      {
+        "suite": "cut-reg-avg-synthetic",
+        "accept": 37,
+        "refuse": 18,
+        "result": "PASS extrema AVG HAVING ORDER (37 accept, 18 refuse; synthetic boundary included)"
+      }
+    ]
+  },
+  "limits": "65,536-byte request budget, existing parameter/gateway budgets and signed graph offsets; no new candidate ceiling, no global minimum cardinality or production certification."
+}
