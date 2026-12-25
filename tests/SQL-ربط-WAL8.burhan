@@ -1,0 +1,253 @@
+# تأهيل الربط SQL بين إغلاقين: عينات فعلية وعامل خلل اصطناعي.
+دالة خدمة_آلة(رمز)
+    أرجع 0
+نهاية
+
+دالة حجم(أ)
+    اجعل ن = 0
+    طالما بايت(أ + ن) != 0
+        اجعل ن = ن + 1
+    نهاية
+    أرجع ن
+نهاية
+
+دالة ماثل(أ، ب، ن)
+    اجعل ف = 0
+    طالما ف < ن
+        إن بايت(أ + ف) != بايت(ب + ف)
+            أرجع 0
+        نهاية
+        اجعل ف = ف + 1
+    نهاية
+    أرجع 1
+نهاية
+
+دالة اكتب(واصف، أ، ن)
+    طالما ن > 0
+        اجعل ح = نداء(1، واصف، أ، ن)
+        إن ح == -4
+            تابع
+        نهاية
+        إن ح <= 0
+            نداء(60، 2، 0، 0)
+        نهاية
+        اجعل أ = أ + ح
+        اجعل ن = ن - ح
+    نهاية
+نهاية
+
+دالة اشترط(شرط، نصه)
+    إن ليس شرط
+        اكتب(2، نصه، حجم(نصه))
+        ضع_بايت(788529660، 10)
+        اكتب(2، 788529660، 1)
+        نداء(60، 1، 0، 0)
+    نهاية
+نهاية
+
+دالة مسار(قاعدة، اسم، خرج)
+    اجعل ن = حجم(قاعدة)
+    اشترط(ن + حجم(اسم) < 1023، "مسار اختبار طويل.")
+    انسخ(خرج، قاعدة، ن)
+    ضع_بايت(خرج + ن، 47)
+    انسخ(خرج + ن + 1، اسم، حجم(اسم) + 1)
+نهاية
+
+دالة عينة(مسار، نصه)
+    اجعل واصف = نداء(2، مسار، 193، 384)
+    اشترط(واصف >= 0، "تعذر إنشاء طلب الاختبار.")
+    اجعل ف = 0
+    طالما ف < حجم(نصه)
+        اجعل ح = بايت(نصه + ف)
+        إن ح == 94
+            اجعل ح = 34
+        وإلا إن ح == 126
+            اجعل ح = 10
+        نهاية
+        ضع_بايت(789577728 + ف، ح)
+        اجعل ف = ف + 1
+    نهاية
+    اكتب(واصف، 789577728، ف)
+    نداء(3، واصف، 0، 0)
+نهاية
+
+دالة محتوى(مسار، خرج)
+    اجعل واصف = نداء(2، مسار، 0، 0)
+    اشترط(واصف >= 0، "تعذر فتح سجل اختبار المعاملات.")
+    اجعل ن = 0
+    طالما ن < 65536
+        اجعل ح = نداء(0، واصف، خرج + ن، 65536 - ن)
+        إن ح == -4
+            تابع
+        نهاية
+        اشترط(ح >= 0، "تعذرت قراءة سجل اختبار المعاملات.")
+        إن ح == 0
+            نداء(3، واصف، 0، 0)
+            أرجع ن
+        نهاية
+        اجعل ن = ن + ح
+    نهاية
+    اشترط(0، "سجل اختبار أكبر من الحد.")
+    أرجع 0
+نهاية
+
+دالة نفذ_أداة(برنامج، وسيط1، وسيط2، وسيط3، وسيط4، وسيط5، وسيط6، وسيط7، وسيط8، وسيط9، وسيط10، وسيط11، وسيط12، وسيط13، وسيط14، وسيط15، وسيط16)
+    ضع(788530176، برنامج)
+    ضع(788530184، وسيط1)
+    ضع(788530192، وسيط2)
+    ضع(788530200، وسيط3)
+    ضع(788530208، وسيط4)
+    ضع(788530216، وسيط5)
+    ضع(788530224، وسيط6)
+    ضع(788530232، وسيط7)
+    ضع(788530240، وسيط8)
+    ضع(788530248، وسيط9)
+    ضع(788530256، وسيط10)
+    ضع(788530264، وسيط11)
+    ضع(788530272، وسيط12)
+    ضع(788530280، وسيط13)
+    ضع(788530288، وسيط14)
+    ضع(788530296، وسيط15)
+    ضع(788530304، وسيط16)
+    ضع(788530312، 0)
+    اجعل ح = نداء(57، 0، 0، 0)
+    اشترط(ح >= 0، "فشل بدء أداة الشهادة.")
+    إن ح == 0
+        اجعل واصف = نداء(2، "reply"، 577، 384)
+        إن واصف < 0 أو نداء(33، واصف، 1، 0) < 0
+            نداء(60، 126، 0، 0)
+        نهاية
+        نداء(3، واصف، 0، 0)
+        نداء(59، برنامج، 788530176، 788529640)
+        نداء(60، 126، 0، 0)
+    نهاية
+    اجعل ع = -4
+    طالما ع == -4
+        اجعل ع = نداء_أربعة(61، ح، 788529632، 0، 0)
+    نهاية
+    اشترط(ع == ح، "تعذر انتظار أداة الشهادة.")
+    أرجع كلمة(788529632)
+نهاية
+
+
+
+
+دالة استعلم_عامل(وسائط، عامل، اسم_مرحلة، طلب، متوقع)
+    مسار(كلمة(وسائط + 40)، اسم_مرحلة، 788540000)
+    مسار(كلمة(وسائط + 40)، "query.sql"، 788541024)
+    نداء(87، 788541024، 0، 0)
+    عينة(788541024، طلب)
+    اجعل ح = نفذ_أداة(كلمة(وسائط + 8)، "--summary-aggregate"، عامل، كلمة(وسائط + 16)، كلمة(وسائط + 20)، كلمة(وسائط + 24)، كلمة(وسائط + 28)، كلمة(وسائط + 32)، كلمة(وسائط + 36)، 788540000، 788541024، 0، 0، 0، 0، 0، 0)
+    اجعل ن = محتوى("reply"، 790000000)
+    إن متوقع == 0
+        اشترط(ح != 0 و ن == 0، "رفض SQL أعاد نتيجة أو نجاحًا.")
+        اشترط(نداء(2، 788540000، 720896، 0) == -2، "تعليمة SQL مرفوضة بدأت مرحلة.")
+    وإلا إن متوقع == -1
+        اشترط(ح != 0 و ن == 0، "فشل ذراع المجموعات أعاد نتيجة أو نجاحًا.")
+        اجعل م = نداء(2، 788540000، 720896، 0)
+        اشترط(م >= 0، "الخلل المتأخر لم يصل مرحلة التنفيذ.")
+        نداء(3، م، 0، 0)
+    وإلا
+        اشترط(ح == 0، "فشل SQL المدعوم.")
+        اجعل ف = 0
+        طالما ف < حجم(متوقع)
+            اجعل ج = بايت(متوقع + ف)
+            إن ج == 94
+                اجعل ج = 34
+            نهاية
+            اشترط(بايت(790000000 + ف) == ج، "نتيجة SQL مخالفة.")
+            اجعل ف = ف + 1
+        نهاية
+        اشترط(ن == ف + 1 و بايت(790000000 + ف) == 10، "خرج SQL غير كامل.")
+        إن عامل == كلمة(وسائط + 12)
+            مسار(788540000، "left"، 788542100)
+            مسار(788540000، "right"، 788543200)
+            اجعل أ = نداء(2، 788542100، 720896، 0)
+            اجعل ب = نداء(2، 788543200، 720896، 0)
+            اشترط(أ >= 0 و ب >= 0، "ذراعا البرهان لا يملكان مرحلتين مستقلتين.")
+            نداء(3، أ، 0، 0)
+            نداء(3، ب، 0، 0)
+        نهاية
+    نهاية
+نهاية
+
+دالة استعلم(وسائط، اسم_مرحلة، طلب، متوقع)
+    استعلم_عامل(وسائط، كلمة(وسائط + 12)، اسم_مرحلة، طلب، متوقع)
+نهاية
+
+دالة اختبر_مختلط(وسائط)
+    اشترط(نداء(80، كلمة(وسائط + 40)، 0، 0) == 0، "تعذر دخول المختبر.")
+    استعلم(وسائط، "real-shared-kind"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-دليل' AND generation=4) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS r ON l.kind=r.kind"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[7,7],[7,11]]}")
+    استعلم(وسائط، "real-shared-kind-sign"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-دليل' AND generation=4) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS r ON l.kind=r.kind AND l.sign=r.sign"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[7,7]]}")
+    استعلم(وسائط، "real-sign"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-دليل' AND generation=4) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS r ON l.sign=r.sign"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[7,7],[7,8],[7,9],[7,10]]}")
+    استعلم(وسائط، "real-reverse-kind"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-دليل' AND generation=4) AS r ON l.kind=r.kind"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[7,7],[11,7]]}")
+    استعلم(وسائط، "real-outer-pagination"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-دليل' AND generation=4) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS r ON l.sign=r.sign ORDER BY l.event_id DESC,r.event_id DESC LIMIT 2 OFFSET 1"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[7,9],[7,8]]}")
+    استعلم(وسائط، "real-sign-none"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-دليل' AND generation=4) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 AND sign='-') AS r ON l.sign=r.sign"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[]}")
+    اجعل تقرير = "PASS actual mixed proof join (6 accept)"
+    اكتب(1، تقرير، حجم(تقرير))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
+
+دالة مدخل(وسائط)
+    إن كلمة(وسائط) == 12 و ماثل(كلمة(وسائط + 48)، "mixed"، 6)
+        اختبر_مختلط(وسائط)
+    نهاية
+    اشترط(كلمة(وسائط) == 11، "اختبار /sql /index /source /objects /tree /radix head /bucket /lab /عامل-اصطناعي [mixed]")
+    اشترط(نداء(80، كلمة(وسائط + 40)، 0، 0) == 0، "تعذر دخول المختبر.")
+    استعلم(وسائط، "six-pairs"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,3],[1,4],[1,5],[2,3],[2,4],[2,5]]}")
+    استعلم(وسائط، "three-keys"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind AND l.sign=r.sign AND l.complete=r.complete"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,3],[1,4],[1,5],[2,3],[2,4],[2,5]]}")
+    استعلم(وسائط، "two-keys"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.complete=r.complete AND l.sign=r.sign"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,3],[1,4],[1,5],[2,3],[2,4],[2,5]]}")
+    استعلم(وسائط، "asc-desc"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind ORDER BY l.event_id ASC,r.event_id DESC"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,5],[1,4],[1,3],[2,5],[2,4],[2,3]]}")
+    استعلم(وسائط، "desc-asc"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind ORDER BY l.event_id DESC,r.event_id ASC"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[2,3],[2,4],[2,5],[1,3],[1,4],[1,5]]}")
+    استعلم(وسائط، "desc-desc-page"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind ORDER BY l.event_id DESC,r.event_id DESC LIMIT 3 OFFSET 2"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[2,3],[1,5],[1,4]]}")
+    استعلم(وسائط، "page-cross-left"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind LIMIT 4 OFFSET 2"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,5],[2,3],[2,4],[2,5]]}")
+    استعلم(وسائط، "page-offset-end"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind LIMIT 2 OFFSET 6"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم(وسائط، "page-limit-zero"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind LIMIT 0"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم(وسائط، "empty-left"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='unknown' AND generation=23) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم(وسائط، "empty-right"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='unknown' AND generation=23) AS r ON l.kind=r.kind"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم(وسائط، "filter-isolation"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND sign='+' AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND sign='-') AS r ON l.kind=r.kind"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم(وسائط، "kind-isolation"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND kind='O' AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND kind='R') AS r ON l.kind=r.kind"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم(وسائط، "different-subject"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='عربيّ' AND generation=23) AS r ON l.kind=r.kind"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,23],[2,23]]}")
+    استعلم(وسائط، "plain-join"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,3],[1,4],[1,5],[2,3],[2,4],[2,5]]}")
+    استعلم(وسائط، "reject-key-mismatch"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.sign"، 0)
+    استعلم(وسائط، "reject-repeat-key"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind AND l.kind=r.kind"، 0)
+    استعلم(وسائط، "reject-or"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind OR l.sign=r.sign"، 0)
+    استعلم(وسائط، "reject-source"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.source=r.source"، 0)
+    استعلم(وسائط، "reject-left-join"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l LEFT JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind"، 0)
+    استعلم(وسائط، "reject-right-alias"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS p ON l.kind=r.kind"، 0)
+    استعلم(وسائط، "reject-output-alias"، "SELECT l.event_id AS wrong,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind"، 0)
+    استعلم(وسائط، "reject-outer-projection"، "SELECT l.event_id AS left_event_id,r.kind AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind"، 0)
+    استعلم(وسائط، "reject-inner-projection"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind"، 0)
+    استعلم(وسائط، "reject-inner-limit"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2 LIMIT 2147483647) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind"، 0)
+    استعلم(وسائط، "reject-inner-order"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5 ORDER BY event_id) AS r ON l.kind=r.kind"، 0)
+    استعلم(وسائط، "reject-inner-aggregate"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT COUNT(*) FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind"، 0)
+    استعلم(وسائط، "reject-inner-scope"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other') AS r ON l.kind=r.kind"، 0)
+    استعلم(وسائط، "reject-order"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind ORDER BY r.event_id,l.event_id"، 0)
+    استعلم(وسائط، "reject-single-order"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind ORDER BY l.event_id"، 0)
+    استعلم(وسائط، "reject-trailing"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind; SELECT event_id FROM proof_events WHERE subject='other' AND generation=23"، 0)
+    استعلم(وسائط، "reject-third"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS t ON l.kind=t.kind"، 0)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "wide-last-page"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-left' AND generation=30000) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-right' AND generation=30000) AS r ON l.kind=r.kind ORDER BY l.event_id ASC,r.event_id ASC LIMIT 3 OFFSET 399999997"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[20000,29998],[20000,29999],[20000,30000]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "wide-desc-last"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-left' AND generation=30000) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-right' AND generation=30000) AS r ON l.kind=r.kind ORDER BY l.event_id DESC,r.event_id DESC LIMIT 3 OFFSET 399999997"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,10003],[1,10002],[1,10001]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "wide-cross-block"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-left' AND generation=30000) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-right' AND generation=30000) AS r ON l.kind=r.kind LIMIT 4 OFFSET 16382"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,26383],[1,26384],[1,26385],[1,26386]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "wide-cross-bucket-boundary"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-left' AND generation=30000) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-right' AND generation=30000) AS r ON l.kind=r.kind LIMIT 4 OFFSET 19998"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,29999],[1,30000],[2,10001],[2,10002]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "wide-outside"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-left' AND generation=30000) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-right' AND generation=30000) AS r ON l.kind=r.kind LIMIT 2 OFFSET 400000000"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "wide-offset-intmax"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-left' AND generation=30000) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-right' AND generation=30000) AS r ON l.kind=r.kind LIMIT 2 OFFSET 2147483647"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "wide-limit-zero"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-left' AND generation=30000) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-right' AND generation=30000) AS r ON l.kind=r.kind LIMIT 0"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "wide-unlimited"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-left' AND generation=30000) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-right' AND generation=30000) AS r ON l.kind=r.kind"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "wide-limit-over"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-left' AND generation=30000) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-right' AND generation=30000) AS r ON l.kind=r.kind LIMIT 268435456"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "late-duplicate"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-left' AND generation=30000) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='wide-bad-last' AND generation=30000) AS r ON l.kind=r.kind LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "late-kind"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='one' AND generation=1) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='unknown-kind' AND generation=2) AS r ON l.kind=r.kind LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "late-worker"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='one' AND generation=1) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='fail-second' AND generation=2) AS r ON l.kind=r.kind LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "first-worker"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='fail-second' AND generation=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='one' AND generation=1) AS r ON l.kind=r.kind"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "max-identifiers"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='one' AND generation=1) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='near-max' AND generation=2147483647) AS r ON l.kind=r.kind ORDER BY l.event_id ASC,r.event_id DESC LIMIT 3"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,2147483647],[1,2147483646],[1,2147483645]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "all-sixteen-keys"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='categories-left' AND generation=48) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='categories-right' AND generation=48) AS r ON l.kind=r.kind AND l.sign=r.sign AND l.complete=r.complete"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,1001],[1,1017],[1,1033],[2,1002],[2,1018],[2,1034],[3,1003],[3,1019],[3,1035],[4,1004],[4,1020],[4,1036],[5,1005],[5,1021],[5,1037],[6,1006],[6,1022],[6,1038],[7,1007],[7,1023],[7,1039],[8,1008],[8,1024],[8,1040],[9,1009],[9,1025],[9,1041],[10,1010],[10,1026],[10,1042],[11,1011],[11,1027],[11,1043],[12,1012],[12,1028],[12,1044],[13,1013],[13,1029],[13,1045],[14,1014],[14,1030],[14,1046],[15,1015],[15,1031],[15,1047],[16,1016],[16,1032],[16,1048],[17,1001],[17,1017],[17,1033],[18,1002],[18,1018],[18,1034],[19,1003],[19,1019],[19,1035],[20,1004],[20,1020],[20,1036],[21,1005],[21,1021],[21,1037],[22,1006],[22,1022],[22,1038],[23,1007],[23,1023],[23,1039],[24,1008],[24,1024],[24,1040],[25,1009],[25,1025],[25,1041],[26,1010],[26,1026],[26,1042],[27,1011],[27,1027],[27,1043],[28,1012],[28,1028],[28,1044],[29,1013],[29,1029],[29,1045],[30,1014],[30,1030],[30,1046],[31,1015],[31,1031],[31,1047],[32,1016],[32,1032],[32,1048]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "kind-page"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='categories-left' AND generation=48) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='categories-right' AND generation=48) AS r ON l.kind=r.kind ORDER BY l.event_id DESC,r.event_id ASC LIMIT 10 OFFSET 29"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[30,1030],[30,1031],[30,1032],[30,1045],[30,1046],[30,1047],[30,1048],[29,1013],[29,1014],[29,1015]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "sign-complete-page"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='categories-left' AND generation=48) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='categories-right' AND generation=48) AS r ON l.sign=r.sign AND l.complete=r.complete ORDER BY l.event_id ASC,r.event_id DESC LIMIT 8 OFFSET 97"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[9,1041],[9,1037],[9,1033],[9,1029],[9,1025],[9,1021],[9,1017],[9,1013]]}")
+    اجعل تقرير = "PASS proof INNER JOIN (26 accept, 23 refuse; 400M logical pairs)"
+    اكتب(1، تقرير، حجم(تقرير))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
