@@ -1,0 +1,879 @@
+{
+  "scope": "seven authenticated actual WAL8 roots; dual SQLite recursive CTE and independent BFS; test-only synthetic worker separate. Structural versus proof-field paths, not logical necessity or changed belief, no write. Concurrent local single timings, not competitor benchmarking.",
+  "actual_head": "c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643",
+  "independent_commits_same_head": 2,
+  "actual_operations": 3,
+  "actual_closure_vertices": 66,
+  "actual_structural_edges": 236,
+  "actual_proof_field_edges": 228,
+  "seed9_counts": {
+    "structural_including_seed": 58,
+    "proof_fields_including_seed": 7
+  },
+  "seed9_rows": [
+    [
+      70,
+      1,
+      3,
+      "proof_fields"
+    ],
+    [
+      71,
+      2,
+      4,
+      "proof_fields"
+    ],
+    [
+      72,
+      2,
+      null,
+      "lineage_only"
+    ]
+  ],
+  "seed14_counts": {
+    "structural_including_seed": 53,
+    "proof_fields_including_seed": 1,
+    "lineage_only": 52
+  },
+  "seed7_counts": {
+    "structural_including_seed": 61,
+    "proof_fields_including_seed": 61
+  },
+  "native_accept": 103,
+  "native_refuse": 14,
+  "differential_comparisons": 1268,
+  "differential_fixtures": [
+    {
+      "fixture": "impact-real.6mKm",
+      "head": "c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643",
+      "scopes": [
+        {
+          "subject": "اختبار-نتيجة",
+          "generation": 8,
+          "vertices": 66,
+          "structural_edges_in_scope": 236,
+          "proof_field_edges_in_scope": 228,
+          "comparisons": 104
+        },
+        {
+          "subject": "اختبار-نتيجة",
+          "generation": 7,
+          "vertices": 63,
+          "structural_edges_in_scope": 223,
+          "proof_field_edges_in_scope": 218,
+          "comparisons": 104
+        },
+        {
+          "subject": "اختبار-دليل",
+          "generation": 8,
+          "vertices": 1,
+          "structural_edges_in_scope": 0,
+          "proof_field_edges_in_scope": 0,
+          "comparisons": 68
+        },
+        {
+          "subject": "unknown",
+          "generation": 8,
+          "vertices": 0,
+          "structural_edges_in_scope": 0,
+          "proof_field_edges_in_scope": 0,
+          "comparisons": 68
+        }
+      ],
+      "comparisons": 344
+    },
+    {
+      "fixture": "reach-real.tnpd",
+      "head": "c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48",
+      "scopes": [
+        {
+          "subject": "اختبار-نتيجة",
+          "generation": 7,
+          "vertices": 63,
+          "structural_edges_in_scope": 223,
+          "proof_field_edges_in_scope": 218,
+          "comparisons": 96
+        },
+        {
+          "subject": "اختبار-نتيجة",
+          "generation": 6,
+          "vertices": 15,
+          "structural_edges_in_scope": 31,
+          "proof_field_edges_in_scope": 26,
+          "comparisons": 84
+        },
+        {
+          "subject": "اختبار-دليل",
+          "generation": 7,
+          "vertices": 1,
+          "structural_edges_in_scope": 0,
+          "proof_field_edges_in_scope": 0,
+          "comparisons": 60
+        },
+        {
+          "subject": "unknown",
+          "generation": 7,
+          "vertices": 0,
+          "structural_edges_in_scope": 0,
+          "proof_field_edges_in_scope": 0,
+          "comparisons": 60
+        }
+      ],
+      "comparisons": 300
+    },
+    {
+      "fixture": "array-real.GED4",
+      "head": "64d91ee0e4c2306278d2a0a580ad1d466b2b5796c9836aec3781dd324c112501",
+      "scopes": [
+        {
+          "subject": "اختبار-نتيجة",
+          "generation": 6,
+          "vertices": 15,
+          "structural_edges_in_scope": 31,
+          "proof_field_edges_in_scope": 26,
+          "comparisons": 42
+        },
+        {
+          "subject": "اختبار-نتيجة",
+          "generation": 5,
+          "vertices": 8,
+          "structural_edges_in_scope": 16,
+          "proof_field_edges_in_scope": 14,
+          "comparisons": 42
+        },
+        {
+          "subject": "دليل-ثان",
+          "generation": 6,
+          "vertices": 1,
+          "structural_edges_in_scope": 0,
+          "proof_field_edges_in_scope": 0,
+          "comparisons": 36
+        },
+        {
+          "subject": "unknown",
+          "generation": 6,
+          "vertices": 0,
+          "structural_edges_in_scope": 0,
+          "proof_field_edges_in_scope": 0,
+          "comparisons": 30
+        }
+      ],
+      "comparisons": 150
+    },
+    {
+      "fixture": "causal-real-many.ezca",
+      "head": "d935faf6ff8248ebb7b513c65533c880571616275b887ea01c7c6fe7f820aaa8",
+      "scopes": [
+        {
+          "subject": "نتيجة-سببية",
+          "generation": 4,
+          "vertices": 49,
+          "structural_edges_in_scope": 80,
+          "proof_field_edges_in_scope": 80,
+          "comparisons": 48
+        },
+        {
+          "subject": "نتيجة-سببية",
+          "generation": 3,
+          "vertices": 0,
+          "structural_edges_in_scope": 0,
+          "proof_field_edges_in_scope": 0,
+          "comparisons": 30
+        },
+        {
+          "subject": "أساس-سببي",
+          "generation": 4,
+          "vertices": 1,
+          "structural_edges_in_scope": 0,
+          "proof_field_edges_in_scope": 0,
+          "comparisons": 30
+        },
+        {
+          "subject": "unknown",
+          "generation": 4,
+          "vertices": 0,
+          "structural_edges_in_scope": 0,
+          "proof_field_edges_in_scope": 0,
+          "comparisons": 30
+        }
+      ],
+      "comparisons": 138
+    },
+    {
+      "fixture": "lineage-real.mIMO",
+      "head": "056b0ea6aa604f8b8fc01f1d46f73ee628aae716e2de2aa48c5a58ba8648c628",
+      "scopes": [
+        {
+          "subject": "اختبار-نتيجة",
+          "generation": 5,
+          "vertices": 8,
+          "structural_edges_in_scope": 16,
+          "proof_field_edges_in_scope": 14,
+          "comparisons": 42
+        },
+        {
+          "subject": "اختبار-نتيجة",
+          "generation": 4,
+          "vertices": 5,
+          "structural_edges_in_scope": 5,
+          "proof_field_edges_in_scope": 5,
+          "comparisons": 48
+        },
+        {
+          "subject": "اختبار-دليل",
+          "generation": 5,
+          "vertices": 1,
+          "structural_edges_in_scope": 0,
+          "proof_field_edges_in_scope": 0,
+          "comparisons": 30
+        },
+        {
+          "subject": "unknown",
+          "generation": 5,
+          "vertices": 0,
+          "structural_edges_in_scope": 0,
+          "proof_field_edges_in_scope": 0,
+          "comparisons": 30
+        }
+      ],
+      "comparisons": 150
+    },
+    {
+      "fixture": "fixture-multiple",
+      "head": "27e0d4960bab7f7856ea92eb267e3e7f6162a88f4b015e06c3ce49f04cfb12e2",
+      "scopes": [
+        {
+          "subject": "عربيّ",
+          "generation": 3,
+          "vertices": 2,
+          "structural_edges_in_scope": 0,
+          "proof_field_edges_in_scope": 0,
+          "comparisons": 42
+        },
+        {
+          "subject": "عربيّ",
+          "generation": 2,
+          "vertices": 0,
+          "structural_edges_in_scope": 0,
+          "proof_field_edges_in_scope": 0,
+          "comparisons": 30
+        },
+        {
+          "subject": "other",
+          "generation": 3,
+          "vertices": 4,
+          "structural_edges_in_scope": 0,
+          "proof_field_edges_in_scope": 0,
+          "comparisons": 54
+        },
+        {
+          "subject": "unknown",
+          "generation": 3,
+          "vertices": 0,
+          "structural_edges_in_scope": 0,
+          "proof_field_edges_in_scope": 0,
+          "comparisons": 30
+        }
+      ],
+      "comparisons": 156
+    },
+    {
+      "fixture": "fixture-extrema-large-final-p4eO",
+      "head": "002043fa341a32c321a3111c6c95e85b4b1bbe6e5d5e526d03f3698cb0c7dd97",
+      "scopes": [
+        {
+          "subject": "other",
+          "generation": 80,
+          "vertices": 5056,
+          "structural_edges_in_scope": 0,
+          "proof_field_edges_in_scope": 0,
+          "comparisons": 9
+        },
+        {
+          "subject": "other",
+          "generation": 79,
+          "vertices": 5056,
+          "structural_edges_in_scope": 0,
+          "proof_field_edges_in_scope": 0,
+          "comparisons": 9
+        },
+        {
+          "subject": "عربيّ",
+          "generation": 80,
+          "vertices": 64,
+          "structural_edges_in_scope": 0,
+          "proof_field_edges_in_scope": 0,
+          "comparisons": 9
+        },
+        {
+          "subject": "unknown",
+          "generation": 80,
+          "vertices": 0,
+          "structural_edges_in_scope": 0,
+          "proof_field_edges_in_scope": 0,
+          "comparisons": 3
+        }
+      ],
+      "comparisons": 30
+    }
+  ],
+  "measurements": [
+    {
+      "fixture": "reach-chain",
+      "seed": 1,
+      "synthetic": true,
+      "vertices": 20000,
+      "structural_edges_in_scope": 19999,
+      "proof_field_edges_in_scope": 19999,
+      "structural_visited": 20000,
+      "proof_fields_visited": 20000,
+      "max_structural_depth": 19999,
+      "max_proof_depth": 19999,
+      "case": "full",
+      "rows": 20000,
+      "ms": 1541.590915,
+      "bytes": 666810
+    },
+    {
+      "fixture": "reach-diamond",
+      "seed": 1,
+      "synthetic": true,
+      "vertices": 20000,
+      "structural_edges_in_scope": 39997,
+      "proof_field_edges_in_scope": 19999,
+      "structural_visited": 20000,
+      "proof_fields_visited": 20000,
+      "max_structural_depth": 10000,
+      "max_proof_depth": 19999,
+      "case": "full",
+      "rows": 20000,
+      "ms": 1645.582386,
+      "bytes": 655704
+    },
+    {
+      "fixture": "reach-chain-wide",
+      "seed": 1,
+      "synthetic": true,
+      "vertices": 65536,
+      "structural_edges_in_scope": 65535,
+      "proof_field_edges_in_scope": 65535,
+      "structural_visited": 65536,
+      "proof_fields_visited": 65536,
+      "max_structural_depth": 65535,
+      "max_proof_depth": 65535,
+      "case": "full",
+      "rows": 65536,
+      "ms": 6157.81987,
+      "bytes": 2260570
+    },
+    {
+      "fixture": "reach-chain-wide",
+      "seed": 1,
+      "synthetic": true,
+      "vertices": 65536,
+      "structural_edges_in_scope": 65535,
+      "proof_field_edges_in_scope": 65535,
+      "structural_visited": 65536,
+      "proof_fields_visited": 65536,
+      "max_structural_depth": 65535,
+      "max_proof_depth": 65535,
+      "case": "count",
+      "rows": 1,
+      "ms": 7310.085048,
+      "bytes": 113
+    },
+    {
+      "fixture": "reach-chain-wide",
+      "seed": 1,
+      "synthetic": true,
+      "vertices": 65536,
+      "structural_edges_in_scope": 65535,
+      "proof_field_edges_in_scope": 65535,
+      "structural_visited": 65536,
+      "proof_fields_visited": 65536,
+      "max_structural_depth": 65535,
+      "max_proof_depth": 65535,
+      "case": "far_page",
+      "rows": 3,
+      "ms": 12887.976912,
+      "bytes": 249
+    },
+    {
+      "fixture": "impact-lineage-wide",
+      "seed": 2,
+      "synthetic": true,
+      "vertices": 20000,
+      "structural_edges_in_scope": 39997,
+      "proof_field_edges_in_scope": 19999,
+      "structural_visited": 19999,
+      "proof_fields_visited": 1,
+      "max_structural_depth": 19998,
+      "max_proof_depth": 0,
+      "case": "full",
+      "rows": 19999,
+      "ms": 9497.506583,
+      "bytes": 657887
+    },
+    {
+      "fixture": "impact-lineage-wide",
+      "seed": 2,
+      "synthetic": true,
+      "vertices": 20000,
+      "structural_edges_in_scope": 39997,
+      "proof_field_edges_in_scope": 19999,
+      "structural_visited": 19999,
+      "proof_fields_visited": 1,
+      "max_structural_depth": 19998,
+      "max_proof_depth": 0,
+      "case": "lineage_count",
+      "rows": 1,
+      "ms": 5331.899558,
+      "bytes": 113
+    },
+    {
+      "fixture": "reach-label-all",
+      "seed": 1,
+      "synthetic": true,
+      "vertices": 3,
+      "structural_edges_in_scope": 2,
+      "proof_field_edges_in_scope": 2,
+      "structural_visited": 3,
+      "proof_fields_visited": 3,
+      "max_structural_depth": 2,
+      "max_proof_depth": 2,
+      "case": "full",
+      "rows": 3,
+      "ms": 1.738357,
+      "bytes": 205
+    },
+    {
+      "fixture": "اختبار-نتيجة",
+      "seed": 9,
+      "synthetic": false,
+      "vertices": 66,
+      "structural_edges_in_scope": 236,
+      "proof_field_edges_in_scope": 228,
+      "structural_visited": 58,
+      "proof_fields_visited": 7,
+      "max_structural_depth": 50,
+      "max_proof_depth": 4,
+      "case": "full",
+      "rows": 58,
+      "ms": 328.411111,
+      "bytes": 1721
+    },
+    {
+      "fixture": "اختبار-نتيجة",
+      "seed": 14,
+      "synthetic": false,
+      "vertices": 66,
+      "structural_edges_in_scope": 236,
+      "proof_field_edges_in_scope": 228,
+      "structural_visited": 53,
+      "proof_fields_visited": 1,
+      "max_structural_depth": 49,
+      "max_proof_depth": 0,
+      "case": "full",
+      "rows": 53,
+      "ms": 319.17,
+      "bytes": 1604
+    },
+    {
+      "fixture": "اختبار-نتيجة",
+      "seed": 7,
+      "synthetic": false,
+      "vertices": 66,
+      "structural_edges_in_scope": 236,
+      "proof_field_edges_in_scope": 228,
+      "structural_visited": 61,
+      "proof_fields_visited": 61,
+      "max_structural_depth": 1,
+      "max_proof_depth": 1,
+      "case": "full",
+      "rows": 61,
+      "ms": 406.59807,
+      "bytes": 1598
+    }
+  ],
+  "actual_corruption": [
+    {
+      "corruption": "late_page",
+      "case": "unrelated_good",
+      "returncode": 0,
+      "stdout_bytes": 160,
+      "stderr": [
+        "verified_pages",
+        "1",
+        "verified_leaf_bytes",
+        "8078",
+        "impact_vertices",
+        "1",
+        "impact_edges",
+        "0",
+        "structural_visited",
+        "1",
+        "proof_fields_visited",
+        "1"
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "seed_late",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "seed_early",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "seed_missing",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "hidden_page",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "hidden_count",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "stage_preexisting",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "يلزم دليل مرحلة خاص جديد.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "restored",
+      "returncode": 0,
+      "stdout_bytes": 110,
+      "stderr": [
+        "verified_pages",
+        "2",
+        "verified_leaf_bytes",
+        "12685",
+        "impact_vertices",
+        "66",
+        "impact_edges",
+        "236",
+        "structural_visited",
+        "58",
+        "proof_fields_visited",
+        "7"
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "unrelated_good",
+      "returncode": 0,
+      "stdout_bytes": 160,
+      "stderr": [
+        "verified_pages",
+        "1",
+        "verified_leaf_bytes",
+        "8078",
+        "impact_vertices",
+        "1",
+        "impact_edges",
+        "0",
+        "structural_visited",
+        "1",
+        "proof_fields_visited",
+        "1"
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "seed_late",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "seed_early",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "seed_missing",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "hidden_page",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "hidden_count",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "stage_preexisting",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "يلزم دليل مرحلة خاص جديد.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "restored",
+      "returncode": 0,
+      "stdout_bytes": 110,
+      "stderr": [
+        "verified_pages",
+        "2",
+        "verified_leaf_bytes",
+        "12685",
+        "impact_vertices",
+        "66",
+        "impact_edges",
+        "236",
+        "structural_visited",
+        "58",
+        "proof_fields_visited",
+        "7"
+      ]
+    }
+  ],
+  "describe_tests": [
+    {
+      "case": "valid-impact",
+      "returncode": 0,
+      "columns": [
+        "event_id",
+        "depth",
+        "proof_depth",
+        "impact_kind"
+      ],
+      "stderr": ""
+    },
+    {
+      "case": "valid-count",
+      "returncode": 0,
+      "columns": [
+        "count"
+      ],
+      "stderr": ""
+    },
+    {
+      "case": "wrong-filter-type",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "نوع المعلمة لا يطابق الموضع النحوي.\n"
+    },
+    {
+      "case": "wrong-seed-type",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "نوع المعلمة لا يطابق الموضع النحوي.\n"
+    },
+    {
+      "case": "literal-invalid-filter",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "تصنيف الأثر غير مدعوم.\n"
+    },
+    {
+      "case": "duplicate-filter",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "بقايا SQL بعد استعلام الأثر.\n"
+    },
+    {
+      "case": "wrong-relation",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "عمود SQL غير مدعوم.\n"
+    },
+    {
+      "case": "unused-parameter",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "معلمة غير مستعملة في وصف SQL.\n"
+    },
+    {
+      "case": "second-statement",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "بقايا SQL بعد استعلام الأثر.\n"
+    }
+  ],
+  "signed_guest": {
+    "transport": "actual psql 17.12 and curl via local sockets in virtual guest",
+    "seed9_top_three": [
+      [
+        72,
+        2,
+        null,
+        "lineage_only"
+      ],
+      [
+        71,
+        2,
+        4,
+        "proof_fields"
+      ],
+      [
+        70,
+        1,
+        3,
+        "proof_fields"
+      ]
+    ],
+    "unknown_scope_count": 0,
+    "bound_template_five_parameters_filtered_lineage_count": 52,
+    "changed_filter_only_refused": true,
+    "changed_seed_only_refused": true,
+    "query_http_template_revocations_refused": true,
+    "unaffected_operation_succeeded": true,
+    "direct_filtered_page": [
+      [
+        71,
+        2,
+        4,
+        "proof_fields"
+      ],
+      [
+        70,
+        1,
+        3,
+        "proof_fields"
+      ]
+    ],
+    "direct_modes_byte_identical": true,
+    "worker_revoked_at_limit_zero_after_verified_impact": true,
+    "durable_epoch": 8,
+    "guest_done": true
+  },
+  "regressions": {
+    "base_join": {
+      "accept": 24,
+      "refuse": 17
+    },
+    "real_many_base_join": {
+      "accept": 6
+    },
+    "scalar_lineage": {
+      "accept": 24,
+      "refuse": 16
+    },
+    "real_lineage": {
+      "accept": 24
+    },
+    "membership": {
+      "accept": 30,
+      "refuse": 34
+    },
+    "real_membership": {
+      "accept": 45
+    },
+    "recursive_ancestors": {
+      "accept": 21,
+      "refuse": 23
+    },
+    "real_recursive_ancestors": {
+      "accept": 36
+    },
+    "recursive_descendants": {
+      "accept": 25,
+      "refuse": 22
+    },
+    "real_recursive_descendants": {
+      "accept": 42
+    },
+    "shortest_witness": {
+      "accept": 34,
+      "refuse": 23
+    },
+    "real_shortest_witness": {
+      "accept": 51
+    },
+    "typed_witness": {
+      "accept": 29,
+      "refuse": 21
+    },
+    "real_typed_witness": {
+      "accept": 76
+    },
+    "categorical_count": {
+      "accept": 28,
+      "refuse": 24
+    },
+    "categorical_join": {
+      "accept": 26,
+      "refuse": 23
+    },
+    "set_algebra": {
+      "accept": 21,
+      "refuse": 17
+    },
+    "extrema_avg": {
+      "accept": 37,
+      "refuse": 18
+    },
+    "postgresql_gateway_guest_done": true,
+    "http_resp_gateway_guest_done": true
+  }
+}
