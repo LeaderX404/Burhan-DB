@@ -1,0 +1,99 @@
+{
+  "interface": "POST /v1/proofs HTTP/1.1 native Unix socket, same pinned WAL8 head",
+  "environment": "offline QEMU 10.0.13 Linux 6.12.122 no NIC, curl 8.14.1 and native Burhan",
+  "batch_limit_items": 8,
+  "request_and_response_limit_bytes": 65536,
+  "shared_worker_deadline_seconds": 120,
+  "multiple_fixture": {
+    "head": "27e0d4960bab7f7856ea92eb267e3e7f6162a88f4b015e06c3ce49f04cfb12e2",
+    "generations": 3,
+    "synthetic_events": 6,
+    "comparisons": [
+      {
+        "id": "old",
+        "generation": 2,
+        "event_ceiling": 4,
+        "state": "مجهول",
+        "answer_sha256": "34c84db793c5349c35530ae4e0cf098f3e07d08a8eec2c6bec662513cb67384a",
+        "byte_exact": true
+      },
+      {
+        "id": "new",
+        "generation": 3,
+        "event_ceiling": 6,
+        "state": "متناقض",
+        "answer_sha256": "fbe8284bf815d85251b28274034a7566cf5f111ac11b392ba12bf6b974d1412d",
+        "byte_exact": true
+      },
+      {
+        "id": "zero",
+        "generation": 0,
+        "event_ceiling": 0,
+        "state": "مجهول",
+        "answer_sha256": "b0c5e7152f6446852254540bd1dc9b8233d4cfbd3c60732bff3a529b3e9cb8ed",
+        "byte_exact": true
+      }
+    ]
+  },
+  "budget_fixture": {
+    "head": "8e80cfc7c24fcab8768f82bf1526c4f114b30fdcedb1a1dbbd0e7501b5a882bd",
+    "generations": 3,
+    "synthetic_events": 60,
+    "observations_other": 40,
+    "direct_proof_bytes": 11212,
+    "cases": [
+      {
+        "items": 1,
+        "canonical_bytes": 11336,
+        "http_status": 200,
+        "wire_body_bytes": 11336,
+        "exact_sha256": "ad23a97fb9c1f90b763d2a9d358be930c16ff9aaef74a40b2972265713c8cbd4"
+      },
+      {
+        "items": 8,
+        "canonical_bytes": 90079,
+        "http_status": 500,
+        "wire_body_bytes": 26,
+        "exact_sha256": null
+      },
+      {
+        "items": 5,
+        "canonical_bytes": 56332,
+        "http_status": 200,
+        "wire_body_bytes": 56332,
+        "exact_sha256": "b342a553f64a96de6b606b0861b19dcdeb4ad6d4cab931b1d1f5d922926e43df"
+      }
+    ],
+    "actual_native_engine_evaluations": 14,
+    "overcount_refused_before_engine": true,
+    "late_invalid_generation_refused_before_engine": true
+  },
+  "native_batch_successes": 2,
+  "native_batch_refusals": 4,
+  "native_prior_http_and_proof_regression_passed": true,
+  "request_validator_no_intermediate_files": [
+    "empty",
+    "duplicate",
+    "late non-integer generation",
+    "late extra field",
+    "path-like ID",
+    "overcount",
+    "Unicode ID"
+  ],
+  "aggregate_validator_no_output": [
+    "wrong head",
+    "wrong generation",
+    "wrong bound",
+    "wrong state",
+    "missing last result"
+  ],
+  "corrupt_g_and_o_refused_without_results": true,
+  "source_heads_unchanged": true,
+  "stages_cleaned": true,
+  "server_binary_sha256": "3205bda4a8a55f801f84203c8f6a314b1539c734458b172c3ad6cb46f4b9b6ca",
+  "client_binary_sha256": "57c30c69a3891c2bf6c620b2b274f3ccc92a63d05e8a8896ed396cc8e9d84644",
+  "proof_validator_binary_sha256": "07b378e9d08fb68e90d83afd4f8063364ee9d740a5d36a15839e5efdd92d554b",
+  "guest_log_sha256": "ad4d3d2f96387f53e304e88dd4918fdb75ed129a0efe49d8ec82df0afd7dea67",
+  "production_qualified": false,
+  "official_tpc": false
+}
