@@ -1,0 +1,64 @@
+{
+  "interface": "native SQL explicit policy-required modes",
+  "environment": "offline QEMU 10.0.13 Linux 6.12.122, OpenSSL 3.5.10, ephemeral test keys",
+  "small_fixture": {
+    "head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+    "events": 23,
+    "modes": [
+      "authorized-policy", "authorized-stream-policy", "authorized-paged-stream-policy",
+      "authorized-native-paged-stream-policy", "authorized-wide-paged-stream-policy",
+      "authorized-batched-paged-stream-policy", "authorized-sha-paged-stream-policy",
+      "authorized-compact-aggregate-policy", "authorized-summary-aggregate-policy"
+    ],
+    "byte_identical_executions": 11,
+    "extra_shapes": ["decisions projection", "ordered proof_events rows"],
+    "COUNT": 22,
+    "pre_engine_refusals": 16,
+    "pre_engine_refusals_no_stage_no_stdout": true
+  },
+  "paged_fixture": {
+    "head": "205140a0b02ad1b65ed2541fc9175ff6e653822a849be640e83c240ebcbce64e",
+    "events": 512,
+    "generations": 16,
+    "selected_O_events": 480,
+    "selected_event_id_sum": 115440,
+    "actual_compact_channel_bytes": 2416,
+    "actual_summary_channel_bytes": 43,
+    "byte_identical_authorized_aggregate_executions": 2
+  },
+  "cold_policy_changes_after_real_worker_entered": {
+    "total": 11,
+    "allowed_snapshot_byte_identical": {
+      "request_capability_public_key_paths_replaced": true,
+      "replacement_capability_revoked": true,
+      "original_capability_allowed": true,
+      "actual_count": 22
+    },
+    "refused_no_stdout_after_actual_engine_completed": [
+      "original_capability_revoked_while_request_capability_key_paths_replaced",
+      "rollback_after_observing_higher_epoch",
+      "same_epoch_signed_conflict",
+      "missing_policy_signature",
+      "policy_expiry",
+      "aggregate_revoked",
+      "decision_revoked",
+      "paged_row_stream_revoked",
+      "actual_compact_channel_revoked",
+      "actual_fixed_summary_channel_revoked"
+    ]
+  },
+  "regressions": {
+    "standalone_revocation_43": true,
+    "state_receipt_19": true,
+    "known_policy_19": true,
+    "signed_PostgreSQL_dual": true,
+    "PostgreSQL_policy_mode": true,
+    "signed_HTTP": true,
+    "signed_RESP2": true,
+    "HTTP_and_RESP2_policy_modes": true
+  },
+  "same_authenticated_capability_request_and_key_snapshot": true,
+  "fixture_heads_unchanged": true,
+  "automatic_durable_highwater_between_invocations": false,
+  "production_certification": false
+}
