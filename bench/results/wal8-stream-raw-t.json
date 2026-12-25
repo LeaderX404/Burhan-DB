@@ -1,0 +1,60 @@
+{
+  "actual": {
+    "transactions_before": 432,
+    "events_before": 27648,
+    "raw_t_bytes": 4866510,
+    "bucket": 8032,
+    "old_refused_no_head_change": true,
+    "commit_root": "e515043b3ccb435df299c18ce14991b404cd86278dc546a01a168234daed42bb",
+    "before_root": "80f6b0e32d4f0633ffc8e949ed64f82c79d275fd76c10f5d432e25a7a2407fc2",
+    "native_import_and_audits": true,
+    "replay_exact": true,
+    "strict_audit": true
+  },
+  "native_verify": {
+    "t_pages": 87,
+    "t_rows": 433,
+    "native_exact_raw_prefix_and_replay": true,
+    "duplicate_across_chunks_refused": true,
+    "distinct_control_accepted": true,
+    "raw_backup_restore_exact": true,
+    "raw_corruption_refused": true
+  },
+  "historical_replay": {
+    "old_id_64_events_exact": true,
+    "raw_and_paged_historical_receipts_identical": true,
+    "different_request_refused_without_head_change": true
+  },
+  "cuts": {
+    "cuts": [
+      {
+        "cut": 1,
+        "visible_before_retry": "80f6b0e32d4f0633ffc8e949ed64f82c79d275fd76c10f5d432e25a7a2407fc2",
+        "receipt_audit_exact": true
+      },
+      {
+        "cut": 8,
+        "visible_before_retry": "e515043b3ccb435df299c18ce14991b404cd86278dc546a01a168234daed42bb",
+        "receipt_audit_exact": true
+      },
+      {
+        "cut": 10,
+        "visible_before_retry": "80f6b0e32d4f0633ffc8e949ed64f82c79d275fd76c10f5d432e25a7a2407fc2",
+        "receipt_audit_exact": true
+      }
+    ],
+    "no_early_ack": true,
+    "exact_retry_and_audit": true
+  },
+  "small_regression": {
+    "transactions": 128,
+    "manifest_exact": true,
+    "candidate_exact": true
+  },
+  "prior_builder_refused_no_manifest": true,
+  "changed_leaves": 91,
+  "new_objects": 91,
+  "native_t_duplicate_across_chunks": true,
+  "production_qualified": false,
+  "official_tpc": false
+}
