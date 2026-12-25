@@ -1,0 +1,29 @@
+{
+  "stage": "P3 bounded revocation checkpoint lock",
+  "date": "2026-12-25",
+  "clock": "CLOCK_MONOTONIC",
+  "lock_wait_ms": 10000,
+  "retry_sleep_ms": 20,
+  "host_cases": {
+    "reader": {"wall_ms": 10019, "cpu_ms": 13},
+    "writer": {"wall_ms": 10019, "cpu_ms": 13},
+    "suspended": {"wall_ms": 10119, "cpu_ms": 1}
+  },
+  "qemu_journaled_ext4_cases": {
+    "reader": {"wall_ms": 10006, "cpu_ms": 67},
+    "writer": {"wall_ms": 10024, "cpu_ms": 63},
+    "suspended": {"wall_ms": 10128, "cpu_ms": 9}
+  },
+  "release_before_deadline_writer_succeeded": true,
+  "timed_out_read_write_suspended_no_stdout": true,
+  "state_unchanged_on_timeout": true,
+  "retry_and_older_epoch_refusal": true,
+  "qemu_fsck_exit": 0,
+  "legacy_checkpoint_calls": 23,
+  "legacy_sealed_receipt_refusals": 4,
+  "legacy_direct_sql_comparisons": 12,
+  "legacy_direct_sql_refusals": 13,
+  "legacy_durable_verifier_cases": 14,
+  "helper_execution_deadline": "separate stage",
+  "production_qualified": false
+}
