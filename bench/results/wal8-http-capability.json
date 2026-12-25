@@ -1,0 +1,197 @@
+{
+  "interface": "explicit signed local HTTP AF_UNIX, Ed25519/SHA-256 via existing native sealed-memfd SQL capability verifier",
+  "environment": "offline QEMU 10.0.13 Linux 6.12.122 without NIC; actual OpenSSL 3.5.10 and curl 8.14.1; native direct verifier regressions on host",
+  "fixture_head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+  "domains": [
+    "BURHAN-HTTP-SQL-CAPABILITY/1",
+    "BURHAN-HTTP-PROOF-CAPABILITY/1",
+    "BURHAN-HTTP-PROOFS-CAPABILITY/1"
+  ],
+  "curl_cases": [
+    {
+      "case": "sql",
+      "http_status": 200,
+      "body_bytes": 109,
+      "body_sha256": "41e38048bbe030f655a0b45e4ca8d5c1aa6b4109c91780a436fa34aafdb52f4a",
+      "no_results_on_error": false
+    },
+    {
+      "case": "proof",
+      "http_status": 200,
+      "body_bytes": 538,
+      "body_sha256": "09156791307befdf9c095dea471d4c2b71fdebdfa145bffa99b641c926b0d0ab",
+      "no_results_on_error": false
+    },
+    {
+      "case": "batch",
+      "http_status": 200,
+      "body_bytes": 761,
+      "body_sha256": "4485a812cdaa572aaa1289eb596ad1eb57508204162932563ef6a1fd3d559f2c",
+      "no_results_on_error": false
+    },
+    {
+      "case": "wrong-audience",
+      "http_status": 403,
+      "body_bytes": 25,
+      "body_sha256": "056cbe0d73bc55076b72f6e1e3ed6aba1c7779c7a7e77c6b9de830fd268c04cc",
+      "no_results_on_error": true
+    },
+    {
+      "case": "wrong-head",
+      "http_status": 403,
+      "body_bytes": 25,
+      "body_sha256": "056cbe0d73bc55076b72f6e1e3ed6aba1c7779c7a7e77c6b9de830fd268c04cc",
+      "no_results_on_error": true
+    },
+    {
+      "case": "expired",
+      "http_status": 403,
+      "body_bytes": 25,
+      "body_sha256": "056cbe0d73bc55076b72f6e1e3ed6aba1c7779c7a7e77c6b9de830fd268c04cc",
+      "no_results_on_error": true
+    },
+    {
+      "case": "future",
+      "http_status": 403,
+      "body_bytes": 25,
+      "body_sha256": "056cbe0d73bc55076b72f6e1e3ed6aba1c7779c7a7e77c6b9de830fd268c04cc",
+      "no_results_on_error": true
+    },
+    {
+      "case": "wrong-signer",
+      "http_status": 403,
+      "body_bytes": 25,
+      "body_sha256": "056cbe0d73bc55076b72f6e1e3ed6aba1c7779c7a7e77c6b9de830fd268c04cc",
+      "no_results_on_error": true
+    },
+    {
+      "case": "wrong-signature",
+      "http_status": 403,
+      "body_bytes": 25,
+      "body_sha256": "056cbe0d73bc55076b72f6e1e3ed6aba1c7779c7a7e77c6b9de830fd268c04cc",
+      "no_results_on_error": true
+    },
+    {
+      "case": "missing",
+      "http_status": 403,
+      "body_bytes": 25,
+      "body_sha256": "056cbe0d73bc55076b72f6e1e3ed6aba1c7779c7a7e77c6b9de830fd268c04cc",
+      "no_results_on_error": true
+    },
+    {
+      "case": "rotated-old",
+      "http_status": 403,
+      "body_bytes": 25,
+      "body_sha256": "056cbe0d73bc55076b72f6e1e3ed6aba1c7779c7a7e77c6b9de830fd268c04cc",
+      "no_results_on_error": true
+    },
+    {
+      "case": "rotated-new",
+      "http_status": 200,
+      "body_bytes": 538,
+      "body_sha256": "09156791307befdf9c095dea471d4c2b71fdebdfa145bffa99b641c926b0d0ab",
+      "no_results_on_error": false
+    },
+    {
+      "case": "unsigned-with-headers",
+      "http_status": 400,
+      "body_bytes": 19,
+      "body_sha256": "72f295ead5905fe9826040ff9ad193a2c9a0e2e451eddc1f2d15f5809cf8a2ef",
+      "no_results_on_error": true
+    },
+    {
+      "case": "expire-in-flight",
+      "http_status": 403,
+      "body_bytes": 25,
+      "body_sha256": "056cbe0d73bc55076b72f6e1e3ed6aba1c7779c7a7e77c6b9de830fd268c04cc",
+      "no_results_on_error": true
+    }
+  ],
+  "signed_http_native_successes": 2,
+  "signed_http_native_refusals": 5,
+  "main_server_actual_engine_evaluations": 6,
+  "main_server_successful_requests": 5,
+  "initial_authorization_rejections_no_engine_evaluation": true,
+  "authorized_body_domain_bound_no_fallback": true,
+  "edge_cases": [
+    {
+      "case": "signed-write",
+      "http_status": 422,
+      "error": "query_refused"
+    },
+    {
+      "case": "signed-malformed",
+      "http_status": 400,
+      "error": "proof_request_refused"
+    },
+    {
+      "case": "authorized-wrong-root",
+      "http_status": 422,
+      "error": "query_refused"
+    },
+    {
+      "case": "wrong-configured-key",
+      "http_status": 403,
+      "error": "authorization"
+    }
+  ],
+  "expiry_in_flight": {
+    "capability_validity_seconds": 5,
+    "test_index_delay_seconds": 8,
+    "elapsed_seconds": 9,
+    "actual_proof_verified": true,
+    "http_status": 403,
+    "no_results": true
+  },
+  "standalone_verifier": {
+    "accepted_domains": 3,
+    "refusals_no_stdout": [
+      "cross-domain",
+      "unknown route",
+      "old SQL domain",
+      "audience",
+      "head",
+      "issuer pin",
+      "expired",
+      "future",
+      "zero window",
+      "wrong signer",
+      "CRLF",
+      "extra byte",
+      "body change",
+      "short signature",
+      "long signature",
+      "invalid signature",
+      "public mode",
+      "symlink",
+      "wrong issuer",
+      "relative body"
+    ]
+  },
+  "sql_authorized_small_native_regression": {
+    "successes": 3,
+    "refusals": 11,
+    "cross_http_domain_refused_before_stage": true,
+    "authorized_direct_sha256": "51ea42e02dd9d98e37480cf18689ac1477ec517a34d9ccfa3f14d836c34f56ac"
+  },
+  "http_resp2_previous_regression_passed": true,
+  "http_batch_budget_regression": {
+    "five_bytes": 56332,
+    "eight_refused": true,
+    "exact_prior_hash": true
+  },
+  "source_heads_unchanged": true,
+  "all_auth_stages_cleaned": true,
+  "bearer_replay_of_exact_body_allowed": true,
+  "server_binary_sha256": "b99198c9537ab2fab957c832ce315f687285bbb029611ec895b62a32b210f2de",
+  "sql_verifier_binary_sha256": "26fe690ac8ebea5a777951997646c5c2fdee83d28a9c92ebd145e9f7d09a11ac",
+  "native_client_binary_sha256": "aa6866522d083f1425d3b137e271101231a1ad5bcb7ee698839ac6b7518c8a6f",
+  "test_index_delay_sha256": "1b04464534d698a6201866aa5f60416f71a6a2a2ca1aedd127e922a9b22d1da3",
+  "signed_guest_log_sha256": "489a42b1711aadcbc34486e9ca0ce0e00ed76f835fc756b8d463cf2d49816eb3",
+  "edge_guest_log_sha256": "b67b348eae868bcc00f0fa15e283b2d1f6d145c35a020baed99daa9ad013b586",
+  "regression_guest_log_sha256": "0df3db5766e8b7fcef5812bc7ad081f9cda92ce08d223cd83e91842cfb3d6b19",
+  "budget_guest_log_sha256": "7cf4a64722eb9bb4fc60b3cc4c6d872b2618454d8f6f097ed4cb8f52515a52ce",
+  "sql_native_regression_log_sha256": "4c2b431c8838ca695aadacd85e5d909412e094b0c6392e0b2a307e3219490ac9",
+  "production_qualified": false,
+  "public_network_security": false
+}

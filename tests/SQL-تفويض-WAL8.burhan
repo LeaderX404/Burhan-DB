@@ -1,4 +1,4 @@
-# قبول قدرة SQL دقيقة على عينة WAL8 ذات 580 حدثًا. مفاتيح اختبار خارج المستودع.
+# قبول قدرة SQL دقيقة على عينة WAL8 ذات 580 حدثًا أو العينة المصغرة. مفاتيح اختبار خارج المستودع.
 دالة خدمة_آلة(رمز)
     أرجع 0
 نهاية
@@ -160,6 +160,9 @@
     اجعل ن = محتوى("reply"، 790000000)
     إن قبول
         اجعل متوقع = "{^columns^:[^event_id^,^kind^],^head^:^a43a93ffc7efee38d913e933754986ab3634232513a1981c6fccc3465c3fe0da^,^rows^:[[580,^O^],[579,^O^]]}"
+        إن كلمة(788544200)
+            اجعل متوقع = "{^columns^:[^event_id^,^kind^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[22,^O^],[21,^O^]]}"
+        نهاية
         اشترط(ح == 0 و ن == حجم(متوقع) + 1، "قدرة صحيحة لم تعد نتيجة كاملة.")
         اجعل ف = 0
         طالما ف < حجم(متوقع)
@@ -177,7 +180,11 @@
 نهاية
 
 دالة مدخل(وسائط)
-    اشترط(كلمة(وسائط) == 17، "اختبار /sql /index /source /objects /tree /radix مرساة /bucket /lab /key1 /pub1 pin1 /key2 /pub2 pin2 audience")
+    اشترط(كلمة(وسائط) == 17 أو كلمة(وسائط) == 18، "اختبار /sql /index /source /objects /tree /radix مرساة /bucket /lab /key1 /pub1 pin1 /key2 /pub2 pin2 audience [small]")
+    إن كلمة(وسائط) == 18
+        اشترط(حجم(كلمة(وسائط + 72)) == 5 و ماثل(كلمة(وسائط + 72)، "small"، 5)، "نمط عينة غير صالح.")
+        ضع(788544200، 1)
+    نهاية
     اجعل مختبر = كلمة(وسائط + 40)
     نداء(95، 63، 0، 0)
     اشترط(نداء(80، مختبر، 0، 0) == 0، "تعذر دخول مختبر التفويض.")
@@ -186,6 +193,10 @@
     مسار(مختبر، "sig"، 788542048)
     اجعل سؤال = "SELECT event_id,kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 ORDER BY event_id DESC LIMIT 2~"
     اجعل تجزئة = "7b63a24c9e3de8f91d4568275f85c4ef6bb1ba317b52491a12d8a055ed224a73"
+    إن كلمة(788544200)
+        اجعل سؤال = "SELECT event_id,kind FROM proof_events WHERE subject='other' AND generation=23 ORDER BY event_id DESC LIMIT 2~"
+        اجعل تجزئة = "7186d9de3c5e106d66aadca7af304059c6ae0d1377df427c6994da5ee97052f4"
+    نهاية
     اجعل رأس = كلمة(وسائط + 32)
     اجعل خاص1 = كلمة(وسائط + 44)
     اجعل عام1 = كلمة(وسائط + 48)
@@ -207,7 +218,11 @@
     اختبر_قدرة(وسائط، "wrong-key"، رأس، عام2، مثبت1، جمهور، باطل)
     نداء(87، 788540000، 0، 0)
     # تغيير واحد في الملف مع بقاء المعنى لا يطابق القدرة الدقيقة.
-    عينة(788540000، "SELECT event_id,kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 ORDER BY event_id DESC LIMIT 2")
+    إن كلمة(788544200)
+        عينة(788540000، "SELECT event_id,kind FROM proof_events WHERE subject='other' AND generation=23 ORDER BY event_id DESC LIMIT 2")
+    وإلا
+        عينة(788540000، "SELECT event_id,kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 ORDER BY event_id DESC LIMIT 2")
+    نهاية
     اختبر_قدرة(وسائط، "wrong-query"، رأس، عام1، مثبت1، جمهور، باطل)
     نداء(87، 788540000، 0، 0)
     عينة(788540000، سؤال)
