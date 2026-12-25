@@ -1,0 +1,303 @@
+# تأهيل الربط السببي على معرف الحدث والقاعدة.
+دالة خدمة_آلة(رمز)
+    أرجع 0
+نهاية
+
+دالة حجم(أ)
+    اجعل ن = 0
+    طالما بايت(أ + ن) != 0
+        اجعل ن = ن + 1
+    نهاية
+    أرجع ن
+نهاية
+
+دالة ماثل(أ، ب، ن)
+    اجعل ف = 0
+    طالما ف < ن
+        إن بايت(أ + ف) != بايت(ب + ف)
+            أرجع 0
+        نهاية
+        اجعل ف = ف + 1
+    نهاية
+    أرجع 1
+نهاية
+
+دالة اكتب(واصف، أ، ن)
+    طالما ن > 0
+        اجعل ح = نداء(1، واصف، أ، ن)
+        إن ح == -4
+            تابع
+        نهاية
+        إن ح <= 0
+            نداء(60، 2، 0، 0)
+        نهاية
+        اجعل أ = أ + ح
+        اجعل ن = ن - ح
+    نهاية
+نهاية
+
+دالة اشترط(شرط، نصه)
+    إن ليس شرط
+        اكتب(2، نصه، حجم(نصه))
+        ضع_بايت(788529660، 10)
+        اكتب(2، 788529660، 1)
+        نداء(60، 1، 0، 0)
+    نهاية
+نهاية
+
+دالة مسار(قاعدة، اسم، خرج)
+    اجعل ن = حجم(قاعدة)
+    اشترط(ن + حجم(اسم) < 1023، "مسار اختبار طويل.")
+    انسخ(خرج، قاعدة، ن)
+    ضع_بايت(خرج + ن، 47)
+    انسخ(خرج + ن + 1، اسم، حجم(اسم) + 1)
+نهاية
+
+دالة عينة(مسار، نصه)
+    اجعل واصف = نداء(2، مسار، 193، 384)
+    اشترط(واصف >= 0، "تعذر إنشاء طلب الاختبار.")
+    اجعل ف = 0
+    طالما ف < حجم(نصه)
+        اجعل ح = بايت(نصه + ف)
+        إن ح == 94
+            اجعل ح = 34
+        وإلا إن ح == 126
+            اجعل ح = 10
+        نهاية
+        ضع_بايت(789577728 + ف، ح)
+        اجعل ف = ف + 1
+    نهاية
+    اكتب(واصف، 789577728، ف)
+    نداء(3، واصف، 0، 0)
+نهاية
+
+دالة محتوى(مسار، خرج)
+    اجعل واصف = نداء(2، مسار، 0، 0)
+    اشترط(واصف >= 0، "تعذر فتح سجل اختبار المعاملات.")
+    اجعل ن = 0
+    طالما ن < 65536
+        اجعل ح = نداء(0، واصف، خرج + ن، 65536 - ن)
+        إن ح == -4
+            تابع
+        نهاية
+        اشترط(ح >= 0، "تعذرت قراءة سجل اختبار المعاملات.")
+        إن ح == 0
+            نداء(3، واصف، 0، 0)
+            أرجع ن
+        نهاية
+        اجعل ن = ن + ح
+    نهاية
+    اشترط(0، "سجل اختبار أكبر من الحد.")
+    أرجع 0
+نهاية
+
+دالة نفذ_أداة(برنامج، وسيط1، وسيط2، وسيط3، وسيط4، وسيط5، وسيط6، وسيط7، وسيط8، وسيط9، وسيط10، وسيط11، وسيط12، وسيط13، وسيط14، وسيط15، وسيط16)
+    ضع(788530176، برنامج)
+    ضع(788530184، وسيط1)
+    ضع(788530192، وسيط2)
+    ضع(788530200، وسيط3)
+    ضع(788530208، وسيط4)
+    ضع(788530216، وسيط5)
+    ضع(788530224، وسيط6)
+    ضع(788530232، وسيط7)
+    ضع(788530240، وسيط8)
+    ضع(788530248، وسيط9)
+    ضع(788530256، وسيط10)
+    ضع(788530264، وسيط11)
+    ضع(788530272، وسيط12)
+    ضع(788530280، وسيط13)
+    ضع(788530288، وسيط14)
+    ضع(788530296، وسيط15)
+    ضع(788530304، وسيط16)
+    ضع(788530312، 0)
+    اجعل ح = نداء(57، 0، 0، 0)
+    اشترط(ح >= 0، "فشل بدء أداة الشهادة.")
+    إن ح == 0
+        اجعل واصف = نداء(2، "reply"، 577، 384)
+        إن واصف < 0 أو نداء(33، واصف، 1، 0) < 0
+            نداء(60، 126، 0، 0)
+        نهاية
+        نداء(3، واصف، 0، 0)
+        نداء(59، برنامج، 788530176، 788529640)
+        نداء(60، 126، 0، 0)
+    نهاية
+    اجعل ع = -4
+    طالما ع == -4
+        اجعل ع = نداء_أربعة(61، ح، 788529632، 0، 0)
+    نهاية
+    اشترط(ع == ح، "تعذر انتظار أداة الشهادة.")
+    أرجع كلمة(788529632)
+نهاية
+
+
+
+
+دالة استعلم_عامل(وسائط، عامل، اسم_مرحلة، طلب، متوقع)
+    مسار(كلمة(وسائط + 40)، اسم_مرحلة، 788540000)
+    مسار(كلمة(وسائط + 40)، "query.sql"، 788541024)
+    نداء(87، 788541024، 0، 0)
+    عينة(788541024، طلب)
+    اجعل ح = نفذ_أداة(كلمة(وسائط + 8)، "--summary-aggregate"، عامل، كلمة(وسائط + 16)، كلمة(وسائط + 20)، كلمة(وسائط + 24)، كلمة(وسائط + 28)، كلمة(وسائط + 32)، كلمة(وسائط + 36)، 788540000، 788541024، 0، 0، 0، 0، 0، 0)
+    اجعل ن = محتوى("reply"، 790000000)
+    إن متوقع == 0
+        اشترط(ح != 0 و ن == 0، "رفض SQL أعاد نتيجة أو نجاحًا.")
+        اشترط(نداء(2، 788540000، 720896، 0) == -2، "تعليمة SQL مرفوضة بدأت مرحلة.")
+    وإلا إن متوقع == -1
+        اشترط(ح != 0 و ن == 0، "فشل ذراع المجموعات أعاد نتيجة أو نجاحًا.")
+    وإلا
+        اشترط(ح == 0، "فشل SQL المدعوم.")
+        اجعل ف = 0
+        طالما ف < حجم(متوقع)
+            اجعل ج = بايت(متوقع + ف)
+            إن ج == 94
+                اجعل ج = 34
+            نهاية
+            اشترط(بايت(790000000 + ف) == ج، "نتيجة SQL مخالفة.")
+            اجعل ف = ف + 1
+        نهاية
+        اشترط(ن == ف + 1 و بايت(790000000 + ف) == 10، "خرج SQL غير كامل.")
+    نهاية
+نهاية
+
+دالة استعلم(وسائط، اسم_مرحلة، طلب، متوقع)
+    استعلم_عامل(وسائط، كلمة(وسائط + 12)، اسم_مرحلة، طلب، متوقع)
+نهاية
+
+دالة اختبر_أثر_حقيقي(وسائط)
+    اشترط(نداء(80، كلمة(وسائط + 40)، 0، 0) == 0، "تعذر دخول المختبر.")
+    استعلم(وسائط، "actual-0"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7 ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[7,0,0,^seed^],[9,1,1,^proof_fields^],[10,1,1,^proof_fields^],[12,1,1,^proof_fields^],[13,1,1,^proof_fields^],[14,1,1,^proof_fields^],[18,1,1,^proof_fields^],[19,1,1,^proof_fields^],[20,1,1,^proof_fields^],[21,1,1,^proof_fields^],[22,1,1,^proof_fields^],[23,1,1,^proof_fields^],[24,1,1,^proof_fields^],[25,1,1,^proof_fields^],[26,1,1,^proof_fields^],[27,1,1,^proof_fields^],[28,1,1,^proof_fields^],[29,1,1,^proof_fields^],[30,1,1,^proof_fields^],[31,1,1,^proof_fields^],[32,1,1,^proof_fields^],[33,1,1,^proof_fields^],[34,1,1,^proof_fields^],[35,1,1,^proof_fields^],[36,1,1,^proof_fields^],[37,1,1,^proof_fields^],[38,1,1,^proof_fields^],[39,1,1,^proof_fields^],[40,1,1,^proof_fields^],[41,1,1,^proof_fields^],[42,1,1,^proof_fields^],[43,1,1,^proof_fields^],[44,1,1,^proof_fields^],[45,1,1,^proof_fields^],[46,1,1,^proof_fields^],[47,1,1,^proof_fields^],[48,1,1,^proof_fields^],[49,1,1,^proof_fields^],[50,1,1,^proof_fields^],[51,1,1,^proof_fields^],[52,1,1,^proof_fields^],[53,1,1,^proof_fields^],[54,1,1,^proof_fields^],[55,1,1,^proof_fields^],[56,1,1,^proof_fields^],[57,1,1,^proof_fields^],[58,1,1,^proof_fields^],[59,1,1,^proof_fields^],[60,1,1,^proof_fields^],[61,1,1,^proof_fields^],[62,1,1,^proof_fields^],[63,1,1,^proof_fields^],[64,1,1,^proof_fields^],[65,1,1,^proof_fields^],[66,1,1,^proof_fields^],[67,1,1,^proof_fields^],[68,1,1,^proof_fields^],[69,1,1,^proof_fields^],[70,1,1,^proof_fields^],[71,1,1,^proof_fields^],[72,1,1,^proof_fields^]]}")
+    استعلم(وسائط، "actual-1"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7 ORDER BY event_id DESC LIMIT 4 OFFSET 1"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[71,1,1,^proof_fields^],[70,1,1,^proof_fields^],[69,1,1,^proof_fields^],[68,1,1,^proof_fields^]]}")
+    استعلم(وسائط، "actual-2"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7 AND impact_kind='proof_fields'"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[9,1,1,^proof_fields^],[10,1,1,^proof_fields^],[12,1,1,^proof_fields^],[13,1,1,^proof_fields^],[14,1,1,^proof_fields^],[18,1,1,^proof_fields^],[19,1,1,^proof_fields^],[20,1,1,^proof_fields^],[21,1,1,^proof_fields^],[22,1,1,^proof_fields^],[23,1,1,^proof_fields^],[24,1,1,^proof_fields^],[25,1,1,^proof_fields^],[26,1,1,^proof_fields^],[27,1,1,^proof_fields^],[28,1,1,^proof_fields^],[29,1,1,^proof_fields^],[30,1,1,^proof_fields^],[31,1,1,^proof_fields^],[32,1,1,^proof_fields^],[33,1,1,^proof_fields^],[34,1,1,^proof_fields^],[35,1,1,^proof_fields^],[36,1,1,^proof_fields^],[37,1,1,^proof_fields^],[38,1,1,^proof_fields^],[39,1,1,^proof_fields^],[40,1,1,^proof_fields^],[41,1,1,^proof_fields^],[42,1,1,^proof_fields^],[43,1,1,^proof_fields^],[44,1,1,^proof_fields^],[45,1,1,^proof_fields^],[46,1,1,^proof_fields^],[47,1,1,^proof_fields^],[48,1,1,^proof_fields^],[49,1,1,^proof_fields^],[50,1,1,^proof_fields^],[51,1,1,^proof_fields^],[52,1,1,^proof_fields^],[53,1,1,^proof_fields^],[54,1,1,^proof_fields^],[55,1,1,^proof_fields^],[56,1,1,^proof_fields^],[57,1,1,^proof_fields^],[58,1,1,^proof_fields^],[59,1,1,^proof_fields^],[60,1,1,^proof_fields^],[61,1,1,^proof_fields^],[62,1,1,^proof_fields^],[63,1,1,^proof_fields^],[64,1,1,^proof_fields^],[65,1,1,^proof_fields^],[66,1,1,^proof_fields^],[67,1,1,^proof_fields^],[68,1,1,^proof_fields^],[69,1,1,^proof_fields^],[70,1,1,^proof_fields^],[71,1,1,^proof_fields^],[72,1,1,^proof_fields^]]}")
+    استعلم(وسائط، "actual-3"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7 AND impact_kind='lineage_only'"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-4"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[61]]}")
+    استعلم(وسائط، "actual-5"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=9 ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[9,0,0,^seed^],[10,1,1,^proof_fields^],[12,1,1,^proof_fields^],[13,2,2,^proof_fields^],[14,1,1,^proof_fields^],[20,2,null,^lineage_only^],[21,2,null,^lineage_only^],[22,3,null,^lineage_only^],[23,4,null,^lineage_only^],[24,5,null,^lineage_only^],[25,6,null,^lineage_only^],[26,7,null,^lineage_only^],[27,8,null,^lineage_only^],[28,9,null,^lineage_only^],[29,10,null,^lineage_only^],[30,11,null,^lineage_only^],[31,12,null,^lineage_only^],[32,13,null,^lineage_only^],[33,14,null,^lineage_only^],[34,15,null,^lineage_only^],[35,16,null,^lineage_only^],[36,17,null,^lineage_only^],[37,18,null,^lineage_only^],[38,19,null,^lineage_only^],[39,20,null,^lineage_only^],[40,21,null,^lineage_only^],[41,22,null,^lineage_only^],[42,23,null,^lineage_only^],[43,24,null,^lineage_only^],[44,25,null,^lineage_only^],[45,26,null,^lineage_only^],[46,27,null,^lineage_only^],[47,28,null,^lineage_only^],[48,29,null,^lineage_only^],[49,30,null,^lineage_only^],[50,31,null,^lineage_only^],[51,32,null,^lineage_only^],[52,33,null,^lineage_only^],[53,34,null,^lineage_only^],[54,35,null,^lineage_only^],[55,36,null,^lineage_only^],[56,37,null,^lineage_only^],[57,38,null,^lineage_only^],[58,39,null,^lineage_only^],[59,40,null,^lineage_only^],[60,41,null,^lineage_only^],[61,42,null,^lineage_only^],[62,43,null,^lineage_only^],[63,44,null,^lineage_only^],[64,45,null,^lineage_only^],[65,46,null,^lineage_only^],[66,47,null,^lineage_only^],[67,48,null,^lineage_only^],[68,49,null,^lineage_only^],[69,50,null,^lineage_only^],[70,1,3,^proof_fields^],[71,2,4,^proof_fields^],[72,2,null,^lineage_only^]]}")
+    استعلم(وسائط، "actual-6"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=9 ORDER BY event_id DESC LIMIT 4 OFFSET 1"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[71,2,4,^proof_fields^],[70,1,3,^proof_fields^],[69,50,null,^lineage_only^],[68,49,null,^lineage_only^]]}")
+    استعلم(وسائط، "actual-7"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=9 AND impact_kind='proof_fields'"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[10,1,1,^proof_fields^],[12,1,1,^proof_fields^],[13,2,2,^proof_fields^],[14,1,1,^proof_fields^],[70,1,3,^proof_fields^],[71,2,4,^proof_fields^]]}")
+    استعلم(وسائط، "actual-8"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=9 AND impact_kind='lineage_only'"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[51]]}")
+    استعلم(وسائط، "actual-9"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=9"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[58]]}")
+    استعلم(وسائط، "actual-10"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=14 ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[14,0,0,^seed^],[20,1,null,^lineage_only^],[21,1,null,^lineage_only^],[22,2,null,^lineage_only^],[23,3,null,^lineage_only^],[24,4,null,^lineage_only^],[25,5,null,^lineage_only^],[26,6,null,^lineage_only^],[27,7,null,^lineage_only^],[28,8,null,^lineage_only^],[29,9,null,^lineage_only^],[30,10,null,^lineage_only^],[31,11,null,^lineage_only^],[32,12,null,^lineage_only^],[33,13,null,^lineage_only^],[34,14,null,^lineage_only^],[35,15,null,^lineage_only^],[36,16,null,^lineage_only^],[37,17,null,^lineage_only^],[38,18,null,^lineage_only^],[39,19,null,^lineage_only^],[40,20,null,^lineage_only^],[41,21,null,^lineage_only^],[42,22,null,^lineage_only^],[43,23,null,^lineage_only^],[44,24,null,^lineage_only^],[45,25,null,^lineage_only^],[46,26,null,^lineage_only^],[47,27,null,^lineage_only^],[48,28,null,^lineage_only^],[49,29,null,^lineage_only^],[50,30,null,^lineage_only^],[51,31,null,^lineage_only^],[52,32,null,^lineage_only^],[53,33,null,^lineage_only^],[54,34,null,^lineage_only^],[55,35,null,^lineage_only^],[56,36,null,^lineage_only^],[57,37,null,^lineage_only^],[58,38,null,^lineage_only^],[59,39,null,^lineage_only^],[60,40,null,^lineage_only^],[61,41,null,^lineage_only^],[62,42,null,^lineage_only^],[63,43,null,^lineage_only^],[64,44,null,^lineage_only^],[65,45,null,^lineage_only^],[66,46,null,^lineage_only^],[67,47,null,^lineage_only^],[68,48,null,^lineage_only^],[69,49,null,^lineage_only^],[71,1,null,^lineage_only^],[72,1,null,^lineage_only^]]}")
+    استعلم(وسائط، "actual-11"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=14 ORDER BY event_id DESC LIMIT 4 OFFSET 1"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[71,1,null,^lineage_only^],[69,49,null,^lineage_only^],[68,48,null,^lineage_only^],[67,47,null,^lineage_only^]]}")
+    استعلم(وسائط، "actual-12"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=14 AND impact_kind='proof_fields'"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-13"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=14 AND impact_kind='lineage_only'"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[52]]}")
+    استعلم(وسائط، "actual-14"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=14"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[53]]}")
+    استعلم(وسائط، "actual-15"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=20 ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[20,0,0,^seed^],[22,1,1,^proof_fields^],[23,2,2,^proof_fields^],[24,3,3,^proof_fields^],[25,4,4,^proof_fields^],[26,5,5,^proof_fields^],[27,6,6,^proof_fields^],[28,7,7,^proof_fields^],[29,8,8,^proof_fields^],[30,9,9,^proof_fields^],[31,10,10,^proof_fields^],[32,11,11,^proof_fields^],[33,12,12,^proof_fields^],[34,13,13,^proof_fields^],[35,14,14,^proof_fields^],[36,15,15,^proof_fields^],[37,16,16,^proof_fields^],[38,17,17,^proof_fields^],[39,18,18,^proof_fields^],[40,19,19,^proof_fields^],[41,20,20,^proof_fields^],[42,21,21,^proof_fields^],[43,22,22,^proof_fields^],[44,23,23,^proof_fields^],[45,24,24,^proof_fields^],[46,25,25,^proof_fields^],[47,26,26,^proof_fields^],[48,27,27,^proof_fields^],[49,28,28,^proof_fields^],[50,29,29,^proof_fields^],[51,30,30,^proof_fields^],[52,31,31,^proof_fields^],[53,32,32,^proof_fields^],[54,33,33,^proof_fields^],[55,34,34,^proof_fields^],[56,35,35,^proof_fields^],[57,36,36,^proof_fields^],[58,37,37,^proof_fields^],[59,38,38,^proof_fields^],[60,39,39,^proof_fields^],[61,40,40,^proof_fields^],[62,41,41,^proof_fields^],[63,42,42,^proof_fields^],[64,43,43,^proof_fields^],[65,44,44,^proof_fields^],[66,45,45,^proof_fields^],[67,46,46,^proof_fields^],[68,47,47,^proof_fields^],[69,48,48,^proof_fields^],[72,49,49,^proof_fields^]]}")
+    استعلم(وسائط، "actual-16"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=20 ORDER BY event_id DESC LIMIT 4 OFFSET 1"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[69,48,48,^proof_fields^],[68,47,47,^proof_fields^],[67,46,46,^proof_fields^],[66,45,45,^proof_fields^]]}")
+    استعلم(وسائط، "actual-17"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=20 AND impact_kind='proof_fields'"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[22,1,1,^proof_fields^],[23,2,2,^proof_fields^],[24,3,3,^proof_fields^],[25,4,4,^proof_fields^],[26,5,5,^proof_fields^],[27,6,6,^proof_fields^],[28,7,7,^proof_fields^],[29,8,8,^proof_fields^],[30,9,9,^proof_fields^],[31,10,10,^proof_fields^],[32,11,11,^proof_fields^],[33,12,12,^proof_fields^],[34,13,13,^proof_fields^],[35,14,14,^proof_fields^],[36,15,15,^proof_fields^],[37,16,16,^proof_fields^],[38,17,17,^proof_fields^],[39,18,18,^proof_fields^],[40,19,19,^proof_fields^],[41,20,20,^proof_fields^],[42,21,21,^proof_fields^],[43,22,22,^proof_fields^],[44,23,23,^proof_fields^],[45,24,24,^proof_fields^],[46,25,25,^proof_fields^],[47,26,26,^proof_fields^],[48,27,27,^proof_fields^],[49,28,28,^proof_fields^],[50,29,29,^proof_fields^],[51,30,30,^proof_fields^],[52,31,31,^proof_fields^],[53,32,32,^proof_fields^],[54,33,33,^proof_fields^],[55,34,34,^proof_fields^],[56,35,35,^proof_fields^],[57,36,36,^proof_fields^],[58,37,37,^proof_fields^],[59,38,38,^proof_fields^],[60,39,39,^proof_fields^],[61,40,40,^proof_fields^],[62,41,41,^proof_fields^],[63,42,42,^proof_fields^],[64,43,43,^proof_fields^],[65,44,44,^proof_fields^],[66,45,45,^proof_fields^],[67,46,46,^proof_fields^],[68,47,47,^proof_fields^],[69,48,48,^proof_fields^],[72,49,49,^proof_fields^]]}")
+    استعلم(وسائط، "actual-18"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=20 AND impact_kind='lineage_only'"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-19"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=20"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[50]]}")
+    استعلم(وسائط، "actual-20"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=11 ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[11,0,0,^seed^]]}")
+    استعلم(وسائط، "actual-21"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=11 ORDER BY event_id DESC LIMIT 4 OFFSET 1"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-22"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=11 AND impact_kind='proof_fields'"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-23"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=11 AND impact_kind='lineage_only'"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-24"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=11"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-25"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=15 ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[15,0,0,^seed^]]}")
+    استعلم(وسائط، "actual-26"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=15 ORDER BY event_id DESC LIMIT 4 OFFSET 1"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-27"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=15 AND impact_kind='proof_fields'"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-28"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=15 AND impact_kind='lineage_only'"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-29"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=15"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-30"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=69 ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[69,0,0,^seed^],[72,1,1,^proof_fields^]]}")
+    استعلم(وسائط، "actual-31"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=69 ORDER BY event_id DESC LIMIT 4 OFFSET 1"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[69,0,0,^seed^]]}")
+    استعلم(وسائط، "actual-32"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=69 AND impact_kind='proof_fields'"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[72,1,1,^proof_fields^]]}")
+    استعلم(وسائط، "actual-33"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=69 AND impact_kind='lineage_only'"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-34"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=69"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[2]]}")
+    استعلم(وسائط، "actual-35"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=72 ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[72,0,0,^seed^]]}")
+    استعلم(وسائط، "actual-36"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=72 ORDER BY event_id DESC LIMIT 4 OFFSET 1"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-37"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=72 AND impact_kind='proof_fields'"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-38"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=72 AND impact_kind='lineage_only'"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-39"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=72"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-40"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=2147483647 ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-41"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=2147483647 ORDER BY event_id DESC LIMIT 4 OFFSET 1"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-42"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=2147483647 AND impact_kind='proof_fields'"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-43"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=2147483647 AND impact_kind='lineage_only'"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-44"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=2147483647"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-45"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=9 ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[9,0,0,^seed^],[10,1,1,^proof_fields^],[12,1,1,^proof_fields^],[13,2,2,^proof_fields^],[14,1,1,^proof_fields^],[20,2,null,^lineage_only^],[21,2,null,^lineage_only^],[22,3,null,^lineage_only^],[23,4,null,^lineage_only^],[24,5,null,^lineage_only^],[25,6,null,^lineage_only^],[26,7,null,^lineage_only^],[27,8,null,^lineage_only^],[28,9,null,^lineage_only^],[29,10,null,^lineage_only^],[30,11,null,^lineage_only^],[31,12,null,^lineage_only^],[32,13,null,^lineage_only^],[33,14,null,^lineage_only^],[34,15,null,^lineage_only^],[35,16,null,^lineage_only^],[36,17,null,^lineage_only^],[37,18,null,^lineage_only^],[38,19,null,^lineage_only^],[39,20,null,^lineage_only^],[40,21,null,^lineage_only^],[41,22,null,^lineage_only^],[42,23,null,^lineage_only^],[43,24,null,^lineage_only^],[44,25,null,^lineage_only^],[45,26,null,^lineage_only^],[46,27,null,^lineage_only^],[47,28,null,^lineage_only^],[48,29,null,^lineage_only^],[49,30,null,^lineage_only^],[50,31,null,^lineage_only^],[51,32,null,^lineage_only^],[52,33,null,^lineage_only^],[53,34,null,^lineage_only^],[54,35,null,^lineage_only^],[55,36,null,^lineage_only^],[56,37,null,^lineage_only^],[57,38,null,^lineage_only^],[58,39,null,^lineage_only^],[59,40,null,^lineage_only^],[60,41,null,^lineage_only^],[61,42,null,^lineage_only^],[62,43,null,^lineage_only^],[63,44,null,^lineage_only^],[64,45,null,^lineage_only^],[65,46,null,^lineage_only^],[66,47,null,^lineage_only^],[67,48,null,^lineage_only^],[68,49,null,^lineage_only^],[69,50,null,^lineage_only^]]}")
+    استعلم(وسائط، "actual-46"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=9 ORDER BY event_id DESC LIMIT 4 OFFSET 1"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[68,49,null,^lineage_only^],[67,48,null,^lineage_only^],[66,47,null,^lineage_only^],[65,46,null,^lineage_only^]]}")
+    استعلم(وسائط، "actual-47"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=9 AND impact_kind='proof_fields'"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[10,1,1,^proof_fields^],[12,1,1,^proof_fields^],[13,2,2,^proof_fields^],[14,1,1,^proof_fields^]]}")
+    استعلم(وسائط، "actual-48"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=9 AND impact_kind='lineage_only'"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[50]]}")
+    استعلم(وسائط، "actual-49"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=9"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[55]]}")
+    استعلم(وسائط، "actual-50"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=14 ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[14,0,0,^seed^],[20,1,null,^lineage_only^],[21,1,null,^lineage_only^],[22,2,null,^lineage_only^],[23,3,null,^lineage_only^],[24,4,null,^lineage_only^],[25,5,null,^lineage_only^],[26,6,null,^lineage_only^],[27,7,null,^lineage_only^],[28,8,null,^lineage_only^],[29,9,null,^lineage_only^],[30,10,null,^lineage_only^],[31,11,null,^lineage_only^],[32,12,null,^lineage_only^],[33,13,null,^lineage_only^],[34,14,null,^lineage_only^],[35,15,null,^lineage_only^],[36,16,null,^lineage_only^],[37,17,null,^lineage_only^],[38,18,null,^lineage_only^],[39,19,null,^lineage_only^],[40,20,null,^lineage_only^],[41,21,null,^lineage_only^],[42,22,null,^lineage_only^],[43,23,null,^lineage_only^],[44,24,null,^lineage_only^],[45,25,null,^lineage_only^],[46,26,null,^lineage_only^],[47,27,null,^lineage_only^],[48,28,null,^lineage_only^],[49,29,null,^lineage_only^],[50,30,null,^lineage_only^],[51,31,null,^lineage_only^],[52,32,null,^lineage_only^],[53,33,null,^lineage_only^],[54,34,null,^lineage_only^],[55,35,null,^lineage_only^],[56,36,null,^lineage_only^],[57,37,null,^lineage_only^],[58,38,null,^lineage_only^],[59,39,null,^lineage_only^],[60,40,null,^lineage_only^],[61,41,null,^lineage_only^],[62,42,null,^lineage_only^],[63,43,null,^lineage_only^],[64,44,null,^lineage_only^],[65,45,null,^lineage_only^],[66,46,null,^lineage_only^],[67,47,null,^lineage_only^],[68,48,null,^lineage_only^],[69,49,null,^lineage_only^]]}")
+    استعلم(وسائط، "actual-51"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=14 ORDER BY event_id DESC LIMIT 4 OFFSET 1"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[68,48,null,^lineage_only^],[67,47,null,^lineage_only^],[66,46,null,^lineage_only^],[65,45,null,^lineage_only^]]}")
+    استعلم(وسائط، "actual-52"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=14 AND impact_kind='proof_fields'"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-53"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=14 AND impact_kind='lineage_only'"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[50]]}")
+    استعلم(وسائط، "actual-54"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=14"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[51]]}")
+    استعلم(وسائط، "actual-55"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=70 ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-56"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=70 ORDER BY event_id DESC LIMIT 4 OFFSET 1"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-57"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=70 AND impact_kind='proof_fields'"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-58"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=70 AND impact_kind='lineage_only'"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-59"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=70"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-60"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-دليل' AND generation=8 AND seed=7 ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[7,0,0,^seed^]]}")
+    استعلم(وسائط، "actual-61"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-دليل' AND generation=8 AND seed=7 ORDER BY event_id DESC LIMIT 4 OFFSET 1"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-62"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-دليل' AND generation=8 AND seed=7 AND impact_kind='proof_fields'"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-63"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-دليل' AND generation=8 AND seed=7 AND impact_kind='lineage_only'"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-64"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-دليل' AND generation=8 AND seed=7"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-65"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-دليل' AND generation=8 AND seed=69 ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-66"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-دليل' AND generation=8 AND seed=69 ORDER BY event_id DESC LIMIT 4 OFFSET 1"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-67"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-دليل' AND generation=8 AND seed=69 AND impact_kind='proof_fields'"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-68"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-دليل' AND generation=8 AND seed=69 AND impact_kind='lineage_only'"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-69"، "SELECT COUNT(*) FROM proof_impact WHERE subject='اختبار-دليل' AND generation=8 AND seed=69"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-70"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='unknown' AND generation=8 AND seed=20 ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-71"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='unknown' AND generation=8 AND seed=20 ORDER BY event_id DESC LIMIT 4 OFFSET 1"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-72"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='unknown' AND generation=8 AND seed=20 AND impact_kind='proof_fields'"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
+    استعلم(وسائط، "actual-73"، "SELECT COUNT(*) FROM proof_impact WHERE subject='unknown' AND generation=8 AND seed=20 AND impact_kind='lineage_only'"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-74"، "SELECT COUNT(*) FROM proof_impact WHERE subject='unknown' AND generation=8 AND seed=20"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[0]]}")
+    اجعل تقرير = "PASS real dual impact (75 accept)"
+    اكتب(1، تقرير، حجم(تقرير))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
+
+دالة مدخل(وسائط)
+    إن كلمة(وسائط) == 12 و ماثل(كلمة(وسائط + 48)، "impact"، 7)
+        اختبر_أثر_حقيقي(وسائط)
+    نهاية
+    اشترط(كلمة(وسائط) == 11، "اختبار /sql /index /source /objects /tree /radix head /bucket /lab /عامل")
+    اشترط(نداء(80، كلمة(وسائط + 40)، 0، 0) == 0، "تعذر دخول المختبر.")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-0"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-chain' AND generation=20000 AND seed=1 ORDER BY event_id DESC LIMIT 4"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[20000,19999,19999,^proof_fields^],[19999,19998,19998,^proof_fields^],[19998,19997,19997,^proof_fields^],[19997,19996,19996,^proof_fields^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-1"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-chain' AND generation=20000 AND seed=1 LIMIT 3 OFFSET 19997"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[19998,19997,19997,^proof_fields^],[19999,19998,19998,^proof_fields^],[20000,19999,19999,^proof_fields^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-2"، "SELECT COUNT(*) FROM proof_impact WHERE subject='reach-chain' AND generation=20000 AND seed=1"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[20000]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-3"، "SELECT COUNT(*) FROM proof_impact WHERE subject='reach-chain' AND generation=20000 AND seed=1 AND impact_kind='lineage_only'"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[0]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-4"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-chain' AND generation=20000 AND seed=1 AND impact_kind='proof_fields' LIMIT 2 OFFSET 1"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[3,2,2,^proof_fields^],[4,3,3,^proof_fields^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-5"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-diamond' AND generation=20000 AND seed=1 ORDER BY event_id DESC LIMIT 4"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[20000,10000,19999,^proof_fields^],[19999,9999,19998,^proof_fields^],[19998,9999,19997,^proof_fields^],[19997,9998,19996,^proof_fields^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-6"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-diamond' AND generation=20000 AND seed=1 LIMIT 3 OFFSET 19997"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[19998,9999,19997,^proof_fields^],[19999,9999,19998,^proof_fields^],[20000,10000,19999,^proof_fields^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-7"، "SELECT COUNT(*) FROM proof_impact WHERE subject='reach-diamond' AND generation=20000 AND seed=1"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[20000]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-8"، "SELECT COUNT(*) FROM proof_impact WHERE subject='reach-diamond' AND generation=20000 AND seed=1 AND impact_kind='lineage_only'"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[0]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-9"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-diamond' AND generation=20000 AND seed=1 AND impact_kind='proof_fields' LIMIT 2 OFFSET 1"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[3,1,2,^proof_fields^],[4,2,3,^proof_fields^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-10"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-chain-wide' AND generation=65536 AND seed=1 ORDER BY event_id DESC LIMIT 4"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[65536,65535,65535,^proof_fields^],[65535,65534,65534,^proof_fields^],[65534,65533,65533,^proof_fields^],[65533,65532,65532,^proof_fields^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-11"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-chain-wide' AND generation=65536 AND seed=1 LIMIT 3 OFFSET 65533"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[65534,65533,65533,^proof_fields^],[65535,65534,65534,^proof_fields^],[65536,65535,65535,^proof_fields^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-12"، "SELECT COUNT(*) FROM proof_impact WHERE subject='reach-chain-wide' AND generation=65536 AND seed=1"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[65536]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-13"، "SELECT COUNT(*) FROM proof_impact WHERE subject='reach-chain-wide' AND generation=65536 AND seed=1 AND impact_kind='lineage_only'"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[0]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-14"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-chain-wide' AND generation=65536 AND seed=1 AND impact_kind='proof_fields' LIMIT 2 OFFSET 1"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[3,2,2,^proof_fields^],[4,3,3,^proof_fields^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-15"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-label-all' AND generation=3 AND seed=1 ORDER BY event_id DESC LIMIT 4"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[3,2,2,^proof_fields^],[2,1,1,^proof_fields^],[1,0,0,^seed^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-16"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-label-all' AND generation=3 AND seed=1 LIMIT 3 OFFSET 0"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,0,0,^seed^],[2,1,1,^proof_fields^],[3,2,2,^proof_fields^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-17"، "SELECT COUNT(*) FROM proof_impact WHERE subject='reach-label-all' AND generation=3 AND seed=1"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[3]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-18"، "SELECT COUNT(*) FROM proof_impact WHERE subject='reach-label-all' AND generation=3 AND seed=1 AND impact_kind='lineage_only'"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[0]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-19"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-label-all' AND generation=3 AND seed=1 AND impact_kind='proof_fields' LIMIT 2 OFFSET 1"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[3,2,2,^proof_fields^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-20"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='impact-lineage-wide' AND generation=20000 AND seed=2 ORDER BY event_id DESC LIMIT 4"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[20000,19998,null,^lineage_only^],[19999,19997,null,^lineage_only^],[19998,19996,null,^lineage_only^],[19997,19995,null,^lineage_only^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-21"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='impact-lineage-wide' AND generation=20000 AND seed=2 LIMIT 3 OFFSET 19996"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[19998,19996,null,^lineage_only^],[19999,19997,null,^lineage_only^],[20000,19998,null,^lineage_only^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-22"، "SELECT COUNT(*) FROM proof_impact WHERE subject='impact-lineage-wide' AND generation=20000 AND seed=2"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[19999]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-23"، "SELECT COUNT(*) FROM proof_impact WHERE subject='impact-lineage-wide' AND generation=20000 AND seed=2 AND impact_kind='lineage_only'"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[19998]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-24"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='impact-lineage-wide' AND generation=20000 AND seed=2 AND impact_kind='proof_fields' LIMIT 2 OFFSET 1"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-25"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-sparse' AND generation=2147483647 AND seed=2147483637"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[2147483637,0,0,^seed^],[2147483639,1,1,^proof_fields^],[2147483641,2,2,^proof_fields^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-26"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-sparse' AND generation=2147483647 AND seed=2147483643"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[2147483643,0,0,^seed^],[2147483645,1,1,^proof_fields^],[2147483647,2,2,^proof_fields^]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-27"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-sparse' AND generation=2147483647 AND seed=2147483642"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-0"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-future' AND generation=2 AND seed=2147483647 LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-1"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-overflow' AND generation=2 AND seed=2147483647 LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-2"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-null-origin' AND generation=2 AND seed=2147483647 LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-3"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-bad-contradiction' AND generation=2 AND seed=2147483647 LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-4"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-invalid-list' AND generation=2 AND seed=2147483647 LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-5"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='reach-repeat-parent' AND generation=2 AND seed=2147483647 LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-6"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='fail-second' AND generation=2 AND seed=2147483647 LIMIT 0"، -1)
+    استعلم(وسائط، "reject-syntax-7"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='other' AND generation=23 AND seed=0"، 0)
+    استعلم(وسائط، "reject-syntax-8"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='other' AND generation=23 AND seed=1 AND impact_kind='invalid'"، 0)
+    استعلم(وسائط، "reject-syntax-9"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='other' AND generation=23 AND seed=1 AND impact_kind='seed' AND impact_kind='proof_fields'"، 0)
+    استعلم(وسائط، "reject-syntax-10"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_reachable WHERE subject='other' AND generation=23 AND seed=1"، 0)
+    استعلم(وسائط، "reject-syntax-11"، "SELECT event_id,depth,proof_depth FROM proof_impact WHERE subject='other' AND generation=23 AND seed=1"، 0)
+    استعلم(وسائط، "reject-syntax-12"، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='other' AND generation=23 AND seed=1; DELETE FROM proof_events"، 0)
+    استعلم(وسائط، "reject-syntax-13"، "SELECT COUNT(*) FROM proof_impact WHERE subject='other' AND generation=23 AND seed=1 ORDER BY event_id"، 0)
+    اجعل تقرير = "PASS synthetic dual impact (28 accept, 14 refuse)"
+    اكتب(1، تقرير، حجم(تقرير))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
