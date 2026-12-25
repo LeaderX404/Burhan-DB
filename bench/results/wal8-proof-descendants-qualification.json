@@ -1,0 +1,798 @@
+{
+  "scope": "six actual pinned WAL8 roots, independent SQLite recursive CTE in each direction; synthetic large chains/diamonds distinctly test-only. Concurrent single-run local measurements and separate sequential same-host repetitions, not production or competition.",
+  "actual_head": "c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48",
+  "actual_vertices": 63,
+  "actual_edges": 223,
+  "seed20_descendants_including_seed": 49,
+  "seed20_max_minimum_depth": 48,
+  "seed7_descendants_including_seed": 58,
+  "seed11_only_self": true,
+  "last_seed69_only_self": true,
+  "native_accept": 67,
+  "native_refuse": 22,
+  "differential_comparisons": 2878,
+  "comparisons_per_direction": 1439,
+  "differential_fixtures": [
+    {
+      "fixture": "reach-real.tnpd",
+      "head": "c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48",
+      "scopes": [
+        {
+          "subject": "اختبار-نتيجة",
+          "generation": 7,
+          "vertices": 63,
+          "edges_in_scope": 223,
+          "all_refs": 223,
+          "comparisons": 286
+        },
+        {
+          "subject": "اختبار-نتيجة",
+          "generation": 6,
+          "vertices": 15,
+          "edges_in_scope": 31,
+          "all_refs": 31,
+          "comparisons": 264
+        },
+        {
+          "subject": "اختبار-دليل",
+          "generation": 7,
+          "vertices": 1,
+          "edges_in_scope": 0,
+          "all_refs": 0,
+          "comparisons": 132
+        },
+        {
+          "subject": "unknown",
+          "generation": 7,
+          "vertices": 0,
+          "edges_in_scope": 0,
+          "all_refs": 0,
+          "comparisons": 110
+        }
+      ],
+      "comparisons": 792
+    },
+    {
+      "fixture": "array-real.GED4",
+      "head": "64d91ee0e4c2306278d2a0a580ad1d466b2b5796c9836aec3781dd324c112501",
+      "scopes": [
+        {
+          "subject": "اختبار-نتيجة",
+          "generation": 6,
+          "vertices": 15,
+          "edges_in_scope": 31,
+          "all_refs": 31,
+          "comparisons": 264
+        },
+        {
+          "subject": "اختبار-نتيجة",
+          "generation": 5,
+          "vertices": 8,
+          "edges_in_scope": 16,
+          "all_refs": 16,
+          "comparisons": 286
+        },
+        {
+          "subject": "دليل-ثان",
+          "generation": 6,
+          "vertices": 1,
+          "edges_in_scope": 0,
+          "all_refs": 0,
+          "comparisons": 132
+        },
+        {
+          "subject": "unknown",
+          "generation": 6,
+          "vertices": 0,
+          "edges_in_scope": 0,
+          "all_refs": 0,
+          "comparisons": 110
+        }
+      ],
+      "comparisons": 792
+    },
+    {
+      "fixture": "causal-real-many.ezca",
+      "head": "d935faf6ff8248ebb7b513c65533c880571616275b887ea01c7c6fe7f820aaa8",
+      "scopes": [
+        {
+          "subject": "نتيجة-سببية",
+          "generation": 4,
+          "vertices": 49,
+          "edges_in_scope": 80,
+          "all_refs": 80,
+          "comparisons": 196
+        },
+        {
+          "subject": "نتيجة-سببية",
+          "generation": 3,
+          "vertices": 0,
+          "edges_in_scope": 0,
+          "all_refs": 0,
+          "comparisons": 70
+        },
+        {
+          "subject": "أساس-سببي",
+          "generation": 4,
+          "vertices": 1,
+          "edges_in_scope": 0,
+          "all_refs": 0,
+          "comparisons": 84
+        },
+        {
+          "subject": "unknown",
+          "generation": 4,
+          "vertices": 0,
+          "edges_in_scope": 0,
+          "all_refs": 0,
+          "comparisons": 70
+        }
+      ],
+      "comparisons": 420
+    },
+    {
+      "fixture": "lineage-real.mIMO",
+      "head": "056b0ea6aa604f8b8fc01f1d46f73ee628aae716e2de2aa48c5a58ba8648c628",
+      "scopes": [
+        {
+          "subject": "اختبار-نتيجة",
+          "generation": 5,
+          "vertices": 8,
+          "edges_in_scope": 16,
+          "all_refs": 16,
+          "comparisons": 182
+        },
+        {
+          "subject": "اختبار-نتيجة",
+          "generation": 4,
+          "vertices": 5,
+          "edges_in_scope": 5,
+          "all_refs": 5,
+          "comparisons": 140
+        },
+        {
+          "subject": "اختبار-دليل",
+          "generation": 5,
+          "vertices": 1,
+          "edges_in_scope": 0,
+          "all_refs": 0,
+          "comparisons": 84
+        },
+        {
+          "subject": "unknown",
+          "generation": 5,
+          "vertices": 0,
+          "edges_in_scope": 0,
+          "all_refs": 0,
+          "comparisons": 70
+        }
+      ],
+      "comparisons": 476
+    },
+    {
+      "fixture": "fixture-multiple",
+      "head": "27e0d4960bab7f7856ea92eb267e3e7f6162a88f4b015e06c3ce49f04cfb12e2",
+      "scopes": [
+        {
+          "subject": "عربيّ",
+          "generation": 3,
+          "vertices": 2,
+          "edges_in_scope": 0,
+          "all_refs": 0,
+          "comparisons": 98
+        },
+        {
+          "subject": "عربيّ",
+          "generation": 2,
+          "vertices": 0,
+          "edges_in_scope": 0,
+          "all_refs": 0,
+          "comparisons": 70
+        },
+        {
+          "subject": "other",
+          "generation": 3,
+          "vertices": 4,
+          "edges_in_scope": 0,
+          "all_refs": 0,
+          "comparisons": 112
+        },
+        {
+          "subject": "unknown",
+          "generation": 3,
+          "vertices": 0,
+          "edges_in_scope": 0,
+          "all_refs": 0,
+          "comparisons": 70
+        }
+      ],
+      "comparisons": 350
+    },
+    {
+      "fixture": "fixture-extrema-large-final-p4eO",
+      "head": "002043fa341a32c321a3111c6c95e85b4b1bbe6e5d5e526d03f3698cb0c7dd97",
+      "scopes": [
+        {
+          "subject": "other",
+          "generation": 80,
+          "vertices": 5056,
+          "edges_in_scope": 0,
+          "all_refs": 0,
+          "comparisons": 12
+        },
+        {
+          "subject": "other",
+          "generation": 79,
+          "vertices": 5056,
+          "edges_in_scope": 0,
+          "all_refs": 0,
+          "comparisons": 12
+        },
+        {
+          "subject": "عربيّ",
+          "generation": 80,
+          "vertices": 64,
+          "edges_in_scope": 0,
+          "all_refs": 0,
+          "comparisons": 12
+        },
+        {
+          "subject": "unknown",
+          "generation": 80,
+          "vertices": 0,
+          "edges_in_scope": 0,
+          "all_refs": 0,
+          "comparisons": 12
+        }
+      ],
+      "comparisons": 48
+    }
+  ],
+  "measurements_concurrent": [
+    {
+      "fixture": "reach-chain",
+      "synthetic": true,
+      "vertices": 20000,
+      "edges": 19999,
+      "visited": 20000,
+      "max_depth": 19999,
+      "case": "full",
+      "rows": 20000,
+      "ms": 2437.593133,
+      "bytes": 257900
+    },
+    {
+      "fixture": "reach-chain",
+      "synthetic": true,
+      "vertices": 20000,
+      "edges": 19999,
+      "visited": 20000,
+      "max_depth": 19999,
+      "case": "count",
+      "rows": 1,
+      "ms": 3427.42451,
+      "bytes": 113
+    },
+    {
+      "fixture": "reach-chain",
+      "synthetic": true,
+      "vertices": 20000,
+      "edges": 19999,
+      "visited": 20000,
+      "max_depth": 19999,
+      "case": "far_page",
+      "rows": 3,
+      "ms": 3638.149229,
+      "bytes": 134
+    },
+    {
+      "fixture": "reach-diamond",
+      "synthetic": true,
+      "vertices": 20000,
+      "edges": 39997,
+      "visited": 20000,
+      "max_depth": 10000,
+      "case": "full",
+      "rows": 20000,
+      "ms": 2988.515515,
+      "bytes": 246794
+    },
+    {
+      "fixture": "reach-diamond",
+      "synthetic": true,
+      "vertices": 20000,
+      "edges": 39997,
+      "visited": 20000,
+      "max_depth": 10000,
+      "case": "count",
+      "rows": 1,
+      "ms": 2267.147033,
+      "bytes": 113
+    },
+    {
+      "fixture": "reach-diamond",
+      "synthetic": true,
+      "vertices": 20000,
+      "edges": 39997,
+      "visited": 20000,
+      "max_depth": 10000,
+      "case": "far_page",
+      "rows": 3,
+      "ms": 2823.112229,
+      "bytes": 134
+    },
+    {
+      "fixture": "reach-chain-wide",
+      "synthetic": true,
+      "vertices": 65536,
+      "edges": 65535,
+      "visited": 65536,
+      "max_depth": 65535,
+      "case": "full",
+      "rows": 65536,
+      "ms": 18734.781908,
+      "bytes": 895404
+    },
+    {
+      "fixture": "reach-chain-wide",
+      "synthetic": true,
+      "vertices": 65536,
+      "edges": 65535,
+      "visited": 65536,
+      "max_depth": 65535,
+      "case": "count",
+      "rows": 1,
+      "ms": 18741.265056,
+      "bytes": 113
+    },
+    {
+      "fixture": "reach-chain-wide",
+      "synthetic": true,
+      "vertices": 65536,
+      "edges": 65535,
+      "visited": 65536,
+      "max_depth": 65535,
+      "case": "far_page",
+      "rows": 3,
+      "ms": 25857.881648,
+      "bytes": 134
+    },
+    {
+      "fixture": "actual63",
+      "synthetic": false,
+      "vertices": 63,
+      "edges": 223,
+      "visited": 49,
+      "max_depth": 48,
+      "case": "full",
+      "rows": 49,
+      "ms": 205.793258,
+      "bytes": 498
+    },
+    {
+      "fixture": "actual63",
+      "synthetic": false,
+      "vertices": 63,
+      "edges": 223,
+      "visited": 49,
+      "max_depth": 48,
+      "case": "count",
+      "rows": 1,
+      "ms": 260.871427,
+      "bytes": 110
+    }
+  ],
+  "sequential_direction_comparison": {
+    "scope": "same host and synthetic chain, same final binary, sequential rounds after other regression runs; no competitor",
+    "median_ms": {
+      "ancestors": 8235.656217,
+      "descendants": 6736.325357
+    },
+    "runs": [
+      {
+        "direction": "ancestors",
+        "round": 1,
+        "ms": 6714.878678,
+        "vertices": 65536,
+        "max_depth": 65535,
+        "bytes": 895404
+      },
+      {
+        "direction": "ancestors",
+        "round": 2,
+        "ms": 8235.656217,
+        "vertices": 65536,
+        "max_depth": 65535,
+        "bytes": 895404
+      },
+      {
+        "direction": "ancestors",
+        "round": 3,
+        "ms": 8412.043451,
+        "vertices": 65536,
+        "max_depth": 65535,
+        "bytes": 895404
+      },
+      {
+        "direction": "descendants",
+        "round": 1,
+        "ms": 9480.833801,
+        "vertices": 65536,
+        "max_depth": 65535,
+        "bytes": 895404
+      },
+      {
+        "direction": "descendants",
+        "round": 2,
+        "ms": 6499.631279,
+        "vertices": 65536,
+        "max_depth": 65535,
+        "bytes": 895404
+      },
+      {
+        "direction": "descendants",
+        "round": 3,
+        "ms": 6736.325357,
+        "vertices": 65536,
+        "max_depth": 65535,
+        "bytes": 895404
+      }
+    ]
+  },
+  "actual_corruption": [
+    {
+      "corruption": "late_page",
+      "case": "unrelated_good",
+      "returncode": 0,
+      "stdout_bytes": 123,
+      "stderr": [
+        "verified_pages",
+        "1",
+        "verified_leaf_bytes",
+        "8078",
+        "reachable_vertices",
+        "1",
+        "reachable_edges",
+        "0",
+        "reachable_visited",
+        "1"
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "seed_late",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "seed_early",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "seed_missing",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "hidden_page",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "hidden_count",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "stage_preexisting",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "يلزم دليل مرحلة خاص جديد.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "late_page",
+      "case": "restored",
+      "returncode": 0,
+      "stdout_bytes": 110,
+      "stderr": [
+        "verified_pages",
+        "2",
+        "verified_leaf_bytes",
+        "12161",
+        "reachable_vertices",
+        "63",
+        "reachable_edges",
+        "223",
+        "reachable_visited",
+        "49"
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "unrelated_good",
+      "returncode": 0,
+      "stdout_bytes": 123,
+      "stderr": [
+        "verified_pages",
+        "1",
+        "verified_leaf_bytes",
+        "8078",
+        "reachable_vertices",
+        "1",
+        "reachable_edges",
+        "0",
+        "reachable_visited",
+        "1"
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "seed_late",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "seed_early",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "seed_missing",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "hidden_page",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "hidden_count",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "stage_preexisting",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": [
+        "يلزم دليل مرحلة خاص جديد.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL."
+      ]
+    },
+    {
+      "corruption": "subject_leaf",
+      "case": "restored",
+      "returncode": 0,
+      "stdout_bytes": 110,
+      "stderr": [
+        "verified_pages",
+        "2",
+        "verified_leaf_bytes",
+        "12161",
+        "reachable_vertices",
+        "63",
+        "reachable_edges",
+        "223",
+        "reachable_visited",
+        "49"
+      ]
+    }
+  ],
+  "describe_tests": [
+    {
+      "case": "valid-depth",
+      "returncode": 0,
+      "columns": [
+        "event_id",
+        "depth"
+      ],
+      "stderr": ""
+    },
+    {
+      "case": "valid-count",
+      "returncode": 0,
+      "columns": [
+        "count"
+      ],
+      "stderr": ""
+    },
+    {
+      "case": "valid-permuted",
+      "returncode": 0,
+      "columns": [
+        "event_id",
+        "depth"
+      ],
+      "stderr": ""
+    },
+    {
+      "case": "wrong-direction-type",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "نوع المعلمة لا يطابق الموضع النحوي.\n"
+    },
+    {
+      "case": "wrong-seed-type",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "نوع المعلمة لا يطابق الموضع النحوي.\n"
+    },
+    {
+      "case": "literal-invalid-direction",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "اتجاه الوصول غير مدعوم.\n"
+    },
+    {
+      "case": "duplicate-direction",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "قيد اتجاه الوصول مكرر.\n"
+    },
+    {
+      "case": "duplicate-relation",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "قيد علاقة الوصول مكرر.\n"
+    },
+    {
+      "case": "unused-parameter",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "معلمة غير مستعملة في وصف SQL.\n"
+    },
+    {
+      "case": "second-statement",
+      "returncode": 1,
+      "columns": [],
+      "stderr": "بقايا SQL بعد استعلام الوصول.\n"
+    }
+  ],
+  "signed_guest": {
+    "transport": "actual psql 17.12 and curl, local sockets in virtual guest",
+    "seed20_page": [
+      [
+        20,
+        0
+      ],
+      [
+        22,
+        1
+      ],
+      [
+        23,
+        2
+      ],
+      [
+        24,
+        3
+      ],
+      [
+        25,
+        4
+      ]
+    ],
+    "unknown_scope_count": 0,
+    "bound_template_six_parameters_count": 49,
+    "changed_direction_only_refused": true,
+    "query_http_template_revocations_refused": true,
+    "unaffected_operation_succeeded": true,
+    "seed7_desc_page": [
+      [
+        69,
+        1
+      ],
+      [
+        68,
+        1
+      ]
+    ],
+    "direct_modes_byte_identical": true,
+    "worker_revoked_at_limit_zero_after_verified_graph_traversal": true,
+    "durable_epoch": 8,
+    "guest_done": true
+  },
+  "regressions": {
+    "base_join": {
+      "accept": 24,
+      "refuse": 17
+    },
+    "real_many_base_join": {
+      "accept": 6
+    },
+    "scalar_lineage": {
+      "accept": 24,
+      "refuse": 16
+    },
+    "real_lineage": {
+      "accept": 24
+    },
+    "membership": {
+      "accept": 30,
+      "refuse": 34
+    },
+    "real_membership": {
+      "accept": 45
+    },
+    "recursive_ancestors": {
+      "accept": 21,
+      "refuse": 23
+    },
+    "real_recursive_ancestors": {
+      "accept": 36
+    },
+    "categorical_count": {
+      "accept": 28,
+      "refuse": 24
+    },
+    "categorical_join": {
+      "accept": 26,
+      "refuse": 23
+    },
+    "set_algebra": {
+      "accept": 21,
+      "refuse": 17
+    },
+    "extrema_avg": {
+      "accept": 37,
+      "refuse": 18
+    },
+    "postgresql_gateway_guest_done": true,
+    "http_resp_gateway_guest_done": true
+  }
+}

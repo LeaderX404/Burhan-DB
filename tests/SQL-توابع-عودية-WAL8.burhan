@@ -1,0 +1,275 @@
+# تأهيل الربط السببي على معرف الحدث والقاعدة.
+دالة خدمة_آلة(رمز)
+    أرجع 0
+نهاية
+
+دالة حجم(أ)
+    اجعل ن = 0
+    طالما بايت(أ + ن) != 0
+        اجعل ن = ن + 1
+    نهاية
+    أرجع ن
+نهاية
+
+دالة ماثل(أ، ب، ن)
+    اجعل ف = 0
+    طالما ف < ن
+        إن بايت(أ + ف) != بايت(ب + ف)
+            أرجع 0
+        نهاية
+        اجعل ف = ف + 1
+    نهاية
+    أرجع 1
+نهاية
+
+دالة اكتب(واصف، أ، ن)
+    طالما ن > 0
+        اجعل ح = نداء(1، واصف، أ، ن)
+        إن ح == -4
+            تابع
+        نهاية
+        إن ح <= 0
+            نداء(60، 2، 0، 0)
+        نهاية
+        اجعل أ = أ + ح
+        اجعل ن = ن - ح
+    نهاية
+نهاية
+
+دالة اشترط(شرط، نصه)
+    إن ليس شرط
+        اكتب(2، نصه، حجم(نصه))
+        ضع_بايت(788529660، 10)
+        اكتب(2، 788529660، 1)
+        نداء(60، 1، 0، 0)
+    نهاية
+نهاية
+
+دالة مسار(قاعدة، اسم، خرج)
+    اجعل ن = حجم(قاعدة)
+    اشترط(ن + حجم(اسم) < 1023، "مسار اختبار طويل.")
+    انسخ(خرج، قاعدة، ن)
+    ضع_بايت(خرج + ن، 47)
+    انسخ(خرج + ن + 1، اسم، حجم(اسم) + 1)
+نهاية
+
+دالة عينة(مسار، نصه)
+    اجعل واصف = نداء(2، مسار، 193، 384)
+    اشترط(واصف >= 0، "تعذر إنشاء طلب الاختبار.")
+    اجعل ف = 0
+    طالما ف < حجم(نصه)
+        اجعل ح = بايت(نصه + ف)
+        إن ح == 94
+            اجعل ح = 34
+        وإلا إن ح == 126
+            اجعل ح = 10
+        نهاية
+        ضع_بايت(789577728 + ف، ح)
+        اجعل ف = ف + 1
+    نهاية
+    اكتب(واصف، 789577728، ف)
+    نداء(3، واصف، 0، 0)
+نهاية
+
+دالة محتوى(مسار، خرج)
+    اجعل واصف = نداء(2، مسار، 0، 0)
+    اشترط(واصف >= 0، "تعذر فتح سجل اختبار المعاملات.")
+    اجعل ن = 0
+    طالما ن < 65536
+        اجعل ح = نداء(0، واصف، خرج + ن، 65536 - ن)
+        إن ح == -4
+            تابع
+        نهاية
+        اشترط(ح >= 0، "تعذرت قراءة سجل اختبار المعاملات.")
+        إن ح == 0
+            نداء(3، واصف، 0، 0)
+            أرجع ن
+        نهاية
+        اجعل ن = ن + ح
+    نهاية
+    اشترط(0، "سجل اختبار أكبر من الحد.")
+    أرجع 0
+نهاية
+
+دالة نفذ_أداة(برنامج، وسيط1، وسيط2، وسيط3، وسيط4، وسيط5، وسيط6، وسيط7، وسيط8، وسيط9، وسيط10، وسيط11، وسيط12، وسيط13، وسيط14، وسيط15، وسيط16)
+    ضع(788530176، برنامج)
+    ضع(788530184، وسيط1)
+    ضع(788530192، وسيط2)
+    ضع(788530200، وسيط3)
+    ضع(788530208، وسيط4)
+    ضع(788530216، وسيط5)
+    ضع(788530224، وسيط6)
+    ضع(788530232، وسيط7)
+    ضع(788530240، وسيط8)
+    ضع(788530248، وسيط9)
+    ضع(788530256، وسيط10)
+    ضع(788530264، وسيط11)
+    ضع(788530272، وسيط12)
+    ضع(788530280، وسيط13)
+    ضع(788530288، وسيط14)
+    ضع(788530296، وسيط15)
+    ضع(788530304، وسيط16)
+    ضع(788530312، 0)
+    اجعل ح = نداء(57، 0، 0، 0)
+    اشترط(ح >= 0، "فشل بدء أداة الشهادة.")
+    إن ح == 0
+        اجعل واصف = نداء(2، "reply"، 577، 384)
+        إن واصف < 0 أو نداء(33، واصف، 1، 0) < 0
+            نداء(60، 126، 0، 0)
+        نهاية
+        نداء(3، واصف، 0، 0)
+        نداء(59، برنامج، 788530176، 788529640)
+        نداء(60، 126، 0، 0)
+    نهاية
+    اجعل ع = -4
+    طالما ع == -4
+        اجعل ع = نداء_أربعة(61، ح، 788529632، 0، 0)
+    نهاية
+    اشترط(ع == ح، "تعذر انتظار أداة الشهادة.")
+    أرجع كلمة(788529632)
+نهاية
+
+
+
+
+دالة استعلم_عامل(وسائط، عامل، اسم_مرحلة، طلب، متوقع)
+    مسار(كلمة(وسائط + 40)، اسم_مرحلة، 788540000)
+    مسار(كلمة(وسائط + 40)، "query.sql"، 788541024)
+    نداء(87، 788541024، 0، 0)
+    عينة(788541024، طلب)
+    اجعل ح = نفذ_أداة(كلمة(وسائط + 8)، "--summary-aggregate"، عامل، كلمة(وسائط + 16)، كلمة(وسائط + 20)، كلمة(وسائط + 24)، كلمة(وسائط + 28)، كلمة(وسائط + 32)، كلمة(وسائط + 36)، 788540000، 788541024، 0، 0، 0، 0، 0، 0)
+    اجعل ن = محتوى("reply"، 790000000)
+    إن متوقع == 0
+        اشترط(ح != 0 و ن == 0، "رفض SQL أعاد نتيجة أو نجاحًا.")
+        اشترط(نداء(2، 788540000، 720896، 0) == -2، "تعليمة SQL مرفوضة بدأت مرحلة.")
+    وإلا إن متوقع == -1
+        اشترط(ح != 0 و ن == 0، "فشل ذراع المجموعات أعاد نتيجة أو نجاحًا.")
+    وإلا
+        اشترط(ح == 0، "فشل SQL المدعوم.")
+        اجعل ف = 0
+        طالما ف < حجم(متوقع)
+            اجعل ج = بايت(متوقع + ف)
+            إن ج == 94
+                اجعل ج = 34
+            نهاية
+            اشترط(بايت(790000000 + ف) == ج، "نتيجة SQL مخالفة.")
+            اجعل ف = ف + 1
+        نهاية
+        اشترط(ن == ف + 1 و بايت(790000000 + ف) == 10، "خرج SQL غير كامل.")
+    نهاية
+نهاية
+
+دالة استعلم(وسائط، اسم_مرحلة، طلب، متوقع)
+    استعلم_عامل(وسائط، كلمة(وسائط + 12)، اسم_مرحلة، طلب، متوقع)
+نهاية
+
+دالة اختبر_توابع_حقيقية(وسائط)
+    اشترط(نداء(80، كلمة(وسائط + 40)، 0، 0) == 0، "تعذر دخول المختبر.")
+    استعلم(وسائط، "actual-0"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=7 AND direction='descendants' AND relation='derivation' ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[7,0],[9,1],[10,1],[12,1],[13,1],[14,1],[18,1],[19,1],[20,1],[21,1],[22,1],[23,1],[24,1],[25,1],[26,1],[27,1],[28,1],[29,1],[30,1],[31,1],[32,1],[33,1],[34,1],[35,1],[36,1],[37,1],[38,1],[39,1],[40,1],[41,1],[42,1],[43,1],[44,1],[45,1],[46,1],[47,1],[48,1],[49,1],[50,1],[51,1],[52,1],[53,1],[54,1],[55,1],[56,1],[57,1],[58,1],[59,1],[60,1],[61,1],[62,1],[63,1],[64,1],[65,1],[66,1],[67,1],[68,1],[69,1]]}")
+    استعلم(وسائط، "actual-1"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=7 AND relation='derivation' AND direction='descendants' ORDER BY event_id DESC LIMIT 4 OFFSET 2"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[67,1],[66,1],[65,1],[64,1]]}")
+    استعلم(وسائط، "actual-2"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=7 AND direction='descendants' AND relation='derivation'"، "{^columns^:[^count^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[58]]}")
+    استعلم(وسائط، "actual-3"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=20 AND relation='derivation' AND direction='descendants' ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[20,0],[22,1],[23,2],[24,3],[25,4],[26,5],[27,6],[28,7],[29,8],[30,9],[31,10],[32,11],[33,12],[34,13],[35,14],[36,15],[37,16],[38,17],[39,18],[40,19],[41,20],[42,21],[43,22],[44,23],[45,24],[46,25],[47,26],[48,27],[49,28],[50,29],[51,30],[52,31],[53,32],[54,33],[55,34],[56,35],[57,36],[58,37],[59,38],[60,39],[61,40],[62,41],[63,42],[64,43],[65,44],[66,45],[67,46],[68,47],[69,48]]}")
+    استعلم(وسائط، "actual-4"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=20 AND direction='descendants' AND relation='derivation' ORDER BY event_id DESC LIMIT 4 OFFSET 2"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[67,46],[66,45],[65,44],[64,43]]}")
+    استعلم(وسائط، "actual-5"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=20 AND relation='derivation' AND direction='descendants'"، "{^columns^:[^count^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[49]]}")
+    استعلم(وسائط، "actual-6"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=21 AND direction='descendants' AND relation='derivation' ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[21,0]]}")
+    استعلم(وسائط، "actual-7"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=21 AND relation='derivation' AND direction='descendants' ORDER BY event_id DESC LIMIT 4 OFFSET 2"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[]}")
+    استعلم(وسائط، "actual-8"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=21 AND direction='descendants' AND relation='derivation'"، "{^columns^:[^count^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-9"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=11 AND relation='derivation' AND direction='descendants' ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[11,0]]}")
+    استعلم(وسائط، "actual-10"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=11 AND direction='descendants' AND relation='derivation' ORDER BY event_id DESC LIMIT 4 OFFSET 2"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[]}")
+    استعلم(وسائط، "actual-11"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=11 AND relation='derivation' AND direction='descendants'"، "{^columns^:[^count^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-12"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=15 AND direction='descendants' AND relation='derivation' ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[15,0]]}")
+    استعلم(وسائط، "actual-13"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=15 AND relation='derivation' AND direction='descendants' ORDER BY event_id DESC LIMIT 4 OFFSET 2"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[]}")
+    استعلم(وسائط، "actual-14"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=15 AND direction='descendants' AND relation='derivation'"، "{^columns^:[^count^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-15"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=69 AND relation='derivation' AND direction='descendants' ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[69,0]]}")
+    استعلم(وسائط، "actual-16"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=69 AND direction='descendants' AND relation='derivation' ORDER BY event_id DESC LIMIT 4 OFFSET 2"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[]}")
+    استعلم(وسائط، "actual-17"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=69 AND relation='derivation' AND direction='descendants'"، "{^columns^:[^count^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-18"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=2147483647 AND direction='descendants' AND relation='derivation' ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[]}")
+    استعلم(وسائط، "actual-19"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=2147483647 AND relation='derivation' AND direction='descendants' ORDER BY event_id DESC LIMIT 4 OFFSET 2"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[]}")
+    استعلم(وسائط، "actual-20"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=2147483647 AND direction='descendants' AND relation='derivation'"، "{^columns^:[^count^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-21"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=6 AND seed=7 AND relation='derivation' AND direction='descendants' ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[7,0],[9,1],[10,1],[12,1],[13,1],[14,1],[18,1],[19,1],[20,1],[21,1]]}")
+    استعلم(وسائط، "actual-22"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=6 AND seed=7 AND direction='descendants' AND relation='derivation' ORDER BY event_id DESC LIMIT 4 OFFSET 2"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[19,1],[18,1],[14,1],[13,1]]}")
+    استعلم(وسائط، "actual-23"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=6 AND seed=7 AND relation='derivation' AND direction='descendants'"، "{^columns^:[^count^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[10]]}")
+    استعلم(وسائط، "actual-24"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=6 AND seed=20 AND direction='descendants' AND relation='derivation' ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[20,0]]}")
+    استعلم(وسائط، "actual-25"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=6 AND seed=20 AND relation='derivation' AND direction='descendants' ORDER BY event_id DESC LIMIT 4 OFFSET 2"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[]}")
+    استعلم(وسائط، "actual-26"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=6 AND seed=20 AND direction='descendants' AND relation='derivation'"، "{^columns^:[^count^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-27"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=6 AND seed=21 AND relation='derivation' AND direction='descendants' ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[21,0]]}")
+    استعلم(وسائط، "actual-28"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=6 AND seed=21 AND direction='descendants' AND relation='derivation' ORDER BY event_id DESC LIMIT 4 OFFSET 2"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[]}")
+    استعلم(وسائط، "actual-29"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=6 AND seed=21 AND relation='derivation' AND direction='descendants'"، "{^columns^:[^count^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-30"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=6 AND seed=69 AND direction='descendants' AND relation='derivation' ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[]}")
+    استعلم(وسائط، "actual-31"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=6 AND seed=69 AND relation='derivation' AND direction='descendants' ORDER BY event_id DESC LIMIT 4 OFFSET 2"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[]}")
+    استعلم(وسائط، "actual-32"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=6 AND seed=69 AND direction='descendants' AND relation='derivation'"، "{^columns^:[^count^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-33"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-دليل' AND generation=7 AND seed=7 AND relation='derivation' AND direction='descendants' ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[7,0]]}")
+    استعلم(وسائط، "actual-34"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-دليل' AND generation=7 AND seed=7 AND direction='descendants' AND relation='derivation' ORDER BY event_id DESC LIMIT 4 OFFSET 2"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[]}")
+    استعلم(وسائط، "actual-35"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='اختبار-دليل' AND generation=7 AND seed=7 AND relation='derivation' AND direction='descendants'"، "{^columns^:[^count^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[1]]}")
+    استعلم(وسائط، "actual-36"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-دليل' AND generation=7 AND seed=69 AND direction='descendants' AND relation='derivation' ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[]}")
+    استعلم(وسائط، "actual-37"، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-دليل' AND generation=7 AND seed=69 AND relation='derivation' AND direction='descendants' ORDER BY event_id DESC LIMIT 4 OFFSET 2"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[]}")
+    استعلم(وسائط، "actual-38"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='اختبار-دليل' AND generation=7 AND seed=69 AND direction='descendants' AND relation='derivation'"، "{^columns^:[^count^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-39"، "SELECT event_id,depth FROM proof_reachable WHERE subject='unknown' AND generation=7 AND seed=7 AND relation='derivation' AND direction='descendants' ORDER BY event_id ASC"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[]}")
+    استعلم(وسائط، "actual-40"، "SELECT event_id,depth FROM proof_reachable WHERE subject='unknown' AND generation=7 AND seed=7 AND direction='descendants' AND relation='derivation' ORDER BY event_id DESC LIMIT 4 OFFSET 2"، "{^columns^:[^event_id^,^depth^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[]}")
+    استعلم(وسائط، "actual-41"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='unknown' AND generation=7 AND seed=7 AND relation='derivation' AND direction='descendants'"، "{^columns^:[^count^],^head^:^c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48^,^rows^:[[0]]}")
+    اجعل تقرير = "PASS real descendants (42 accept)"
+    اكتب(1، تقرير، حجم(تقرير))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
+
+دالة مدخل(وسائط)
+    إن كلمة(وسائط) == 12 و ماثل(كلمة(وسائط + 48)، "desc"، 5)
+        اختبر_توابع_حقيقية(وسائط)
+    نهاية
+    اشترط(كلمة(وسائط) == 11، "اختبار /sql /index /source /objects /tree /radix head /bucket /lab /عامل")
+    اشترط(نداء(80، كلمة(وسائط + 40)، 0، 0) == 0، "تعذر دخول المختبر.")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-0"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-chain' AND generation=20000 AND seed=1 AND direction='descendants' AND relation='derivation' ORDER BY event_id ASC LIMIT 5"، "{^columns^:[^event_id^,^depth^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,0],[2,1],[3,2],[4,3],[5,4]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-1"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-chain' AND generation=20000 AND seed=1 AND relation='derivation' AND direction='descendants' ORDER BY event_id DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^depth^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[19999,19998],[19998,19997],[19997,19996],[19996,19995],[19995,19994]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-2"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-chain' AND generation=20000 AND seed=1 AND direction='descendants' AND relation='derivation' LIMIT 3 OFFSET 8191"، "{^columns^:[^event_id^,^depth^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[8192,8191],[8193,8192],[8194,8193]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-3"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='reach-chain' AND generation=20000 AND seed=1 AND relation='derivation' AND direction='descendants'"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[20000]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-4"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-diamond' AND generation=20000 AND seed=1 AND direction='descendants' AND relation='derivation' ORDER BY event_id ASC LIMIT 5"، "{^columns^:[^event_id^,^depth^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,0],[2,1],[3,1],[4,2],[5,2]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-5"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-diamond' AND generation=20000 AND seed=1 AND relation='derivation' AND direction='descendants' ORDER BY event_id DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^depth^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[19999,9999],[19998,9999],[19997,9998],[19996,9998],[19995,9997]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-6"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-diamond' AND generation=20000 AND seed=1 AND direction='descendants' AND relation='derivation' LIMIT 3 OFFSET 8191"، "{^columns^:[^event_id^,^depth^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[8192,4096],[8193,4096],[8194,4097]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-7"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='reach-diamond' AND generation=20000 AND seed=1 AND relation='derivation' AND direction='descendants'"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[20000]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-8"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-chain-wide' AND generation=65536 AND seed=1 AND direction='descendants' AND relation='derivation' ORDER BY event_id ASC LIMIT 5"، "{^columns^:[^event_id^,^depth^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,0],[2,1],[3,2],[4,3],[5,4]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-9"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-chain-wide' AND generation=65536 AND seed=1 AND relation='derivation' AND direction='descendants' ORDER BY event_id DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^depth^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[65535,65534],[65534,65533],[65533,65532],[65532,65531],[65531,65530]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-10"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-chain-wide' AND generation=65536 AND seed=1 AND direction='descendants' AND relation='derivation' LIMIT 3 OFFSET 8191"، "{^columns^:[^event_id^,^depth^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[8192,8191],[8193,8192],[8194,8193]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-11"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='reach-chain-wide' AND generation=65536 AND seed=1 AND relation='derivation' AND direction='descendants'"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[65536]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-12"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-chain-wide' AND generation=65536 AND seed=1 AND direction='descendants' AND relation='derivation' ORDER BY event_id DESC LIMIT 2"، "{^columns^:[^event_id^,^depth^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[65536,65535],[65535,65534]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-13"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-sparse' AND generation=2147483647 AND seed=2147483637 AND relation='derivation' AND direction='descendants' ORDER BY event_id ASC LIMIT 5"، "{^columns^:[^event_id^,^depth^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[2147483637,0],[2147483639,1],[2147483641,2]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-14"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-sparse' AND generation=2147483647 AND seed=2147483637 AND direction='descendants' AND relation='derivation' ORDER BY event_id DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^depth^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[2147483639,1],[2147483637,0]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-15"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-sparse' AND generation=2147483647 AND seed=2147483637 AND relation='derivation' AND direction='descendants' LIMIT 3 OFFSET 8191"، "{^columns^:[^event_id^,^depth^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-16"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='reach-sparse' AND generation=2147483647 AND seed=2147483637 AND direction='descendants' AND relation='derivation'"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[3]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-17"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-sparse' AND generation=2147483647 AND seed=2147483643 AND relation='derivation' AND direction='descendants' ORDER BY event_id ASC LIMIT 5"، "{^columns^:[^event_id^,^depth^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[2147483643,0],[2147483645,1],[2147483647,2]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-18"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-sparse' AND generation=2147483647 AND seed=2147483643 AND direction='descendants' AND relation='derivation' ORDER BY event_id DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^depth^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[2147483645,1],[2147483643,0]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-19"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-sparse' AND generation=2147483647 AND seed=2147483643 AND relation='derivation' AND direction='descendants' LIMIT 3 OFFSET 8191"، "{^columns^:[^event_id^,^depth^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-20"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='reach-sparse' AND generation=2147483647 AND seed=2147483643 AND direction='descendants' AND relation='derivation'"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[3]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-21"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-sparse' AND generation=2147483647 AND seed=2147483642 AND relation='derivation' AND direction='descendants' ORDER BY event_id ASC LIMIT 5"، "{^columns^:[^event_id^,^depth^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-22"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-sparse' AND generation=2147483647 AND seed=2147483642 AND direction='descendants' AND relation='derivation' ORDER BY event_id DESC LIMIT 5 OFFSET 1"، "{^columns^:[^event_id^,^depth^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-23"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-sparse' AND generation=2147483647 AND seed=2147483642 AND relation='derivation' AND direction='descendants' LIMIT 3 OFFSET 8191"، "{^columns^:[^event_id^,^depth^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "synthetic-24"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='reach-sparse' AND generation=2147483647 AND seed=2147483642 AND direction='descendants' AND relation='derivation'"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[0]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-0"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-future' AND generation=2 AND seed=1 AND relation='derivation' AND direction='descendants' LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-1"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-future' AND generation=2 AND seed=2147483647 AND relation='derivation' AND direction='descendants' LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-2"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-overflow' AND generation=2 AND seed=1 AND relation='derivation' AND direction='descendants' LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-3"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-overflow' AND generation=2 AND seed=2147483647 AND relation='derivation' AND direction='descendants' LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-4"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-null-origin' AND generation=2 AND seed=1 AND relation='derivation' AND direction='descendants' LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-5"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-null-origin' AND generation=2 AND seed=2147483647 AND relation='derivation' AND direction='descendants' LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-6"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-bad-contradiction' AND generation=2 AND seed=1 AND relation='derivation' AND direction='descendants' LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-7"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-bad-contradiction' AND generation=2 AND seed=2147483647 AND relation='derivation' AND direction='descendants' LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-8"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-invalid-list' AND generation=2 AND seed=1 AND relation='derivation' AND direction='descendants' LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-9"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-invalid-list' AND generation=2 AND seed=2147483647 AND relation='derivation' AND direction='descendants' LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-10"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-repeat-parent' AND generation=2 AND seed=1 AND relation='derivation' AND direction='descendants' LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-11"، "SELECT event_id,depth FROM proof_reachable WHERE subject='reach-repeat-parent' AND generation=2 AND seed=2147483647 AND relation='derivation' AND direction='descendants' LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-12"، "SELECT event_id,depth FROM proof_reachable WHERE subject='fail-second' AND generation=2 AND seed=1 AND relation='derivation' AND direction='descendants' LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "reject-graph-13"، "SELECT event_id,depth FROM proof_reachable WHERE subject='fail-second' AND generation=2 AND seed=2147483647 AND relation='derivation' AND direction='descendants' LIMIT 0"، -1)
+    استعلم(وسائط، "reject-syntax-14"، "SELECT event_id FROM proof_reachable WHERE subject='other' AND generation=23 AND seed=0 AND direction='descendants'"، 0)
+    استعلم(وسائط، "reject-syntax-15"، "SELECT event_id FROM proof_reachable WHERE subject='other' AND generation=23 AND seed=1 AND direction='sideways'"، 0)
+    استعلم(وسائط، "reject-syntax-16"، "SELECT event_id FROM proof_reachable WHERE subject='other' AND generation=23 AND seed=1 AND direction='descendants' AND direction='ancestors'"، 0)
+    استعلم(وسائط، "reject-syntax-17"، "SELECT event_id FROM proof_reachable WHERE subject='other' AND generation=23 AND seed=1 AND direction='descendants' AND relation='derivation' AND relation='derivation'"، 0)
+    استعلم(وسائط، "reject-syntax-18"، "SELECT event_id FROM proof_reachable WHERE subject='other' AND generation=23 AND seed=1 AND direction='descendants' AND relation='contradicts'"، 0)
+    استعلم(وسائط، "reject-syntax-19"، "SELECT event_id FROM proof_reachable WHERE subject='other' AND generation=23 AND seed=1 AND direction='descendants' AND extra=1"، 0)
+    استعلم(وسائط، "reject-syntax-20"، "SELECT event_id FROM proof_reachable WHERE subject='other' AND generation=23 AND seed=1 AND direction='descendants'; DELETE FROM proof_events"، 0)
+    استعلم(وسائط، "reject-syntax-21"، "SELECT COUNT(*) FROM proof_reachable WHERE subject='other' AND generation=23 AND seed=1 AND direction='descendants' ORDER BY event_id"، 0)
+    اجعل تقرير = "PASS descendants synthetic (25 accept, 22 refuse)"
+    اكتب(1، تقرير، حجم(تقرير))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
