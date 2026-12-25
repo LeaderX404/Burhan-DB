@@ -1,0 +1,103 @@
+{
+  "interface": "HTTP POST /v1/proof, pinned WAL8, fully validated bounded JSON",
+  "environment": "offline QEMU 10.0.13 Linux6.12.122 no NIC, real curl8.14.1 and native Burhan",
+  "fixture_1": {
+    "synthetic_events": 23,
+    "generations": 23,
+    "head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0"
+  },
+  "fixture_2": {
+    "synthetic_events": 6,
+    "generations": 3,
+    "head": "27e0d4960bab7f7856ea92eb267e3e7f6162a88f4b015e06c3ce49f04cfb12e2"
+  },
+  "curl_exact_proof_comparisons": [
+    {
+      "head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+      "generation": 23,
+      "event_ceiling": 23,
+      "state": "صحيح",
+      "support": [
+        23
+      ],
+      "refute": [],
+      "proof_answer_sha256": "4306692c66b1c3b40b9aea05723a71d7b2f7fbc9bf62591edccfd0dc0a5fb4ef",
+      "byte_exact": true
+    },
+    {
+      "head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+      "generation": 22,
+      "event_ceiling": 22,
+      "state": "مجهول",
+      "support": [],
+      "refute": [],
+      "proof_answer_sha256": "4eef6e545881e804c8f53d5a7eaa3210c3f34188084a91e23e0579e13d0cf310",
+      "byte_exact": true
+    },
+    {
+      "head": "27e0d4960bab7f7856ea92eb267e3e7f6162a88f4b015e06c3ce49f04cfb12e2",
+      "generation": 3,
+      "event_ceiling": 6,
+      "state": "متناقض",
+      "support": [
+        5
+      ],
+      "refute": [
+        6
+      ],
+      "proof_answer_sha256": "fbe8284bf815d85251b28274034a7566cf5f111ac11b392ba12bf6b974d1412d",
+      "byte_exact": true
+    },
+    {
+      "head": "27e0d4960bab7f7856ea92eb267e3e7f6162a88f4b015e06c3ce49f04cfb12e2",
+      "generation": 2,
+      "event_ceiling": 4,
+      "state": "مجهول",
+      "support": [],
+      "refute": [],
+      "proof_answer_sha256": "34c84db793c5349c35530ae4e0cf098f3e07d08a8eec2c6bec662513cb67384a",
+      "byte_exact": true
+    }
+  ],
+  "native_proof_successes": 5,
+  "native_proof_refusals": 4,
+  "native_prior_http_sql_regression_passed": true,
+  "request_validator_negative_cases": [
+    "duplicate generation",
+    "extra head",
+    "embedded escaped NUL",
+    "negative generation",
+    "generation outside int32",
+    "non-integer generation"
+  ],
+  "proof_validator_negative_cases": [
+    "wrong subject",
+    "wrong version",
+    "wrong state",
+    "missing proof node",
+    "orphan closure",
+    "extra field",
+    "wrong generation leaf",
+    "wrong event ceiling"
+  ],
+  "http_negative_cases": [
+    "future generation",
+    "empty subject",
+    "truncated JSON",
+    "wrong media",
+    "duplicate generation",
+    "head override",
+    "wrong pinned head",
+    "corrupt authenticated G object",
+    "corrupt authenticated O object"
+  ],
+  "all_corruption_refusals_no_proof": true,
+  "source_heads_unchanged": true,
+  "cleanup": true,
+  "server_binary_sha256": "356d1c59b0653f0b6d193fd9ed895c832f8fab2a1758a78a0633574f4eab63d2",
+  "client_binary_sha256": "2f30c48488981846e47e36331e8642c8c2bc10db5f411ae34deea2d6cc3a6f31",
+  "proof_validator_binary_sha256": "2dea28e1971a5a43022325b165fcfd8b1450574248b19386beeaa792a2aa3441",
+  "guest_log_sha256": "d9c3db069f0e19447d93eae6519790821545e0de48078aa6c2c0a89011fb2015",
+  "production_qualified": false,
+  "official_tpc": false
+}
