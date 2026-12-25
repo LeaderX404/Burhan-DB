@@ -1,0 +1,112 @@
+{
+  "protocol": "PostgreSQL v3 Execute maxRows and PortalSuspended, bounded prevalidated cache",
+  "client": "native Burhan frame client; actual psql17.12 text regression",
+  "environment": "offline QEMU 10.0.13 Linux 6.12.122 x86_64 guest no NIC",
+  "fixture_synthetic_events": 23,
+  "fixture_WAL8_head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+  "interleaved_rows": 44,
+  "interleaved_batches": [
+    {
+      "portal": "down",
+      "maxRows": 3,
+      "returned": [
+        22,
+        21,
+        20
+      ],
+      "end": "PortalSuspended"
+    },
+    {
+      "portal": "up",
+      "maxRows": 4,
+      "returned": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "end": "PortalSuspended"
+    },
+    {
+      "portal": "down",
+      "maxRows": 2,
+      "returned": [
+        19,
+        18
+      ],
+      "end": "PortalSuspended"
+    },
+    {
+      "portal": "up",
+      "maxRows": 0,
+      "returned": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "end": "SELECT 22"
+    },
+    {
+      "portal": "down",
+      "maxRows": 0,
+      "returned": [
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "end": "SELECT 22"
+    }
+  ],
+  "additional_native_tests": [
+    "single row exact limit",
+    "negative maxRows refusal",
+    "22 rows exact limit with SELECT 22",
+    "empty SELECT 0",
+    "repeat Execute after completion refused",
+    "close suspended portal then refusal",
+    "Sync suspends/deletes and refusal",
+    "disconnect suspended portal then new session refusal"
+  ],
+  "other_subject_native_verified_leaf_bytes": 6678,
+  "other_subject_distinct_portal_evaluations": 6,
+  "actual_other_subject_verification_log_occurrences": 6,
+  "psql_actual_simple_extended": true,
+  "previous_native_regressions": true,
+  "source_head_unchanged": true,
+  "clean_stages_and_sockets": true,
+  "server_binary_sha256": "a9ea00860ea063ef569f38b9f684d2f227274392e29e8ed87d8bfa691a6a4b13",
+  "native_client_binary_sha256": "f8fa35047d9ac79daa1580b19301b46174198c0075f65991b59409c13c4dcb27",
+  "guest_log_sha256": "7ba691b7ec1d5e8d30543b1c0ce3e10d8069d5e3737f4bd6484f5d4127538267",
+  "bounded_complete_result_cache_not_unlimited_streaming": true,
+  "production_qualified": false,
+  "official_tpc": false
+}
