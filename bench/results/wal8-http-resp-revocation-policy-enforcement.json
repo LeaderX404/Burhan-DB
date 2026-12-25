@@ -1,0 +1,59 @@
+{
+  "interface": "HTTP and RESP2 explicit policy-required modes on private Unix sockets",
+  "environment": "offline QEMU 10.0.13 Linux 6.12.122, no NIC, OpenSSL 3.5.10, private ephemeral Ed25519 keys",
+  "http": {
+    "main_service_connections": 21,
+    "native_signed_client_connections": 7,
+    "actual_curl_routes": ["/v1/sql", "/v1/proof", "/v1/proofs"],
+    "native_signed_client_rc": 0,
+    "revoked_policy_http_status": 403,
+    "denied_body_exact": "{\"error\":\"authorization\"}",
+    "rollback_refused_before_any_new_epoch_allow": true,
+    "other_capability_body_byte_identical": true,
+    "same_epoch_signed_conflict_refused": true,
+    "signed_malformed_higher_epoch_refused": true,
+    "valid_higher_epoch_recovery": true,
+    "missing_and_wrong_signature_refused": true,
+    "first_pinned_malformed_policy_refused": true,
+    "restart_external_pin_older_policy_refused": true,
+    "in_flight_updates": {
+      "sql_worker_entered_before_update": true,
+      "proof_worker_entered_before_update": true,
+      "batch_worker_entered_before_update": true,
+      "all_http_statuses": [403, 403, 403],
+      "all_exact_authorization_error_no_result": true
+    }
+  },
+  "resp2": {
+    "actual_redis_cli": "8.0.2",
+    "native_session_policy_update_rc": 0,
+    "GET_revoked_before_response": true,
+    "token_cleared_and_noauth": true,
+    "rollback_refused_before_any_new_epoch_allow": true,
+    "unrevoked_MGET_three_elements_duplicate_preserved": true,
+    "same_epoch_signed_conflict_refused": true,
+    "signed_malformed_higher_epoch_refused": true,
+    "higher_valid_epoch_recovers_other_capability": true,
+    "missing_signature_clears_authorization": true,
+    "actual_redis_GET_rc": 0,
+    "actual_redis_MGET_rc": 0,
+    "actual_revoked_GET_rc": 1,
+    "old_native_replay_domain_order_regression_in_policy_mode_rc": 0,
+    "first_pinned_malformed_policy_refused": true,
+    "restart_external_pin_older_policy_refused": true,
+    "cold_GET_no_bulk_no_array": true,
+    "cold_MGET_no_bulk_no_array": true
+  },
+  "regression": {
+    "old_HTTP_signed_mode_native_rc": 0,
+    "old_RESP_signed_mode_native_rc": 0,
+    "old_modes_and_unsigned_behavior_preserved": true
+  },
+  "policy": {
+    "same_process_highwater_epoch_and_digest": true,
+    "higher_policy_full_scan_before_known_binary_search": true,
+    "automatic_durable_highwater": false,
+    "direct_SQL_policy_required": false,
+    "production_certification": false
+  }
+}
