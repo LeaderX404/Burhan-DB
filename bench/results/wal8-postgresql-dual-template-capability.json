@@ -1,0 +1,64 @@
+{
+  "interface": "PostgreSQL Unix socket, signed Bound plus Template capability",
+  "environment": "Linux 6.12.122, QEMU 10.0.13, no NIC, OpenSSL 3.5.10, private ephemeral test keys",
+  "head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+  "native_dual": {
+    "connections": 5,
+    "rc": 0,
+    "statement_description_before_bind": true,
+    "parameter_oids": [25, 23],
+    "interleaved_rows": 44,
+    "portals": 2,
+    "text_and_binary_results": true,
+    "engine_evaluations": 3,
+    "exact_ping_empty_response": true,
+    "nonempty_simple_query_refused": true,
+    "wrong_template_refused_before_parse_complete": true,
+    "wrong_supported_oid_refused_before_parse_complete": true,
+    "wrong_effective_sql_refused_before_bind_complete": true,
+    "cache_invalidated_after_wrong_bind": true
+  },
+  "authentication_refusals_before_ok": [
+    "Bound as second domain",
+    "extra field",
+    "Template only",
+    "short second signature",
+    "altered second signature",
+    "Query plus Template",
+    "expired second token"
+  ],
+  "template_only_expiry": {
+    "bound_still_valid": true,
+    "cached": {
+      "rows_before_expiry": 3,
+      "engine_evaluations": 1,
+      "elapsed_seconds": 10,
+      "no_additional_rows": true,
+      "test_rc": 0
+    },
+    "cold_statement_description": {
+      "delayed_description_seconds": 8,
+      "elapsed_seconds": 8,
+      "no_parameter_or_row_description": true,
+      "test_rc": 0
+    }
+  },
+  "actual_clients": {
+    "psql_17_12": {"count": 22, "rc": 0},
+    "usql_0_21_4_pgx": {"count": 22, "rc": 0, "template_parameter_count": 0, "terminal_semicolon": true},
+    "pgbench_17_12": {"extended_completed": 5, "prepared_completed": 5, "asserted_count_each_cycle": 22, "rc_each": 0}
+  },
+  "regression": {
+    "signed_Query": true,
+    "signed_Bound": true,
+    "signed_Bound_pgbench_extended_prepared": true,
+    "signed_HTTP": true,
+    "signed_RESP2": true,
+    "signed_SQL": true,
+    "unsigned_PostgreSQL": true,
+    "guest_completed_all": true,
+    "private_stages_clean": true,
+    "fixture_head_unchanged": true
+  },
+  "production_certification": false
+}
