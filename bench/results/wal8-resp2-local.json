@@ -1,0 +1,112 @@
+{
+  "interface": "RESP2 local native read-only proof keys over AF_UNIX",
+  "environment": "offline QEMU 10.0.13 Linux 6.12.122 no NIC; redis-cli 8.0.2 Debian redis-tools and native Burhan",
+  "actual_redis_cli_comparisons": [
+    {
+      "head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+      "generation": 23,
+      "event_ceiling": 23,
+      "state": "صحيح",
+      "response_bytes": 538,
+      "sha256": "09156791307befdf9c095dea471d4c2b71fdebdfa145bffa99b641c926b0d0ab",
+      "byte_exact": true
+    },
+    {
+      "head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+      "generation": 22,
+      "event_ceiling": 22,
+      "state": "مجهول",
+      "response_bytes": 260,
+      "sha256": "7b60d12dbd78b5aa594ca24f1a8d8884aa9bfdb81832720f2310fb13bd1b876c",
+      "byte_exact": true
+    },
+    {
+      "head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+      "generation": 0,
+      "event_ceiling": 0,
+      "state": "مجهول",
+      "response_bytes": 258,
+      "sha256": "92406cd1dec6a10c5eaa9e05e9b865958cf08e77fecc76a267a403e3229b5a56",
+      "byte_exact": true
+    },
+    {
+      "head": "27e0d4960bab7f7856ea92eb267e3e7f6162a88f4b015e06c3ce49f04cfb12e2",
+      "generation": 3,
+      "event_ceiling": 6,
+      "state": "متناقض",
+      "response_bytes": 824,
+      "sha256": "84c6f4ff59b0984a42af9cf3c1fc841991ca6cdc060357c6a3069a4fcea35820",
+      "byte_exact": true
+    },
+    {
+      "head": "27e0d4960bab7f7856ea92eb267e3e7f6162a88f4b015e06c3ce49f04cfb12e2",
+      "generation": 2,
+      "event_ceiling": 4,
+      "state": "مجهول",
+      "response_bytes": 258,
+      "sha256": "dce50878e0714e0cc9ab3e998eb5cb93ce1399b94ab451c2505bef582b903b98",
+      "byte_exact": true
+    }
+  ],
+  "actual_redis_cli_refusals": [
+    "SET",
+    "future generation",
+    "wrong head",
+    "corrupt G",
+    "corrupt O"
+  ],
+  "native_session": {
+    "ordered_pipelined_commands": true,
+    "current_historical_zero": true,
+    "binary_echo_with_nul_crlf": true,
+    "empty_bulk": true,
+    "invalid_future_noncanonical_overflow_nul_invalid_utf8_write_unknown": true,
+    "recovery_after_rejection": true,
+    "quit": true,
+    "invalid_frames_closed": 8,
+    "ping_cap": 32,
+    "incomplete_frame_deadline_seconds": 30
+  },
+  "validator_key_acceptances": [
+    "Arabic",
+    "colon",
+    "quote and backslash"
+  ],
+  "validator_key_no_output_refusals": [
+    "wrong prefix",
+    "empty subject",
+    "leading zero",
+    "signed generation",
+    "int32 overflow",
+    "subject too long"
+  ],
+  "wire_limits": {
+    "max_array_items": 8,
+    "max_bulk_argument_bytes": 4096,
+    "max_proof_response_bytes": 65536,
+    "max_commands_per_session": 32,
+    "frame_deadline_seconds": 30,
+    "session_read_and_execute_deadline_seconds": 180,
+    "shared_proof_worker_deadline_seconds": 120
+  },
+  "different_uid_refused": true,
+  "source_heads_unchanged": true,
+  "stages_cleaned": true,
+  "http_sql_single_and_batch_regressions_passed": true,
+  "server_binary_sha256": "a56a4634592a5d27da00f5520e6e47695f44f5a0d8812635e1ba518e0fc1bb0b",
+  "native_client_binary_sha256": "94c7367c5d03c3a501a96a4da8e9a62cca22e0669c00f2aa54e0763a0f8c6d97",
+  "proof_validator_binary_sha256": "9e5e894858a5a1aca1c3e8d0bdbcb33de72a1c7f95fbc1677e3b8ddf2cb71ffc",
+  "redis_cli_binary_sha256": "50a6ba7f206edb3a2e6f52d08c673bb7bf2d06260589b6ed38322982abf63786",
+  "guest_log_sha256": "f2a1504d7676e79e592544a420a42fbfc774a6196e1a15205f899cfa2bcdbb8e",
+  "production_qualified": false,
+  "redis_general_compatibility": false,
+  "official_tpc": false,
+  "http_batch_budget_regression": {
+    "one_reply_bytes": 11336,
+    "five_reply_bytes": 56332,
+    "eight_reply_refused": true,
+    "overcount_and_invalid_last_refused": true,
+    "matches_original_response_hashes": true,
+    "guest_log_sha256": "d0587741e05f677fdc5f765cf5c52f3f4c111a55870063b1c0aed1436a49b9c0"
+  }
+}
