@@ -1,0 +1,50 @@
+{
+  "protocol": "PostgreSQL v3 simple and bounded unnamed extended query",
+  "client": "psql 17.12 Debian, real libpq; independent native Burhan frame client",
+  "test_environment": "offline single QEMU Linux x86_64 guest, no NIC",
+  "pinned_decision_root": "909d5fafde0e67b4f29ae569790242494b6597c4cd51b4d7ef4feed9f781e685",
+  "psql_extended_successful_queries": 3,
+  "psql_extended_rejected_numeric_injection": 1,
+  "psql_extended_decision_row": [
+    "عربيّ",
+    "23",
+    "باطل",
+    null
+  ],
+  "psql_extended_count": "1",
+  "psql_extended_same_session_recovered": true,
+  "native_extended_tests": [
+    "ParseComplete",
+    "BindComplete",
+    "Describe portal",
+    "Flush",
+    "Execute without repeated RowDescription",
+    "Sync destroys portal",
+    "ignore Bind and Execute until Sync",
+    "numeric injection refusal",
+    "NULL refusal",
+    "quoted text returned byte-for-byte as one subject",
+    "bounded Execute refusal",
+    "Execute without Describe",
+    "CloseComplete",
+    "sparse placeholder refusal",
+    "conflicting inferred parameter type refusal",
+    "successful reparse and recovery"
+  ],
+  "simple_regressions_passed": true,
+  "multi_rows": [
+    "577",
+    "576",
+    "575"
+  ],
+  "wrong_pin_no_rows": true,
+  "peer_uid_refusal": true,
+  "clean_stages_and_sockets": true,
+  "source_head_unchanged": true,
+  "server_binary_sha256": "90d5c3b30007c1106f467d5ace7679dda61f9a7ccc592075115da4643bbba9c1",
+  "native_client_binary_sha256": "5ee54ed52d144a7658bb623144483d38927c885029d7392b30e01cad3d14c039",
+  "converter_binary_sha256": "b5b2cc1d9351847fc5f10408d317b430fd227ec5964ddc318767b3cc434aab69",
+  "guest_log_sha256": "585ffc6f58a8d7664cf6fe6b5d1ffc6f7df8f663ef71d0964faa6ab68e023296",
+  "production_qualified": false,
+  "official_tpc": false
+}

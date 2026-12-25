@@ -83,4 +83,4 @@ The penultimate argument is the optional directory for relocated PostgreSQL libr
 
 [الاستطلاع الموقع قبل الانتخاب](../docs/استطلاع-WAL8-P2.md): تطابق أربع عقد في المدة الأولى، مع تحقق النصابين محليًا وحصيلة الشبكة والإغلاق في [النتائج](results/wal8-prevote.json).
 
-[واجهة PostgreSQL المحلية](../docs/واجهة-PostgreSQL-محلية-P3.md): جلسات psql 17.12 حقيقية في ضيف معزول، مع اختبار التأطير والرفض وتنظيف المراحل؛ [النتائج](results/wal8-postgresql-wire.json).
+[واجهة PostgreSQL المحلية](../docs/واجهة-PostgreSQL-محلية-P3.md): جلسات psql 17.12 حقيقية في ضيف معزول، مع اختبار التأطير والرفض وتنظيف المراحل؛ [البسيط](results/wal8-postgresql-wire.json) و[الممتد ذو المعلمات](results/wal8-postgresql-wire-extended.json).
