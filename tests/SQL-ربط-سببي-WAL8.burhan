@@ -1,0 +1,266 @@
+# تأهيل الربط السببي على معرف الحدث والقاعدة.
+دالة خدمة_آلة(رمز)
+    أرجع 0
+نهاية
+
+دالة حجم(أ)
+    اجعل ن = 0
+    طالما بايت(أ + ن) != 0
+        اجعل ن = ن + 1
+    نهاية
+    أرجع ن
+نهاية
+
+دالة ماثل(أ، ب، ن)
+    اجعل ف = 0
+    طالما ف < ن
+        إن بايت(أ + ف) != بايت(ب + ف)
+            أرجع 0
+        نهاية
+        اجعل ف = ف + 1
+    نهاية
+    أرجع 1
+نهاية
+
+دالة اكتب(واصف، أ، ن)
+    طالما ن > 0
+        اجعل ح = نداء(1، واصف، أ، ن)
+        إن ح == -4
+            تابع
+        نهاية
+        إن ح <= 0
+            نداء(60، 2، 0، 0)
+        نهاية
+        اجعل أ = أ + ح
+        اجعل ن = ن - ح
+    نهاية
+نهاية
+
+دالة اشترط(شرط، نصه)
+    إن ليس شرط
+        اكتب(2، نصه، حجم(نصه))
+        ضع_بايت(788529660، 10)
+        اكتب(2، 788529660، 1)
+        نداء(60، 1، 0، 0)
+    نهاية
+نهاية
+
+دالة مسار(قاعدة، اسم، خرج)
+    اجعل ن = حجم(قاعدة)
+    اشترط(ن + حجم(اسم) < 1023، "مسار اختبار طويل.")
+    انسخ(خرج، قاعدة، ن)
+    ضع_بايت(خرج + ن، 47)
+    انسخ(خرج + ن + 1، اسم، حجم(اسم) + 1)
+نهاية
+
+دالة عينة(مسار، نصه)
+    اجعل واصف = نداء(2، مسار، 193، 384)
+    اشترط(واصف >= 0، "تعذر إنشاء طلب الاختبار.")
+    اجعل ف = 0
+    طالما ف < حجم(نصه)
+        اجعل ح = بايت(نصه + ف)
+        إن ح == 94
+            اجعل ح = 34
+        وإلا إن ح == 126
+            اجعل ح = 10
+        نهاية
+        ضع_بايت(789577728 + ف، ح)
+        اجعل ف = ف + 1
+    نهاية
+    اكتب(واصف، 789577728، ف)
+    نداء(3، واصف، 0، 0)
+نهاية
+
+دالة محتوى(مسار، خرج)
+    اجعل واصف = نداء(2، مسار، 0، 0)
+    اشترط(واصف >= 0، "تعذر فتح سجل اختبار المعاملات.")
+    اجعل ن = 0
+    طالما ن < 65536
+        اجعل ح = نداء(0، واصف، خرج + ن، 65536 - ن)
+        إن ح == -4
+            تابع
+        نهاية
+        اشترط(ح >= 0، "تعذرت قراءة سجل اختبار المعاملات.")
+        إن ح == 0
+            نداء(3، واصف، 0، 0)
+            أرجع ن
+        نهاية
+        اجعل ن = ن + ح
+    نهاية
+    اشترط(0، "سجل اختبار أكبر من الحد.")
+    أرجع 0
+نهاية
+
+دالة نفذ_أداة(برنامج، وسيط1، وسيط2، وسيط3، وسيط4، وسيط5، وسيط6، وسيط7، وسيط8، وسيط9، وسيط10، وسيط11، وسيط12، وسيط13، وسيط14، وسيط15، وسيط16)
+    ضع(788530176، برنامج)
+    ضع(788530184، وسيط1)
+    ضع(788530192، وسيط2)
+    ضع(788530200، وسيط3)
+    ضع(788530208، وسيط4)
+    ضع(788530216، وسيط5)
+    ضع(788530224، وسيط6)
+    ضع(788530232، وسيط7)
+    ضع(788530240، وسيط8)
+    ضع(788530248، وسيط9)
+    ضع(788530256، وسيط10)
+    ضع(788530264، وسيط11)
+    ضع(788530272، وسيط12)
+    ضع(788530280، وسيط13)
+    ضع(788530288، وسيط14)
+    ضع(788530296، وسيط15)
+    ضع(788530304، وسيط16)
+    ضع(788530312، 0)
+    اجعل ح = نداء(57، 0، 0، 0)
+    اشترط(ح >= 0، "فشل بدء أداة الشهادة.")
+    إن ح == 0
+        اجعل واصف = نداء(2، "reply"، 577، 384)
+        إن واصف < 0 أو نداء(33، واصف، 1، 0) < 0
+            نداء(60، 126، 0، 0)
+        نهاية
+        نداء(3، واصف، 0، 0)
+        نداء(59، برنامج، 788530176، 788529640)
+        نداء(60، 126، 0، 0)
+    نهاية
+    اجعل ع = -4
+    طالما ع == -4
+        اجعل ع = نداء_أربعة(61، ح، 788529632، 0، 0)
+    نهاية
+    اشترط(ع == ح، "تعذر انتظار أداة الشهادة.")
+    أرجع كلمة(788529632)
+نهاية
+
+
+
+
+دالة استعلم_عامل(وسائط، عامل، اسم_مرحلة، طلب، متوقع)
+    مسار(كلمة(وسائط + 40)، اسم_مرحلة، 788540000)
+    مسار(كلمة(وسائط + 40)، "query.sql"، 788541024)
+    نداء(87، 788541024، 0، 0)
+    عينة(788541024، طلب)
+    اجعل ح = نفذ_أداة(كلمة(وسائط + 8)، "--summary-aggregate"، عامل، كلمة(وسائط + 16)، كلمة(وسائط + 20)، كلمة(وسائط + 24)، كلمة(وسائط + 28)، كلمة(وسائط + 32)، كلمة(وسائط + 36)، 788540000، 788541024، 0، 0، 0، 0، 0، 0)
+    اجعل ن = محتوى("reply"، 790000000)
+    إن متوقع == 0
+        اشترط(ح != 0 و ن == 0، "رفض SQL أعاد نتيجة أو نجاحًا.")
+        اشترط(نداء(2، 788540000، 720896، 0) == -2، "تعليمة SQL مرفوضة بدأت مرحلة.")
+    وإلا إن متوقع == -1
+        اشترط(ح != 0 و ن == 0، "فشل ذراع المجموعات أعاد نتيجة أو نجاحًا.")
+        اجعل م = نداء(2، 788540000، 720896، 0)
+        اشترط(م >= 0، "الخلل المتأخر لم يصل مرحلة التنفيذ.")
+        نداء(3، م، 0، 0)
+    وإلا
+        اشترط(ح == 0، "فشل SQL المدعوم.")
+        اجعل ف = 0
+        طالما ف < حجم(متوقع)
+            اجعل ج = بايت(متوقع + ف)
+            إن ج == 94
+                اجعل ج = 34
+            نهاية
+            اشترط(بايت(790000000 + ف) == ج، "نتيجة SQL مخالفة.")
+            اجعل ف = ف + 1
+        نهاية
+        اشترط(ن == ف + 1 و بايت(790000000 + ف) == 10، "خرج SQL غير كامل.")
+        إن عامل == كلمة(وسائط + 12)
+            مسار(788540000، "left"، 788542100)
+            مسار(788540000، "right"، 788543200)
+            اجعل أ = نداء(2، 788542100، 720896، 0)
+            اجعل ب = نداء(2، 788543200، 720896، 0)
+            اشترط(أ >= 0 و ب >= 0، "ذراعا البرهان لا يملكان مرحلتين مستقلتين.")
+            نداء(3، أ، 0، 0)
+            نداء(3، ب، 0، 0)
+        نهاية
+    نهاية
+نهاية
+
+دالة استعلم(وسائط، اسم_مرحلة، طلب، متوقع)
+    استعلم_عامل(وسائط، كلمة(وسائط + 12)، اسم_مرحلة، طلب، متوقع)
+نهاية
+
+دالة اختبر_مختلط(وسائط)
+    اشترط(نداء(80، كلمة(وسائط + 40)، 0، 0) == 0، "تعذر دخول المختبر.")
+    استعلم(وسائط، "actual-causal-pair"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS r ON l.event_id=r.base_event"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[8,9],[8,10]]}")
+    استعلم(وسائط، "actual-causal-reverse"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS r ON l.base_event=r.event_id"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[9,8],[10,8]]}")
+    استعلم(وسائط، "actual-causal-count"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,base_event FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS r ON l.event_id=r.base_event"، "{^columns^:[^pair_count^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[2]]}")
+    استعلم(وسائط، "actual-causal-reverse-count"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,base_event FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS r ON l.base_event=r.event_id"، "{^columns^:[^pair_count^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[2]]}")
+    استعلم(وسائط، "actual-causal-order"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS r ON l.event_id=r.base_event ORDER BY l.event_id ASC,r.event_id DESC LIMIT 2"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[8,10],[8,9]]}")
+    استعلم(وسائط، "actual-causal-page"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS r ON l.event_id=r.base_event LIMIT 1 OFFSET 1"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[8,10]]}")
+    استعلم(وسائط، "actual-causal-filter"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 AND event_id=8) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 AND kind='V') AS r ON l.event_id=r.base_event"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[8,10]]}")
+    استعلم(وسائط، "actual-causal-missing"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='اختبار-دليل' AND generation=4) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS r ON l.event_id=r.base_event"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[]}")
+    استعلم(وسائط، "actual-causal-count-offset"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,base_event FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS r ON l.event_id=r.base_event LIMIT 1 OFFSET 1"، "{^columns^:[^pair_count^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[]}")
+    اجعل تقرير = "PASS actual mixed causal join (9 accept)"
+    اكتب(1، تقرير، حجم(تقرير))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
+
+دالة اختبر_قواعد_متعددة(وسائط)
+    اشترط(نداء(80، كلمة(وسائط + 40)، 0، 0) == 0، "تعذر دخول مختبر القواعد المتعددة.")
+    استعلم(وسائط، "many-causal"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='نتيجة-سببية' AND generation=4) AS l JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='نتيجة-سببية' AND generation=4) AS r ON l.event_id=r.base_event"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^d935faf6ff8248ebb7b513c65533c880571616275b887ea01c7c6fe7f820aaa8^,^rows^:[[8,39],[8,55],[9,38],[9,47],[10,37],[10,51],[11,36],[11,43],[12,35],[12,53],[13,34],[13,45],[14,33],[14,49],[15,32],[15,41],[16,31],[16,54],[17,30],[17,46],[18,29],[18,50],[19,28],[19,42],[20,27],[20,52],[21,26],[21,44],[22,25],[22,48],[23,24],[23,40]]}")
+    استعلم(وسائط، "many-reverse"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='نتيجة-سببية' AND generation=4) AS l JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='نتيجة-سببية' AND generation=4) AS r ON l.base_event=r.event_id"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^d935faf6ff8248ebb7b513c65533c880571616275b887ea01c7c6fe7f820aaa8^,^rows^:[[24,23],[25,22],[26,21],[27,20],[28,19],[29,18],[30,17],[31,16],[32,15],[33,14],[34,13],[35,12],[36,11],[37,10],[38,9],[39,8],[40,23],[41,15],[42,19],[43,11],[44,21],[45,13],[46,17],[47,9],[48,22],[49,14],[50,18],[51,10],[52,20],[53,12],[54,16],[55,8]]}")
+    استعلم(وسائط، "many-count"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,base_event FROM proof_events WHERE subject='نتيجة-سببية' AND generation=4) AS l JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='نتيجة-سببية' AND generation=4) AS r ON l.event_id=r.base_event"، "{^columns^:[^pair_count^],^head^:^d935faf6ff8248ebb7b513c65533c880571616275b887ea01c7c6fe7f820aaa8^,^rows^:[[32]]}")
+    استعلم(وسائط، "many-reverse-count"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,base_event FROM proof_events WHERE subject='نتيجة-سببية' AND generation=4) AS l JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='نتيجة-سببية' AND generation=4) AS r ON l.base_event=r.event_id"، "{^columns^:[^pair_count^],^head^:^d935faf6ff8248ebb7b513c65533c880571616275b887ea01c7c6fe7f820aaa8^,^rows^:[[32]]}")
+    استعلم(وسائط، "many-desc"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='نتيجة-سببية' AND generation=4) AS l JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='نتيجة-سببية' AND generation=4) AS r ON l.event_id=r.base_event ORDER BY l.event_id DESC,r.event_id DESC LIMIT 7 OFFSET 7"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^d935faf6ff8248ebb7b513c65533c880571616275b887ea01c7c6fe7f820aaa8^,^rows^:[[20,27],[19,42],[19,28],[18,50],[18,29],[17,46],[17,30]]}")
+    استعلم(وسائط، "many-reverse-desc"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='نتيجة-سببية' AND generation=4) AS l JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='نتيجة-سببية' AND generation=4) AS r ON l.base_event=r.event_id ORDER BY l.event_id DESC,r.event_id ASC LIMIT 5 OFFSET 12"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^d935faf6ff8248ebb7b513c65533c880571616275b887ea01c7c6fe7f820aaa8^,^rows^:[[43,11],[42,19],[41,15],[40,23],[39,8]]}")
+    اجعل تقرير = "PASS actual 16 rule causal join (6 accept)"
+    اكتب(1، تقرير، حجم(تقرير))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
+
+دالة مدخل(وسائط)
+    إن كلمة(وسائط) == 12 و ماثل(كلمة(وسائط + 48)، "many"، 5)
+        اختبر_قواعد_متعددة(وسائط)
+    نهاية
+    إن كلمة(وسائط) == 12 و ماثل(كلمة(وسائط + 48)، "mixed"، 6)
+        اختبر_مختلط(وسائط)
+    نهاية
+    اشترط(كلمة(وسائط) == 11، "اختبار /sql /index /source /objects /tree /radix head /bucket /lab /عامل-اصطناعي [mixed]")
+    اشترط(نداء(80، كلمة(وسائط + 40)، 0، 0) == 0، "تعذر دخول المختبر.")
+    استعلم(وسائط، "actual-zero-base"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.event_id=r.base_event"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم(وسائط، "actual-zero-base-reverse"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.base_event=r.event_id"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم(وسائط، "actual-zero-count"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.event_id=r.base_event"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-zero-reverse-count"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.base_event=r.event_id"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-empty-left"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='unknown' AND generation=23) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.event_id=r.base_event"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم(وسائط، "actual-empty-right"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='unknown' AND generation=23) AS r ON l.event_id=r.base_event"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[0]]}")
+    استعلم(وسائط، "actual-hidden-count"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.event_id=r.base_event LIMIT 0"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم(وسائط، "actual-outer-order"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.event_id=r.base_event ORDER BY l.event_id DESC,r.event_id ASC LIMIT 10"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم(وسائط، "reject-self-key"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.event_id=r.event_id"، 0)
+    استعلم(وسائط، "reject-base-self"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.base_event=r.base_event"، 0)
+    استعلم(وسائط، "reject-kind-key"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.kind=r.kind"، 0)
+    استعلم(وسائط، "reject-second-key"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.event_id=r.base_event AND l.kind=r.kind"، 0)
+    استعلم(وسائط، "reject-or"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.event_id=r.base_event OR l.base_event=r.event_id"، 0)
+    استعلم(وسائط، "reject-mismatch-inner"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.event_id=r.base_event"، 0)
+    استعلم(وسائط، "reject-missing-base"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.event_id=r.base_event"، 0)
+    استعلم(وسائط، "reject-inner-limit"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=23 LIMIT 1) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.event_id=r.base_event"، 0)
+    استعلم(وسائط، "reject-outer-count-order"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.event_id=r.base_event ORDER BY l.event_id,r.event_id"، 0)
+    استعلم(وسائط، "reject-negative-base-expression"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.event_id=-r.base_event"، 0)
+    استعلم(وسائط، "reject-other-key"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.event_id=r.origin"، 0)
+    استعلم(وسائط، "reject-trailing"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=23) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='other' AND generation=22) AS r ON l.event_id=r.base_event; SELECT COUNT(*) FROM proof_events WHERE subject='other' AND generation=23"، 0)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "numeric-shuffled-stable"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-left' AND generation=2147483647) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='causal-right' AND generation=2147483647) AS r ON l.event_id=r.base_event"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[1,1002],[1,1007],[256,1005],[256,1009],[65536,1003],[65536,1012],[16777216,1006],[16777216,1010],[2147483647,1001],[2147483647,1008]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "numeric-reverse"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-left' AND generation=2147483647) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='causal-right' AND generation=2147483647) AS r ON l.base_event=r.event_id"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[256,1005],[65536,1001],[16777216,1005],[2147483647,1003]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "numeric-count"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-left' AND generation=2147483647) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='causal-right' AND generation=2147483647) AS r ON l.event_id=r.base_event"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[10]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "numeric-reverse-count"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-left' AND generation=2147483647) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='causal-right' AND generation=2147483647) AS r ON l.base_event=r.event_id"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[4]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "numeric-page"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-left' AND generation=2147483647) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='causal-right' AND generation=2147483647) AS r ON l.event_id=r.base_event ORDER BY l.event_id DESC,r.event_id ASC LIMIT 4 OFFSET 1"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[2147483647,1008],[16777216,1006],[16777216,1010],[65536,1003]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "numeric-page-reverse"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-left' AND generation=2147483647) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='causal-right' AND generation=2147483647) AS r ON l.base_event=r.event_id ORDER BY l.event_id ASC,r.event_id DESC LIMIT 3 OFFSET 1"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[65536,1001],[16777216,1005],[2147483647,1003]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "numeric-count-offset"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-left' AND generation=2147483647) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='causal-right' AND generation=2147483647) AS r ON l.event_id=r.base_event LIMIT 1 OFFSET 1"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "numeric-own-key-zero"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-left' AND generation=2147483647) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='causal-right' AND generation=2147483647) AS r ON l.base_event=r.event_id ORDER BY l.event_id DESC,r.event_id DESC LIMIT 30"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[2147483647,1003],[16777216,1005],[65536,1001],[256,1005]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "wide-sort-window"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-wide-left' AND generation=50000) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='causal-wide-right' AND generation=50000) AS r ON l.event_id=r.base_event LIMIT 5 OFFSET 8190"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[4775,43143],[4776,37576],[4776,47576],[4777,32009],[4777,42009]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "wide-sort-desc-window"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-wide-left' AND generation=50000) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='causal-wide-right' AND generation=50000) AS r ON l.event_id=r.base_event ORDER BY l.event_id DESC,r.event_id DESC LIMIT 5 OFFSET 8190"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[5219,41395],[5219,31395],[5218,36962],[5217,42529],[5217,32529]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "wide-sort-last"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-wide-left' AND generation=50000) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='causal-wide-right' AND generation=50000) AS r ON l.event_id=r.base_event LIMIT 3 OFFSET 17139"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[9999,41135],[10000,35568],[10000,45568]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "wide-count"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-wide-left' AND generation=50000) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='causal-wide-right' AND generation=50000) AS r ON l.event_id=r.base_event"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[17142]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "wide-reverse-count"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-wide-left' AND generation=50000) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='causal-wide-right' AND generation=50000) AS r ON l.base_event=r.event_id"، "{^columns^:[^pair_count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[20000]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "wide-reverse-page"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-wide-left' AND generation=50000) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='causal-wide-right' AND generation=50000) AS r ON l.base_event=r.event_id LIMIT 5 OFFSET 16382"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[16383,35887],[16384,35960],[16385,36033],[16386,36106],[16387,36179]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "wide-no-rows"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-wide-left' AND generation=50000) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='causal-wide-right' AND generation=50000) AS r ON l.event_id=r.base_event LIMIT 0"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "wide-offset-beyond"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-wide-left' AND generation=50000) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='causal-wide-right' AND generation=50000) AS r ON l.event_id=r.base_event LIMIT 5 OFFSET 2147483647"، "{^columns^:[^left_event_id^,^right_event_id^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "invalid-right-key"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-left' AND generation=2147483647) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='causal-invalid-key' AND generation=2) AS r ON l.event_id=r.base_event LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "invalid-right-key-count"، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-left' AND generation=2147483647) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='causal-invalid-key' AND generation=2) AS r ON l.event_id=r.base_event LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "invalid-left-key"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-invalid-key' AND generation=2) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='causal-right' AND generation=2147483647) AS r ON l.base_event=r.event_id"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "late-worker-failure"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-left' AND generation=2147483647) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='fail-second' AND generation=1) AS r ON l.event_id=r.base_event LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "late-duplicate"، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='causal-wide-left' AND generation=50000) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='wide-bad-last' AND generation=30000) AS r ON l.event_id=r.base_event LIMIT 0"، -1)
+    اجعل تقرير = "PASS causal radix join (24 accept, 17 refuse)"
+    اكتب(1، تقرير، حجم(تقرير))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
