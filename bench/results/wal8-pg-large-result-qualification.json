@@ -1,0 +1,610 @@
+{
+  "scope": "Native large scalar Simple Query only; extended/prepared and compound values not expanded. Bounded input/window/row and sealed complete private output before final authorization; no production qualification.",
+  "base_commit": "0c4c1ba72723cd34b3f95ebf364af9e106661773",
+  "sources_sha256": {
+    "خادم_PostgreSQL_محلي.burhan": "3e537e43c1594bd1af27d7704d913e0bb9cff662e45d7fa76bbe035fafbda007",
+    "tests/رد-PostgreSQL-كبير-P4.burhan": "03e4dff8617acd90703b701e0b7588d23b8aa0f866a2a1ac96626415a7d35547",
+    "tests/عامل-رد-PostgreSQL-كبير-معطوب.burhan": "b60b33bb7b5113deb50c123709d8144d955422f2fb027f69696bf4164d3ae380"
+  },
+  "binaries": {
+    "pg-rel-fast-v1": {
+      "sha256": "cc6870956fc66ac526e5033326aeb27234be3b56a7fd8190c102e0044c41efb6",
+      "bytes": 139604
+    },
+    "pg-large-result-bridge-v1": {
+      "sha256": "2084b82e06d42fe682fa77f8e50f4465cbb2d9c016478b28f452ddefc940d154",
+      "bytes": 154606
+    },
+    "pg-large-result-bridge-pause": {
+      "sha256": "eed25b134fcd58fdbbb5ee79be3c5704499a484f55f621683c29beac85e87a9f",
+      "bytes": 155164
+    },
+    "pg-large-result-native-v2": {
+      "sha256": "955a4ef687cfd56be0afe3e2c010b323105c5d3c7f7e12d97ce99935bf089682",
+      "bytes": 156107
+    },
+    "pg-large-malformed-worker": {
+      "sha256": "678ab92ec402d7e9a7219c40eacbed698c33ec925e7fb1cd35b17cb5dfd59e6f",
+      "bytes": 5617
+    },
+    "sql-text-group-compact-v1": {
+      "sha256": "15c8c47223079af01f5ab72ea72e99360aa332414ab0db8453f56933ccaae243",
+      "bytes": 301053
+    },
+    "index-summary-budget-v2": {
+      "sha256": "07da12be3834c1ef18a9d9d7ac24169b0924c506f019c2a438c1db733482c058",
+      "bytes": 271693
+    },
+    "radix-prefix-v1": {
+      "sha256": "3fa7563d310c04735edc8cc93f030ab28d0a02854f0e613c15406aab6f0201e0",
+      "bytes": 54299
+    },
+    "bucket": {
+      "sha256": "3413117c27cbc8d46defdb9cf4ec2cdd3691d4b458a5dcdc0d75b3081cd75289",
+      "bytes": 344356
+    },
+    "converter": {
+      "sha256": "10b266f1aaf1a8127d0e6f16a0ca2e812f0d07f317d6f2b87b750ab838c4d347",
+      "bytes": 176555
+    },
+    "packer-summary-final": {
+      "sha256": "858dbeb3d11e3e389bdef70e2afcd30f645692944a606a6214ab82f5424b604b",
+      "bytes": 155265
+    }
+  },
+  "budgets": {
+    "old_json": 65536,
+    "old_wire": 262144,
+    "old_converter_rows": 1024,
+    "new_json": 67108864,
+    "new_wire": 134217728,
+    "new_row_frame": 262144,
+    "new_read_window": 65536,
+    "columns": 64,
+    "signed_recheck_threshold": 65536,
+    "seal_flags": 15
+  },
+  "differential": [
+    {
+      "name": "empty",
+      "typed": false,
+      "json_bytes": 107,
+      "accepted": true,
+      "wire_bytes": 46,
+      "wire_sha256": "f91c57161b04ba0fd0c5772248ab16e448d7f96aad96bce2a72d5292d4d7e494"
+    },
+    {
+      "name": "empty",
+      "typed": true,
+      "json_bytes": 107,
+      "accepted": true,
+      "wire_bytes": 46,
+      "wire_sha256": "f91c57161b04ba0fd0c5772248ab16e448d7f96aad96bce2a72d5292d4d7e494"
+    },
+    {
+      "name": "unicode",
+      "typed": false,
+      "json_bytes": 285,
+      "accepted": true,
+      "wire_bytes": 281,
+      "wire_sha256": "db7557964e9605f83c3eb66e07d93b71e88b3b40c0b1f4942877b0e9c00710ad"
+    },
+    {
+      "name": "unicode",
+      "typed": true,
+      "json_bytes": 285,
+      "accepted": true,
+      "wire_bytes": 271,
+      "wire_sha256": "0d4074d40161fc131e689f309a40cd9752b6f805234f3340ef41dd247ce17422"
+    },
+    {
+      "name": "wide4097",
+      "typed": false,
+      "json_bytes": 104430,
+      "accepted": true,
+      "wire_bytes": 153569,
+      "wire_sha256": "6f4de1f65a5805488cf5a80092f70b8ded670039f01388024586a4236326436e"
+    },
+    {
+      "name": "wide4097",
+      "typed": true,
+      "json_bytes": 104430,
+      "accepted": true,
+      "wire_bytes": 153569,
+      "wire_sha256": "d6252e597c4f5774c0032e18abbce7ceb2c522a9b67441c3145247e20d2f45e9"
+    },
+    {
+      "name": "wide8193",
+      "typed": false,
+      "json_bytes": 210926,
+      "accepted": true,
+      "wire_bytes": 309217,
+      "wire_sha256": "bf876b539720c2fa8fdfd110fbba047ce97325be040e1216db4d353522d445e6"
+    },
+    {
+      "name": "wide8193",
+      "typed": true,
+      "json_bytes": 210926,
+      "accepted": true,
+      "wire_bytes": 309217,
+      "wire_sha256": "7d40052a752a6260a2613c5fff13847ece32de72713966f2f6aeeb7dddb3103b"
+    },
+    {
+      "name": "wide-64-cols",
+      "typed": false,
+      "json_bytes": 56513,
+      "accepted": true,
+      "wire_bytes": 69883,
+      "wire_sha256": "842d6aef66982f95a2d71cc71ad3288c02a85fcd11a0d64a63d47b3df9c0ecc9"
+    },
+    {
+      "name": "wide-64-cols",
+      "typed": true,
+      "json_bytes": 56513,
+      "accepted": true,
+      "wire_bytes": 69883,
+      "wire_sha256": "842d6aef66982f95a2d71cc71ad3288c02a85fcd11a0d64a63d47b3df9c0ecc9"
+    },
+    {
+      "name": "large-cell",
+      "typed": false,
+      "json_bytes": 262111,
+      "accepted": true,
+      "wire_bytes": 262057,
+      "wire_sha256": "1ed42fc182e375197d187aa9696e7dc12a5add3c0da73983de7343b69142b913"
+    },
+    {
+      "name": "large-cell",
+      "typed": true,
+      "json_bytes": 262111,
+      "accepted": true,
+      "wire_bytes": 262057,
+      "wire_sha256": "1ed42fc182e375197d187aa9696e7dc12a5add3c0da73983de7343b69142b913"
+    },
+    {
+      "name": "boundary-65535",
+      "typed": false,
+      "json_bytes": 65535,
+      "accepted": true,
+      "wire_bytes": 65481,
+      "wire_sha256": "726528e59021498d3ae9fb98203145cb3dd53e9ccfb8983ccadba74c6f5bd78d"
+    },
+    {
+      "name": "boundary-65536",
+      "typed": false,
+      "json_bytes": 65536,
+      "accepted": true,
+      "wire_bytes": 65482,
+      "wire_sha256": "e4fa1553ed6d4b99d63a9c148a2cbf11ee841a73153e247768066552030a9159"
+    },
+    {
+      "name": "boundary-65537",
+      "typed": false,
+      "json_bytes": 65537,
+      "accepted": true,
+      "wire_bytes": 65483,
+      "wire_sha256": "ebd03586f979ad2fe4740fecaf5550e308c569ab96bc8e906a35c54642bb4399"
+    },
+    {
+      "name": "boundary-131073",
+      "typed": false,
+      "json_bytes": 131073,
+      "accepted": true,
+      "wire_bytes": 131019,
+      "wire_sha256": "a6f884193350edd0865c96136ee83c0e077382d066ac10ebc82f9a85dfcacf4a"
+    },
+    {
+      "name": "late-width",
+      "typed": false,
+      "json_bytes": 72902,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "late-typed",
+      "typed": true,
+      "json_bytes": 72907,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "wrong-head",
+      "typed": false,
+      "json_bytes": 72894,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "suffix",
+      "typed": false,
+      "json_bytes": 72896,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "truncated",
+      "typed": false,
+      "json_bytes": 72889,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "raw-nul",
+      "typed": false,
+      "json_bytes": 72895,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "escape-nul",
+      "typed": false,
+      "json_bytes": 72900,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "bad-surrogate",
+      "typed": false,
+      "json_bytes": 72900,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "overlong-utf8",
+      "typed": false,
+      "json_bytes": 72896,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "bad-escape",
+      "typed": false,
+      "json_bytes": 72896,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "compound-cell",
+      "typed": false,
+      "json_bytes": 72906,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "malformed-number",
+      "typed": false,
+      "json_bytes": 72895,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "negative-number",
+      "typed": false,
+      "json_bytes": 72892,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "overflow-number",
+      "typed": false,
+      "json_bytes": 72909,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "typed-bool",
+      "typed": true,
+      "json_bytes": 121,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "typed-decimal",
+      "typed": true,
+      "json_bytes": 120,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "too-wide-cell",
+      "typed": false,
+      "json_bytes": 262255,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "too-wide-columns",
+      "typed": false,
+      "json_bytes": 358,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "no-columns",
+      "typed": false,
+      "json_bytes": 99,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "duplicate-head",
+      "typed": false,
+      "json_bytes": 72968,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    }
+  ],
+  "independent_wire_refusals": [
+    {
+      "name": "valid",
+      "wire_bytes": 98364,
+      "accepted": true,
+      "sha256": "8d15acd8b13225dfb44804f769bf6d5c69c7b1c10729eb6c15fa0356d24b77cd"
+    },
+    {
+      "name": "late-count",
+      "wire_bytes": 98364,
+      "accepted": false,
+      "sha256": "69f2f3a08eadc1ceff96e87cd1cc6389d4cc6201b255725a1726cbe52280bce5"
+    },
+    {
+      "name": "late-truncated",
+      "wire_bytes": 98363,
+      "accepted": false,
+      "sha256": "c705e263a661b7dc64b3997688d5199494d8419204961114696cdfcd96de4c34"
+    },
+    {
+      "name": "late-width",
+      "wire_bytes": 98364,
+      "accepted": false,
+      "sha256": "321ba1480f40f3c99a1e9c43f8edfbd8b43cf1aa4c4857054b57754e5a0fd584"
+    },
+    {
+      "name": "late-length",
+      "wire_bytes": 98364,
+      "accepted": false,
+      "sha256": "475d9973216752c3ee12e27bebb5dec29b4fcc15a05e75c57dab24cf7cb81c31"
+    },
+    {
+      "name": "late-negative-length",
+      "wire_bytes": 98363,
+      "accepted": false,
+      "sha256": "4c3ceec41a16d3488778f8724224efd73d34a552321972c438787917d83c24bc"
+    },
+    {
+      "name": "late-extra-data",
+      "wire_bytes": 98376,
+      "accepted": false,
+      "sha256": "e7f536e2b6dfe48d3d3fd6c4118c963e32a8a4db65f32460c36afcabb4352574"
+    },
+    {
+      "name": "late-second-description",
+      "wire_bytes": 98383,
+      "accepted": false,
+      "sha256": "6ad5dcd43a2b1a1fd88f87330c927d2ce6aa6f921bf0f8f31e8c0a912f266ac2"
+    },
+    {
+      "name": "late-command",
+      "wire_bytes": 98352,
+      "accepted": false,
+      "sha256": "96a180c738c5c01b91668ae04b4438c1335c56876b712b31fc47cc6c6176c992"
+    },
+    {
+      "name": "missing-command",
+      "wire_bytes": 98347,
+      "accepted": false,
+      "sha256": "6ca763a062e5b0c4ac23ded3f7576790885a73f3472f56e42a3f2b88b9a1b358"
+    },
+    {
+      "name": "late-row-tail",
+      "wire_bytes": 98365,
+      "accepted": false,
+      "sha256": "aebb013cc07819b2d6707ccb5bb64caf32eb5720aadedc12d37235cd526a4bb7"
+    }
+  ],
+  "actual_native_wire_conversion": [
+    {
+      "fixture": "fixture-text-group-hash-wide",
+      "mode": "نص",
+      "head": "046e76d6d585006ae59a4f078a659315ddf3b783317c3895895f5b45635395d7",
+      "rows": 4097,
+      "json_bytes": 101444,
+      "wire_bytes": 150583,
+      "wire_sha256": "3b9897052c608f3b70fec4e6e0b5046fa2d6999617c8347fa4e9ca25a9cc1672",
+      "client_bytes": 84927,
+      "client_sha256": "23b86eec29f55424842e6ec6343348a86da25362c8e20d8e3f30757cf1e034e9"
+    },
+    {
+      "fixture": "fixture-text-group-hash-wide",
+      "mode": "أنواع",
+      "head": "046e76d6d585006ae59a4f078a659315ddf3b783317c3895895f5b45635395d7",
+      "rows": 4097,
+      "json_bytes": 101444,
+      "wire_bytes": 150583,
+      "wire_sha256": "e4867885abef4ebc7a3e298283dfa4a7693d88c86ae5f16c7fe4d1f39637a438",
+      "client_bytes": 84927,
+      "client_sha256": "23b86eec29f55424842e6ec6343348a86da25362c8e20d8e3f30757cf1e034e9"
+    },
+    {
+      "fixture": "fixture-text-group-adaptive-wide",
+      "mode": "نص",
+      "head": "5df9688269bd8adac7c9835fb9a99da520749a2e570e8a455e50f0a7d1af158c",
+      "rows": 8193,
+      "json_bytes": 204988,
+      "wire_bytes": 303279,
+      "wire_sha256": "528fe58e25d206a1bc4d26a071b912779e4d1a479c67429a0755621ec8ffb7c3",
+      "client_bytes": 172087,
+      "client_sha256": "e21549e0dd9dc3c6b88f8257d35fa860b6798a4267f16f75246ef9c1f96ade7c"
+    },
+    {
+      "fixture": "fixture-text-group-adaptive-wide",
+      "mode": "أنواع",
+      "head": "5df9688269bd8adac7c9835fb9a99da520749a2e570e8a455e50f0a7d1af158c",
+      "rows": 8193,
+      "json_bytes": 204988,
+      "wire_bytes": 303279,
+      "wire_sha256": "85773c97c542e742b446d0299dff800d2aa19324717f0606a4d46cfb0652c29f",
+      "client_bytes": 172087,
+      "client_sha256": "e21549e0dd9dc3c6b88f8257d35fa860b6798a4267f16f75246ef9c1f96ade7c"
+    },
+    {
+      "fixture": "fixture-summary-multiwindow",
+      "mode": "نص",
+      "head": "5d65a7385950a8ff9a96fb6cd28079e48942cd0b4edb76a1d4cbc0f6286e276c",
+      "rows": 24576,
+      "json_bytes": 1340698,
+      "wire_bytes": 1586434,
+      "wire_sha256": "f599f7bae32170ba7298b594a030dd8d33316b843a20d8c642a0f8b369f213de",
+      "client_bytes": 1193118,
+      "client_sha256": "63855359dc33b32a18d5d95cde1dfdebfd5496c85ca2b1c461afaee1fa35dcef"
+    },
+    {
+      "fixture": "fixture-summary-multiwindow",
+      "mode": "أنواع",
+      "head": "5d65a7385950a8ff9a96fb6cd28079e48942cd0b4edb76a1d4cbc0f6286e276c",
+      "rows": 24576,
+      "json_bytes": 1340698,
+      "wire_bytes": 1586434,
+      "wire_sha256": "ee51fd049d1c25c4b183f112765661cdfdac35f9c380054b2f9d2283c9066002",
+      "client_bytes": 1193118,
+      "client_sha256": "63855359dc33b32a18d5d95cde1dfdebfd5496c85ca2b1c461afaee1fa35dcef"
+    }
+  ],
+  "actual_client_results": {
+    "grouped": [
+      "REAL_PSQL_LARGE_PASS wide burhan 4097",
+      "REAL_PSQL_LARGE_PASS wide burhan_typed 4097",
+      "REAL_PGX_SIMPLE_LARGE_PASS wide 4097",
+      "SMALL_EXTENDED_UNCHANGED wide",
+      "REAL_PSQL_LARGE_PASS spill burhan 8193",
+      "REAL_PSQL_LARGE_PASS spill burhan_typed 8193",
+      "REAL_PGX_SIMPLE_LARGE_PASS spill 8193",
+      "SMALL_EXTENDED_UNCHANGED spill",
+      "REAL_LARGE_GUEST_DONE"
+    ],
+    "dense": [
+      "REAL_PSQL_LARGE_PASS dense burhan 24576",
+      "REAL_PSQL_LARGE_PASS dense burhan_typed 24576",
+      "REAL_PGX_SIMPLE_LARGE_PASS dense 24576",
+      "SMALL_EXTENDED_UNCHANGED dense",
+      "REAL_LARGE_GUEST_DONE"
+    ],
+    "signed": [
+      "REAL_SIGNED_TYPED_PSQL_PASS",
+      "REAL_SIGNED_TEXT_GROUP_DISTINCT_EXACT_BYTES_PASS",
+      "REAL_SIGNED_TEXT_GROUP_BOUND_PASS",
+      "REAL_SIGNED_TEXT_GROUP_BIND_TAMPER_REFUSED",
+      "LARGE_WIRE_CAPABILITY_REVOKED_NO_ROWS",
+      "DISTINCT_RECOVERY_PARITY",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ],
+    "test_only_revocation_after_seal": [
+      "REAL_SIGNED_TYPED_PSQL_PASS",
+      "REAL_SIGNED_TEXT_GROUP_DISTINCT_EXACT_BYTES_PASS",
+      "REAL_SIGNED_TEXT_GROUP_BOUND_PASS",
+      "REAL_SIGNED_TEXT_GROUP_BIND_TAMPER_REFUSED",
+      "AFTER_SEALED_LARGE_WIRE_BEFORE_FINAL_AUTH",
+      "LARGE_WIRE_CAPABILITY_REVOKED_AFTER_SEAL_NO_ROWS",
+      "DISTINCT_RECOVERY_PARITY",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ],
+    "malformed_late_and_recovery": [
+      "LATE_JSON_REJECTED_NO_ROWS width",
+      "LISTENER_RECOVERY width",
+      "LATE_JSON_REJECTED_NO_ROWS nul",
+      "LISTENER_RECOVERY nul",
+      "LATE_JSON_REJECTED_NO_ROWS truncate",
+      "LISTENER_RECOVERY truncate",
+      "MALFORMED_GUEST_DONE"
+    ],
+    "small_regressions": {
+      "pg-large-pg-decimal-unsigned-regression.log": [
+        "PASS typed int8 bool NULL, stable metadata, binary and mixed formats, suspended rows, empty and legacy isolation",
+        "NATIVE_TYPED_PASS",
+        "PASS extended transaction Parse/Bind/Describe/Execute, NoData, 22 resumed rows, abort and prepared recovery",
+        "LEGACY_EXTENDED_TX_PASS",
+        "REAL_PSQL_TX_PASS",
+        "REAL_PGBENCH_READONLY_TX_PASS=simple",
+        "REAL_PGBENCH_READONLY_TX_PASS=extended",
+        "REAL_PGBENCH_READONLY_TX_PASS=prepared",
+        "PASS comment-only ping and strict non-empty rejection",
+        "PASS PostgreSQL extended native bind, injection, Sync recovery",
+        "PASS statement metadata, explicit OIDs and cached portal equivalence",
+        "PASS binary text int4 int8 bool, mixed result formats, safe recovery",
+        "PASS independent named portals, cached values, mixed formats, lifecycle",
+        "PASS 44 interleaved rows, exact boundary, empty, close and Sync suspension",
+        "PASS eight named statements, reuse, duplicate and capacity rejection",
+        "PASS named statement and live portal session isolation",
+        "PASS PostgreSQL wire malformed frames and recovery",
+        "EXISTING_NATIVE_WIRE_PASS",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ],
+      "pg-large-pg-decimal-unsigned-wire-final.log": [
+        "PASS AVG OID1700 exact text/binary scale16, two portals",
+        "UNSIGNED_DECIMAL_NATIVE_BINARY_PARITY",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ],
+      "pg-large-pg-auth-cancel-unsigned-regression.log": [
+        "PASS cancel wrong key/PID, fragmented simple and extended 57014, aborted transaction, idle/cross-session stale denial, queued connection",
+        "NATIVE_CANCEL_PASS",
+        "REAL_LIBPQ_CANCEL_PASS",
+        "REAL_LIBPQ_RECOVERY",
+        "PASS extended transaction Parse/Bind/Describe/Execute, NoData, 22 resumed rows, abort and prepared recovery",
+        "PASS comment-only ping and strict non-empty rejection",
+        "PASS PostgreSQL extended native bind, injection, Sync recovery",
+        "PASS statement metadata, explicit OIDs and cached portal equivalence",
+        "PASS binary text int4 int8 bool, mixed result formats, safe recovery",
+        "PASS independent named portals, cached values, mixed formats, lifecycle",
+        "PASS 44 interleaved rows, exact boundary, empty, close and Sync suspension",
+        "PASS eight named statements, reuse, duplicate and capacity rejection",
+        "PASS named statement and live portal session isolation",
+        "PASS PostgreSQL wire malformed frames and recovery",
+        "EXISTING_NATIVE_WIRE_PASS",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    }
+  },
+  "log_sha256": {
+    "pg-large-result-diff.log": "19f5a8490aad65467eaa9644c1eb76826b1669650365244a0b80389102efebf7",
+    "pg-large-result-wire-refusals.log": "657ab4ecd41652c6e4bac57939d641a9feba012de4111f0a1d015c1568a7cf26",
+    "pg-large-result-real-drivers-v1.log": "411e3f5d2ff7458aa522720055de4d0af8abddddc00ab755922ccbf3fc7f26c4",
+    "pg-large-result-dense-real.log": "dd6ee488ce498415b8d6fc90e0e3cda81a6c12a8b281c24a9a2612624c00ad35",
+    "pg-large-result-signed-real.log": "8be568148e32760f0dc570530a9dfd418facd72a6ed9faa80daa9e369273da95",
+    "pg-large-result-signed-pause.log": "c9b3cd5d5718de125093acb08419e114ecf96b43ac96eda20d1a0a68001cc0f3",
+    "pg-large-result-malformed.log": "3a56186027cc2261c09c06aa23218e7bba588b4e8f04e3463528a0cf09ac609d",
+    "pg-large-pg-decimal-unsigned-regression.log": "c6849821ca2e1dbe300929f68aa50bb11ec07744a6e781f93dedd77b73da5480",
+    "pg-large-pg-decimal-unsigned-wire-final.log": "09becf35c7f12f2bfadf1b820137627a0b960ec789e43c06c832e37cf43a8b07",
+    "pg-large-pg-auth-cancel-unsigned-regression.log": "dad39c706a8b2d08cd6ae5349db56a4349332b7b7a93b0f4b053766dcc529c97"
+  },
+  "limitations": [
+    "Old bridge rejected complete wide responses: no baseline throughput for equivalent full result. New local simple-query text/typed only; large extended portals and nested values still bounded/refused.",
+    "Anonymous sealed output is staged in memory backed memfd, not an unlimited resource. Explicit response and single frame quotas remain.",
+    "Signed revocation before full release returns no rows; during transmission it stops before the next complete-frame batch, already released data cannot be recalled.",
+    "Real psql 17.12 and pgx/usql in a local QEMU guest only. No service deployment or production claim."
+  ]
+}
