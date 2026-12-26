@@ -1,0 +1,131 @@
+{
+  "scope": "opt-in unsigned local burhan_typed int8/bool/text results; default text and signed local database unchanged; no TCP or write deployment",
+  "base_commit": "02aa1c0a741c7256937bdd2ef9779de9e92bc797",
+  "server": {
+    "source_sha256": "95770bc257ba9f983fc30e9e39c8022707721a6f1a6973bca95892a33610fea2",
+    "elf_sha256": "faedf07385bac66e4f19fd9fc5d208c849c56dafd9372d27c6b8c03d0fae530b",
+    "code_bytes": 92663
+  },
+  "native_wire": {
+    "source_sha256": "2a5c4af9ac9aec6158d8437c7e17c16844b74ce4e9d6a40cb0993f2d5f4fbf85",
+    "elf_sha256": "ff59de98306f9d7c5fef46bb461c9c70c12c71c2675114f42609e769e938881d",
+    "asserts": [
+      "typed OIDs 20,16,25 and correct typlen",
+      "text, all-binary, mixed result formats",
+      "stable statement and portal metadata",
+      "binary big-endian int8, bool binary/text, NULL",
+      "suspended 3 rows and empty result metadata",
+      "legacy session isolated OID25"
+    ],
+    "legacy_regressions": [
+      "PASS typed int8 bool NULL, stable metadata, binary and mixed formats, suspended rows, empty and legacy isolation",
+      "PASS extended transaction Parse/Bind/Describe/Execute, NoData, 22 resumed rows, abort and prepared recovery",
+      "PASS comment-only ping and strict non-empty rejection",
+      "PASS PostgreSQL extended native bind, injection, Sync recovery",
+      "PASS statement metadata, explicit OIDs and cached portal equivalence",
+      "PASS binary text int4 int8 bool, mixed result formats, safe recovery",
+      "PASS independent named portals, cached values, mixed formats, lifecycle",
+      "PASS 44 interleaved rows, exact boundary, empty, close and Sync suspension",
+      "PASS eight named statements, reuse, duplicate and capacity rejection",
+      "PASS named statement and live portal session isolation",
+      "PASS PostgreSQL wire malformed frames and recovery"
+    ]
+  },
+  "native_transform": {
+    "source_sha256": "55b1428a7d41c1b7ab0efbddff15af660072ea3ecc3218517ef2f18d885bbdde",
+    "elf_sha256": "13f074acca1476ab5b028c2d7b97f6cfb6d705539adfa6004a23d52c0e5e0419",
+    "cases": 16,
+    "result": "PASS typed result native int8 bounds, bool, NULL, malformed row and overflow refusal (16 cases)"
+  },
+  "guest_unsigned": {
+    "sha256": "24b89cfef393f2265b7f023e9bfab82ada6696cfb24763f1470f46123cb39950",
+    "markers": [
+      "NATIVE_TYPED_PASS",
+      "LEGACY_EXTENDED_TX_PASS",
+      "REAL_PSQL_TX_PASS",
+      "REAL_PGBENCH_READONLY_TX_PASS=simple",
+      "REAL_PGBENCH_READONLY_TX_PASS=extended",
+      "REAL_PGBENCH_READONLY_TX_PASS=prepared",
+      "EXISTING_NATIVE_WIRE_PASS",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ],
+    "fixture_head_sha256": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+    "real_psql_17_12": true,
+    "pgbench_version": "17.12",
+    "pgbench": {
+      "simple": {
+        "transactions": 5,
+        "failed": 0,
+        "latency_average_ms": 720.473,
+        "tps_without_connection": 1.387976
+      },
+      "extended": {
+        "transactions": 5,
+        "failed": 0,
+        "latency_average_ms": 753.688,
+        "tps_without_connection": 1.326809
+      },
+      "prepared": {
+        "transactions": 5,
+        "failed": 0,
+        "latency_average_ms": 742.281,
+        "tps_without_connection": 1.347198
+      }
+    },
+    "local_serial_functional_load_not_TPC_or_speed_comparison": true
+  },
+  "real_pg_clients_64bit": {
+    "guest_log_sha256": "042f345632e6668e3169d8ab2bdc9695ac4a8f1657f9938221deba63bac124f6",
+    "fixture_head_sha256": "0545143117a2b78d5ddb585c9a5c4d083f722a098ff04189868d28a0964893e0",
+    "real_psql_version": "17.12",
+    "real_usql_pgx_version": "0.21.4",
+    "costs_exact": 4294967294,
+    "bool_psql": "t",
+    "bool_usql_pgx": "true",
+    "head_unchanged": true
+  },
+  "signed_qemu_regression": {
+    "read": {
+      "sha256": "f84ef279373a931ba556989a78c2d4113c4a770c78375ff03b408b5525e032c6",
+      "markers": [
+        "PINNED_PACKAGE_ACTIVATED",
+        "SIGNED_BATCH_FULL_PG_HTTP_PARITY",
+        "SIGNED_TYPED_MODE_NO_DOWNGRADE",
+        "SIGNED_TRANSACTION_CONTROL_NO_BYPASS",
+        "SIGNED_EXTENDED_TRANSACTION_CONTROL_NO_BYPASS",
+        "SIGNED_BATCH_DENSE_MEMBERSHIP_PARITY",
+        "SIGNED_BATCH_BOUND_TEMPLATE_PARITY",
+        "SIGNED_BATCH_SUBJECT_AND_SEED_TAMPER_REFUSED",
+        "SIGNED_BATCH_GLOBAL_ABSENCE_DENIED",
+        "BATCH_SECOND_ACTUAL_ENGINE_ENTERED",
+        "SIGNED_BATCH_INFLIGHT_REVOCATION_NO_PARTIAL",
+        "GUEST_DONE"
+      ]
+    },
+    "search": {
+      "sha256": "3ca8c0bc597e955988c7f280729df9e6598bab043f772344ed22707503226bc2",
+      "markers": [
+        "PINNED_PACKAGE_ACTIVATED",
+        "SIGNED_FRONTIER_64BIT_PARITY",
+        "SIGNED_FRONTIER_NULL_AND_BOUNDED_PARITY",
+        "SIGNED_PROOF_FRONTIER_ZERO_SUCCESS",
+        "SIGNED_PROOF_FRONTIER_PERMUTATION_AND_DUPLICATE_REFUSAL",
+        "SIGNED_FRONTIER_COST_TAMPER_REFUSED",
+        "SIGNED_FRONTIER_GUIDE_BUDGET_TAMPER_REFUSED",
+        "SIGNED_PROOF_FRONTIER_BUDGET_TAMPER_REFUSED",
+        "SIGNED_PROOF_FRONTIER_TARGET_TAMPER_REFUSED",
+        "SIGNED_PROOF_FRONTIER_TEMPLATE_AND_BOUND_PARITY",
+        "SIGNED_PROOF_FRONTIER_TRANSPORT_REVOCATION",
+        "REACH_ACTUAL_ENGINE_ENTERED",
+        "SIGNED_PROOF_FRONTIER_MIXED_PARITY_AND_RIGHT_INFLIGHT_DENIAL",
+        "GUEST_DONE"
+      ]
+    }
+  },
+  "limitations": [
+    "Only stable canonical column names on local unsigned typed database, nonnegative int8 bound, bool 0/1, text for decimal confidence/AVG and structured fields; no arbitrary SQL or numeric/jsonb binary.",
+    "No partial reply on rejected conversion; complete response limited 256 KiB. Signed database cannot downgrade to typed unsigned.",
+    "No independent host or production qualification."
+  ]
+}
