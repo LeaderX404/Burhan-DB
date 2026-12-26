@@ -1,0 +1,498 @@
+{
+  "base_commit": "c2d38fa9d85df43ccb5f81b1a7b9a9bb27757400",
+  "scope": "native Burhan HTTP SQL result budgets, local synthetic qualification; not production",
+  "source_sha256": {
+    "خادم_HTTP_محلي.burhan": "bb89db3b0c279556bef7e6428b8479ada7a997dc79b3509ca3dd4d431913ddd1",
+    "tests/رد-HTTP-كبير-P4.burhan": "d5c2f271f1668af0ce8388236f2d8f5dab6c0b553b46f69e514f962132610543",
+    "tests/عامل-رد-HTTP-كبير-P4.burhan": "b8066a5a16e8a74fe56470586377167263ba75a76189d5308b99561eae0f5d58"
+  },
+  "native_binaries_sha256": {
+    "http-budget-v1": "eaa5c6968f45c33d160cdc814b562c8db4512605e7cc9026cd2fd918272e8531",
+    "http-budget-native-final": "ab1151953cc0b52bcb4cf37a751bd9f6abf859968c73af3c7f298dbb3f3eed90",
+    "http-budget-worker": "eebbc046fa3ad2f124c39972ed5ccf89daf390b3f37cd8c23168f47db5d1720f"
+  },
+  "budgets_bytes": {
+    "raw": {
+      "default": 67108864,
+      "min": 65536,
+      "max": 536870912
+    },
+    "sealed_json": {
+      "default": 134217728,
+      "min": 65536,
+      "max": 1073741824
+    }
+  },
+  "native_configuration_tests": {
+    "passed": 15,
+    "configuration_refusals": [
+      {
+        "mode": 0,
+        "args": [
+          "ميزانية-نتائج",
+          "0",
+          "65536"
+        ],
+        "refused": true
+      },
+      {
+        "mode": 0,
+        "args": [
+          "ميزانية-نتائج",
+          "65536",
+          "1073741825"
+        ],
+        "refused": true
+      },
+      {
+        "mode": 0,
+        "args": [
+          "ميزانية-نتائج",
+          "65536",
+          "65536",
+          "extra"
+        ],
+        "refused": true
+      },
+      {
+        "mode": 1,
+        "args": [
+          "ميزانية-نتائج",
+          "0",
+          "65536"
+        ],
+        "refused": true
+      },
+      {
+        "mode": 1,
+        "args": [
+          "ميزانية-نتائج",
+          "65536",
+          "1073741825"
+        ],
+        "refused": true
+      },
+      {
+        "mode": 1,
+        "args": [
+          "ميزانية-نتائج",
+          "65536",
+          "65536",
+          "extra"
+        ],
+        "refused": true
+      },
+      {
+        "mode": 2,
+        "args": [
+          "ميزانية-نتائج",
+          "0",
+          "65536"
+        ],
+        "refused": true
+      },
+      {
+        "mode": 2,
+        "args": [
+          "ميزانية-نتائج",
+          "65536",
+          "1073741825"
+        ],
+        "refused": true
+      },
+      {
+        "mode": 2,
+        "args": [
+          "ميزانية-نتائج",
+          "65536",
+          "65536",
+          "extra"
+        ],
+        "refused": true
+      },
+      {
+        "mode": 2,
+        "valid_budget_resp_refused": true
+      },
+      {
+        "mode": 3,
+        "args": [
+          "ميزانية-نتائج",
+          "0",
+          "65536"
+        ],
+        "refused": true
+      },
+      {
+        "mode": 3,
+        "args": [
+          "ميزانية-نتائج",
+          "65536",
+          "1073741825"
+        ],
+        "refused": true
+      },
+      {
+        "mode": 3,
+        "args": [
+          "ميزانية-نتائج",
+          "65536",
+          "65536",
+          "extra"
+        ],
+        "refused": true
+      },
+      {
+        "mode": 3,
+        "valid_budget_invalid_auth_refused": true
+      },
+      {
+        "mode": 4,
+        "args": [
+          "ميزانية-نتائج",
+          "0",
+          "65536"
+        ],
+        "refused": true
+      },
+      {
+        "mode": 4,
+        "args": [
+          "ميزانية-نتائج",
+          "65536",
+          "1073741825"
+        ],
+        "refused": true
+      },
+      {
+        "mode": 4,
+        "args": [
+          "ميزانية-نتائج",
+          "65536",
+          "65536",
+          "extra"
+        ],
+        "refused": true
+      },
+      {
+        "mode": 4,
+        "valid_budget_invalid_auth_refused": true
+      },
+      {
+        "mode": 5,
+        "args": [
+          "ميزانية-نتائج",
+          "0",
+          "65536"
+        ],
+        "refused": true
+      },
+      {
+        "mode": 5,
+        "args": [
+          "ميزانية-نتائج",
+          "65536",
+          "1073741825"
+        ],
+        "refused": true
+      },
+      {
+        "mode": 5,
+        "args": [
+          "ميزانية-نتائج",
+          "65536",
+          "65536",
+          "extra"
+        ],
+        "refused": true
+      },
+      {
+        "mode": 5,
+        "valid_budget_invalid_auth_refused": true
+      },
+      {
+        "args": [
+          "ميزانية-نتائج"
+        ],
+        "refused": true
+      },
+      {
+        "args": [
+          "ميزانية-نتائج",
+          "65536"
+        ],
+        "refused": true
+      },
+      {
+        "args": [
+          "unknown",
+          "65536",
+          "65536"
+        ],
+        "refused": true
+      },
+      {
+        "args": [
+          "ميزانية-نتائج",
+          "65536",
+          "65536",
+          "ميزانية-نتائج",
+          "65536",
+          "65536"
+        ],
+        "refused": true
+      }
+    ]
+  },
+  "wal8_generated_fixture": {
+    "rows": 24576,
+    "root": "5d65a7385950a8ff9a96fb6cd28079e48942cd0b4edb76a1d4cbc0f6286e276c",
+    "raw_bytes": 1340698,
+    "canonical_bytes": 1340697,
+    "canonical_sha256": "d21b87d379ab94bf51165c13095284ab8b50496eee55452d4c3303e1af930cfb",
+    "direct_cases": [
+      {
+        "name": "default",
+        "limits": [],
+        "accepted": true
+      },
+      {
+        "name": "exact",
+        "limits": [
+          "1340698",
+          "1340697"
+        ],
+        "accepted": true
+      },
+      {
+        "name": "raw-minus-one",
+        "limits": [
+          "1340697",
+          "1340697"
+        ],
+        "accepted": false
+      },
+      {
+        "name": "canonical-minus-one",
+        "limits": [
+          "1340698",
+          "1340696"
+        ],
+        "accepted": false
+      },
+      {
+        "name": "max",
+        "limits": [
+          "536870912",
+          "1073741824"
+        ],
+        "accepted": true
+      },
+      {
+        "name": "min",
+        "limits": [
+          "65536",
+          "65536"
+        ],
+        "accepted": false
+      },
+      {
+        "name": "over-json",
+        "limits": [
+          "536870913",
+          "1073741824"
+        ],
+        "accepted": false
+      },
+      {
+        "name": "over-output",
+        "limits": [
+          "536870912",
+          "1073741825"
+        ],
+        "accepted": false
+      },
+      {
+        "name": "leading-zero",
+        "limits": [
+          "067108864",
+          "134217728"
+        ],
+        "accepted": false
+      },
+      {
+        "name": "signed-number",
+        "limits": [
+          "+65536",
+          "65536"
+        ],
+        "accepted": false
+      },
+      {
+        "name": "under-min",
+        "limits": [
+          "65535",
+          "65536"
+        ],
+        "accepted": false
+      },
+      {
+        "name": "huge-overflow",
+        "limits": [
+          "9999999999999999999",
+          "65536"
+        ],
+        "accepted": false
+      }
+    ],
+    "guest_log": [
+      "STARTUP_REFUSED 0",
+      "STARTUP_REFUSED 065536",
+      "STARTUP_REFUSED 65535",
+      "STARTUP_REFUSED 536870913",
+      "STARTUP_REFUSED 2147483648",
+      "STARTUP_REFUSED -65536",
+      "RESP_CONFIGURATION_REFUSED",
+      "REAL_RAW_MINUS_ONE_REFUSED",
+      "FD_BEFORE=4 FD_AFTER=4",
+      "REAL_CANONICAL_MINUS_ONE_REFUSED",
+      "FD_BEFORE=4 FD_AFTER=4",
+      "REAL_EXACT_BOTH_PASS",
+      "d21b87d379ab94bf51165c13095284ab8b50496eee55452d4c3303e1af930cfb  /tmp/reply",
+      "SQL_ONLY_PROOF_DISABLED",
+      "FD_BEFORE=4 FD_AFTER=4",
+      "0000000000000007",
+      "9289546f8e1592c4a678c1a07617dbe3d7d7a4211c825ad7afbd81e312074090",
+      "REAL_SIGNED_EXACT_BOTH_PASS",
+      "d21b87d379ab94bf51165c13095284ab8b50496eee55452d4c3303e1af930cfb  /tmp/reply",
+      "0000000000000007",
+      "9289546f8e1592c4a678c1a07617dbe3d7d7a4211c825ad7afbd81e312074090",
+      "FD_BEFORE=4 FD_AFTER=4",
+      "REAL_BUDGET_GUEST_DONE",
+      "[  221.951726] reboot: Power down"
+    ]
+  },
+  "expansion_direct": {
+    "raw_bytes": 170105,
+    "canonical_bytes": 490105,
+    "sha256": "e5deaf95ec03c7c062add65d06b7171840f32510bea0f54f88db31e762260a43",
+    "cases": [
+      {
+        "name": "expanded-exact",
+        "limits": [
+          "170105",
+          "490105"
+        ],
+        "accepted": true
+      },
+      {
+        "name": "expanded-output-minus-one",
+        "limits": [
+          "170105",
+          "490104"
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  "huge_direct": {
+    "bytes": 141003630,
+    "sha256": "e258d29e155a2113426935761a2ec1d6e863c934e0239d496226b587b4dc932d",
+    "cases": [
+      {
+        "name": "default",
+        "limits": [],
+        "accepted": false,
+        "elapsed_s": 0.001
+      },
+      {
+        "name": "old-canonical",
+        "limits": [
+          "536870912",
+          "134217728"
+        ],
+        "accepted": false,
+        "elapsed_s": 8.165
+      },
+      {
+        "name": "exact",
+        "limits": [
+          "141003630",
+          "141003630"
+        ],
+        "accepted": true,
+        "elapsed_s": 26.919
+      },
+      {
+        "name": "higher",
+        "limits": [
+          "150000000",
+          "150000000"
+        ],
+        "accepted": true,
+        "elapsed_s": 40.323
+      }
+    ]
+  },
+  "default_regression": {
+    "guest_log": [
+      "HTTP_RESPONSE=SELECT large:200",
+      "4ab33656d243e4d236b0a6b0584fe2b439219857ae7a9acd1e5275eb91e79efc  /tmp/reply",
+      "HTTP_RESPONSE=SELECT malformed:500",
+      "HTTP_RESPONSE=SELECT small:200",
+      "HTTP_RESPONSE=SELECT large:200",
+      "FD_BEFORE=4 FD_AFTER=4",
+      "UNSIGNED_LARGE_PASS",
+      "0000000000000007",
+      "c36864e9a8fc7c06b849fef1e512c830185d5d9c812d87321b38c565d0c576c9",
+      "HTTP_RESPONSE=SELECT large:403",
+      "HTTP_RESPONSE=SELECT large:200",
+      "SIGNED_FULL_MATCH",
+      "HTTP_RESPONSE=SELECT malformed:500",
+      "REVOKED_STREAM_RC=18 HTTP_CODE=200 BYTES=131072",
+      "0000000000000008",
+      "2966d527d6b0cb6ff2a8349291f921a2dc94dbe9f12a40fa3c7de62a5ee069c1",
+      "HTTP_RESPONSE=SELECT small:200",
+      "HTTP_RESPONSE=SELECT large:403",
+      "FD_BEFORE=4 FD_AFTER=4",
+      "HTTP_LARGE_GUEST_DONE",
+      "[   97.309912] reboot: Power down"
+    ]
+  },
+  "huge_live_first_attempt": {
+    "accepted": false,
+    "log": [
+      "DEFAULT_RAW_CUT_BEFORE_WORKER_END",
+      "FD_BEFORE=4 FD_AFTER=4",
+      "FAIL=code-500",
+      "READY",
+      "HTTP_HUGE_WORKER_END[  147.705481] reboot: Power down"
+    ],
+    "note": "Configured request returned 500 after worker completion in concurrent QEMU lab; reason not proven."
+  },
+  "limitations": [
+    "No public network or production service.",
+    "No test of a full 512 MiB raw or 1 GiB sealed result.",
+    "Size and time quotas independent; existing execution deadlines, row, depth, columns, request, proof and RESP2 budgets unchanged."
+  ],
+  "huge_live_isolated_retry": {
+    "accepted": true,
+    "raw_bytes": 141003630,
+    "canonical_bytes": 141003630,
+    "configured_budgets": [
+      150000000,
+      150000000
+    ],
+    "sha256": "e258d29e155a2113426935761a2ec1d6e863c934e0239d496226b587b4dc932d",
+    "guest_memory_mib": 1024,
+    "guest_log": [
+      "DEFAULT_RAW_CUT_BEFORE_WORKER_END",
+      "FD_BEFORE=4 FD_AFTER=4",
+      "HUGE_CONFIGURED_HTTP_PASS",
+      "e258d29e155a2113426935761a2ec1d6e863c934e0239d496226b587b4dc932d  /tmp/reply",
+      "FD_BEFORE=4 FD_AFTER=4",
+      "HTTP_BUDGET_HUGE_GUEST_DONE",
+      "[  194.191991] reboot: Power down"
+    ]
+  }
+}
