@@ -1,0 +1,261 @@
+# تكافؤ وصف SQL بين المحرك السابق والمحرك المضغوط دون فتح السجل.
+دالة خدمة_آلة(رمز)
+    أرجع 0
+نهاية
+
+دالة حجم(أ)
+    اجعل ن = 0
+    طالما بايت(أ + ن) != 0
+        اجعل ن = ن + 1
+    نهاية
+    أرجع ن
+نهاية
+
+دالة ماثل(أ، ب، ن)
+    اجعل ف = 0
+    طالما ف < ن
+        إن بايت(أ + ف) != بايت(ب + ف)
+            أرجع 0
+        نهاية
+        اجعل ف = ف + 1
+    نهاية
+    أرجع 1
+نهاية
+
+دالة اكتب(واصف، أ، ن)
+    طالما ن > 0
+        اجعل ح = نداء(1، واصف، أ، ن)
+        إن ح == -4
+            تابع
+        نهاية
+        إن ح <= 0
+            نداء(60، 2، 0، 0)
+        نهاية
+        اجعل أ = أ + ح
+        اجعل ن = ن - ح
+    نهاية
+نهاية
+
+دالة اشترط(شرط، نصه)
+    إن ليس شرط
+        اكتب(2، نصه، حجم(نصه))
+        ضع_بايت(788529660، 10)
+        اكتب(2، 788529660، 1)
+        نداء(60، 1، 0، 0)
+    نهاية
+نهاية
+
+دالة مسار(قاعدة، اسم، خرج)
+    اجعل ن = حجم(قاعدة)
+    اشترط(ن + حجم(اسم) < 1023، "مسار اختبار طويل.")
+    انسخ(خرج، قاعدة، ن)
+    ضع_بايت(خرج + ن، 47)
+    انسخ(خرج + ن + 1، اسم، حجم(اسم) + 1)
+نهاية
+
+دالة عينة(مسار، نصه)
+    اجعل واصف = نداء(2، مسار، 193، 384)
+    اشترط(واصف >= 0، "تعذر إنشاء طلب الاختبار.")
+    اجعل ف = 0
+    طالما ف < حجم(نصه)
+        اجعل ح = بايت(نصه + ف)
+        إن ح == 94
+            اجعل ح = 34
+        وإلا إن ح == 124
+            اجعل ح = 92
+        وإلا إن ح == 126
+            اجعل ح = 10
+        نهاية
+        ضع_بايت(789577728 + ف، ح)
+        اجعل ف = ف + 1
+    نهاية
+    اكتب(واصف، 789577728، ف)
+    نداء(3، واصف، 0، 0)
+نهاية
+
+دالة محتوى(مسار، خرج)
+    اجعل واصف = نداء(2، مسار، 0، 0)
+    اشترط(واصف >= 0، "تعذر فتح سجل اختبار المعاملات.")
+    اجعل ن = 0
+    طالما ن < 65536
+        اجعل ح = نداء(0، واصف، خرج + ن، 65536 - ن)
+        إن ح == -4
+            تابع
+        نهاية
+        اشترط(ح >= 0، "تعذرت قراءة سجل اختبار المعاملات.")
+        إن ح == 0
+            نداء(3، واصف، 0، 0)
+            أرجع ن
+        نهاية
+        اجعل ن = ن + ح
+    نهاية
+    اشترط(0، "سجل اختبار أكبر من الحد.")
+    أرجع 0
+نهاية
+
+دالة نفذ_وصف(برنامج، طلب، رأس، توقيع، خرج، خطأ)
+    ضع(788530176، برنامج)
+    ضع(788530184، "--describe")
+    ضع(788530192، طلب)
+    ضع(788530200، رأس)
+    ضع(788530208، توقيع)
+    ضع(788530216، 0)
+    اجعل ابن = نداء(57، 0، 0، 0)
+    اشترط(ابن >= 0، "تعذر بدء الوصف.")
+    إن ابن == 0
+        اجعل أ = نداء(2، خرج، 577، 384)
+        اجعل ب = نداء(2، خطأ، 577، 384)
+        إن أ < 0 أو ب < 0 أو نداء(33، أ، 1، 0) < 0 أو نداء(33، ب، 2، 0) < 0
+            نداء(60، 126، 0، 0)
+        نهاية
+        نداء(3، أ، 0، 0)
+        نداء(3، ب، 0، 0)
+        نداء(59، برنامج، 788530176، 788529640)
+        نداء(60، 126، 0، 0)
+    نهاية
+    اجعل ح = -4
+    طالما ح == -4
+        اجعل ح = نداء_أربعة(61، ابن، 788529632، 0، 0)
+    نهاية
+    اشترط(ح == ابن، "تعذر انتظار الوصف.")
+    أرجع كلمة(788529632)
+نهاية
+
+دالة اختبر(وسائط، طلب، توقيع، نجاح)
+    مسار(كلمة(وسائط + 20)، "query.sql"، 788540000)
+    نداء(87، 788540000، 0، 0)
+    عينة(788540000، طلب)
+    اجعل ح = نفذ_وصف(كلمة(وسائط + 8)، 788540000، كلمة(وسائط + 16)، توقيع، "old.out"، "old.err")
+    اجعل ج = نفذ_وصف(كلمة(وسائط + 12)، 788540000، كلمة(وسائط + 16)، توقيع، "new.out"، "new.err")
+    اشترط((ح == 0) == نجاح و ح == ج، "حالة الوصف تغيرت.")
+    اجعل أ = محتوى("old.out"، 790000000)
+    اجعل ب = محتوى("new.out"، 790070000)
+    اشترط(أ == ب و ماثل(790000000، 790070000، أ)، "وصف الأعمدة تغير.")
+    اجعل أ = محتوى("old.err"، 790140000)
+    اجعل ب = محتوى("new.err"، 790210000)
+    اشترط(أ == ب و ماثل(790140000، 790210000، أ)، "تشخيص الوصف تغير.")
+نهاية
+
+دالة مدخل(وسائط)
+    اشترط(كلمة(وسائط) == 5، "استعمال: اختبار /قديم /جديد مرساة /مختبر")
+    اشترط(نداء(80، كلمة(وسائط + 20)، 0، 0) == 0، "تعذر دخول المختبر.")
+    اختبر(وسائط، "SELECT subject, state FROM decisions WHERE subject=$1 AND generation=$2"، "ti"، 1)
+    اختبر(وسائط، "SELECT subject, state FROM decisions WHERE subject=$1 AND generation=$2"، "t"، 0)
+    اختبر(وسائط، "SELECT_INVALID subject, state FROM decisions WHERE subject=$1 AND generation=$2"، "ti"، 0)
+    اختبر(وسائط، "SELECT subject, state FROM decisions WHERE subject=$1 AND generation=$2"، "ii"، 0)
+    اختبر(وسائط، "SELECT subject, state FROM decisions WHERE subject=$1 AND generation=$2"، "tt"، 0)
+    اختبر(وسائط، "SELECT event_id FROM proof_reachable WHERE subject=$1 AND generation=$2 AND seed=$3 AND direction=$4"، "tiit"، 1)
+    اختبر(وسائط، "SELECT event_id FROM proof_reachable WHERE subject=$1 AND generation=$2 AND seed=$3 AND direction=$4"، "tii"، 0)
+    اختبر(وسائط، "SELECT_INVALID event_id FROM proof_reachable WHERE subject=$1 AND generation=$2 AND seed=$3 AND direction=$4"، "tiit"، 0)
+    اختبر(وسائط، "SELECT event_id FROM proof_reachable WHERE subject=$1 AND generation=$2 AND seed=$3 AND direction=$4"، "iiit"، 0)
+    اختبر(وسائط، "SELECT event_id FROM proof_reachable WHERE subject=$1 AND generation=$2 AND seed=$3 AND direction=$4"، "tiii"، 0)
+    اختبر(وسائط، "SELECT event_id,depth,previous_event_id,edge_kinds FROM proof_path WHERE subject=$1 AND generation=$2 AND seed=$3 AND target=$4"، "tiii"، 1)
+    اختبر(وسائط، "SELECT event_id,depth,previous_event_id,edge_kinds FROM proof_path WHERE subject=$1 AND generation=$2 AND seed=$3 AND target=$4"، "tii"، 0)
+    اختبر(وسائط، "SELECT_INVALID event_id,depth,previous_event_id,edge_kinds FROM proof_path WHERE subject=$1 AND generation=$2 AND seed=$3 AND target=$4"، "tiii"، 0)
+    اختبر(وسائط، "SELECT event_id,depth,previous_event_id,edge_kinds FROM proof_path WHERE subject=$1 AND generation=$2 AND seed=$3 AND target=$4"، "iiii"، 0)
+    اختبر(وسائط، "SELECT event_id,depth,previous_event_id,edge_kinds FROM proof_path WHERE subject=$1 AND generation=$2 AND seed=$3 AND target=$4"، "tiit"، 0)
+    اختبر(وسائط، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject=$1 AND generation=$2 AND seed=$3 AND impact_kind=$4"، "tiit"، 1)
+    اختبر(وسائط، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject=$1 AND generation=$2 AND seed=$3 AND impact_kind=$4"، "tii"، 0)
+    اختبر(وسائط، "SELECT_INVALID event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject=$1 AND generation=$2 AND seed=$3 AND impact_kind=$4"، "tiit"، 0)
+    اختبر(وسائط، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject=$1 AND generation=$2 AND seed=$3 AND impact_kind=$4"، "iiit"، 0)
+    اختبر(وسائط، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject=$1 AND generation=$2 AND seed=$3 AND impact_kind=$4"، "tiii"، 0)
+    اختبر(وسائط، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject=$1 AND generation=$2 AND seed IN ($3,$4)"، "tiii"، 1)
+    اختبر(وسائط، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject=$1 AND generation=$2 AND seed IN ($3,$4)"، "tii"، 0)
+    اختبر(وسائط، "SELECT_INVALID original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject=$1 AND generation=$2 AND seed IN ($3,$4)"، "tiii"، 0)
+    اختبر(وسائط، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject=$1 AND generation=$2 AND seed IN ($3,$4)"، "iiii"، 0)
+    اختبر(وسائط، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject=$1 AND generation=$2 AND seed IN ($3,$4)"، "tiit"، 0)
+    اختبر(وسائط، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ($1,'a''b',$2) AND generation=$3 AND seed IN ($4,$5) LIMIT $6 OFFSET $7"، "ttiiiii"، 1)
+    اختبر(وسائط، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ($1,'a''b',$2) AND generation=$3 AND seed IN ($4,$5) LIMIT $6 OFFSET $7"، "ttiiii"، 0)
+    اختبر(وسائط، "SELECT_INVALID COUNT(*) FROM proof_withholding_batch WHERE subject IN ($1,'a''b',$2) AND generation=$3 AND seed IN ($4,$5) LIMIT $6 OFFSET $7"، "ttiiiii"، 0)
+    اختبر(وسائط، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ($1,'a''b',$2) AND generation=$3 AND seed IN ($4,$5) LIMIT $6 OFFSET $7"، "itiiiii"، 0)
+    اختبر(وسائط، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ($1,'a''b',$2) AND generation=$3 AND seed IN ($4,$5) LIMIT $6 OFFSET $7"، "ttiiiit"، 0)
+    اختبر(وسائط، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ($1,$2) AND generation=$3 AND seed IN ($4)"، "ttii"، 1)
+    اختبر(وسائط، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ($1,$2) AND generation=$3 AND seed IN ($4)"، "tti"، 0)
+    اختبر(وسائط، "SELECT_INVALID subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ($1,$2) AND generation=$3 AND seed IN ($4)"، "ttii"، 0)
+    اختبر(وسائط، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ($1,$2) AND generation=$3 AND seed IN ($4)"، "itii"، 0)
+    اختبر(وسائط، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ($1,$2) AND generation=$3 AND seed IN ($4)"، "ttit"، 0)
+    اختبر(وسائط، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject=$1 AND generation=$2 ORDER BY affected_support_count DESC LIMIT $3"، "tii"، 1)
+    اختبر(وسائط، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject=$1 AND generation=$2 ORDER BY affected_support_count DESC LIMIT $3"، "ti"، 0)
+    اختبر(وسائط، "SELECT_INVALID event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject=$1 AND generation=$2 ORDER BY affected_support_count DESC LIMIT $3"، "tii"، 0)
+    اختبر(وسائط، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject=$1 AND generation=$2 ORDER BY affected_support_count DESC LIMIT $3"، "iii"، 0)
+    اختبر(وسائط، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject=$1 AND generation=$2 ORDER BY affected_support_count DESC LIMIT $3"، "tit"، 0)
+    اختبر(وسائط، "SELECT target_count,covered_count,is_cut,inclusion_minimal,essential_seeds,redundant_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5)"، "titii"، 1)
+    اختبر(وسائط، "SELECT target_count,covered_count,is_cut,inclusion_minimal,essential_seeds,redundant_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5)"، "titi"، 0)
+    اختبر(وسائط، "SELECT_INVALID target_count,covered_count,is_cut,inclusion_minimal,essential_seeds,redundant_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5)"، "titii"، 0)
+    اختبر(وسائط، "SELECT target_count,covered_count,is_cut,inclusion_minimal,essential_seeds,redundant_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5)"، "iitii"، 0)
+    اختبر(وسائط، "SELECT target_count,covered_count,is_cut,inclusion_minimal,essential_seeds,redundant_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5)"، "titit"، 0)
+    اختبر(وسائط، "SELECT initial_count,kept_count,checks_used,status,is_cut,inclusion_minimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut_reduce WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5) AND max_checks=$6"، "titiii"، 1)
+    اختبر(وسائط، "SELECT initial_count,kept_count,checks_used,status,is_cut,inclusion_minimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut_reduce WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5) AND max_checks=$6"، "titii"، 0)
+    اختبر(وسائط، "SELECT_INVALID initial_count,kept_count,checks_used,status,is_cut,inclusion_minimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut_reduce WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5) AND max_checks=$6"، "titiii"، 0)
+    اختبر(وسائط، "SELECT initial_count,kept_count,checks_used,status,is_cut,inclusion_minimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut_reduce WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5) AND max_checks=$6"، "iitiii"، 0)
+    اختبر(وسائط، "SELECT initial_count,kept_count,checks_used,status,is_cut,inclusion_minimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut_reduce WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5) AND max_checks=$6"، "titiit"، 0)
+    اختبر(وسائط، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut_minimum WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5) AND max_checks=$6"، "titiii"، 1)
+    اختبر(وسائط، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut_minimum WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5) AND max_checks=$6"، "titii"، 0)
+    اختبر(وسائط، "SELECT_INVALID candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut_minimum WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5) AND max_checks=$6"، "titiii"، 0)
+    اختبر(وسائط، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut_minimum WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5) AND max_checks=$6"، "iitiii"، 0)
+    اختبر(وسائط، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut_minimum WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5) AND max_checks=$6"، "titiit"، 0)
+    اختبر(وسائط، "SELECT COUNT(*) FROM proof_cut_minimum_guided WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5) AND max_checks=$6 AND max_guides=$7"، "titiiii"، 1)
+    اختبر(وسائط، "SELECT COUNT(*) FROM proof_cut_minimum_guided WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5) AND max_checks=$6 AND max_guides=$7"، "titiii"، 0)
+    اختبر(وسائط، "SELECT_INVALID COUNT(*) FROM proof_cut_minimum_guided WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5) AND max_checks=$6 AND max_guides=$7"، "titiiii"، 0)
+    اختبر(وسائط، "SELECT COUNT(*) FROM proof_cut_minimum_guided WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5) AND max_checks=$6 AND max_guides=$7"، "iitiiii"، 0)
+    اختبر(وسائط، "SELECT COUNT(*) FROM proof_cut_minimum_guided WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5) AND max_checks=$6 AND max_guides=$7"، "titiiit"، 0)
+    اختبر(وسائط، "SELECT COUNT(*) FROM proof_cut_minimum_directed WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5) AND max_checks=$6 AND max_guides=$7"، "titiiii"، 1)
+    اختبر(وسائط، "SELECT COUNT(*) FROM proof_cut_minimum_directed WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5) AND max_checks=$6 AND max_guides=$7"، "titiii"، 0)
+    اختبر(وسائط، "SELECT_INVALID COUNT(*) FROM proof_cut_minimum_directed WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5) AND max_checks=$6 AND max_guides=$7"، "titiiii"، 0)
+    اختبر(وسائط، "SELECT COUNT(*) FROM proof_cut_minimum_directed WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5) AND max_checks=$6 AND max_guides=$7"، "iitiiii"، 0)
+    اختبر(وسائط، "SELECT COUNT(*) FROM proof_cut_minimum_directed WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND seed IN ($4,$5) AND max_checks=$6 AND max_guides=$7"، "titiiit"، 0)
+    اختبر(وسائط، "SELECT candidate_count,best_count,best_cost,lower_cost,upper_cost,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs FROM proof_cut_weighted WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND candidate IN (($4,$5),(7,1)) AND max_checks=$6 AND max_guides=$7"، "titiiii"، 1)
+    اختبر(وسائط، "SELECT candidate_count,best_count,best_cost,lower_cost,upper_cost,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs FROM proof_cut_weighted WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND candidate IN (($4,$5),(7,1)) AND max_checks=$6 AND max_guides=$7"، "titiii"، 0)
+    اختبر(وسائط، "SELECT_INVALID candidate_count,best_count,best_cost,lower_cost,upper_cost,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs FROM proof_cut_weighted WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND candidate IN (($4,$5),(7,1)) AND max_checks=$6 AND max_guides=$7"، "titiiii"، 0)
+    اختبر(وسائط، "SELECT candidate_count,best_count,best_cost,lower_cost,upper_cost,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs FROM proof_cut_weighted WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND candidate IN (($4,$5),(7,1)) AND max_checks=$6 AND max_guides=$7"، "iitiiii"، 0)
+    اختبر(وسائط، "SELECT candidate_count,best_count,best_cost,lower_cost,upper_cost,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs FROM proof_cut_weighted WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND candidate IN (($4,$5),(7,1)) AND max_checks=$6 AND max_guides=$7"، "titiiit"، 0)
+    اختبر(وسائط، "SELECT candidate_count,frontier_count,checks_used,status,frontier_complete,is_cut,lower_count,lower_cost,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs,uncovered_roots,frontier FROM proof_cut_frontier WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND candidate IN (($4,$5),(7,1)) AND max_checks=$6 AND max_guides=$7"، "titiiii"، 1)
+    اختبر(وسائط، "SELECT candidate_count,frontier_count,checks_used,status,frontier_complete,is_cut,lower_count,lower_cost,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs,uncovered_roots,frontier FROM proof_cut_frontier WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND candidate IN (($4,$5),(7,1)) AND max_checks=$6 AND max_guides=$7"، "titiii"، 0)
+    اختبر(وسائط، "SELECT_INVALID candidate_count,frontier_count,checks_used,status,frontier_complete,is_cut,lower_count,lower_cost,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs,uncovered_roots,frontier FROM proof_cut_frontier WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND candidate IN (($4,$5),(7,1)) AND max_checks=$6 AND max_guides=$7"، "titiiii"، 0)
+    اختبر(وسائط، "SELECT candidate_count,frontier_count,checks_used,status,frontier_complete,is_cut,lower_count,lower_cost,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs,uncovered_roots,frontier FROM proof_cut_frontier WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND candidate IN (($4,$5),(7,1)) AND max_checks=$6 AND max_guides=$7"، "iitiiii"، 0)
+    اختبر(وسائط، "SELECT candidate_count,frontier_count,checks_used,status,frontier_complete,is_cut,lower_count,lower_cost,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs,uncovered_roots,frontier FROM proof_cut_frontier WHERE subject=$1 AND generation=$2 AND cut_target=$3 AND candidate IN (($4,$5),(7,1)) AND max_checks=$6 AND max_guides=$7"، "titiiit"، 0)
+    اختبر(وسائط، "SELECT COUNT(*),MIN(event_id),MAX(event_id),SUM(event_id),AVG(event_id) FROM proof_events WHERE subject=$1 AND generation=$2 HAVING COUNT(*)>=$3 LIMIT $4"، "tiii"، 1)
+    اختبر(وسائط، "SELECT COUNT(*),MIN(event_id),MAX(event_id),SUM(event_id),AVG(event_id) FROM proof_events WHERE subject=$1 AND generation=$2 HAVING COUNT(*)>=$3 LIMIT $4"، "tii"، 0)
+    اختبر(وسائط، "SELECT_INVALID COUNT(*),MIN(event_id),MAX(event_id),SUM(event_id),AVG(event_id) FROM proof_events WHERE subject=$1 AND generation=$2 HAVING COUNT(*)>=$3 LIMIT $4"، "tiii"، 0)
+    اختبر(وسائط، "SELECT COUNT(*),MIN(event_id),MAX(event_id),SUM(event_id),AVG(event_id) FROM proof_events WHERE subject=$1 AND generation=$2 HAVING COUNT(*)>=$3 LIMIT $4"، "iiii"، 0)
+    اختبر(وسائط، "SELECT COUNT(*),MIN(event_id),MAX(event_id),SUM(event_id),AVG(event_id) FROM proof_events WHERE subject=$1 AND generation=$2 HAVING COUNT(*)>=$3 LIMIT $4"، "tiit"، 0)
+    اختبر(وسائط، "SELECT generation,event_version,state,confidence FROM decisions WHERE subject='موضوع-المفتاح-الساخن' AND generation=1;"، ""، 1)
+    اختبر(وسائط، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7 ORDER BY event_id ASC"، ""، 1)
+    اختبر(وسائط، "SELECT event_id,depth,previous_event_id,edge_kinds FROM proof_path WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=69 AND target=20 AND relation='derivation' AND direction='ancestors' ORDER BY depth ASC"، ""، 1)
+    اختبر(وسائط، "SELECT COUNT(*),SUM(event_id) FROM proof_events WHERE subject='other' AND generation=16"، ""، 1)
+    اختبر(وسائط، "SELECT initial_count,kept_count,checks_used,status,is_cut,inclusion_minimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut_reduce WHERE subject='اختبار-نتيجة' AND generation=8 AND cut_target='all' AND seed IN (7,9,11,14,15,20,69,72) AND max_checks=0"، ""، 1)
+    اختبر(وسائط، "SELECT kind,sign,count(*),sum(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 GROUP BY kind,sign ORDER BY kind,sign"، ""، 1)
+    اختبر(وسائط، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=8"، ""، 1)
+    اختبر(وسائط، "SELECT event_id,kind FROM proof_events WHERE subject='موضوع-المفتاح-الساخن' AND generation=13 ORDER BY event_id DESC LIMIT 2~"، ""، 1)
+    اختبر(وسائط، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=7 AND direction='descendants' AND relation='derivation' ORDER BY event_id ASC"، ""، 1)
+    اختبر(وسائط، "SELECT candidate_count,frontier_count,checks_used,status,frontier_complete,is_cut,lower_count,lower_cost,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs,uncovered_roots,frontier FROM proof_cut_frontier WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,1),(78,1),(79,10)) AND max_checks=0 AND max_guides=0"، ""، 1)
+    اختبر(وسائط، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed IN (11,15)"، ""، 1)
+    اختبر(وسائط، "SELECT COUNT(*),MIN(event_id),MAX(event_id),SUM(event_id) FROM proof_events WHERE subject='other' AND generation=23"، ""، 1)
+    اختبر(وسائط، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ('اختبار-نتيجة','اختبار-دليل','دليل-ثان','unknown') AND generation=8 AND seed IN (7,8)"، ""، 1)
+    اختبر(وسائط، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-دليل' AND generation=4) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS r ON l.kind=r.kind"، ""، 1)
+    اختبر(وسائط، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,base_event FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS l INNER JOIN (SELECT event_id,base_event FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS r ON l.event_id=r.base_event"، ""، 1)
+    اختبر(وسائط، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,evidence FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=6) AS l INNER JOIN (SELECT event_id,evidence FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=6) AS r ON l.event_id=ANY(r.evidence) ORDER BY l.event_id ASC,r.event_id DESC"، ""، 1)
+    اختبر(وسائط، "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,origin FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=5) AS l INNER JOIN (SELECT event_id,origin FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=5) AS r ON l.event_id=r.origin ORDER BY l.event_id ASC,r.event_id ASC"، ""، 1)
+    اختبر(وسائط، "SELECT event_id,event_subject,kind,complete,origin,supersedes,parents,contradicts,rationale FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=14 ORDER BY event_id"، ""، 1)
+    اختبر(وسائط، "SELECT COUNT(*) AS pair_count FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-دليل' AND generation=4) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4) AS r ON l.kind=r.kind"، ""، 1)
+    اختبر(وسائط، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut_minimum WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0"، ""، 1)
+    اختبر(وسائط، "SELECT target_count,covered_count,is_cut,inclusion_minimal,essential_seeds,redundant_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut WHERE subject='اختبار-نتيجة' AND generation=8 AND cut_target='all' AND seed IN (7,11,15)"، ""، 1)
+    اختبر(وسائط، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,guide_passes,lower_witnesses FROM proof_cut_minimum_directed WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0 AND max_guides=0"، ""، 1)
+    اختبر(وسائط، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,guide_passes,lower_witnesses FROM proof_cut_minimum_guided WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0 AND max_guides=0"، ""، 1)
+    اختبر(وسائط، "SELECT candidate_count,best_count,best_cost,lower_cost,upper_cost,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs FROM proof_cut_weighted WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,1),(78,1),(79,10)) AND max_checks=0 AND max_guides=0"، ""، 1)
+    اختبر(وسائط، "SELECT event_id FROM proof_events WHERE subject='اختبار-دليل' AND generation=4 INTERSECT SELECT event_id FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4"، ""، 1)
+    اختبر(وسائط، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7"، ""، 1)
+    اختبر(وسائط، "SELECT event_id,depth FROM proof_path WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=69 AND target=20 AND relation='derivation' AND direction='ancestors' ORDER BY depth ASC"، ""، 1)
+    اختبر(وسائط، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=69 AND relation='derivation' ORDER BY event_id ASC"، ""، 1)
+    اختبر(وسائط، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('a','a') AND generation=1 AND seed IN (1)"، ""، 0)
+    اختبر(وسائط، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('a''b','a') AND generation=1 AND seed IN (1)"، ""، 1)
+    اختبر(وسائط، "SELECT count(*) FROM proof_cut_frontier WHERE subject='other' AND generation=1 AND cut_target='all' AND candidate IN ((1,1),(1,2)) AND max_checks=0 AND max_guides=0"، ""، 0)
+    اختبر(وسائط، "SELECT COUNT(*) FROM decisions WHERE subject='x' AND generation=1; SELECT COUNT(*) FROM decisions"، ""، 0)
+    اختبر(وسائط، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut_minimum WHERE subject='x' AND generation=1 AND cut_target='all' AND seed IN (1) AND max_checks=2"، ""، 1)
+    اختبر(وسائط، "SELECT candidate_count,frontier_count,checks_used,status,frontier_complete,is_cut,lower_count,lower_cost,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs,uncovered_roots,frontier FROM proof_cut_frontier WHERE subject='x' AND generation=1 AND cut_target='all' AND candidate IN ((1,1)) AND max_checks=1 AND max_guides=1"، ""، 1)
+    اجعل تقرير = "PASS native parser parity (47 accept, 67 refuse)"
+    اكتب(1، تقرير، حجم(تقرير))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
