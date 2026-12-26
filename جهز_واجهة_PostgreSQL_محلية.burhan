@@ -4,7 +4,7 @@
 اجعل أ = "other"
 اجعل ب = "عربيّ"
 اجعل نمط = لينكس_وسيط(2)
-مقطع_اشترط(مجلد != لاشيء و (نمط == لاشيء أو نمط == "multiple" أو نمط == "batch-budget" أو نمط == "batch-budget-large" أو نمط == "paged-aggregate" أو نمط == "paged-aggregate-large") و لينكس_وسيط(3) == لاشيء، "يلزم مجلد مصدر خاص وفارغ [multiple | batch-budget | batch-budget-large | paged-aggregate | paged-aggregate-large].")
+مقطع_اشترط(مجلد != لاشيء و (نمط == لاشيء أو نمط == "multiple" أو نمط == "batch-budget" أو نمط == "batch-budget-large" أو نمط == "single-proof-large" أو نمط == "single-proof-wide" أو نمط == "paged-aggregate" أو نمط == "paged-aggregate-large") و لينكس_وسيط(3) == لاشيء، "يلزم مجلد مصدر خاص وفارغ [multiple | batch-budget | batch-budget-large | single-proof-large | single-proof-wide | paged-aggregate | paged-aggregate-large].")
 اجعل أجيال = 23
 اجعل أحداث = 1
 إن نمط == "multiple"
@@ -15,6 +15,12 @@
     اجعل أحداث = 20
 وإلا إن نمط == "batch-budget-large"
     اجعل أجيال = 9
+    اجعل أحداث = 20
+وإلا إن نمط == "single-proof-large"
+    اجعل أجيال = 17
+    اجعل أحداث = 20
+وإلا إن نمط == "single-proof-wide"
+    اجعل أجيال = 65
     اجعل أحداث = 20
 وإلا إن نمط == "paged-aggregate"
     اجعل أجيال = 16
