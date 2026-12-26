@@ -76,7 +76,7 @@
     صف_حقل_تفصيل(مقبس، "contradicts"، "text")
     صف_حقل_تفصيل(مقبس، "rationale"، "text")
     اكتمال_تفصيل(مقبس)
-    طلب_تفصيل(مقبس، "SELECT c.oid, n.nspname, c.relname FROM pg_catalog.pg_class c LEFT JOIN pg_catalog.pg_namespace n ON n.oid = c.relnamespace WHERE c.relname OPERATOR(pg_catalog.~) '^(.*)$' COLLATE pg_catalog.default AND n.nspname OPERATOR(pg_catalog.~) '^(public)$' COLLATE pg_catalog.default ORDER BY 2, 3;")
+    طلب_تفصيل(مقبس، "SELECT c.oid, n.nspname, c.relname FROM pg_catalog.pg_class c LEFT JOIN pg_catalog.pg_namespace n ON n.oid = c.relnamespace WHERE c.relname OPERATOR(pg_catalog.~) '^(proof.*events)$' COLLATE pg_catalog.default AND n.nspname OPERATOR(pg_catalog.~) '^(public)$' COLLATE pg_catalog.default ORDER BY 2, 3;")
     أكد(إطار_رد(مقبس) == 69 و إطار_رد(مقبس) == 90، "قالب تفصيل غير مطابق مقبول.")
     طلب_تفصيل(مقبس، "SELECT c.oid, n.nspname, c.relname FROM pg_catalog.pg_class c LEFT JOIN pg_catalog.pg_namespace n ON n.oid = c.relnamespace WHERE c.relname OPERATOR(pg_catalog.~) '^(proof_events)$' COLLATE pg_catalog.default AND n.nspname OPERATOR(pg_catalog.~) '^(private)$' COLLATE pg_catalog.default ORDER BY 2, 3;")
     أكد(إطار_رد(مقبس) == 69 و إطار_رد(مقبس) == 90، "قالب تفصيل غير مطابق مقبول.")
