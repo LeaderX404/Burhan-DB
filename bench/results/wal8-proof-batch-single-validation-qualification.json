@@ -1,0 +1,4680 @@
+{
+  "base_commit": "31e024e11dcb17cb7a6ced9486663e8c390a8ae7",
+  "source_sha256": {
+    "خادم_HTTP_محلي.burhan": "2c675a06aca63a7a333b627b790e55bfa4a263d33ffff596b7e652344b1d28e4",
+    "تحقق_برهان_HTTP_محلي.burhan": "54a466a55de5aaf80714d9be4b10eb2ee864ee6a4fcb57e53a405335b4d9d3f0",
+    "lib/جيسون_برهان_محلي.burhan": "b2755188aa4dd101b7db3ab0ec72144d7c0c31c57e9a6a9a54fe737acfff6fe7",
+    "اختبار_مغلف_دفعة_خام.burhan": "0ea358808e46a0a2f6e94a9089ce4ae8375b0a058ca873fcb86111ab23dd328e"
+  },
+  "binary_sha256": {
+    "proof-batch-single-validation-gateway-v1": "8198c1e465061dd17a410fbd35910dd3dd84f3a6572b91f894c89359ebdf4d5c",
+    "proof-batch-single-validation-validator-v2": "2cee9fce7c7424b7a17e6dd660bdfbe03690ab448d063b0685d20876755982c8",
+    "proof-batch-single-validation-native-v1": "6d4e0bb3b1102d5dae61cc66fe470c6b00c27117cda3dcbbe97df5892cc9d129",
+    "proof-shared-evaluation-gateway-v1": "47248614b856d522054d8f75cdc57d13e57a9c96282a443bce6ec36775007d91",
+    "proof-validation-fast-token-v1": "6d5bebcce95ca40976b85c98cad6f37e5a45b3031e87b6f1db6f5f17d07c4b76",
+    "proof-adaptive-index-v1": "e75ccba2e774f6f50d152dd7e745de183c729d09662d7b953b65bcbc90e080a8"
+  },
+  "direct": [
+    {
+      "case": "mixed320-http-legacy",
+      "mode": "batch-response-large-shared",
+      "limits": [
+        89316,
+        184302
+      ],
+      "accepted": true,
+      "bytes": 184302,
+      "sha256": "330b2f0548a96c14ed14fb66e3842b40df1dfe363a9bdd5789ce0b5c8118784a",
+      "seconds": 0.42921531600222806,
+      "stderr": ""
+    },
+    {
+      "case": "mixed320-http-exact",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        89216,
+        89316,
+        184302
+      ],
+      "accepted": true,
+      "bytes": 184302,
+      "sha256": "330b2f0548a96c14ed14fb66e3842b40df1dfe363a9bdd5789ce0b5c8118784a",
+      "seconds": 0.441210516000865,
+      "stderr": ""
+    },
+    {
+      "case": "mixed320-http-max",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": true,
+      "bytes": 184302,
+      "sha256": "330b2f0548a96c14ed14fb66e3842b40df1dfe363a9bdd5789ce0b5c8118784a",
+      "seconds": 0.46524988300006953,
+      "stderr": ""
+    },
+    {
+      "case": "mixed320-http-raw-minus",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        89215,
+        89316,
+        184302
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.00872626999989734,
+      "stderr": "رد البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "mixed320-http-item-minus",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        89216,
+        89315,
+        184302
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.3685337040005834,
+      "stderr": "مغلف البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "mixed320-http-total-minus",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        89216,
+        89316,
+        184301
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.4191397440008586,
+      "stderr": "دفعة HTTP فوق حصة العناصر.\n"
+    },
+    {
+      "case": "mixed320-http-old-unknown",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        89216,
+        89316,
+        184302
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.008342848999745911,
+      "stderr": "وضع تحقق البرهان غير معروف.\n"
+    },
+    {
+      "case": "mixed320-resp-legacy",
+      "mode": "resp-batch-response-large-shared",
+      "limits": [
+        89316,
+        184437
+      ],
+      "accepted": true,
+      "bytes": 184437,
+      "sha256": "bf9361a1932346382d0eba705097c54aa6b658c5513bcf8b66db5c69fe524524",
+      "seconds": 0.38551507200099877,
+      "stderr": ""
+    },
+    {
+      "case": "mixed320-resp-exact",
+      "mode": "resp-batch-response-raw-shared",
+      "limits": [
+        89216,
+        89316,
+        184437
+      ],
+      "accepted": true,
+      "bytes": 184437,
+      "sha256": "bf9361a1932346382d0eba705097c54aa6b658c5513bcf8b66db5c69fe524524",
+      "seconds": 0.4046394239994697,
+      "stderr": ""
+    },
+    {
+      "case": "mixed320-resp-max",
+      "mode": "resp-batch-response-raw-shared",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": true,
+      "bytes": 184437,
+      "sha256": "bf9361a1932346382d0eba705097c54aa6b658c5513bcf8b66db5c69fe524524",
+      "seconds": 0.3940295629981847,
+      "stderr": ""
+    },
+    {
+      "case": "mixed320-resp-raw-minus",
+      "mode": "resp-batch-response-raw-shared",
+      "limits": [
+        89215,
+        89316,
+        184437
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.006122326998593053,
+      "stderr": "رد البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "mixed320-resp-item-minus",
+      "mode": "resp-batch-response-raw-shared",
+      "limits": [
+        89216,
+        89315,
+        184437
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.3681269610024174,
+      "stderr": "مغلف البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "mixed320-resp-total-minus",
+      "mode": "resp-batch-response-raw-shared",
+      "limits": [
+        89216,
+        89316,
+        184436
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.4049288099995465,
+      "stderr": "مصفوفة RESP فوق حصة العناصر.\n"
+    },
+    {
+      "case": "mixed320-resp-old-unknown",
+      "mode": "resp-batch-response-raw-shared",
+      "limits": [
+        89216,
+        89316,
+        184437
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.001130857999669388,
+      "stderr": "وضع تحقق البرهان غير معروف.\n"
+    },
+    {
+      "case": "unique320-http-legacy",
+      "mode": "batch-response-large",
+      "limits": [
+        89316,
+        184302
+      ],
+      "accepted": true,
+      "bytes": 184302,
+      "sha256": "51d98f6e9be962df6038e3bfd83f6b2ab065edd3a3fe4fb8534ba2331bd443bf",
+      "seconds": 1.2490057819995855,
+      "stderr": ""
+    },
+    {
+      "case": "unique320-http-exact",
+      "mode": "batch-response-raw",
+      "limits": [
+        89216,
+        89316,
+        184302
+      ],
+      "accepted": true,
+      "bytes": 184302,
+      "sha256": "51d98f6e9be962df6038e3bfd83f6b2ab065edd3a3fe4fb8534ba2331bd443bf",
+      "seconds": 1.1507342000004428,
+      "stderr": ""
+    },
+    {
+      "case": "unique320-http-max",
+      "mode": "batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": true,
+      "bytes": 184302,
+      "sha256": "51d98f6e9be962df6038e3bfd83f6b2ab065edd3a3fe4fb8534ba2331bd443bf",
+      "seconds": 1.0962140150004416,
+      "stderr": ""
+    },
+    {
+      "case": "unique320-http-raw-minus",
+      "mode": "batch-response-raw",
+      "limits": [
+        89215,
+        89316,
+        184302
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.012794584999937797,
+      "stderr": "رد البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "unique320-http-item-minus",
+      "mode": "batch-response-raw",
+      "limits": [
+        89216,
+        89315,
+        184302
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.7136628249973,
+      "stderr": "مغلف البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "unique320-http-total-minus",
+      "mode": "batch-response-raw",
+      "limits": [
+        89216,
+        89316,
+        184301
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.7560388180027076,
+      "stderr": "دفعة HTTP فوق حصة العناصر.\n"
+    },
+    {
+      "case": "unique320-http-old-unknown",
+      "mode": "batch-response-raw",
+      "limits": [
+        89216,
+        89316,
+        184302
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.0012546859979920555,
+      "stderr": "وضع تحقق البرهان غير معروف.\n"
+    },
+    {
+      "case": "unique320-resp-legacy",
+      "mode": "resp-batch-response-large",
+      "limits": [
+        89316,
+        184437
+      ],
+      "accepted": true,
+      "bytes": 184437,
+      "sha256": "0fa7731fb27ec62a7802da0c3473e2637e72a56d32919fd12110dead4b66b49d",
+      "seconds": 0.788428740001109,
+      "stderr": ""
+    },
+    {
+      "case": "unique320-resp-exact",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        89216,
+        89316,
+        184437
+      ],
+      "accepted": true,
+      "bytes": 184437,
+      "sha256": "0fa7731fb27ec62a7802da0c3473e2637e72a56d32919fd12110dead4b66b49d",
+      "seconds": 1.28263099600008,
+      "stderr": ""
+    },
+    {
+      "case": "unique320-resp-max",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": true,
+      "bytes": 184437,
+      "sha256": "0fa7731fb27ec62a7802da0c3473e2637e72a56d32919fd12110dead4b66b49d",
+      "seconds": 0.7017749509977875,
+      "stderr": ""
+    },
+    {
+      "case": "unique320-resp-raw-minus",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        89215,
+        89316,
+        184437
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.020639190999645507,
+      "stderr": "رد البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "unique320-resp-item-minus",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        89216,
+        89315,
+        184437
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.6903560290011228,
+      "stderr": "مغلف البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "unique320-resp-total-minus",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        89216,
+        89316,
+        184436
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 1.0549540279971552,
+      "stderr": "مصفوفة RESP فوق حصة العناصر.\n"
+    },
+    {
+      "case": "unique320-resp-old-unknown",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        89216,
+        89316,
+        184437
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.0029912250029155985,
+      "stderr": "وضع تحقق البرهان غير معروف.\n"
+    },
+    {
+      "case": "unique1280-http-legacy",
+      "mode": "batch-response-large",
+      "limits": [
+        357719,
+        363452
+      ],
+      "accepted": true,
+      "bytes": 363452,
+      "sha256": "6b92886a566ac495ca2749999d0429925765705d5ba38bb3eb179e0c8792fa13",
+      "seconds": 2.6992061150012887,
+      "stderr": ""
+    },
+    {
+      "case": "unique1280-http-exact",
+      "mode": "batch-response-raw",
+      "limits": [
+        357619,
+        357719,
+        363452
+      ],
+      "accepted": true,
+      "bytes": 363452,
+      "sha256": "6b92886a566ac495ca2749999d0429925765705d5ba38bb3eb179e0c8792fa13",
+      "seconds": 1.4861585559992818,
+      "stderr": ""
+    },
+    {
+      "case": "unique1280-http-max",
+      "mode": "batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": true,
+      "bytes": 363452,
+      "sha256": "6b92886a566ac495ca2749999d0429925765705d5ba38bb3eb179e0c8792fa13",
+      "seconds": 1.983986838000419,
+      "stderr": ""
+    },
+    {
+      "case": "unique1280-http-raw-minus",
+      "mode": "batch-response-raw",
+      "limits": [
+        357618,
+        357719,
+        363452
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.03362416199888685,
+      "stderr": "رد البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "unique1280-http-item-minus",
+      "mode": "batch-response-raw",
+      "limits": [
+        357619,
+        357718,
+        363452
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 1.6355921530011983,
+      "stderr": "مغلف البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "unique1280-http-total-minus",
+      "mode": "batch-response-raw",
+      "limits": [
+        357619,
+        357719,
+        363451
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 1.497946575997048,
+      "stderr": "دفعة HTTP فوق حصة العناصر.\n"
+    },
+    {
+      "case": "unique1280-http-old-unknown",
+      "mode": "batch-response-raw",
+      "limits": [
+        357619,
+        357719,
+        363452
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.0010477869982423726,
+      "stderr": "وضع تحقق البرهان غير معروف.\n"
+    },
+    {
+      "case": "unique1280-resp-legacy",
+      "mode": "resp-batch-response-large",
+      "limits": [
+        357719,
+        363515
+      ],
+      "accepted": true,
+      "bytes": 363515,
+      "sha256": "c0a08cdcb66b98579db01c8d245f086cbd2bb2f33a0f631914222798d6d0f99e",
+      "seconds": 1.4848622720019193,
+      "stderr": ""
+    },
+    {
+      "case": "unique1280-resp-exact",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        357619,
+        357719,
+        363515
+      ],
+      "accepted": true,
+      "bytes": 363515,
+      "sha256": "c0a08cdcb66b98579db01c8d245f086cbd2bb2f33a0f631914222798d6d0f99e",
+      "seconds": 1.4996676520022447,
+      "stderr": ""
+    },
+    {
+      "case": "unique1280-resp-max",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": true,
+      "bytes": 363515,
+      "sha256": "c0a08cdcb66b98579db01c8d245f086cbd2bb2f33a0f631914222798d6d0f99e",
+      "seconds": 2.27189091100081,
+      "stderr": ""
+    },
+    {
+      "case": "unique1280-resp-raw-minus",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        357618,
+        357719,
+        363515
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.031901302998448955,
+      "stderr": "رد البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "unique1280-resp-item-minus",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        357619,
+        357718,
+        363515
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 1.6684188169965637,
+      "stderr": "مغلف البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "unique1280-resp-total-minus",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        357619,
+        357719,
+        363514
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 1.7549916169991775,
+      "stderr": "مصفوفة RESP فوق حصة العناصر.\n"
+    },
+    {
+      "case": "unique1280-resp-old-unknown",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        357619,
+        357719,
+        363515
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.0010720820027927402,
+      "stderr": "وضع تحقق البرهان غير معروف.\n"
+    },
+    {
+      "case": "complex-unique-http-legacy",
+      "mode": "batch-response-large",
+      "limits": [
+        97910,
+        195387
+      ],
+      "accepted": true,
+      "bytes": 195387,
+      "sha256": "f083be086eb1e4f1963bd4f9813317fce168f9c3ec858152b9c351a583651a0d",
+      "seconds": 1.8609969960016315,
+      "stderr": ""
+    },
+    {
+      "case": "complex-unique-http-exact",
+      "mode": "batch-response-raw",
+      "limits": [
+        97810,
+        97910,
+        195387
+      ],
+      "accepted": true,
+      "bytes": 195387,
+      "sha256": "f083be086eb1e4f1963bd4f9813317fce168f9c3ec858152b9c351a583651a0d",
+      "seconds": 0.9711542040022323,
+      "stderr": ""
+    },
+    {
+      "case": "complex-unique-http-max",
+      "mode": "batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": true,
+      "bytes": 195387,
+      "sha256": "f083be086eb1e4f1963bd4f9813317fce168f9c3ec858152b9c351a583651a0d",
+      "seconds": 0.9606386400009796,
+      "stderr": ""
+    },
+    {
+      "case": "complex-unique-http-raw-minus",
+      "mode": "batch-response-raw",
+      "limits": [
+        97809,
+        97910,
+        195387
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.4940826339989144,
+      "stderr": "رد البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "complex-unique-http-item-minus",
+      "mode": "batch-response-raw",
+      "limits": [
+        97810,
+        97909,
+        195387
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.9408335569969495,
+      "stderr": "مغلف البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "complex-unique-http-total-minus",
+      "mode": "batch-response-raw",
+      "limits": [
+        97810,
+        97910,
+        195386
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 1.3372147579975717,
+      "stderr": "دفعة HTTP فوق حصة العناصر.\n"
+    },
+    {
+      "case": "complex-unique-http-old-unknown",
+      "mode": "batch-response-raw",
+      "limits": [
+        97810,
+        97910,
+        195387
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.0008767210019868799,
+      "stderr": "وضع تحقق البرهان غير معروف.\n"
+    },
+    {
+      "case": "complex-unique-resp-legacy",
+      "mode": "resp-batch-response-large",
+      "limits": [
+        97910,
+        195450
+      ],
+      "accepted": true,
+      "bytes": 195450,
+      "sha256": "231ebddc5fcdffa5494b329e9ef9251f8abcdb50355d4d047fcecfcb7ccf63b5",
+      "seconds": 1.8545341520002694,
+      "stderr": ""
+    },
+    {
+      "case": "complex-unique-resp-exact",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        97810,
+        97910,
+        195450
+      ],
+      "accepted": true,
+      "bytes": 195450,
+      "sha256": "231ebddc5fcdffa5494b329e9ef9251f8abcdb50355d4d047fcecfcb7ccf63b5",
+      "seconds": 1.8529560850001872,
+      "stderr": ""
+    },
+    {
+      "case": "complex-unique-resp-max",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": true,
+      "bytes": 195450,
+      "sha256": "231ebddc5fcdffa5494b329e9ef9251f8abcdb50355d4d047fcecfcb7ccf63b5",
+      "seconds": 1.5549332339978719,
+      "stderr": ""
+    },
+    {
+      "case": "complex-unique-resp-raw-minus",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        97809,
+        97910,
+        195450
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.6450772019998112,
+      "stderr": "رد البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "complex-unique-resp-item-minus",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        97810,
+        97909,
+        195450
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 1.2361369849968469,
+      "stderr": "مغلف البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "complex-unique-resp-total-minus",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        97810,
+        97910,
+        195449
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.999938797998766,
+      "stderr": "مصفوفة RESP فوق حصة العناصر.\n"
+    },
+    {
+      "case": "complex-unique-resp-old-unknown",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        97810,
+        97910,
+        195450
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.0008831340019241907,
+      "stderr": "وضع تحقق البرهان غير معروف.\n"
+    },
+    {
+      "case": "complex-repeat-http-legacy",
+      "mode": "batch-response-large-shared",
+      "limits": [
+        97910,
+        293234
+      ],
+      "accepted": true,
+      "bytes": 293234,
+      "sha256": "61aea6f148c536657724c98d60d27e5f2b2783aabec7612207d97a36a7af99b9",
+      "seconds": 2.2773530129998107,
+      "stderr": ""
+    },
+    {
+      "case": "complex-repeat-http-exact",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        97810,
+        97910,
+        293234
+      ],
+      "accepted": true,
+      "bytes": 293234,
+      "sha256": "61aea6f148c536657724c98d60d27e5f2b2783aabec7612207d97a36a7af99b9",
+      "seconds": 2.132102830000804,
+      "stderr": ""
+    },
+    {
+      "case": "complex-repeat-http-max",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": true,
+      "bytes": 293234,
+      "sha256": "61aea6f148c536657724c98d60d27e5f2b2783aabec7612207d97a36a7af99b9",
+      "seconds": 0.9892177280016767,
+      "stderr": ""
+    },
+    {
+      "case": "complex-repeat-http-raw-minus",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        97809,
+        97910,
+        293234
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.007279056000697892,
+      "stderr": "رد البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "complex-repeat-http-item-minus",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        97810,
+        97909,
+        293234
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.46186793700326234,
+      "stderr": "مغلف البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "complex-repeat-http-total-minus",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        97810,
+        97910,
+        293233
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 1.7286819510009082,
+      "stderr": "دفعة HTTP فوق حصة العناصر.\n"
+    },
+    {
+      "case": "complex-repeat-http-old-unknown",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        97810,
+        97910,
+        293234
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.0008429449990217108,
+      "stderr": "وضع تحقق البرهان غير معروف.\n"
+    },
+    {
+      "case": "complex-repeat-resp-legacy",
+      "mode": "resp-batch-response-large-shared",
+      "limits": [
+        97910,
+        293370
+      ],
+      "accepted": true,
+      "bytes": 293370,
+      "sha256": "896f88f55130c212a1e3934518486e13bef9c14ac9114ed9783afc1c875334e8",
+      "seconds": 1.7668580259996816,
+      "stderr": ""
+    },
+    {
+      "case": "complex-repeat-resp-exact",
+      "mode": "resp-batch-response-raw-shared",
+      "limits": [
+        97810,
+        97910,
+        293370
+      ],
+      "accepted": true,
+      "bytes": 293370,
+      "sha256": "896f88f55130c212a1e3934518486e13bef9c14ac9114ed9783afc1c875334e8",
+      "seconds": 1.0072560289991088,
+      "stderr": ""
+    },
+    {
+      "case": "complex-repeat-resp-max",
+      "mode": "resp-batch-response-raw-shared",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": true,
+      "bytes": 293370,
+      "sha256": "896f88f55130c212a1e3934518486e13bef9c14ac9114ed9783afc1c875334e8",
+      "seconds": 1.5497239859978436,
+      "stderr": ""
+    },
+    {
+      "case": "complex-repeat-resp-raw-minus",
+      "mode": "resp-batch-response-raw-shared",
+      "limits": [
+        97809,
+        97910,
+        293370
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.004916988000331912,
+      "stderr": "رد البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "complex-repeat-resp-item-minus",
+      "mode": "resp-batch-response-raw-shared",
+      "limits": [
+        97810,
+        97909,
+        293370
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.8244457789987791,
+      "stderr": "مغلف البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "complex-repeat-resp-total-minus",
+      "mode": "resp-batch-response-raw-shared",
+      "limits": [
+        97810,
+        97910,
+        293369
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.9702698039982351,
+      "stderr": "مصفوفة RESP فوق حصة العناصر.\n"
+    },
+    {
+      "case": "complex-repeat-resp-old-unknown",
+      "mode": "resp-batch-response-raw-shared",
+      "limits": [
+        97810,
+        97910,
+        293370
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.003023577999556437,
+      "stderr": "وضع تحقق البرهان غير معروف.\n"
+    },
+    {
+      "case": "seven-http-legacy",
+      "mode": "batch-response-large-shared",
+      "limits": [
+        89316,
+        624858
+      ],
+      "accepted": true,
+      "bytes": 624858,
+      "sha256": "0f84846a2257871af7fa80fa096f4f512d08f5ee6ebfa038107ca5a24c6bcaf3",
+      "seconds": 0.3868818650007597,
+      "stderr": ""
+    },
+    {
+      "case": "seven-http-exact",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        89216,
+        89316,
+        624858
+      ],
+      "accepted": true,
+      "bytes": 624858,
+      "sha256": "0f84846a2257871af7fa80fa096f4f512d08f5ee6ebfa038107ca5a24c6bcaf3",
+      "seconds": 0.3953478590010491,
+      "stderr": ""
+    },
+    {
+      "case": "seven-http-max",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": true,
+      "bytes": 624858,
+      "sha256": "0f84846a2257871af7fa80fa096f4f512d08f5ee6ebfa038107ca5a24c6bcaf3",
+      "seconds": 0.3745122159998573,
+      "stderr": ""
+    },
+    {
+      "case": "seven-http-raw-minus",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        89215,
+        89316,
+        624858
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.006539562000398291,
+      "stderr": "رد البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "seven-http-item-minus",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        89216,
+        89315,
+        624858
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.5691529409996292,
+      "stderr": "مغلف البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "seven-http-total-minus",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        89216,
+        89316,
+        624857
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.5636739319998014,
+      "stderr": "دفعة HTTP فوق حصة العناصر.\n"
+    },
+    {
+      "case": "seven-http-old-unknown",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        89216,
+        89316,
+        624858
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.0017064840030798223,
+      "stderr": "وضع تحقق البرهان غير معروف.\n"
+    },
+    {
+      "case": "seven-resp-legacy",
+      "mode": "resp-batch-response-large-shared",
+      "limits": [
+        89316,
+        625286
+      ],
+      "accepted": true,
+      "bytes": 625286,
+      "sha256": "6d8f34cf88dbf2df090da392bc7e9fbc991d796d4847dcdfdbc694b692c90a93",
+      "seconds": 0.528248648999579,
+      "stderr": ""
+    },
+    {
+      "case": "seven-resp-exact",
+      "mode": "resp-batch-response-raw-shared",
+      "limits": [
+        89216,
+        89316,
+        625286
+      ],
+      "accepted": true,
+      "bytes": 625286,
+      "sha256": "6d8f34cf88dbf2df090da392bc7e9fbc991d796d4847dcdfdbc694b692c90a93",
+      "seconds": 0.9572049630005495,
+      "stderr": ""
+    },
+    {
+      "case": "seven-resp-max",
+      "mode": "resp-batch-response-raw-shared",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": true,
+      "bytes": 625286,
+      "sha256": "6d8f34cf88dbf2df090da392bc7e9fbc991d796d4847dcdfdbc694b692c90a93",
+      "seconds": 0.9002237950007839,
+      "stderr": ""
+    },
+    {
+      "case": "seven-resp-raw-minus",
+      "mode": "resp-batch-response-raw-shared",
+      "limits": [
+        89215,
+        89316,
+        625286
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.012330346999078756,
+      "stderr": "رد البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "seven-resp-item-minus",
+      "mode": "resp-batch-response-raw-shared",
+      "limits": [
+        89216,
+        89315,
+        625286
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.44600941899989266,
+      "stderr": "مغلف البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "seven-resp-total-minus",
+      "mode": "resp-batch-response-raw-shared",
+      "limits": [
+        89216,
+        89316,
+        625285
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.44065258300179266,
+      "stderr": "مصفوفة RESP فوق حصة العناصر.\n"
+    },
+    {
+      "case": "seven-resp-old-unknown",
+      "mode": "resp-batch-response-raw-shared",
+      "limits": [
+        89216,
+        89316,
+        625286
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.0008803529999568127,
+      "stderr": "وضع تحقق البرهان غير معروف.\n"
+    },
+    {
+      "case": "eight-http-legacy",
+      "mode": "batch-response-large-shared",
+      "limits": [
+        89316,
+        714111
+      ],
+      "accepted": true,
+      "bytes": 714111,
+      "sha256": "0071661e1cee4e9e464b70df7917ef1c1d722584548ad0994d41fe89b8de89dd",
+      "seconds": 0.41262672799712163,
+      "stderr": ""
+    },
+    {
+      "case": "eight-http-exact",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        89216,
+        89316,
+        714111
+      ],
+      "accepted": true,
+      "bytes": 714111,
+      "sha256": "0071661e1cee4e9e464b70df7917ef1c1d722584548ad0994d41fe89b8de89dd",
+      "seconds": 0.8777029580014641,
+      "stderr": ""
+    },
+    {
+      "case": "eight-http-max",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": true,
+      "bytes": 714111,
+      "sha256": "0071661e1cee4e9e464b70df7917ef1c1d722584548ad0994d41fe89b8de89dd",
+      "seconds": 0.42509191099816235,
+      "stderr": ""
+    },
+    {
+      "case": "eight-http-raw-minus",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        89215,
+        89316,
+        714111
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.007871197998611024,
+      "stderr": "رد البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "eight-http-item-minus",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        89216,
+        89315,
+        714111
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.5611005709979509,
+      "stderr": "مغلف البرهان فوق الميزانية.\n"
+    },
+    {
+      "case": "eight-http-total-minus",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        89216,
+        89316,
+        714110
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.6043936349997239,
+      "stderr": "دفعة HTTP فوق حصة العناصر.\n"
+    },
+    {
+      "case": "eight-http-old-unknown",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        89216,
+        89316,
+        714111
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.001955912000994431,
+      "stderr": "وضع تحقق البرهان غير معروف.\n"
+    },
+    {
+      "case": "eight-resp-reject",
+      "mode": "resp-batch-response-raw-shared",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.009622411998861935,
+      "stderr": "عدد نتائج RESP خارج المجال.\n"
+    },
+    {
+      "case": "missing-final-raw-raw",
+      "mode": "batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.6232069809993845,
+      "stderr": "Linux: تعذّر فتح الملف.\n"
+    },
+    {
+      "case": "missing-final-raw-resp-raw",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.5558531819988275,
+      "stderr": "Linux: تعذّر فتح الملف.\n"
+    },
+    {
+      "case": "wrong-final-bound-raw",
+      "mode": "batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.7916355509987625,
+      "stderr": "جواب خارج السؤال أو حد الجيل.\n"
+    },
+    {
+      "case": "wrong-final-bound-resp-raw",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.8401229679984681,
+      "stderr": "جواب خارج السؤال أو حد الجيل.\n"
+    },
+    {
+      "case": "wrong-final-topic-raw",
+      "mode": "batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 1.887292431001697,
+      "stderr": "جواب خارج السؤال أو حد الجيل.\n"
+    },
+    {
+      "case": "wrong-final-topic-resp-raw",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 1.3267893709999043,
+      "stderr": "جواب خارج السؤال أو حد الجيل.\n"
+    },
+    {
+      "case": "wrong-final-state-raw",
+      "mode": "batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 1.8382607029998326,
+      "stderr": "حالة البرهان أو تعارضه غير متطابق.\n"
+    },
+    {
+      "case": "wrong-final-state-resp-raw",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.8944940180008416,
+      "stderr": "حالة البرهان أو تعارضه غير متطابق.\n"
+    },
+    {
+      "case": "wrong-final-v-origin-raw",
+      "mode": "batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.8302857529997709,
+      "stderr": "معرف رابط برهان غير صالح.\n"
+    },
+    {
+      "case": "wrong-final-v-origin-resp-raw",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 1.8760239149996778,
+      "stderr": "معرف رابط برهان غير صالح.\n"
+    },
+    {
+      "case": "wrong-final-v-parents-raw",
+      "mode": "batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.967364940999687,
+      "stderr": "معرف رابط برهان غير صالح.\n"
+    },
+    {
+      "case": "wrong-final-v-parents-resp-raw",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.8243837950030866,
+      "stderr": "معرف رابط برهان غير صالح.\n"
+    },
+    {
+      "case": "wrong-final-v-supersedes-raw",
+      "mode": "batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.83047445199918,
+      "stderr": "معرف رابط برهان غير صالح.\n"
+    },
+    {
+      "case": "wrong-final-v-supersedes-resp-raw",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 1.3015061859987327,
+      "stderr": "معرف رابط برهان غير صالح.\n"
+    },
+    {
+      "case": "wrong-final-v-contradicts-raw",
+      "mode": "batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.934303332996933,
+      "stderr": "علاقة تناقض خارج تاريخ العقدة.\n"
+    },
+    {
+      "case": "wrong-final-v-contradicts-resp-raw",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.9206481520013767,
+      "stderr": "علاقة تناقض خارج تاريخ العقدة.\n"
+    },
+    {
+      "case": "late-json-truncation-raw",
+      "mode": "batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.799451400001999,
+      "stderr": "انتهت بنية JSON قبل اكتمالها.\n"
+    },
+    {
+      "case": "late-json-truncation-resp-raw",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 1.7079397109991987,
+      "stderr": "انتهت بنية JSON قبل اكتمالها.\n"
+    },
+    {
+      "case": "late-duplicate-key-raw",
+      "mode": "batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 1.3056589999978314,
+      "stderr": "مفتاح مكرر أو غير صالح في JSON.\n"
+    },
+    {
+      "case": "late-duplicate-key-resp-raw",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 1.6337420140007453,
+      "stderr": "مفتاح مكرر أو غير صالح في JSON.\n"
+    },
+    {
+      "case": "duplicate-id-raw",
+      "mode": "batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.006179433999932371,
+      "stderr": "معرف مكرر.\n"
+    },
+    {
+      "case": "duplicate-id-resp-raw",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.005405479001638014,
+      "stderr": "معرف مكرر.\n"
+    },
+    {
+      "case": "missing-first-raw-raw",
+      "mode": "batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.012046571002429118,
+      "stderr": "Linux: تعذّر فتح الملف.\n"
+    },
+    {
+      "case": "missing-first-raw-resp-raw",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.011087954000686295,
+      "stderr": "Linux: تعذّر فتح الملف.\n"
+    },
+    {
+      "case": "raw-only-ok",
+      "mode": "batch-response-raw",
+      "limits": [
+        357619,
+        357719,
+        363452
+      ],
+      "accepted": true,
+      "bytes": 363452,
+      "sha256": "6b92886a566ac495ca2749999d0429925765705d5ba38bb3eb179e0c8792fa13",
+      "seconds": 1.5979757669992978,
+      "stderr": ""
+    },
+    {
+      "case": "raw-only-old",
+      "mode": "batch-response-large",
+      "limits": [
+        357719,
+        363452
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.004137633000937058,
+      "stderr": "Linux: تعذّر فتح الملف.\n"
+    },
+    {
+      "case": "raw-only-resp-ok",
+      "mode": "resp-batch-response-raw",
+      "limits": [
+        357619,
+        357719,
+        363515
+      ],
+      "accepted": true,
+      "bytes": 363515,
+      "sha256": "c0a08cdcb66b98579db01c8d245f086cbd2bb2f33a0f631914222798d6d0f99e",
+      "seconds": 2.196925349999219,
+      "stderr": ""
+    },
+    {
+      "case": "raw-only-resp-old",
+      "mode": "resp-batch-response-large",
+      "limits": [
+        357719,
+        363515
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.0030155220010783523,
+      "stderr": "Linux: تعذّر فتح الملف.\n"
+    },
+    {
+      "case": "bad-limits-[65535,65536,65536]",
+      "mode": "batch-response-raw",
+      "limits": [
+        65535,
+        65536,
+        65536
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.0019805660012934823,
+      "stderr": "حصص الدفعة الخام خارج المجال.\n"
+    },
+    {
+      "case": "bad-limits-[524289,524288,4194304]",
+      "mode": "batch-response-raw",
+      "limits": [
+        524289,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.001730217998556327,
+      "stderr": "حصص الدفعة الخام خارج المجال.\n"
+    },
+    {
+      "case": "bad-limits-[524288,524289,4194304]",
+      "mode": "batch-response-raw",
+      "limits": [
+        524288,
+        524289,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.0036763799980690237,
+      "stderr": "حصص الدفعة الخام خارج المجال.\n"
+    },
+    {
+      "case": "bad-limits-[524288,524288,4194305]",
+      "mode": "batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194305
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.004391711001517251,
+      "stderr": "حصص الدفعة الخام خارج المجال.\n"
+    },
+    {
+      "case": "bad-limits-['0524288',524288,4194304]",
+      "mode": "batch-response-raw",
+      "limits": [
+        "0524288",
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.001861575001385063,
+      "stderr": "عدد مرجع غير قياسي.\n"
+    },
+    {
+      "case": "bad-limits-[524288,524288]",
+      "mode": "batch-response-raw",
+      "limits": [
+        524288,
+        524288
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.001488546000473434,
+      "stderr": "يلزم حصص الخام والعنصر والدفعة.\n"
+    },
+    {
+      "case": "bad-limits-[524288,524288,4194304,1]",
+      "mode": "batch-response-raw",
+      "limits": [
+        524288,
+        524288,
+        4194304,
+        1
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.0014769789995625615,
+      "stderr": "يلزم حصص الخام والعنصر والدفعة.\n"
+    },
+    {
+      "case": "raw-no-duplicate-shared",
+      "mode": "batch-response-raw-shared",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.7256925030014827,
+      "stderr": "مسلك مشاركة بلا طلب مطابق.\n"
+    },
+    {
+      "case": "raw-shared-wrong-key",
+      "mode": "resp-batch-response-raw-shared",
+      "limits": [
+        524288,
+        524288,
+        4194304
+      ],
+      "accepted": false,
+      "bytes": 0,
+      "sha256": null,
+      "seconds": 0.6585667190011009,
+      "stderr": "Linux: تعذّر فتح الملف.\n"
+    }
+  ],
+  "native": [
+    {
+      "fixture": "proof-batch-fixture-v2",
+      "generation": 3,
+      "result": "PASS canonical raw batch wrapper",
+      "passed": true
+    },
+    {
+      "fixture": "proof-shared-fixture",
+      "generation": 2,
+      "result": "PASS canonical raw batch wrapper",
+      "passed": true
+    },
+    {
+      "fixture": "single-proof-large-fixture",
+      "generation": 17,
+      "result": "PASS canonical raw batch wrapper",
+      "passed": true
+    },
+    {
+      "fixture": "single-proof-wide-fixture",
+      "generation": 65,
+      "result": "PASS canonical raw batch wrapper",
+      "passed": true
+    },
+    {
+      "fixture": "proof-validation-reference-fixture-v2",
+      "generation": 19,
+      "result": "PASS canonical raw batch wrapper",
+      "passed": true
+    }
+  ],
+  "logical_payload_file_bytes": {
+    "HTTP": {
+      "raw_bytes": 363292,
+      "old_canonical_intermediate_bytes": 363491,
+      "final_wire_bytes": 363452,
+      "sealed_channel_bytes": 363452,
+      "old_sum": 1453687,
+      "new_sum": 1090196,
+      "removed_bytes": 363491
+    },
+    "RESP2": {
+      "raw_bytes": 363292,
+      "old_canonical_intermediate_bytes": 363491,
+      "final_wire_bytes": 363515,
+      "sealed_channel_bytes": 363515,
+      "old_sum": 1453813,
+      "new_sum": 1090322,
+      "removed_bytes": 363491
+    },
+    "scope": "Logical content bytes of raw inputs, canonical intermediates, final wire and sealed channel; not measured physical disk peak, RSS, or cgroup usage; excludes metadata and worker scratch."
+  },
+  "qemu_abba": {
+    "samples": [
+      {
+        "sample": "a1",
+        "workload": "request",
+        "code": 200,
+        "ttfb_s": 27.721059,
+        "total_s": 27.735454,
+        "evaluations": 1,
+        "bytes": 357719
+      },
+      {
+        "sample": "a1",
+        "workload": "batch",
+        "code": 200,
+        "ttfb_s": 49.625066,
+        "total_s": 49.635436,
+        "evaluations": 2,
+        "bytes": 363452
+      },
+      {
+        "sample": "b1",
+        "workload": "request",
+        "code": 200,
+        "ttfb_s": 24.129297,
+        "total_s": 24.137703,
+        "evaluations": 1,
+        "bytes": 357719
+      },
+      {
+        "sample": "b1",
+        "workload": "batch",
+        "code": 200,
+        "ttfb_s": 25.322318,
+        "total_s": 25.330769,
+        "evaluations": 2,
+        "bytes": 363452
+      },
+      {
+        "sample": "b2",
+        "workload": "batch",
+        "code": 200,
+        "ttfb_s": 27.849527,
+        "total_s": 27.854647,
+        "evaluations": 2,
+        "bytes": 363452
+      },
+      {
+        "sample": "b2",
+        "workload": "request",
+        "code": 200,
+        "ttfb_s": 25.416544,
+        "total_s": 25.425113,
+        "evaluations": 1,
+        "bytes": 357719
+      },
+      {
+        "sample": "a2",
+        "workload": "batch",
+        "code": 200,
+        "ttfb_s": 49.373898,
+        "total_s": 49.382019,
+        "evaluations": 2,
+        "bytes": 363452
+      },
+      {
+        "sample": "a2",
+        "workload": "request",
+        "code": 200,
+        "ttfb_s": 24.208944,
+        "total_s": 24.212232,
+        "evaluations": 1,
+        "bytes": 357719
+      }
+    ],
+    "medians": {
+      "request": {
+        "ttfb_s": {
+          "old": 25.9650015,
+          "new": 24.772920499999998,
+          "reduction_percent": 4.591106994544182
+        },
+        "total_s": {
+          "old": 25.973843000000002,
+          "new": 24.781408,
+          "reduction_percent": 4.590907090645012
+        }
+      },
+      "batch": {
+        "ttfb_s": {
+          "old": 49.499482,
+          "new": 26.5859225,
+          "reduction_percent": 46.2905036056741
+        },
+        "total_s": {
+          "old": 49.5087275,
+          "new": 26.592708000000002,
+          "reduction_percent": 46.286827913320934
+        }
+      }
+    },
+    "log": [
+      "SAMPLE=a1/request CODE=200 TTFB=27.721059 TOTAL=27.735454 EVALS=1 BYTES=357719",
+      "SAMPLE=a1/batch CODE=200 TTFB=49.625066 TOTAL=49.635436 EVALS=2 BYTES=363452",
+      "FD_BEFORE=4 FD_AFTER=4",
+      "SAMPLE=b1/request CODE=200 TTFB=24.129297 TOTAL=24.137703 EVALS=1 BYTES=357719",
+      "SAMPLE=b1/batch CODE=200 TTFB=25.322318 TOTAL=25.330769 EVALS=2 BYTES=363452",
+      "FD_BEFORE=4 FD_AFTER=4",
+      "SAMPLE=b2/batch CODE=200 TTFB=27.849527 TOTAL=27.854647 EVALS=2 BYTES=363452",
+      "SAMPLE=b2/request CODE=200 TTFB=25.416544 TOTAL=25.425113 EVALS=1 BYTES=357719",
+      "FD_BEFORE=4 FD_AFTER=4",
+      "SAMPLE=a2/batch CODE=200 TTFB=49.373898 TOTAL=49.382019 EVALS=2 BYTES=363452",
+      "SAMPLE=a2/request CODE=200 TTFB=24.208944 TOTAL=24.212232 EVALS=1 BYTES=357719",
+      "FD_BEFORE=4 FD_AFTER=4",
+      "BATCH_SINGLE_VALIDATION_PERF_DONE",
+      "[  272.198927] reboot: Power down"
+    ],
+    "scope": "Same QEMU guest and binaries except gateway; #237 validator supports both modes, adaptive index fixed. Single request is unchanged control, not attributed to optimization."
+  },
+  "qemu_reference": [
+    "SAMPLE=a1/batch CODE=200 TTFB=101.870863 TOTAL=101.878495 EVALS=2 BYTES=195387",
+    "FD_BEFORE=4 FD_AFTER=4",
+    "SAMPLE=b1/batch CODE=200 TTFB=52.388114 TOTAL=52.402490 EVALS=2 BYTES=195387",
+    "FD_BEFORE=4 FD_AFTER=4",
+    "BATCH_SINGLE_VALIDATION_REFERENCE_DONE",
+    "[  165.053678] reboot: Power down"
+  ],
+  "qemu_quotas": [
+    "RESPONSE=/root/batch ROUTE=v1/proofs CODE=500 SECONDS=9.683521 BYTES=26",
+    "FD_BEFORE=4 FD_AFTER=4",
+    "RESPONSE=/root/batch ROUTE=v1/proofs CODE=500 SECONDS=11.570492 BYTES=26",
+    "FD_BEFORE=4 FD_AFTER=4",
+    "RESPONSE=/root/batch ROUTE=v1/proofs CODE=500 SECONDS=8.581345 BYTES=26",
+    "FD_BEFORE=4 FD_AFTER=4",
+    "RESPONSE=/root/batch ROUTE=v1/proofs CODE=500 SECONDS=17.523703 BYTES=26",
+    "FD_BEFORE=4 FD_AFTER=4",
+    "RESPONSE=/root/batch ROUTE=v1/proofs CODE=500 SECONDS=18.922516 BYTES=26",
+    "FD_BEFORE=4 FD_AFTER=4",
+    "RESPONSE=/root/batch ROUTE=v1/proofs CODE=200 SECONDS=17.674669 BYTES=184302",
+    "330b2f0548a96c14ed14fb66e3842b40df1dfe363a9bdd5789ce0b5c8118784a  /tmp/reply",
+    "RESPONSE=/root/request ROUTE=v1/proof CODE=500 SECONDS=8.165231 BYTES=26",
+    "RESPONSE=/root/small-request ROUTE=v1/proof CODE=200 SECONDS=2.824157 BYTES=5772",
+    "FD_BEFORE=4 FD_AFTER=4",
+    "RESPONSE=/root/request ROUTE=v1/proof CODE=200 SECONDS=14.813727 BYTES=89316",
+    "RESPONSE=/root/batch ROUTE=v1/proofs CODE=200 SECONDS=17.724893 BYTES=184302",
+    "FD_BEFORE=4 FD_AFTER=4",
+    "BATCH_SINGLE_VALIDATION_QUOTAS_DONE",
+    "[  154.852162] reboot: Power down"
+  ],
+  "qemu_signed_http": [
+    "0000000000000007",
+    "68b4c8048f7eac9e5f04e10f40494a1c4c692488a6ac7b81ccd4e927096f59a0",
+    "SIGNED_RESPONSE=/root/batch CODE=403 TOTAL=0.097352",
+    "SIGNED_RESPONSE=/root/batch CODE=200 TOTAL=31.563356",
+    "SIGNED_PROOF_EXACT BYTES=363452",
+    "6b92886a566ac495ca2749999d0429925765705d5ba38bb3eb179e0c8792fa13  /tmp/reply",
+    "REVOKED_STREAM_RC=18 HTTP_CODE=200 BYTES=131072",
+    "0000000000000008",
+    "52c3f1de2434f253ca1d01c180dc8b6c6c64ac0bcc620b9d99df30d154fffaeb",
+    "ANCHOR_ADVANCED_DURING_STREAM",
+    "SIGNED_RESPONSE=/root/small-request CODE=200 TOTAL=1.472347",
+    "0000000000000008",
+    "52c3f1de2434f253ca1d01c180dc8b6c6c64ac0bcc620b9d99df30d154fffaeb",
+    "SIGNED_RESPONSE=/root/batch CODE=403 TOTAL=0.160226",
+    "FD_BEFORE=4 FD_AFTER=4",
+    "BATCH_SINGLE_VALIDATION_HTTP_SIGNED_DONE",
+    "[   70.885829] reboot: Power down"
+  ],
+  "qemu_signed_resp": [
+    "0000000000000007",
+    "37292b4b5b172f1a4ff85e8895fd5eefaa49c31c5518ef7f127ba0cecedeaf17",
+    "PASS signed full sealed RESP2 MGET",
+    "PASS revoked RESP2 prefix bytes=65536",
+    "PASS denied old capability and recovered fresh signed session",
+    "",
+    "0000000000000008",
+    "7d02b59b915084b4efe01feb2fd12bce30159f81fe7673b15a6d672ef930ff03",
+    "FD_BEFORE=4 FD_AFTER=4",
+    "BATCH_SINGLE_VALIDATION_RESP_SIGNED_DONE",
+    "[   68.286398] reboot: Power down"
+  ],
+  "qemu_quotas_observations": {
+    "ordered_cases": [
+      "default batch refused",
+      "old validator refused new explicit mode",
+      "raw minus one refused",
+      "item minus one refused",
+      "total minus one refused",
+      "exact batch accepted",
+      "large single refused under independent default",
+      "small single accepted",
+      "large single accepted with independent limit",
+      "batch accepted with all three suffixes"
+    ],
+    "exact_raw_quota": 89216,
+    "exact_item_quota": 89316,
+    "exact_total_quota": 184302
+  },
+  "qemu_signed_observations": {
+    "HTTP": {
+      "full_bytes": 363452,
+      "revoked_prefix_bytes": 131072,
+      "curl_revoked_code": 18,
+      "epoch_after": 8
+    },
+    "RESP2": {
+      "full_bytes": 363515,
+      "revoked_prefix_bytes": 65536,
+      "epoch_after": 8
+    },
+    "descriptor_counts_before_after": [
+      4,
+      4
+    ]
+  },
+  "regressions": {
+    "legacy": {
+      "cases": 21,
+      "accepted": 11,
+      "refused": 10,
+      "all_decisions_bytes_sha256_equal": true,
+      "results": [
+        {
+          "name": "small-1",
+          "expected_bytes": 11326,
+          "old": {
+            "accepted": true,
+            "s": 0.12466873800076428,
+            "bytes": 11326,
+            "sha256": "dd75fbe3ded83a132e7c5c03d25c4a29f7bd18b2924826bc950030d14e84dc2f",
+            "stderr": ""
+          },
+          "new": {
+            "accepted": true,
+            "s": 0.05362065900044399,
+            "bytes": 11326,
+            "sha256": "dd75fbe3ded83a132e7c5c03d25c4a29f7bd18b2924826bc950030d14e84dc2f",
+            "stderr": ""
+          }
+        },
+        {
+          "name": "small-5",
+          "expected_bytes": 56614,
+          "old": {
+            "accepted": true,
+            "s": 0.37300918199980515,
+            "bytes": 56614,
+            "sha256": "638bfd0878341b45a5dafa1d727bd33ebd8c4b29878d9550636f366b234bb2a3",
+            "stderr": ""
+          },
+          "new": {
+            "accepted": true,
+            "s": 0.13931754900113447,
+            "bytes": 56614,
+            "sha256": "638bfd0878341b45a5dafa1d727bd33ebd8c4b29878d9550636f366b234bb2a3",
+            "stderr": ""
+          }
+        },
+        {
+          "name": "small-6",
+          "expected_bytes": 67936,
+          "old": {
+            "accepted": false,
+            "s": 0.46359656999993604,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "مصفوفة RESP فوق الميزانية.\n"
+          },
+          "new": {
+            "accepted": true,
+            "s": 0.11770668199824286,
+            "bytes": 67936,
+            "sha256": "05a2ecf4f68bb30312dcbb7b099e0149dfabe5cb6649f1f217f8446bf01c3d04",
+            "stderr": ""
+          }
+        },
+        {
+          "name": "small-7",
+          "expected_bytes": 79258,
+          "old": {
+            "accepted": false,
+            "s": 0.8020052339998074,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "مصفوفة RESP فوق الميزانية.\n"
+          },
+          "new": {
+            "accepted": true,
+            "s": 0.10069845900216023,
+            "bytes": 79258,
+            "sha256": "0439271ace532d3f241ccf54c018c67ddf13cfae13e51bdf375d0ed74b3242e8",
+            "stderr": ""
+          }
+        },
+        {
+          "name": "small-8",
+          "expected_bytes": 90580,
+          "old": {
+            "accepted": false,
+            "s": 0.5882606899976963,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "عدد نتائج RESP خارج المجال.\n"
+          },
+          "new": {
+            "accepted": false,
+            "s": 0.0065257509995717555,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "عدد نتائج RESP خارج المجال.\n"
+          }
+        },
+        {
+          "name": "large-1",
+          "expected_bytes": 44689,
+          "old": {
+            "accepted": true,
+            "s": 0.2987099300007685,
+            "bytes": 44689,
+            "sha256": "a9fe3be4a5e6ae16ab6d06e58bafc1be25546c80f89688c82364115a31a1ec94",
+            "stderr": ""
+          },
+          "new": {
+            "accepted": true,
+            "s": 0.1896920310027781,
+            "bytes": 44689,
+            "sha256": "a9fe3be4a5e6ae16ab6d06e58bafc1be25546c80f89688c82364115a31a1ec94",
+            "stderr": ""
+          }
+        },
+        {
+          "name": "large-2",
+          "expected_bytes": 89374,
+          "old": {
+            "accepted": false,
+            "s": 0.5853855829991517,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "مصفوفة RESP فوق الميزانية.\n"
+          },
+          "new": {
+            "accepted": true,
+            "s": 0.19025541900191456,
+            "bytes": 89374,
+            "sha256": "199a9338d883eac80bfd9baa2b5a9bf22a4e36aea0f311ccf1774de39ecc60f7",
+            "stderr": ""
+          }
+        },
+        {
+          "name": "large-7",
+          "expected_bytes": 312799,
+          "old": {
+            "accepted": false,
+            "s": 1.357981502002076,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "مصفوفة RESP فوق الميزانية.\n"
+          },
+          "new": {
+            "accepted": true,
+            "s": 0.3074340709972603,
+            "bytes": 312799,
+            "sha256": "025f0f7502331d56bce35b70cb4623d43b0c4e6328868a9ae06a05d3aa2bc5af",
+            "stderr": ""
+          }
+        },
+        {
+          "name": "wrong-head",
+          "old": {
+            "accepted": false,
+            "s": 0.27284775099906255,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "عنصر خارج مرساة الدفعة.\n"
+          },
+          "new": {
+            "accepted": false,
+            "s": 0.14669638000123086,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "عنصر خارج مرساة الدفعة.\n"
+          }
+        },
+        {
+          "name": "wrong-gen",
+          "old": {
+            "accepted": false,
+            "s": 0.41574128899810603,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "عنصر خارج مرساة الدفعة.\n"
+          },
+          "new": {
+            "accepted": false,
+            "s": 0.18112628899689298,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "عنصر خارج مرساة الدفعة.\n"
+          }
+        },
+        {
+          "name": "wrong-bound",
+          "old": {
+            "accepted": false,
+            "s": 0.3108454069988511,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "جواب خارج السؤال أو حد الجيل.\n"
+          },
+          "new": {
+            "accepted": false,
+            "s": 0.09394214299754822,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "جواب خارج السؤال أو حد الجيل.\n"
+          }
+        },
+        {
+          "name": "wrong-state",
+          "old": {
+            "accepted": false,
+            "s": 0.2873548409988871,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "حالة البرهان أو تعارضه غير متطابق.\n"
+          },
+          "new": {
+            "accepted": false,
+            "s": 0.13288312099757604,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "حالة البرهان أو تعارضه غير متطابق.\n"
+          }
+        },
+        {
+          "name": "missing-last",
+          "old": {
+            "accepted": false,
+            "s": 0.395962441998563,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "Linux: تعذّر فتح الملف.\n"
+          },
+          "new": {
+            "accepted": false,
+            "s": 0.14841487399826292,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "Linux: تعذّر فتح الملف.\n"
+          }
+        },
+        {
+          "name": "missing-node",
+          "old": {
+            "accepted": false,
+            "s": 0.5029927200012025,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "عقدة برهان مرجعية مفقودة.\n"
+          },
+          "new": {
+            "accepted": false,
+            "s": 0.16669987499699346,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "عقدة برهان مرجعية مفقودة.\n"
+          }
+        },
+        {
+          "name": "extra-field",
+          "old": {
+            "accepted": false,
+            "s": 0.28265105199898244,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "حقول طلب المعاملة ليست مطابقة للعقد.\n"
+          },
+          "new": {
+            "accepted": false,
+            "s": 0.0891903949996049,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "حقول طلب المعاملة ليست مطابقة للعقد.\n"
+          }
+        },
+        {
+          "name": "duplicate-id",
+          "old": {
+            "accepted": false,
+            "s": 0.002976824001962086,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "معرف مكرر.\n"
+          },
+          "new": {
+            "accepted": false,
+            "s": 0.023221125000418397,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "معرف مكرر.\n"
+          }
+        },
+        {
+          "name": "same-raw-wrong-subject",
+          "old": {
+            "accepted": false,
+            "s": 0.622486325999489,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "جواب خارج السؤال أو حد الجيل.\n"
+          },
+          "new": {
+            "accepted": false,
+            "s": 0.16587095300201327,
+            "bytes": 0,
+            "sha256": null,
+            "stderr": "جواب خارج السؤال أو حد الجيل.\n"
+          }
+        },
+        {
+          "name": "http-valid1",
+          "old": {
+            "accepted": true,
+            "s": 0.08996133500113501,
+            "bytes": 11336,
+            "sha256": "d6f2069c5c4cebe85d9ee63a9e669b49d35d2561e17d8592ffa6e7ada5573771",
+            "stderr": ""
+          },
+          "new": {
+            "accepted": true,
+            "s": 0.05189675600195187,
+            "bytes": 11336,
+            "sha256": "d6f2069c5c4cebe85d9ee63a9e669b49d35d2561e17d8592ffa6e7ada5573771",
+            "stderr": ""
+          }
+        },
+        {
+          "name": "http-valid5",
+          "old": {
+            "accepted": true,
+            "s": 0.09519489900048939,
+            "bytes": 56332,
+            "sha256": "da4892e7e39908c948bf12ab537ccea4661603df43e0718930dc7df398aa98fd",
+            "stderr": ""
+          },
+          "new": {
+            "accepted": true,
+            "s": 0.06841099099983694,
+            "bytes": 56332,
+            "sha256": "da4892e7e39908c948bf12ab537ccea4661603df43e0718930dc7df398aa98fd",
+            "stderr": ""
+          }
+        },
+        {
+          "name": "http-valid8",
+          "old": {
+            "accepted": true,
+            "s": 0.09829411299870117,
+            "bytes": 90079,
+            "sha256": "05e8e260996c613f62bcc19a0e3b62fe1f9f1772e57af09bdd128bb5fb43c977",
+            "stderr": ""
+          },
+          "new": {
+            "accepted": true,
+            "s": 0.1395343009971839,
+            "bytes": 90079,
+            "sha256": "05e8e260996c613f62bcc19a0e3b62fe1f9f1772e57af09bdd128bb5fb43c977",
+            "stderr": ""
+          }
+        },
+        {
+          "name": "http-mixed-large",
+          "old": {
+            "accepted": true,
+            "s": 0.1644264810020104,
+            "bytes": 73705,
+            "sha256": "e34b94e07c54405152d352484e74ac94d228d2ca3b37fe2f674c5ddc70db9a0d",
+            "stderr": ""
+          },
+          "new": {
+            "accepted": true,
+            "s": 0.2569584560005751,
+            "bytes": 73705,
+            "sha256": "e34b94e07c54405152d352484e74ac94d228d2ca3b37fe2f674c5ddc70db9a0d",
+            "stderr": ""
+          }
+        }
+      ]
+    },
+    "large": {
+      "cases": 45,
+      "accepted": 8,
+      "refused": 37,
+      "all_decisions_bytes_sha256_equal": true,
+      "results": [
+        {
+          "case": "mixed320batch-response-legacy",
+          "mode": "batch-response",
+          "limits": [],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.008736489002330927,
+          "stderr": "عنصر نتيجة فوق الميزانية.\n"
+        },
+        {
+          "case": "mixed320batch-response-old-large",
+          "mode": "batch-response-large",
+          "limits": [
+            89316,
+            184302
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.002708018000703305,
+          "stderr": "وضع تحقق البرهان غير معروف.\n"
+        },
+        {
+          "case": "mixed320batch-response-exact",
+          "mode": "batch-response-large",
+          "limits": [
+            89316,
+            184302
+          ],
+          "accepted": true,
+          "bytes": 184302,
+          "sha256": "330b2f0548a96c14ed14fb66e3842b40df1dfe363a9bdd5789ce0b5c8118784a",
+          "seconds": 0.6519595629979449,
+          "stderr": ""
+        },
+        {
+          "case": "mixed320batch-response-item-minus",
+          "mode": "batch-response-large",
+          "limits": [
+            89315,
+            184302
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.021312824999768054,
+          "stderr": "عنصر نتيجة فوق الميزانية.\n"
+        },
+        {
+          "case": "mixed320batch-response-total-minus",
+          "mode": "batch-response-large",
+          "limits": [
+            89316,
+            184301
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6846302090016252,
+          "stderr": "دفعة HTTP فوق حصة العناصر.\n"
+        },
+        {
+          "case": "mixed320batch-response-max",
+          "mode": "batch-response-large",
+          "limits": [
+            524288,
+            4194304
+          ],
+          "accepted": true,
+          "bytes": 184302,
+          "sha256": "330b2f0548a96c14ed14fb66e3842b40df1dfe363a9bdd5789ce0b5c8118784a",
+          "seconds": 0.6109116730003734,
+          "stderr": ""
+        },
+        {
+          "case": "mixed320resp-batch-response-legacy",
+          "mode": "resp-batch-response",
+          "limits": [],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.01336228899890557,
+          "stderr": "عنصر نتيجة فوق الميزانية.\n"
+        },
+        {
+          "case": "mixed320resp-batch-response-old-large",
+          "mode": "resp-batch-response-large",
+          "limits": [
+            89316,
+            184437
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.002441718999762088,
+          "stderr": "وضع تحقق البرهان غير معروف.\n"
+        },
+        {
+          "case": "mixed320resp-batch-response-exact",
+          "mode": "resp-batch-response-large",
+          "limits": [
+            89316,
+            184437
+          ],
+          "accepted": true,
+          "bytes": 184437,
+          "sha256": "bf9361a1932346382d0eba705097c54aa6b658c5513bcf8b66db5c69fe524524",
+          "seconds": 0.443522714998835,
+          "stderr": ""
+        },
+        {
+          "case": "mixed320resp-batch-response-item-minus",
+          "mode": "resp-batch-response-large",
+          "limits": [
+            89315,
+            184437
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.015591749997838633,
+          "stderr": "عنصر نتيجة فوق الميزانية.\n"
+        },
+        {
+          "case": "mixed320resp-batch-response-total-minus",
+          "mode": "resp-batch-response-large",
+          "limits": [
+            89316,
+            184436
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.7629471629988984,
+          "stderr": "مصفوفة RESP فوق حصة العناصر.\n"
+        },
+        {
+          "case": "mixed320resp-batch-response-max",
+          "mode": "resp-batch-response-large",
+          "limits": [
+            524288,
+            4194304
+          ],
+          "accepted": true,
+          "bytes": 184437,
+          "sha256": "bf9361a1932346382d0eba705097c54aa6b658c5513bcf8b66db5c69fe524524",
+          "seconds": 0.6878311569998914,
+          "stderr": ""
+        },
+        {
+          "case": "mixed1280batch-response-legacy",
+          "mode": "batch-response",
+          "limits": [],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.03554000000076485,
+          "stderr": "عنصر نتيجة فوق الميزانية.\n"
+        },
+        {
+          "case": "mixed1280batch-response-old-large",
+          "mode": "batch-response-large",
+          "limits": [
+            357719,
+            363452
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.003135880000627367,
+          "stderr": "وضع تحقق البرهان غير معروف.\n"
+        },
+        {
+          "case": "mixed1280batch-response-exact",
+          "mode": "batch-response-large",
+          "limits": [
+            357719,
+            363452
+          ],
+          "accepted": true,
+          "bytes": 363452,
+          "sha256": "6b92886a566ac495ca2749999d0429925765705d5ba38bb3eb179e0c8792fa13",
+          "seconds": 1.365235355002369,
+          "stderr": ""
+        },
+        {
+          "case": "mixed1280batch-response-item-minus",
+          "mode": "batch-response-large",
+          "limits": [
+            357718,
+            363452
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.03355695099889999,
+          "stderr": "عنصر نتيجة فوق الميزانية.\n"
+        },
+        {
+          "case": "mixed1280batch-response-total-minus",
+          "mode": "batch-response-large",
+          "limits": [
+            357719,
+            363451
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 2.5090527840002324,
+          "stderr": "دفعة HTTP فوق حصة العناصر.\n"
+        },
+        {
+          "case": "mixed1280batch-response-max",
+          "mode": "batch-response-large",
+          "limits": [
+            524288,
+            4194304
+          ],
+          "accepted": true,
+          "bytes": 363452,
+          "sha256": "6b92886a566ac495ca2749999d0429925765705d5ba38bb3eb179e0c8792fa13",
+          "seconds": 2.623874953998893,
+          "stderr": ""
+        },
+        {
+          "case": "mixed1280resp-batch-response-legacy",
+          "mode": "resp-batch-response",
+          "limits": [],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.018355886000790633,
+          "stderr": "عنصر نتيجة فوق الميزانية.\n"
+        },
+        {
+          "case": "mixed1280resp-batch-response-old-large",
+          "mode": "resp-batch-response-large",
+          "limits": [
+            357719,
+            363515
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.0009013319977384526,
+          "stderr": "وضع تحقق البرهان غير معروف.\n"
+        },
+        {
+          "case": "mixed1280resp-batch-response-exact",
+          "mode": "resp-batch-response-large",
+          "limits": [
+            357719,
+            363515
+          ],
+          "accepted": true,
+          "bytes": 363515,
+          "sha256": "c0a08cdcb66b98579db01c8d245f086cbd2bb2f33a0f631914222798d6d0f99e",
+          "seconds": 1.9509898879987304,
+          "stderr": ""
+        },
+        {
+          "case": "mixed1280resp-batch-response-item-minus",
+          "mode": "resp-batch-response-large",
+          "limits": [
+            357718,
+            363515
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.019351228002051357,
+          "stderr": "عنصر نتيجة فوق الميزانية.\n"
+        },
+        {
+          "case": "mixed1280resp-batch-response-total-minus",
+          "mode": "resp-batch-response-large",
+          "limits": [
+            357719,
+            363514
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 1.4775942729975213,
+          "stderr": "مصفوفة RESP فوق حصة العناصر.\n"
+        },
+        {
+          "case": "mixed1280resp-batch-response-max",
+          "mode": "resp-batch-response-large",
+          "limits": [
+            524288,
+            4194304
+          ],
+          "accepted": true,
+          "bytes": 363515,
+          "sha256": "c0a08cdcb66b98579db01c8d245f086cbd2bb2f33a0f631914222798d6d0f99e",
+          "seconds": 1.622787195003184,
+          "stderr": ""
+        },
+        {
+          "case": "wrong-head-batch-response-large",
+          "mode": "batch-response-large",
+          "limits": [
+            524288,
+            4194304
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.3078600560002087,
+          "stderr": "عنصر خارج مرساة الدفعة.\n"
+        },
+        {
+          "case": "wrong-head-resp-batch-response-large",
+          "mode": "resp-batch-response-large",
+          "limits": [
+            524288,
+            4194304
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.30885568400117336,
+          "stderr": "عنصر خارج مرساة الدفعة.\n"
+        },
+        {
+          "case": "wrong-bound-batch-response-large",
+          "mode": "batch-response-large",
+          "limits": [
+            524288,
+            4194304
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.2836640419991454,
+          "stderr": "جواب خارج السؤال أو حد الجيل.\n"
+        },
+        {
+          "case": "wrong-bound-resp-batch-response-large",
+          "mode": "resp-batch-response-large",
+          "limits": [
+            524288,
+            4194304
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.3227000360020611,
+          "stderr": "جواب خارج السؤال أو حد الجيل.\n"
+        },
+        {
+          "case": "wrong-subject-batch-response-large",
+          "mode": "batch-response-large",
+          "limits": [
+            524288,
+            4194304
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.306025674999546,
+          "stderr": "جواب خارج السؤال أو حد الجيل.\n"
+        },
+        {
+          "case": "wrong-subject-resp-batch-response-large",
+          "mode": "resp-batch-response-large",
+          "limits": [
+            524288,
+            4194304
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.27306600399970193,
+          "stderr": "جواب خارج السؤال أو حد الجيل.\n"
+        },
+        {
+          "case": "wrong-state-batch-response-large",
+          "mode": "batch-response-large",
+          "limits": [
+            524288,
+            4194304
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.3042178390023764,
+          "stderr": "حالة البرهان أو تعارضه غير متطابق.\n"
+        },
+        {
+          "case": "wrong-state-resp-batch-response-large",
+          "mode": "resp-batch-response-large",
+          "limits": [
+            524288,
+            4194304
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.510593790000712,
+          "stderr": "حالة البرهان أو تعارضه غير متطابق.\n"
+        },
+        {
+          "case": "missing-batch-response-large",
+          "mode": "batch-response-large",
+          "limits": [
+            524288,
+            4194304
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.039315557998634176,
+          "stderr": "Linux: تعذّر فتح الملف.\n"
+        },
+        {
+          "case": "missing-resp-batch-response-large",
+          "mode": "resp-batch-response-large",
+          "limits": [
+            524288,
+            4194304
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.0625445559999207,
+          "stderr": "Linux: تعذّر فتح الملف.\n"
+        },
+        {
+          "case": "truncated-batch-response-large",
+          "mode": "batch-response-large",
+          "limits": [
+            524288,
+            4194304
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5448635139982798,
+          "stderr": "انتهت بنية JSON قبل اكتمالها.\n"
+        },
+        {
+          "case": "truncated-resp-batch-response-large",
+          "mode": "resp-batch-response-large",
+          "limits": [
+            524288,
+            4194304
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.47177812500012806,
+          "stderr": "انتهت بنية JSON قبل اكتمالها.\n"
+        },
+        {
+          "case": "duplicate-id-batch-response-large",
+          "mode": "batch-response-large",
+          "limits": [
+            524288,
+            4194304
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.0015641000027244445,
+          "stderr": "معرف مكرر.\n"
+        },
+        {
+          "case": "duplicate-id-resp-batch-response-large",
+          "mode": "resp-batch-response-large",
+          "limits": [
+            524288,
+            4194304
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.002615740999317495,
+          "stderr": "معرف مكرر.\n"
+        },
+        {
+          "case": "invalid-budget-[65535,65536]",
+          "mode": "batch-response-large",
+          "limits": [
+            65535,
+            65536
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.0012324839990469627,
+          "stderr": "حصص الدفعة خارج المجال.\n"
+        },
+        {
+          "case": "invalid-budget-[524289,4194304]",
+          "mode": "batch-response-large",
+          "limits": [
+            524289,
+            4194304
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.002170432999264449,
+          "stderr": "حصص الدفعة خارج المجال.\n"
+        },
+        {
+          "case": "invalid-budget-[524288,4194305]",
+          "mode": "batch-response-large",
+          "limits": [
+            524288,
+            4194305
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.0014727639972988982,
+          "stderr": "حصص الدفعة خارج المجال.\n"
+        },
+        {
+          "case": "invalid-budget-['0524288',4194304]",
+          "mode": "batch-response-large",
+          "limits": [
+            "0524288",
+            4194304
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.012763178001478082,
+          "stderr": "عدد مرجع غير قياسي.\n"
+        },
+        {
+          "case": "invalid-budget-[524288,65535]",
+          "mode": "batch-response-large",
+          "limits": [
+            524288,
+            65535
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.0030306289991131052,
+          "stderr": "حصص الدفعة خارج المجال.\n"
+        },
+        {
+          "case": "invalid-budget-[524288]",
+          "mode": "batch-response-large",
+          "limits": [
+            524288
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.0014211020024958998,
+          "stderr": "يلزم حصتا الدفعة.\n"
+        },
+        {
+          "case": "invalid-budget-[524288,4194304,1]",
+          "mode": "batch-response-large",
+          "limits": [
+            524288,
+            4194304,
+            1
+          ],
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.0020902120013488457,
+          "stderr": "يلزم حصتا الدفعة.\n"
+        }
+      ]
+    },
+    "shared": {
+      "cases": 69,
+      "accepted": 25,
+      "refused": 44,
+      "all_decisions_bytes_sha256_equal": true,
+      "results": [
+        {
+          "case": "mixed-repeat-http-old",
+          "mode": "batch-response-large",
+          "accepted": true,
+          "bytes": 184302,
+          "sha256": "330b2f0548a96c14ed14fb66e3842b40df1dfe363a9bdd5789ce0b5c8118784a",
+          "seconds": 0.46121620499980054,
+          "stderr": ""
+        },
+        {
+          "case": "mixed-repeat-http-new-legacy",
+          "mode": "batch-response-large",
+          "accepted": true,
+          "bytes": 184302,
+          "sha256": "330b2f0548a96c14ed14fb66e3842b40df1dfe363a9bdd5789ce0b5c8118784a",
+          "seconds": 0.47814616399773513,
+          "stderr": ""
+        },
+        {
+          "case": "mixed-repeat-http-new-shared",
+          "mode": "batch-response-large-shared",
+          "accepted": true,
+          "bytes": 184302,
+          "sha256": "330b2f0548a96c14ed14fb66e3842b40df1dfe363a9bdd5789ce0b5c8118784a",
+          "seconds": 0.4841711379995104,
+          "stderr": ""
+        },
+        {
+          "case": "mixed-repeat-http-old-shared",
+          "mode": "batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.0013027910026721656,
+          "stderr": "وضع تحقق البرهان غير معروف.\n"
+        },
+        {
+          "case": "mixed-repeat-http-missing-legacy",
+          "mode": "batch-response-large",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.39660579900009907,
+          "stderr": "Linux: تعذّر فتح الملف.\n"
+        },
+        {
+          "case": "mixed-repeat-http-total-minus",
+          "mode": "batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.4138993769993249,
+          "stderr": "دفعة HTTP فوق حصة العناصر.\n"
+        },
+        {
+          "case": "mixed-repeat-resp-old",
+          "mode": "resp-batch-response-large",
+          "accepted": true,
+          "bytes": 184437,
+          "sha256": "bf9361a1932346382d0eba705097c54aa6b658c5513bcf8b66db5c69fe524524",
+          "seconds": 1.03239850799946,
+          "stderr": ""
+        },
+        {
+          "case": "mixed-repeat-resp-new-legacy",
+          "mode": "resp-batch-response-large",
+          "accepted": true,
+          "bytes": 184437,
+          "sha256": "bf9361a1932346382d0eba705097c54aa6b658c5513bcf8b66db5c69fe524524",
+          "seconds": 0.633968392998213,
+          "stderr": ""
+        },
+        {
+          "case": "mixed-repeat-resp-new-shared",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": true,
+          "bytes": 184437,
+          "sha256": "bf9361a1932346382d0eba705097c54aa6b658c5513bcf8b66db5c69fe524524",
+          "seconds": 0.6470217060013965,
+          "stderr": ""
+        },
+        {
+          "case": "mixed-repeat-resp-old-shared",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.002784852000331739,
+          "stderr": "وضع تحقق البرهان غير معروف.\n"
+        },
+        {
+          "case": "mixed-repeat-resp-missing-legacy",
+          "mode": "resp-batch-response-large",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.850947504000942,
+          "stderr": "Linux: تعذّر فتح الملف.\n"
+        },
+        {
+          "case": "mixed-repeat-resp-total-minus",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.4683808269983274,
+          "stderr": "مصفوفة RESP فوق حصة العناصر.\n"
+        },
+        {
+          "case": "mixed-unique-http-old",
+          "mode": "batch-response-large",
+          "accepted": true,
+          "bytes": 184302,
+          "sha256": "51d98f6e9be962df6038e3bfd83f6b2ab065edd3a3fe4fb8534ba2331bd443bf",
+          "seconds": 0.9985883699991973,
+          "stderr": ""
+        },
+        {
+          "case": "mixed-unique-http-new-legacy",
+          "mode": "batch-response-large",
+          "accepted": true,
+          "bytes": 184302,
+          "sha256": "51d98f6e9be962df6038e3bfd83f6b2ab065edd3a3fe4fb8534ba2331bd443bf",
+          "seconds": 1.0334683529981703,
+          "stderr": ""
+        },
+        {
+          "case": "mixed-unique-http-shared-no-dup",
+          "mode": "batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 1.2911012810000102,
+          "stderr": "مسلك مشاركة بلا طلب مطابق.\n"
+        },
+        {
+          "case": "mixed-unique-resp-old",
+          "mode": "resp-batch-response-large",
+          "accepted": true,
+          "bytes": 184437,
+          "sha256": "0fa7731fb27ec62a7802da0c3473e2637e72a56d32919fd12110dead4b66b49d",
+          "seconds": 0.7714223459988716,
+          "stderr": ""
+        },
+        {
+          "case": "mixed-unique-resp-new-legacy",
+          "mode": "resp-batch-response-large",
+          "accepted": true,
+          "bytes": 184437,
+          "sha256": "0fa7731fb27ec62a7802da0c3473e2637e72a56d32919fd12110dead4b66b49d",
+          "seconds": 0.6794897290019435,
+          "stderr": ""
+        },
+        {
+          "case": "mixed-unique-resp-shared-no-dup",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.7889439999999013,
+          "stderr": "مسلك مشاركة بلا طلب مطابق.\n"
+        },
+        {
+          "case": "mixed-identity-http-old",
+          "mode": "batch-response-large",
+          "accepted": true,
+          "bytes": 279784,
+          "sha256": "dfa2a95f3170c359e1e4b9b5696d5352cdbb38189e89b0ffd924aa4111a9278d",
+          "seconds": 1.4963488220018917,
+          "stderr": ""
+        },
+        {
+          "case": "mixed-identity-http-new-legacy",
+          "mode": "batch-response-large",
+          "accepted": true,
+          "bytes": 279784,
+          "sha256": "dfa2a95f3170c359e1e4b9b5696d5352cdbb38189e89b0ffd924aa4111a9278d",
+          "seconds": 1.2723356569986208,
+          "stderr": ""
+        },
+        {
+          "case": "mixed-identity-http-new-shared",
+          "mode": "batch-response-large-shared",
+          "accepted": true,
+          "bytes": 279784,
+          "sha256": "dfa2a95f3170c359e1e4b9b5696d5352cdbb38189e89b0ffd924aa4111a9278d",
+          "seconds": 1.1585382650009706,
+          "stderr": ""
+        },
+        {
+          "case": "mixed-identity-http-old-shared",
+          "mode": "batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.0014066120020288508,
+          "stderr": "وضع تحقق البرهان غير معروف.\n"
+        },
+        {
+          "case": "mixed-identity-http-missing-legacy",
+          "mode": "batch-response-large",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.9969604289981362,
+          "stderr": "Linux: تعذّر فتح الملف.\n"
+        },
+        {
+          "case": "mixed-identity-http-total-minus",
+          "mode": "batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.7974713250005152,
+          "stderr": "دفعة HTTP فوق حصة العناصر.\n"
+        },
+        {
+          "case": "mixed-identity-resp-old",
+          "mode": "resp-batch-response-large",
+          "accepted": true,
+          "bytes": 280135,
+          "sha256": "e7740e6227002287c71acbc0168159c6ca5402c34f05d9c4ae511d2d7bb3dab5",
+          "seconds": 0.7951930629969866,
+          "stderr": ""
+        },
+        {
+          "case": "mixed-identity-resp-new-legacy",
+          "mode": "resp-batch-response-large",
+          "accepted": true,
+          "bytes": 280135,
+          "sha256": "e7740e6227002287c71acbc0168159c6ca5402c34f05d9c4ae511d2d7bb3dab5",
+          "seconds": 0.720847912998579,
+          "stderr": ""
+        },
+        {
+          "case": "mixed-identity-resp-new-shared",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": true,
+          "bytes": 280135,
+          "sha256": "e7740e6227002287c71acbc0168159c6ca5402c34f05d9c4ae511d2d7bb3dab5",
+          "seconds": 0.710507484000118,
+          "stderr": ""
+        },
+        {
+          "case": "mixed-identity-resp-old-shared",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.0022023200035619084,
+          "stderr": "وضع تحقق البرهان غير معروف.\n"
+        },
+        {
+          "case": "mixed-identity-resp-missing-legacy",
+          "mode": "resp-batch-response-large",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6585657479990914,
+          "stderr": "Linux: تعذّر فتح الملف.\n"
+        },
+        {
+          "case": "mixed-identity-resp-total-minus",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.7671463949991448,
+          "stderr": "مصفوفة RESP فوق حصة العناصر.\n"
+        },
+        {
+          "case": "seven-repeat-http-old",
+          "mode": "batch-response-large",
+          "accepted": true,
+          "bytes": 624858,
+          "sha256": "0f84846a2257871af7fa80fa096f4f512d08f5ee6ebfa038107ca5a24c6bcaf3",
+          "seconds": 0.4829735330022231,
+          "stderr": ""
+        },
+        {
+          "case": "seven-repeat-http-new-legacy",
+          "mode": "batch-response-large",
+          "accepted": true,
+          "bytes": 624858,
+          "sha256": "0f84846a2257871af7fa80fa096f4f512d08f5ee6ebfa038107ca5a24c6bcaf3",
+          "seconds": 0.7043393429994467,
+          "stderr": ""
+        },
+        {
+          "case": "seven-repeat-http-new-shared",
+          "mode": "batch-response-large-shared",
+          "accepted": true,
+          "bytes": 624858,
+          "sha256": "0f84846a2257871af7fa80fa096f4f512d08f5ee6ebfa038107ca5a24c6bcaf3",
+          "seconds": 0.6714679470023839,
+          "stderr": ""
+        },
+        {
+          "case": "seven-repeat-http-old-shared",
+          "mode": "batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.0008966070017777383,
+          "stderr": "وضع تحقق البرهان غير معروف.\n"
+        },
+        {
+          "case": "seven-repeat-http-missing-legacy",
+          "mode": "batch-response-large",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.4324555910025083,
+          "stderr": "Linux: تعذّر فتح الملف.\n"
+        },
+        {
+          "case": "seven-repeat-http-total-minus",
+          "mode": "batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.353275121000479,
+          "stderr": "دفعة HTTP فوق حصة العناصر.\n"
+        },
+        {
+          "case": "seven-repeat-resp-old",
+          "mode": "resp-batch-response-large",
+          "accepted": true,
+          "bytes": 625286,
+          "sha256": "6d8f34cf88dbf2df090da392bc7e9fbc991d796d4847dcdfdbc694b692c90a93",
+          "seconds": 0.4369181229994865,
+          "stderr": ""
+        },
+        {
+          "case": "seven-repeat-resp-new-legacy",
+          "mode": "resp-batch-response-large",
+          "accepted": true,
+          "bytes": 625286,
+          "sha256": "6d8f34cf88dbf2df090da392bc7e9fbc991d796d4847dcdfdbc694b692c90a93",
+          "seconds": 0.41854414399858797,
+          "stderr": ""
+        },
+        {
+          "case": "seven-repeat-resp-new-shared",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": true,
+          "bytes": 625286,
+          "sha256": "6d8f34cf88dbf2df090da392bc7e9fbc991d796d4847dcdfdbc694b692c90a93",
+          "seconds": 0.4478700319996278,
+          "stderr": ""
+        },
+        {
+          "case": "seven-repeat-resp-old-shared",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.000835391998407431,
+          "stderr": "وضع تحقق البرهان غير معروف.\n"
+        },
+        {
+          "case": "seven-repeat-resp-missing-legacy",
+          "mode": "resp-batch-response-large",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.3211441060011566,
+          "stderr": "Linux: تعذّر فتح الملف.\n"
+        },
+        {
+          "case": "seven-repeat-resp-total-minus",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6310296150004433,
+          "stderr": "مصفوفة RESP فوق حصة العناصر.\n"
+        },
+        {
+          "case": "eight-repeat-http-old",
+          "mode": "batch-response-large",
+          "accepted": true,
+          "bytes": 714111,
+          "sha256": "0071661e1cee4e9e464b70df7917ef1c1d722584548ad0994d41fe89b8de89dd",
+          "seconds": 0.7734614189976128,
+          "stderr": ""
+        },
+        {
+          "case": "eight-repeat-http-new-legacy",
+          "mode": "batch-response-large",
+          "accepted": true,
+          "bytes": 714111,
+          "sha256": "0071661e1cee4e9e464b70df7917ef1c1d722584548ad0994d41fe89b8de89dd",
+          "seconds": 1.0582931369972357,
+          "stderr": ""
+        },
+        {
+          "case": "eight-repeat-http-new-shared",
+          "mode": "batch-response-large-shared",
+          "accepted": true,
+          "bytes": 714111,
+          "sha256": "0071661e1cee4e9e464b70df7917ef1c1d722584548ad0994d41fe89b8de89dd",
+          "seconds": 0.8411286560003646,
+          "stderr": ""
+        },
+        {
+          "case": "eight-repeat-http-old-shared",
+          "mode": "batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.0069134609984757844,
+          "stderr": "وضع تحقق البرهان غير معروف.\n"
+        },
+        {
+          "case": "eight-repeat-http-missing-legacy",
+          "mode": "batch-response-large",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.8095200700008718,
+          "stderr": "Linux: تعذّر فتح الملف.\n"
+        },
+        {
+          "case": "eight-repeat-http-total-minus",
+          "mode": "batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5789072070001566,
+          "stderr": "دفعة HTTP فوق حصة العناصر.\n"
+        },
+        {
+          "case": "eight-repeat-resp-8-refuse",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.004348020996985724,
+          "stderr": "عدد نتائج RESP خارج المجال.\n"
+        },
+        {
+          "case": "missing-first-http",
+          "mode": "batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.010398761001852108,
+          "stderr": "Linux: تعذّر فتح الملف.\n"
+        },
+        {
+          "case": "missing-first-resp",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.0028245779976714402,
+          "stderr": "Linux: تعذّر فتح الملف.\n"
+        },
+        {
+          "case": "missing-unique-same-generation-http",
+          "mode": "batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.8146404389990494,
+          "stderr": "Linux: تعذّر فتح الملف.\n"
+        },
+        {
+          "case": "missing-unique-same-generation-resp",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.49438790299973334,
+          "stderr": "Linux: تعذّر فتح الملف.\n"
+        },
+        {
+          "case": "missing-unique-different-generation-http",
+          "mode": "batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6797270310016756,
+          "stderr": "Linux: تعذّر فتح الملف.\n"
+        },
+        {
+          "case": "missing-unique-different-generation-resp",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6558926139987307,
+          "stderr": "Linux: تعذّر فتح الملف.\n"
+        },
+        {
+          "case": "wrong-first-bound-http",
+          "mode": "batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5585195960011333,
+          "stderr": "جواب خارج السؤال أو حد الجيل.\n"
+        },
+        {
+          "case": "wrong-first-bound-resp",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5434563249982602,
+          "stderr": "جواب خارج السؤال أو حد الجيل.\n"
+        },
+        {
+          "case": "wrong-first-head-http",
+          "mode": "batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.2607684020003944,
+          "stderr": "عنصر خارج مرساة الدفعة.\n"
+        },
+        {
+          "case": "wrong-first-head-resp",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.25009653799861553,
+          "stderr": "عنصر خارج مرساة الدفعة.\n"
+        },
+        {
+          "case": "wrong-first-state-http",
+          "mode": "batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5379361300001619,
+          "stderr": "حالة البرهان أو تعارضه غير متطابق.\n"
+        },
+        {
+          "case": "wrong-first-state-resp",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.42461998100043274,
+          "stderr": "حالة البرهان أو تعارضه غير متطابق.\n"
+        },
+        {
+          "case": "different-subject-after-skip-http",
+          "mode": "batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 1.5886642839977867,
+          "stderr": "Linux: تعذّر فتح الملف.\n"
+        },
+        {
+          "case": "different-subject-after-skip-resp",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.7066413930006092,
+          "stderr": "Linux: تعذّر فتح الملف.\n"
+        },
+        {
+          "case": "different-gen-after-skip-http",
+          "mode": "batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6850749119985267,
+          "stderr": "Linux: تعذّر فتح الملف.\n"
+        },
+        {
+          "case": "different-gen-after-skip-resp",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 1.073968729000626,
+          "stderr": "Linux: تعذّر فتح الملف.\n"
+        },
+        {
+          "case": "duplicate-id-http",
+          "mode": "batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.002354017000470776,
+          "stderr": "معرف مكرر.\n"
+        },
+        {
+          "case": "duplicate-id-resp",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.003221515002223896,
+          "stderr": "معرف مكرر.\n"
+        },
+        {
+          "case": "item-minus-http",
+          "mode": "batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.022826117001386592,
+          "stderr": "عنصر نتيجة فوق الميزانية.\n"
+        },
+        {
+          "case": "item-minus-resp",
+          "mode": "resp-batch-response-large-shared",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.00538763700023992,
+          "stderr": "عنصر نتيجة فوق الميزانية.\n"
+        }
+      ]
+    },
+    "semantic": {
+      "cases": 56,
+      "accepted": 10,
+      "refused": 46,
+      "all_decisions_bytes_sha256_equal": true,
+      "results": [
+        {
+          "case": "proof-batch-fixture-v2",
+          "kind": "old",
+          "accepted": true,
+          "bytes": 11312,
+          "sha256": "020ba8cce9fe9ff5a6476f2c1b03312eb10c8740019fdbaf4344b0a9ae436f6f",
+          "seconds": 0.056720122000115225,
+          "stderr": ""
+        },
+        {
+          "case": "proof-batch-fixture-v2",
+          "kind": "new",
+          "accepted": true,
+          "bytes": 11312,
+          "sha256": "020ba8cce9fe9ff5a6476f2c1b03312eb10c8740019fdbaf4344b0a9ae436f6f",
+          "seconds": 0.058827183001994854,
+          "stderr": ""
+        },
+        {
+          "case": "proof-shared-fixture",
+          "kind": "old",
+          "accepted": true,
+          "bytes": 13004,
+          "sha256": "143b028c15866704dfc0f5a382cc1632ce40957f111f285978c12fa23bf811fc",
+          "seconds": 0.08228763599981903,
+          "stderr": ""
+        },
+        {
+          "case": "proof-shared-fixture",
+          "kind": "new",
+          "accepted": true,
+          "bytes": 13004,
+          "sha256": "143b028c15866704dfc0f5a382cc1632ce40957f111f285978c12fa23bf811fc",
+          "seconds": 0.08285028400132433,
+          "stderr": ""
+        },
+        {
+          "case": "single-proof-large-fixture",
+          "kind": "old",
+          "accepted": true,
+          "bytes": 89316,
+          "sha256": "4c4e2e2cd5535043882ac747c75d6059a93a73e57bbc18e371152c0313ee4641",
+          "seconds": 0.46361817800061544,
+          "stderr": ""
+        },
+        {
+          "case": "single-proof-large-fixture",
+          "kind": "new",
+          "accepted": true,
+          "bytes": 89316,
+          "sha256": "4c4e2e2cd5535043882ac747c75d6059a93a73e57bbc18e371152c0313ee4641",
+          "seconds": 0.3696879199997056,
+          "stderr": ""
+        },
+        {
+          "case": "single-proof-wide-fixture",
+          "kind": "old",
+          "accepted": true,
+          "bytes": 357719,
+          "sha256": "456c3e4da5ee3e39a70e29ec44c7e117e47ee8e26dd0eb91a144da86ccabca12",
+          "seconds": 1.8449807119977777,
+          "stderr": ""
+        },
+        {
+          "case": "single-proof-wide-fixture",
+          "kind": "new",
+          "accepted": true,
+          "bytes": 357719,
+          "sha256": "456c3e4da5ee3e39a70e29ec44c7e117e47ee8e26dd0eb91a144da86ccabca12",
+          "seconds": 2.2714794159983285,
+          "stderr": ""
+        },
+        {
+          "case": "proof-validation-reference-fixture-v2",
+          "kind": "old",
+          "accepted": true,
+          "bytes": 97910,
+          "sha256": "f98c2589c61eab3911bed49f6ed86426c9e24bd7e132ad544753bd7813ae92ea",
+          "seconds": 0.4942676760001632,
+          "stderr": ""
+        },
+        {
+          "case": "proof-validation-reference-fixture-v2",
+          "kind": "new",
+          "accepted": true,
+          "bytes": 97910,
+          "sha256": "f98c2589c61eab3911bed49f6ed86426c9e24bd7e132ad544753bd7813ae92ea",
+          "seconds": 0.540198988001066,
+          "stderr": ""
+        },
+        {
+          "case": "node-order",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.38523110700043617,
+          "stderr": "عقدة برهان مرجعية مفقودة.\n"
+        },
+        {
+          "case": "node-order",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.38124657699881936,
+          "stderr": "عقدة برهان مرجعية مفقودة.\n"
+        },
+        {
+          "case": "duplicate-node",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5624412150027638,
+          "stderr": "ترتيب أو رقم عقدة برهان غير صالح.\n"
+        },
+        {
+          "case": "duplicate-node",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.8042078809994564,
+          "stderr": "ترتيب أو رقم عقدة برهان غير صالح.\n"
+        },
+        {
+          "case": "future-node",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.3968530170022859,
+          "stderr": "ترتيب أو رقم عقدة برهان غير صالح.\n"
+        },
+        {
+          "case": "future-node",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.4020021960022859,
+          "stderr": "ترتيب أو رقم عقدة برهان غير صالح.\n"
+        },
+        {
+          "case": "noninteger-node",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.8699079750003875,
+          "stderr": "ترتيب أو رقم عقدة برهان غير صالح.\n"
+        },
+        {
+          "case": "noninteger-node",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.7491545400007453,
+          "stderr": "ترتيب أو رقم عقدة برهان غير صالح.\n"
+        },
+        {
+          "case": "missing-type",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.36657205499795964,
+          "stderr": "عقدة برهان غير صالحة.\n"
+        },
+        {
+          "case": "missing-type",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.37457600199923036,
+          "stderr": "عقدة برهان غير صالحة.\n"
+        },
+        {
+          "case": "extra-field",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6529229890002171,
+          "stderr": "حقول طلب المعاملة ليست مطابقة للعقد.\n"
+        },
+        {
+          "case": "extra-field",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.384978678997868,
+          "stderr": "حقول طلب المعاملة ليست مطابقة للعقد.\n"
+        },
+        {
+          "case": "bad-kind",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.39307747700149775,
+          "stderr": "نوع عقدة برهان غير معروف.\n"
+        },
+        {
+          "case": "bad-kind",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6646109639987117,
+          "stderr": "نوع عقدة برهان غير معروف.\n"
+        },
+        {
+          "case": "bad-topic",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5483857430008356,
+          "stderr": "طول حقل قاعدة البرهان غير مقبول.\n"
+        },
+        {
+          "case": "bad-topic",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.3886852750001708,
+          "stderr": "طول حقل قاعدة البرهان غير مقبول.\n"
+        },
+        {
+          "case": "bad-source",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.36565767700085416,
+          "stderr": "طول حقل قاعدة البرهان غير مقبول.\n"
+        },
+        {
+          "case": "bad-source",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5493885510004475,
+          "stderr": "طول حقل قاعدة البرهان غير مقبول.\n"
+        },
+        {
+          "case": "bad-sign",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5113095050000993,
+          "stderr": "الإشارة يجب أن تكون + أو -.\n"
+        },
+        {
+          "case": "bad-sign",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6004458050010726,
+          "stderr": "الإشارة يجب أن تكون + أو -.\n"
+        },
+        {
+          "case": "bad-complete",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5865121159986302,
+          "stderr": "نوع خصائص البرهان غير صالح.\n"
+        },
+        {
+          "case": "bad-complete",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6040492089996405,
+          "stderr": "نوع خصائص البرهان غير صالح.\n"
+        },
+        {
+          "case": "bad-conditions",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6893769739981508,
+          "stderr": "نوع خصائص البرهان غير صالح.\n"
+        },
+        {
+          "case": "bad-conditions",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5495942639972782,
+          "stderr": "نوع خصائص البرهان غير صالح.\n"
+        },
+        {
+          "case": "bad-condition-shape",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.7412970969999151,
+          "stderr": "شرط برهان مشوه.\n"
+        },
+        {
+          "case": "bad-condition-shape",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6060938209993765,
+          "stderr": "شرط برهان مشوه.\n"
+        },
+        {
+          "case": "bad-evidence",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5289840700024797,
+          "stderr": "روابط البرهان ليست قائمة.\n"
+        },
+        {
+          "case": "bad-evidence",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6295297480028239,
+          "stderr": "روابط البرهان ليست قائمة.\n"
+        },
+        {
+          "case": "missing-evidence",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.7291158370026096,
+          "stderr": "عقدة برهان مرجعية مفقودة.\n"
+        },
+        {
+          "case": "missing-evidence",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5995274380002229,
+          "stderr": "عقدة برهان مرجعية مفقودة.\n"
+        },
+        {
+          "case": "future-evidence",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.3985039709987177,
+          "stderr": "معرف رابط برهان غير صالح.\n"
+        },
+        {
+          "case": "future-evidence",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.372423434000666,
+          "stderr": "معرف رابط برهان غير صالح.\n"
+        },
+        {
+          "case": "bad-rule",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.36136599000019487,
+          "stderr": "معرف رابط برهان غير صالح.\n"
+        },
+        {
+          "case": "bad-rule",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6345965969994722,
+          "stderr": "معرف رابط برهان غير صالح.\n"
+        },
+        {
+          "case": "missing-rule",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5017124989972217,
+          "stderr": "عقدة برهان مرجعية مفقودة.\n"
+        },
+        {
+          "case": "missing-rule",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5090643620023911,
+          "stderr": "عقدة برهان مرجعية مفقودة.\n"
+        },
+        {
+          "case": "bad-origin",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.7884020339988638,
+          "stderr": "معرف رابط برهان غير صالح.\n"
+        },
+        {
+          "case": "bad-origin",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.3768705559996306,
+          "stderr": "معرف رابط برهان غير صالح.\n"
+        },
+        {
+          "case": "missing-origin",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.35669048099953216,
+          "stderr": "عقدة برهان مرجعية مفقودة.\n"
+        },
+        {
+          "case": "missing-origin",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5878052389998629,
+          "stderr": "عقدة برهان مرجعية مفقودة.\n"
+        },
+        {
+          "case": "bad-supersedes",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5992318319986225,
+          "stderr": "معرف رابط برهان غير صالح.\n"
+        },
+        {
+          "case": "bad-supersedes",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5786123840007349,
+          "stderr": "معرف رابط برهان غير صالح.\n"
+        },
+        {
+          "case": "future-supersedes",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6520031279978866,
+          "stderr": "معرف رابط برهان غير صالح.\n"
+        },
+        {
+          "case": "future-supersedes",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.4049652239991701,
+          "stderr": "معرف رابط برهان غير صالح.\n"
+        },
+        {
+          "case": "bad-parents",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6104392960005498,
+          "stderr": "معرف رابط برهان غير صالح.\n"
+        },
+        {
+          "case": "bad-parents",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6472865030009416,
+          "stderr": "معرف رابط برهان غير صالح.\n"
+        },
+        {
+          "case": "missing-parent",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.34579319399927044,
+          "stderr": "عقدة برهان مرجعية مفقودة.\n"
+        },
+        {
+          "case": "missing-parent",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.3501044520016876,
+          "stderr": "عقدة برهان مرجعية مفقودة.\n"
+        },
+        {
+          "case": "bad-contradicts",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.37225803899855237,
+          "stderr": "علاقات التناقض ليست قائمة.\n"
+        },
+        {
+          "case": "bad-contradicts",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.3868524979989161,
+          "stderr": "علاقات التناقض ليست قائمة.\n"
+        },
+        {
+          "case": "future-contradicts",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5490945380006451,
+          "stderr": "علاقة تناقض خارج تاريخ العقدة.\n"
+        },
+        {
+          "case": "future-contradicts",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5791907029997674,
+          "stderr": "علاقة تناقض خارج تاريخ العقدة.\n"
+        },
+        {
+          "case": "bad-justification",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5329558529992937,
+          "stderr": "طول حقل قاعدة البرهان غير مقبول.\n"
+        },
+        {
+          "case": "bad-justification",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6049674409987347,
+          "stderr": "طول حقل قاعدة البرهان غير مقبول.\n"
+        },
+        {
+          "case": "duplicate-root",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.4047340859979158,
+          "stderr": "جذر برهان لا يطابق الجواب.\n"
+        },
+        {
+          "case": "duplicate-root",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5938974160017096,
+          "stderr": "جذر برهان لا يطابق الجواب.\n"
+        },
+        {
+          "case": "root-rule",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.633807476999209,
+          "stderr": "جذر برهان لا يطابق الجواب.\n"
+        },
+        {
+          "case": "root-rule",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.7209850920007739,
+          "stderr": "جذر برهان لا يطابق الجواب.\n"
+        },
+        {
+          "case": "root-missing",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.37972839800204383,
+          "stderr": "معرف رابط برهان غير صالح.\n"
+        },
+        {
+          "case": "root-missing",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.41335501199864666,
+          "stderr": "معرف رابط برهان غير صالح.\n"
+        },
+        {
+          "case": "root-wrong-topic",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.4133190819993615,
+          "stderr": "جذر برهان لا يطابق الجواب.\n"
+        },
+        {
+          "case": "root-wrong-topic",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5705594499995641,
+          "stderr": "جذر برهان لا يطابق الجواب.\n"
+        },
+        {
+          "case": "root-wrong-sign",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.4064518429986492,
+          "stderr": "إشارة جذر البرهان لا تطابق الجواب.\n"
+        },
+        {
+          "case": "root-wrong-sign",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.4195754330030468,
+          "stderr": "إشارة جذر البرهان لا تطابق الجواب.\n"
+        },
+        {
+          "case": "root-orphan",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.8083046120009385,
+          "stderr": "عقدة خارج إغلاق البرهان.\n"
+        },
+        {
+          "case": "root-orphan",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.7691075860020646,
+          "stderr": "عقدة خارج إغلاق البرهان.\n"
+        },
+        {
+          "case": "wrong-state",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.9131162909980048,
+          "stderr": "حالة البرهان أو تعارضه غير متطابق.\n"
+        },
+        {
+          "case": "wrong-state",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.7648017479987175,
+          "stderr": "حالة البرهان أو تعارضه غير متطابق.\n"
+        },
+        {
+          "case": "wrong-conflict",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 1.0943329940018884,
+          "stderr": "حالة البرهان أو تعارضه غير متطابق.\n"
+        },
+        {
+          "case": "wrong-conflict",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.7818004279979505,
+          "stderr": "حالة البرهان أو تعارضه غير متطابق.\n"
+        },
+        {
+          "case": "wrong-confidence",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.33346038500167197,
+          "stderr": "جواب خارج السؤال أو حد الجيل.\n"
+        },
+        {
+          "case": "wrong-confidence",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.3336769249981444,
+          "stderr": "جواب خارج السؤال أو حد الجيل.\n"
+        },
+        {
+          "case": "wrong-bound",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 1.0055556779989274,
+          "stderr": "جواب خارج السؤال أو حد الجيل.\n"
+        },
+        {
+          "case": "wrong-bound",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5942558410024503,
+          "stderr": "جواب خارج السؤال أو حد الجيل.\n"
+        },
+        {
+          "case": "wrong-subject",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6455841940005485,
+          "stderr": "جواب خارج السؤال أو حد الجيل.\n"
+        },
+        {
+          "case": "wrong-subject",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.3709475110008498,
+          "stderr": "جواب خارج السؤال أو حد الجيل.\n"
+        },
+        {
+          "case": "wrong-root-type",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.40776939599891193,
+          "stderr": "روابط البرهان ليست قائمة.\n"
+        },
+        {
+          "case": "wrong-root-type",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.3673239839990856,
+          "stderr": "روابط البرهان ليست قائمة.\n"
+        },
+        {
+          "case": "missing-first",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.8715061350012547,
+          "stderr": "عقدة برهان مرجعية مفقودة.\n"
+        },
+        {
+          "case": "missing-first",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.8069160859995463,
+          "stderr": "عقدة برهان مرجعية مفقودة.\n"
+        },
+        {
+          "case": "truncated",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.7408841629985545,
+          "stderr": "انتهت بنية JSON قبل اكتمالها.\n"
+        },
+        {
+          "case": "truncated",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6397567849999177,
+          "stderr": "انتهت بنية JSON قبل اكتمالها.\n"
+        },
+        {
+          "case": "duplicate-json-key",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5111262079990411,
+          "stderr": "مفتاح مكرر أو غير صالح في JSON.\n"
+        },
+        {
+          "case": "duplicate-json-key",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.31772806300068623,
+          "stderr": "مفتاح مكرر أو غير صالح في JSON.\n"
+        },
+        {
+          "case": "noncanonical-number",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.3061253129999386,
+          "stderr": "عدد بروتوكول etcd غير قياسي.\n"
+        },
+        {
+          "case": "noncanonical-number",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.92511051800102,
+          "stderr": "عدد بروتوكول etcd غير قياسي.\n"
+        },
+        {
+          "case": "negative-number",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.6217824900013511,
+          "stderr": "عدد بروتوكول etcd غير قياسي.\n"
+        },
+        {
+          "case": "negative-number",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.4661190910010191,
+          "stderr": "عدد بروتوكول etcd غير قياسي.\n"
+        },
+        {
+          "case": "integer-overflow",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.7029046130010101,
+          "stderr": "عدد بروتوكول etcd غير قياسي.\n"
+        },
+        {
+          "case": "integer-overflow",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.5285782459977781,
+          "stderr": "عدد بروتوكول etcd غير قياسي.\n"
+        },
+        {
+          "case": "threshold-255",
+          "kind": "old",
+          "accepted": true,
+          "bytes": 71181,
+          "sha256": "65ff54bc3e0ac0b438a51f1aa5a4e64f781b8a659ce2b5bca829788dec3619f9",
+          "seconds": 0.32957174200055306,
+          "stderr": ""
+        },
+        {
+          "case": "threshold-255",
+          "kind": "new",
+          "accepted": true,
+          "bytes": 71181,
+          "sha256": "65ff54bc3e0ac0b438a51f1aa5a4e64f781b8a659ce2b5bca829788dec3619f9",
+          "seconds": 0.2852057220006827,
+          "stderr": ""
+        },
+        {
+          "case": "threshold-256",
+          "kind": "old",
+          "accepted": true,
+          "bytes": 71460,
+          "sha256": "bf6abb2fd5aaf279ea48c7df527484365bf719ccf47273e80d83afd68489008c",
+          "seconds": 0.3354502139991382,
+          "stderr": ""
+        },
+        {
+          "case": "threshold-256",
+          "kind": "new",
+          "accepted": true,
+          "bytes": 71460,
+          "sha256": "bf6abb2fd5aaf279ea48c7df527484365bf719ccf47273e80d83afd68489008c",
+          "seconds": 0.30704387099831365,
+          "stderr": ""
+        },
+        {
+          "case": "threshold-257",
+          "kind": "old",
+          "accepted": true,
+          "bytes": 71739,
+          "sha256": "5306793dcdb19008d7549e837389070f8b84ed9a6163a87c70e93d5f9bbf8efd",
+          "seconds": 0.30158968300020206,
+          "stderr": ""
+        },
+        {
+          "case": "threshold-257",
+          "kind": "new",
+          "accepted": true,
+          "bytes": 71739,
+          "sha256": "5306793dcdb19008d7549e837389070f8b84ed9a6163a87c70e93d5f9bbf8efd",
+          "seconds": 0.2773706600019068,
+          "stderr": ""
+        },
+        {
+          "case": "threshold-320",
+          "kind": "old",
+          "accepted": true,
+          "bytes": 89316,
+          "sha256": "4c4e2e2cd5535043882ac747c75d6059a93a73e57bbc18e371152c0313ee4641",
+          "seconds": 0.6736071019986412,
+          "stderr": ""
+        },
+        {
+          "case": "threshold-320",
+          "kind": "new",
+          "accepted": true,
+          "bytes": 89316,
+          "sha256": "4c4e2e2cd5535043882ac747c75d6059a93a73e57bbc18e371152c0313ee4641",
+          "seconds": 0.47848693400010234,
+          "stderr": ""
+        },
+        {
+          "case": "sparse-max-id",
+          "kind": "old",
+          "accepted": true,
+          "bytes": 94019,
+          "sha256": "9daec439c101b3dea5482f17a1e69eb216f43fc5e0b4120c1c3a79a185e0d55f",
+          "seconds": 0.4222037969993835,
+          "stderr": ""
+        },
+        {
+          "case": "sparse-max-id",
+          "kind": "new",
+          "accepted": true,
+          "bytes": 94019,
+          "sha256": "9daec439c101b3dea5482f17a1e69eb216f43fc5e0b4120c1c3a79a185e0d55f",
+          "seconds": 0.404598843997519,
+          "stderr": ""
+        },
+        {
+          "case": "sparse-missing-gapped-id",
+          "kind": "old",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.34015835099853575,
+          "stderr": "عقدة برهان مرجعية مفقودة.\n"
+        },
+        {
+          "case": "sparse-missing-gapped-id",
+          "kind": "new",
+          "accepted": false,
+          "bytes": 0,
+          "sha256": null,
+          "seconds": 0.3045321980025619,
+          "stderr": "عقدة برهان مرجعية مفقودة.\n"
+        }
+      ]
+    }
+  },
+  "regressions_total": 191
+}
