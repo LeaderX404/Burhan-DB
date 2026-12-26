@@ -1,0 +1,77 @@
+{
+  "scope": "Explicit signed PostgreSQL Unix socket cancellation for actual SQL worker and response converter only; no policy/verification/describe cancellation; no TCP, no production deployment.",
+  "base_commit": "eb50b2f1ac84021c25e7d16684405b3f7ef07bf3",
+  "server": {
+    "source_sha256": "7b3bc9c4f78cda197a51ba64b80dbde47a33772796bb99bb7fefb031c38dca12",
+    "elf_sha256": "035606769970a7144d0d9b47b7004e7275ace0d6e7bc0c4c99f9253955a245b8"
+  },
+  "native_client": {
+    "source_sha256": "0b4238768cc6230799ea2f1176b22a7c57fcb4f9f1f4bf93a317c3b8d52fe65c",
+    "elf_sha256": "d694c8be7fd6a022239f11c65ec4a42c8b75921244d1cbfecf1347d9ef726b05"
+  },
+  "delayed_worker": {
+    "source_sha256": "9bf5a980139447b5187300e9eb28aa8d8f919d8cd7ef3399f535146e46294cbf",
+    "elf_sha256": "6c9ad1fc932fad3a7dde3c7904a5129800d29e702ea8a79b9864a4634c067075"
+  },
+  "guests": {
+    "pg-auth-cancel-signed-v4": {
+      "sha256": "bcfb13fa124f7f6ce51665b95e1318f6e431d73fe48d711a06376f3cb08b7c70",
+      "markers": [
+        "WRONG_KEYS_REFUSED",
+        "QUEUED_SIGNED_PASS",
+        "NATIVE_SIGNED_CANCEL_PASS",
+        "REAL_SIGNED_LIBPQ_CANCEL_PASS",
+        "REAL_SIGNED_LIBPQ_RECOVERY",
+        "DURABLE_POLICY_UNCHANGED",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-auth-cancel-optin-revocation-final": {
+      "sha256": "f26c3d93a8b2f1409809537a3ec9e17606c3ab028a8b4f37578d893ddacfb084",
+      "markers": [
+        "OPTIN_INVALID_OPTION_AND_AUTH_REFUSED",
+        "SIGNED_CANCEL_OPTIN_REVOCATION_NO_RESUME",
+        "SIGNED_TYPED_RECOVERY_PARITY",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-auth-cancel-legacy-signed-regression": {
+      "sha256": "3ef98ef67946939bf313732550e2334df27e29128ebb8210d159a02991620ba0",
+      "markers": [
+        "SIGNED_TYPED_NATIVE_BINARY_PARITY",
+        "SIGNED_TYPED_INFLIGHT_REVOCATION_NO_RESUME",
+        "SIGNED_TYPED_RECOVERY_PARITY",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-auth-cancel-unsigned-regression": {
+      "sha256": "1371ea53f762bc85e67971c9fa034eca699ba314572571544def17e75ba0a3d1",
+      "markers": [
+        "NATIVE_CANCEL_PASS",
+        "REAL_LIBPQ_CANCEL_PASS",
+        "REAL_LIBPQ_RECOVERY",
+        "CANCEL_DELAY_WORKERS_NOT_LIVE=8",
+        "EXISTING_NATIVE_WIRE_PASS",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    }
+  },
+  "actual_signed_cancel": {
+    "simple_and_extended_sqlstate": "57014",
+    "additional_rows_after_cancel": 0,
+    "same_session_capability_invalidated": "42501",
+    "stale_key_rejected": true,
+    "wrong_pid_key_rejected": true,
+    "queued_signed_connection_recovers": true,
+    "libpq_sigint_cancel": true
+  },
+  "actual_revocation": {
+    "binary_rows_before": 3,
+    "rows_after": 0,
+    "sqlstate": "42501"
+  }
+}
