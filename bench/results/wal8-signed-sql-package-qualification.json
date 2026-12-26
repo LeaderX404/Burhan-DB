@@ -1,0 +1,727 @@
+{
+  "scope": "native local signed SQL package, checked generation install and atomic current pointer; selection only, no sealed package launcher, public TCP, production service or release",
+  "base_commit": "0664f2ddcb8ee86751ff5e264e7173b0125be42f",
+  "build": {
+    "native_source_sha256": "acfcb12be75c5e98b1d771de5b239f215e86c94daac029c30fe9f458755e92fa",
+    "native_test_source_sha256": "579265fff16a11225c738819b08c4352f7111cfca97dac1f0ff32e4daf989bd6",
+    "native_code_bytes": 18989,
+    "native_elf_bytes": 23085,
+    "native_elf_sha256": "a6363da5173ec47f8fd237870c3757ab5e2af3b22995e505d35f2dcb54009380",
+    "test_native_elf_sha256": "e3ba20f74102835103b621a24887fd96bbcac5f11d483c81bcee8829c6b05ace"
+  },
+  "manifest": {
+    "domain": "BURHAN-SQL-PACKAGE/1",
+    "fixed_names": [
+      "burhan-sql",
+      "burhan-sql-read",
+      "burhan-sql-search"
+    ],
+    "test_only_public_key_sha256": "8738bb723564530817c86dc15955152adc170b4539f17a21b5e153f28d9f333e",
+    "actual_fixture_generations": [
+      {
+        "name": "one",
+        "sha256": "bedf05e22b4d722914f38919d73d59d516575aa675c40ad7b2007df4b77722de",
+        "executables": {
+          "burhan-sql": "9e6ddabc0b75308828e26494caeb34ad1941e03cdf02ffc3846d9706df8d8143",
+          "burhan-sql-read": "810e761562f84c624d4cf8121338cace4b214927de623ca8800b103e0274a01c",
+          "burhan-sql-search": "f9ec3a4fbaddd3e5f2285a74eed80cb17effd64bf9a32f283e5bb633176c604f"
+        }
+      },
+      {
+        "name": "two",
+        "sha256": "53de7bf71a34ac137243eae0edad5ba9d11552a30ed84b3d9ed62b2975513429",
+        "executables": {
+          "burhan-sql": "4a40865006bb4d5bb9c3e73a921c3bb57ebdb021738bbbf933923213a4e04d79",
+          "burhan-sql-read": "6f92cf8f65a27abe299e8bdd8aa94e53f85cdeb53cefe5351fa5552b41c47e9a",
+          "burhan-sql-search": "2f0bd4a616b40e0b8ce9d4bba01694737f3775ab282615f96ca8089f7fca6456"
+        }
+      },
+      {
+        "name": "three",
+        "sha256": "7bc41da2ccd33125632ff9ef04864c1fe94bd28a1d4252f3df7c9d8e8c21ac1b",
+        "executables": {
+          "burhan-sql": "4a40865006bb4d5bb9c3e73a921c3bb57ebdb021738bbbf933923213a4e04d79",
+          "burhan-sql-read": "6f92cf8f65a27abe299e8bdd8aa94e53f85cdeb53cefe5351fa5552b41c47e9a",
+          "burhan-sql-search": "2f0bd4a616b40e0b8ce9d4bba01694737f3775ab282615f96ca8089f7fca6456"
+        }
+      },
+      {
+        "name": "max",
+        "sha256": "d7724b2bef141f73404fb268a881239c1af3990b0848a55e0f4312a5a9e1ce6f",
+        "executables": {
+          "burhan-sql": "4a40865006bb4d5bb9c3e73a921c3bb57ebdb021738bbbf933923213a4e04d79",
+          "burhan-sql-read": "6f92cf8f65a27abe299e8bdd8aa94e53f85cdeb53cefe5351fa5552b41c47e9a",
+          "burhan-sql-search": "2f0bd4a616b40e0b8ce9d4bba01694737f3775ab282615f96ca8089f7fca6456"
+        }
+      }
+    ],
+    "parity": [
+      {
+        "manifest": "one",
+        "exact_independent_bytes": 343,
+        "sha256": "bedf05e22b4d722914f38919d73d59d516575aa675c40ad7b2007df4b77722de",
+        "deterministic": true
+      },
+      {
+        "manifest": "two",
+        "exact_independent_bytes": 343,
+        "sha256": "53de7bf71a34ac137243eae0edad5ba9d11552a30ed84b3d9ed62b2975513429",
+        "deterministic": true
+      },
+      {
+        "manifest": "three",
+        "exact_independent_bytes": 343,
+        "sha256": "7bc41da2ccd33125632ff9ef04864c1fe94bd28a1d4252f3df7c9d8e8c21ac1b",
+        "deterministic": true
+      },
+      {
+        "manifest": "max",
+        "exact_independent_bytes": 343,
+        "sha256": "d7724b2bef141f73404fb268a881239c1af3990b0848a55e0f4312a5a9e1ce6f",
+        "deterministic": true
+      }
+    ]
+  },
+  "native": {
+    "activation_tests": {
+      "accepted": 10,
+      "refused": 15,
+      "total": 25,
+      "result": "PASS native SQL package activation (10 accept, 15 refuse)"
+    },
+    "selected_router_regression": {
+      "total": 59,
+      "result": "PASS native SQL routing (14 route parity, 14 profile parity, 14 family refusals, 3 sealed/spoof parity, 14 security refusals)"
+    },
+    "total": 84
+  },
+  "independent_refusals": [
+    {
+      "case": "signature-tamper",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "رفض عامل التحقق التشفيري للحزمة."
+    },
+    {
+      "case": "signature-short",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "توقيع بيان الحزمة ناقص."
+    },
+    {
+      "case": "manifest-truncated",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "طول بيان الحزمة غير معياري."
+    },
+    {
+      "case": "manifest-extra",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "طول بيان الحزمة غير معياري."
+    },
+    {
+      "case": "manifest-wrong-domain",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "نطاق بيان الحزمة غير معياري."
+    },
+    {
+      "case": "manifest-zero-generation",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "جيل بيان غير معياري."
+    },
+    {
+      "case": "manifest-uppercase",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "بيان الحزمة لا يطابق سلطة التوقيع."
+    },
+    {
+      "case": "manifest-wrong-name",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "ترتيب أسماء وحدات الحزمة غير معياري."
+    },
+    {
+      "case": "manifest-reordered",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "ترتيب أسماء وحدات الحزمة غير معياري."
+    },
+    {
+      "case": "binary-tamper",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "بصمة ملف وحدة SQL لا تطابق البيان الموقع."
+    },
+    {
+      "case": "binary-truncated",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "بصمة ملف وحدة SQL لا تطابق البيان الموقع."
+    },
+    {
+      "case": "binary-public",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "يلزم ملف أو دليل خاص من النوع المتوقع يملكه مستخدم العملية."
+    },
+    {
+      "case": "binary-missing",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "تعذر فحص مدخل الحزمة."
+    },
+    {
+      "case": "binary-empty",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "حجم ملف الحزمة خارج الحصة."
+    },
+    {
+      "case": "binary-overlimit",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "حجم ملف الحزمة خارج الحصة."
+    },
+    {
+      "case": "binary-directory",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "يلزم ملف أو دليل خاص من النوع المتوقع يملكه مستخدم العملية."
+    },
+    {
+      "case": "binary-fifo",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "يلزم ملف أو دليل خاص من النوع المتوقع يملكه مستخدم العملية."
+    },
+    {
+      "case": "binary-link",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "تعذر فحص مدخل الحزمة."
+    },
+    {
+      "case": "manifest-link",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "تعذر فحص مدخل الحزمة."
+    },
+    {
+      "case": "signature-link",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "تعذر فحص مدخل الحزمة."
+    },
+    {
+      "case": "signed-wrong-machine",
+      "status": 1,
+      "no_stdout": true,
+      "prior_retained": true,
+      "ordinary_stage_cleanup": true,
+      "stderr": "ملف وحدة ليس تنفيذ Linux x86-64 الثابت."
+    },
+    {
+      "case": "active-router-corrupt",
+      "select_refused": true,
+      "activation_refused": true,
+      "no_stdout": true,
+      "stderr": "بصمة ملف وحدة SQL لا تطابق البيان الموقع."
+    },
+    {
+      "case": "active-read-corrupt",
+      "select_refused": true,
+      "activation_refused": true,
+      "no_stdout": true,
+      "stderr": "بصمة ملف وحدة SQL لا تطابق البيان الموقع."
+    },
+    {
+      "case": "active-search-missing",
+      "select_refused": true,
+      "activation_refused": true,
+      "no_stdout": true,
+      "stderr": "تعذر فحص مدخل الحزمة."
+    },
+    {
+      "case": "active-manifest-corrupt",
+      "select_refused": true,
+      "activation_refused": true,
+      "no_stdout": true,
+      "stderr": "طول بيان الحزمة غير معياري."
+    },
+    {
+      "case": "active-signature-corrupt",
+      "select_refused": true,
+      "activation_refused": true,
+      "no_stdout": true,
+      "stderr": "توقيع بيان الحزمة ناقص."
+    },
+    {
+      "case": "active-public-directory",
+      "select_refused": true,
+      "activation_refused": true,
+      "no_stdout": true,
+      "stderr": "يلزم ملف أو دليل خاص من النوع المتوقع يملكه مستخدم العملية."
+    },
+    {
+      "case": "active-pointer-symlink",
+      "select_refused": true,
+      "activation_refused": true,
+      "no_stdout": true,
+      "stderr": "تعذر فحص مدخل الحزمة."
+    },
+    {
+      "case": "active-pointer-public",
+      "select_refused": true,
+      "activation_refused": true,
+      "no_stdout": true,
+      "stderr": "يلزم ملف أو دليل خاص من النوع المتوقع يملكه مستخدم العملية."
+    },
+    {
+      "case": "active-pointer-wrong-digest",
+      "select_refused": true,
+      "activation_refused": true,
+      "no_stdout": true,
+      "stderr": "تعذر فحص مدخل الحزمة."
+    },
+    {
+      "case": "external-floor-old-valid-pointer",
+      "select_refused": true,
+      "stderr": "الجيل الحالي أقل من الأرضية المثبتة."
+    },
+    {
+      "case": "damaged-orphan",
+      "error": "ملف وحدة ليس ELF64 معياريًا."
+    },
+    {
+      "case": "symlink-orphan",
+      "error": "تعذر فحص مدخل الحزمة."
+    },
+    {
+      "case": "foreign-public-key",
+      "error": "مفتاح الحزمة لا يطابق البصمة المثبتة."
+    },
+    {
+      "case": "foreign-trust-root",
+      "error": "بيان الحزمة لا يطابق سلطة التوقيع."
+    },
+    {
+      "case": "symlink-root",
+      "error": "تعذر فحص مدخل الحزمة."
+    },
+    {
+      "case": "symlink-source",
+      "error": "تعذر فحص مدخل الحزمة."
+    },
+    {
+      "case": "public-root",
+      "error": "يلزم ملف أو دليل خاص من النوع المتوقع يملكه مستخدم العملية."
+    },
+    {
+      "case": "control-root",
+      "error": "مسار جذر الحزمة يحتوي محرف تحكم."
+    },
+    {
+      "case": "manifest-generation-zero",
+      "error": "جيل صفر غير صالح للحزمة."
+    },
+    {
+      "case": "manifest-generation-upper",
+      "error": "حقل سداسي غير معياري في حزمة SQL."
+    },
+    {
+      "case": "manifest-generation-short",
+      "error": "يلزم جيل سداسي من 16 خانة."
+    }
+  ],
+  "independent_refusal_cases": 42,
+  "selected_actual_router": [
+    {
+      "signed": false,
+      "stdout_sha256": "697891372fd7a995c7d6b5dacd5562fa906a9be72148556d1929eb397eaada30",
+      "stdout_bytes": 110,
+      "query_sha256": "c58533be328859848868c057b37fb7c7bdbc12b9f3a709ee32b407ab4d1f174e"
+    },
+    {
+      "signed": true,
+      "stdout_sha256": "697891372fd7a995c7d6b5dacd5562fa906a9be72148556d1929eb397eaada30",
+      "stdout_bytes": 110,
+      "query_sha256": "c58533be328859848868c057b37fb7c7bdbc12b9f3a709ee32b407ab4d1f174e"
+    },
+    {
+      "signed": false,
+      "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+      "stdout_bytes": 109,
+      "query_sha256": "43125bd9371f24d4a7c84fcb3a5d3b6a35dce57ea21846c59233c74c36305530"
+    },
+    {
+      "signed": true,
+      "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+      "stdout_bytes": 109,
+      "query_sha256": "43125bd9371f24d4a7c84fcb3a5d3b6a35dce57ea21846c59233c74c36305530"
+    }
+  ],
+  "concurrent_operations": [
+    {
+      "op": "select",
+      "generation": null,
+      "status": 0,
+      "result": "7bc41da2ccd33125632ff9ef04864c1fe94bd28a1d4252f3df7c9d8e8c21ac1b",
+      "stderr": ""
+    },
+    {
+      "op": "activate",
+      "generation": "three",
+      "status": 0,
+      "result": "7bc41da2ccd33125632ff9ef04864c1fe94bd28a1d4252f3df7c9d8e8c21ac1b",
+      "stderr": ""
+    },
+    {
+      "op": "select",
+      "generation": null,
+      "status": 0,
+      "result": "7bc41da2ccd33125632ff9ef04864c1fe94bd28a1d4252f3df7c9d8e8c21ac1b",
+      "stderr": ""
+    },
+    {
+      "op": "activate",
+      "generation": "one",
+      "status": 1,
+      "result": null,
+      "stderr": "رفض تراجع جيل الحزمة."
+    },
+    {
+      "op": "select",
+      "generation": null,
+      "status": 0,
+      "result": "7bc41da2ccd33125632ff9ef04864c1fe94bd28a1d4252f3df7c9d8e8c21ac1b",
+      "stderr": ""
+    },
+    {
+      "op": "select",
+      "generation": null,
+      "status": 0,
+      "result": "7bc41da2ccd33125632ff9ef04864c1fe94bd28a1d4252f3df7c9d8e8c21ac1b",
+      "stderr": ""
+    },
+    {
+      "op": "activate",
+      "generation": "two",
+      "status": 1,
+      "result": null,
+      "stderr": "رفض تراجع جيل الحزمة."
+    },
+    {
+      "op": "select",
+      "generation": null,
+      "status": 0,
+      "result": "7bc41da2ccd33125632ff9ef04864c1fe94bd28a1d4252f3df7c9d8e8c21ac1b",
+      "stderr": ""
+    },
+    {
+      "op": "select",
+      "generation": null,
+      "status": 0,
+      "result": "7bc41da2ccd33125632ff9ef04864c1fe94bd28a1d4252f3df7c9d8e8c21ac1b",
+      "stderr": ""
+    },
+    {
+      "op": "select",
+      "generation": null,
+      "status": 0,
+      "result": "7bc41da2ccd33125632ff9ef04864c1fe94bd28a1d4252f3df7c9d8e8c21ac1b",
+      "stderr": ""
+    },
+    {
+      "op": "select",
+      "generation": null,
+      "status": 0,
+      "result": "7bc41da2ccd33125632ff9ef04864c1fe94bd28a1d4252f3df7c9d8e8c21ac1b",
+      "stderr": ""
+    },
+    {
+      "op": "activate",
+      "generation": "three",
+      "status": 0,
+      "result": "7bc41da2ccd33125632ff9ef04864c1fe94bd28a1d4252f3df7c9d8e8c21ac1b",
+      "stderr": ""
+    }
+  ],
+  "lock_timeout_seconds": 5.053511655001785,
+  "prior_generation_retained": true,
+  "process_cuts": [
+    {
+      "boundary": 1,
+      "recovered_generation": 1,
+      "pre_ack_kill": true,
+      "retry_verified": true,
+      "stdout_bytes": 0,
+      "leftover_inactive_stages": 1,
+      "stage": "manifest fsync inside isolated stage",
+      "instrumented_binary_sha256": "c2d372a456af2f14201477b80c34b1f31cf50457a4b8274dfb6c0a914117ec08",
+      "test_only_instrumented": true
+    },
+    {
+      "boundary": 2,
+      "recovered_generation": 1,
+      "pre_ack_kill": true,
+      "retry_verified": true,
+      "stdout_bytes": 0,
+      "leftover_inactive_stages": 1,
+      "stage": "all staged files and directory fsynced",
+      "instrumented_binary_sha256": "a2971d709cb344c84e12c8353ee790dbe302888b3b60dadc73c54c5dd918eb2c",
+      "test_only_instrumented": true
+    },
+    {
+      "boundary": 3,
+      "recovered_generation": 1,
+      "pre_ack_kill": true,
+      "retry_verified": true,
+      "stdout_bytes": 0,
+      "leftover_inactive_stages": 0,
+      "stage": "generation rename before root fsync",
+      "instrumented_binary_sha256": "e2535bdab38fbe8502863804ec35635802c65f1413b5d30863567969d6b2718d",
+      "test_only_instrumented": true
+    },
+    {
+      "boundary": 4,
+      "recovered_generation": 1,
+      "pre_ack_kill": true,
+      "retry_verified": true,
+      "stdout_bytes": 0,
+      "leftover_inactive_stages": 0,
+      "stage": "generation rename and root fsync",
+      "instrumented_binary_sha256": "f699f4ae6789c85cbc4a2a515f225251671c8ed79a9352a8d377134eabf7e51d",
+      "test_only_instrumented": true
+    },
+    {
+      "boundary": 5,
+      "recovered_generation": 1,
+      "pre_ack_kill": true,
+      "retry_verified": true,
+      "stdout_bytes": 0,
+      "leftover_inactive_stages": 0,
+      "stage": "new current temporary file fsync",
+      "instrumented_binary_sha256": "068bb458e8f60b2873f3412e4abb5aafbbb76d807a6fbd5ad81aa8441ede286f",
+      "test_only_instrumented": true
+    },
+    {
+      "boundary": 6,
+      "recovered_generation": 2,
+      "pre_ack_kill": true,
+      "retry_verified": true,
+      "stdout_bytes": 0,
+      "leftover_inactive_stages": 0,
+      "stage": "current rename before root fsync",
+      "instrumented_binary_sha256": "8dbb1f9df00e63508adbeefaa14bcc211a40f58dd70f46145aab51d723f53e5c",
+      "test_only_instrumented": true
+    },
+    {
+      "boundary": 7,
+      "recovered_generation": 2,
+      "pre_ack_kill": true,
+      "retry_verified": true,
+      "stdout_bytes": 0,
+      "leftover_inactive_stages": 0,
+      "stage": "current rename and root fsync before acknowledgment",
+      "instrumented_binary_sha256": "f75989ca40b24d080843ebcbc277181a9ca0e6cb097060140cdba1778ad9cc97",
+      "test_only_instrumented": true
+    }
+  ],
+  "ext4_qemu_power_cuts": [
+    {
+      "boundary": 1,
+      "recovered_generation": 1,
+      "ack_observed": false,
+      "retry_and_rollback_refusal_passed": true,
+      "real_router_describe_parity": true,
+      "fsck_exit": 0,
+      "journal_recovery_reported": true,
+      "stage": "manifest fsync inside isolated stage",
+      "cut_guest_log_sha256": "ae8fc8e6a26ce6c0e71342d9293eaf251c9049499fd85a1cd2bfce65bde9433b",
+      "recover_guest_log_sha256": "fffbe30d9156a39a9ab0c5dd36a75e2175b764825528c794553fcd499ef7285b",
+      "fsck_log_sha256": "2224e4f8c453a12c28eb26a7385ed40baa541746ebc6ab8ba0b17ae3360d8736"
+    },
+    {
+      "boundary": 2,
+      "recovered_generation": 1,
+      "ack_observed": false,
+      "retry_and_rollback_refusal_passed": true,
+      "real_router_describe_parity": true,
+      "fsck_exit": 0,
+      "journal_recovery_reported": true,
+      "stage": "all staged files and directory fsynced",
+      "cut_guest_log_sha256": "7d13b35a0b9a833b1e14f80f121a8339749c6fbd04764fbf5a89a99b03ad366a",
+      "recover_guest_log_sha256": "2df8518fa97719e965f81c9d0201435fb1d7d5679f16015c82a660f143958c47",
+      "fsck_log_sha256": "815112b981c8a1578dc583c8a5e56798bc53ff293759eb93c38983551f961ec5"
+    },
+    {
+      "boundary": 3,
+      "recovered_generation": 1,
+      "ack_observed": false,
+      "retry_and_rollback_refusal_passed": true,
+      "real_router_describe_parity": true,
+      "fsck_exit": 0,
+      "journal_recovery_reported": true,
+      "stage": "generation rename before root fsync",
+      "cut_guest_log_sha256": "3be2cd8d533cf1f169e89f9adc6dd9cdf684959fd8691e0d8818c3391126f755",
+      "recover_guest_log_sha256": "8cf8fdd088ac5a1120f54f838857b669291d4edb9a651299059db7ec29a93ea7",
+      "fsck_log_sha256": "c6371abcfa92ad713ee35541bd94c6bbc868329a8005f65388092b201c4027ca"
+    },
+    {
+      "boundary": 4,
+      "recovered_generation": 1,
+      "ack_observed": false,
+      "retry_and_rollback_refusal_passed": true,
+      "real_router_describe_parity": true,
+      "fsck_exit": 0,
+      "journal_recovery_reported": true,
+      "stage": "generation rename and root fsync",
+      "cut_guest_log_sha256": "39ed241f7a91a4213733c6f1de349a433bb14815932ea2cc3c24c7ff59cb19c2",
+      "recover_guest_log_sha256": "c35d885ae863cee79b0403986f954575b128b1482871e86f6067f741111b0af8",
+      "fsck_log_sha256": "a315b19066acc46b0088fdb37f61afcac302aafed1590c63ce7c1db47329b091"
+    },
+    {
+      "boundary": 5,
+      "recovered_generation": 1,
+      "ack_observed": false,
+      "retry_and_rollback_refusal_passed": true,
+      "real_router_describe_parity": true,
+      "fsck_exit": 0,
+      "journal_recovery_reported": true,
+      "stage": "new current temporary file fsync",
+      "cut_guest_log_sha256": "a69ac88409e36aa4855b0a02d0805dadb36b72415964840afeab9aee5f60a6f4",
+      "recover_guest_log_sha256": "0681d74cf2c8e78abd1998f9dcecefdd69474813bcddb0f6dc772b960d058921",
+      "fsck_log_sha256": "0f67b2bbff614fb7b30aa527f406c9c920c3a6391dfaa06b118917fb50700f10"
+    },
+    {
+      "boundary": 6,
+      "recovered_generation": 1,
+      "ack_observed": false,
+      "retry_and_rollback_refusal_passed": true,
+      "real_router_describe_parity": true,
+      "fsck_exit": 0,
+      "journal_recovery_reported": true,
+      "stage": "current rename before root fsync",
+      "cut_guest_log_sha256": "f18c6f95c5734a39095d11f1862b196a44aa09c822ef85876edf3cebe5cd8f27",
+      "recover_guest_log_sha256": "97f3bf50c74233c2d35e1c829c285fdcfe15a3a0d0d3a2f065b22469cdfa9513",
+      "fsck_log_sha256": "e30ebde12bc861dc078ab8f59e0f79c711b42277f4bd92713de2f3466f76810b"
+    },
+    {
+      "boundary": 7,
+      "recovered_generation": 2,
+      "ack_observed": false,
+      "retry_and_rollback_refusal_passed": true,
+      "real_router_describe_parity": true,
+      "fsck_exit": 0,
+      "journal_recovery_reported": true,
+      "stage": "current rename and root fsync before acknowledgment",
+      "cut_guest_log_sha256": "69cedba27f0f6041f6c32e64f4d228a9d14a795fbfb16e3ee0f12ba63e972438",
+      "recover_guest_log_sha256": "ed841a67f941c55e520d4339a6740858f8cbb8ae61f28aafc366a729abc3d49d",
+      "fsck_log_sha256": "5c2471f7644a4dc5e6bcb81c284e4e50cb1b61048d089d4a9f9ddcc94a013f2b"
+    },
+    {
+      "boundary": 8,
+      "recovered_generation": 2,
+      "ack_observed": true,
+      "retry_and_rollback_refusal_passed": true,
+      "real_router_describe_parity": true,
+      "fsck_exit": 0,
+      "journal_recovery_reported": true,
+      "stage": "actual unmodified installer acknowledgment observed",
+      "cut_guest_log_sha256": "dc9d84239f333e60564ecd7d61b93d5e4df47139b3d230cb9cdd72a70a04d93a",
+      "recover_guest_log_sha256": "cac85ef1cb5c00eb0167f360990ab2e42e6ba67db4ab1ed275c69f72b5ae355e",
+      "fsck_log_sha256": "a3be053aa449551f32cc0333e5568f8803b9df270dba589f37573ca36beeb4eb"
+    }
+  ],
+  "ext4_enospc": {
+    "ext4_journal": true,
+    "activation_refused_without_ack": true,
+    "prior_selected": true,
+    "retry_succeeded": true,
+    "real_router_describe_parity": true,
+    "fsck_exit": 0,
+    "guest_log_sha256": "4f0159f191563984c22ea58a7535fb279b5ae1b2569c74a2117e3ccaf53a4df2",
+    "fsck_log_sha256": "265ced701adf31ad708857ab4cbfad83453194abe5593979f10cb8e1cd09db3b"
+  },
+  "local_timing": {
+    "select": {
+      "median_ms": 67.262754,
+      "samples_ms": [
+        62.113496,
+        72.141032,
+        93.444025,
+        82.667162,
+        72.397939,
+        62.686413,
+        63.666865,
+        67.262754,
+        62.569418
+      ]
+    },
+    "idempotent_activation": {
+      "median_ms": 118.122642,
+      "samples_ms": [
+        128.677441,
+        146.353477,
+        123.7123,
+        118.122642,
+        114.656381,
+        114.876131,
+        138.576216,
+        114.189186,
+        114.995598
+      ]
+    }
+  },
+  "limits": [
+    "trusted caller supplies pinned Ed25519 SPKI fingerprint and minimum generation; no signed key rotation yet; current pointer can be externally rolled back to signed older generation unless caller supplies trusted floor",
+    "generation manifest digest names, root private and trusted; initial ELF header check is not a proof of application semantics",
+    "temporary abandoned stages after process or power cut are never selected; no automatic garbage collection of generations or orphans",
+    "selection validates whole group under lock but returns a pathname; a subsequent launcher must pin trusted package directory and exact router bytes, which is not implemented in this phase",
+    "actual ext4 ordered journal on QEMU virtual disk, no physical storage or independent host certification; all test credentials ephemeral; no live production release"
+  ]
+}
