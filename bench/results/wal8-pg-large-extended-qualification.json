@@ -1,0 +1,690 @@
+{
+  "scope": "Native sealed scalar extended-query portals; independent per-portal complete-frame cursors, session aggregate quota, typed text/binary/mixed result formats, no re-evaluation, durable signed revocation checks. Not production qualification.",
+  "base_commit": "ffd1fdda0fc84f626fe9276e8e99ee7c0d5b0e37",
+  "sources_sha256": {
+    "خادم_PostgreSQL_محلي.burhan": "783e919dbf2761eb2b8c14a038517993eb0beb7af3618f06304190031fa9187b",
+    "tests/رد-PostgreSQL-كبير-P4.burhan": "d3d9cd032e712627dd67e91951aab08efeb7ea0a23f04a5324bb24752934c687",
+    "tests/بوابات-PostgreSQL-كبيرة-P4.burhan": "9ebc7ee85b68f32bc28707cc64680dec0e301f043ace31c6625ff7161b3141dd",
+    "tests/إبطال-بوابة-PostgreSQL-كبيرة-P4.burhan": "67bf12661a63793219fc50a83edfe67c5bf844439168c7bc667aced866c8f40d"
+  },
+  "binaries": {
+    "pg-large-result-bridge-v1": {
+      "sha256": "2084b82e06d42fe682fa77f8e50f4465cbb2d9c016478b28f452ddefc940d154",
+      "bytes": 154606
+    },
+    "pg-large-extended-v1": {
+      "sha256": "84abfe5ffe812b7a672fca3643b74b50a19bd24efe1e87dd8c6460a9b5d44b81",
+      "bytes": 159518
+    },
+    "pg-large-extended-native": {
+      "sha256": "ba06a72c6f41b02f06dc3275715733e5c969ffb51187c7892c018f6061a702d0",
+      "bytes": 161669
+    },
+    "pg-large-portal-client": {
+      "sha256": "013f1fefd81f2ecb8f09a8f1bb77096145103a6f96ef2aa58be334b20cfb3ea2",
+      "bytes": 44560
+    },
+    "pg-large-portal-client-v2": {
+      "sha256": "812cdd2b42dbb36dcde52f34b9b47b8698bbaf9c0830398069813e8003000900",
+      "bytes": 45690
+    },
+    "pg-large-portal-revoke-client-v2": {
+      "sha256": "be5ad2d49267ffc5d1e87921d47713853269ea4e2979196a69d49aa5b107987e",
+      "bytes": 21922
+    },
+    "pg-large-extended-quota-test": {
+      "sha256": "09914f5856122013f91779231a648530cf73023f72f95b7277d84e4859a14460",
+      "bytes": 159518
+    },
+    "sql-text-group-compact-v1": {
+      "sha256": "15c8c47223079af01f5ab72ea72e99360aa332414ab0db8453f56933ccaae243",
+      "bytes": 301053
+    },
+    "index-summary-budget-v2": {
+      "sha256": "07da12be3834c1ef18a9d9d7ac24169b0924c506f019c2a438c1db733482c058",
+      "bytes": 271693
+    },
+    "radix-prefix-v1": {
+      "sha256": "3fa7563d310c04735edc8cc93f030ab28d0a02854f0e613c15406aab6f0201e0",
+      "bytes": 54299
+    },
+    "bucket": {
+      "sha256": "3413117c27cbc8d46defdb9cf4ec2cdd3691d4b458a5dcdc0d75b3081cd75289",
+      "bytes": 344356
+    },
+    "converter": {
+      "sha256": "10b266f1aaf1a8127d0e6f16a0ca2e812f0d07f317d6f2b87b750ab838c4d347",
+      "bytes": 176555
+    },
+    "packer-summary-final": {
+      "sha256": "858dbeb3d11e3e389bdef70e2afcd30f645692944a606a6214ab82f5424b604b",
+      "bytes": 155265
+    }
+  },
+  "budgets": {
+    "session_large_cached_and_pending_wire_bytes": 134217728,
+    "json_bytes_per_query": 67108864,
+    "row_frame_bytes": 262144,
+    "columns": 64,
+    "existing_portal_slots": 9,
+    "test_only_lower_quota_bytes": 600000,
+    "signed_recheck_threshold": 65536
+  },
+  "simple_differential": [
+    {
+      "name": "empty",
+      "typed": false,
+      "json_bytes": 107,
+      "accepted": true,
+      "wire_bytes": 46,
+      "wire_sha256": "f91c57161b04ba0fd0c5772248ab16e448d7f96aad96bce2a72d5292d4d7e494"
+    },
+    {
+      "name": "empty",
+      "typed": true,
+      "json_bytes": 107,
+      "accepted": true,
+      "wire_bytes": 46,
+      "wire_sha256": "f91c57161b04ba0fd0c5772248ab16e448d7f96aad96bce2a72d5292d4d7e494"
+    },
+    {
+      "name": "unicode",
+      "typed": false,
+      "json_bytes": 285,
+      "accepted": true,
+      "wire_bytes": 281,
+      "wire_sha256": "db7557964e9605f83c3eb66e07d93b71e88b3b40c0b1f4942877b0e9c00710ad"
+    },
+    {
+      "name": "unicode",
+      "typed": true,
+      "json_bytes": 285,
+      "accepted": true,
+      "wire_bytes": 271,
+      "wire_sha256": "0d4074d40161fc131e689f309a40cd9752b6f805234f3340ef41dd247ce17422"
+    },
+    {
+      "name": "wide4097",
+      "typed": false,
+      "json_bytes": 104430,
+      "accepted": true,
+      "wire_bytes": 153569,
+      "wire_sha256": "6f4de1f65a5805488cf5a80092f70b8ded670039f01388024586a4236326436e"
+    },
+    {
+      "name": "wide4097",
+      "typed": true,
+      "json_bytes": 104430,
+      "accepted": true,
+      "wire_bytes": 153569,
+      "wire_sha256": "d6252e597c4f5774c0032e18abbce7ceb2c522a9b67441c3145247e20d2f45e9"
+    },
+    {
+      "name": "wide8193",
+      "typed": false,
+      "json_bytes": 210926,
+      "accepted": true,
+      "wire_bytes": 309217,
+      "wire_sha256": "bf876b539720c2fa8fdfd110fbba047ce97325be040e1216db4d353522d445e6"
+    },
+    {
+      "name": "wide8193",
+      "typed": true,
+      "json_bytes": 210926,
+      "accepted": true,
+      "wire_bytes": 309217,
+      "wire_sha256": "7d40052a752a6260a2613c5fff13847ece32de72713966f2f6aeeb7dddb3103b"
+    },
+    {
+      "name": "wide-64-cols",
+      "typed": false,
+      "json_bytes": 56513,
+      "accepted": true,
+      "wire_bytes": 69883,
+      "wire_sha256": "842d6aef66982f95a2d71cc71ad3288c02a85fcd11a0d64a63d47b3df9c0ecc9"
+    },
+    {
+      "name": "wide-64-cols",
+      "typed": true,
+      "json_bytes": 56513,
+      "accepted": true,
+      "wire_bytes": 69883,
+      "wire_sha256": "842d6aef66982f95a2d71cc71ad3288c02a85fcd11a0d64a63d47b3df9c0ecc9"
+    },
+    {
+      "name": "large-cell",
+      "typed": false,
+      "json_bytes": 262111,
+      "accepted": true,
+      "wire_bytes": 262057,
+      "wire_sha256": "1ed42fc182e375197d187aa9696e7dc12a5add3c0da73983de7343b69142b913"
+    },
+    {
+      "name": "large-cell",
+      "typed": true,
+      "json_bytes": 262111,
+      "accepted": true,
+      "wire_bytes": 262057,
+      "wire_sha256": "1ed42fc182e375197d187aa9696e7dc12a5add3c0da73983de7343b69142b913"
+    },
+    {
+      "name": "boundary-65535",
+      "typed": false,
+      "json_bytes": 65535,
+      "accepted": true,
+      "wire_bytes": 65481,
+      "wire_sha256": "726528e59021498d3ae9fb98203145cb3dd53e9ccfb8983ccadba74c6f5bd78d"
+    },
+    {
+      "name": "boundary-65536",
+      "typed": false,
+      "json_bytes": 65536,
+      "accepted": true,
+      "wire_bytes": 65482,
+      "wire_sha256": "e4fa1553ed6d4b99d63a9c148a2cbf11ee841a73153e247768066552030a9159"
+    },
+    {
+      "name": "boundary-65537",
+      "typed": false,
+      "json_bytes": 65537,
+      "accepted": true,
+      "wire_bytes": 65483,
+      "wire_sha256": "ebd03586f979ad2fe4740fecaf5550e308c569ab96bc8e906a35c54642bb4399"
+    },
+    {
+      "name": "boundary-131073",
+      "typed": false,
+      "json_bytes": 131073,
+      "accepted": true,
+      "wire_bytes": 131019,
+      "wire_sha256": "a6f884193350edd0865c96136ee83c0e077382d066ac10ebc82f9a85dfcacf4a"
+    },
+    {
+      "name": "late-width",
+      "typed": false,
+      "json_bytes": 72902,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "late-typed",
+      "typed": true,
+      "json_bytes": 72907,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "wrong-head",
+      "typed": false,
+      "json_bytes": 72894,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "suffix",
+      "typed": false,
+      "json_bytes": 72896,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "truncated",
+      "typed": false,
+      "json_bytes": 72889,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "raw-nul",
+      "typed": false,
+      "json_bytes": 72895,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "escape-nul",
+      "typed": false,
+      "json_bytes": 72900,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "bad-surrogate",
+      "typed": false,
+      "json_bytes": 72900,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "overlong-utf8",
+      "typed": false,
+      "json_bytes": 72896,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "bad-escape",
+      "typed": false,
+      "json_bytes": 72896,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "compound-cell",
+      "typed": false,
+      "json_bytes": 72906,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "malformed-number",
+      "typed": false,
+      "json_bytes": 72895,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "negative-number",
+      "typed": false,
+      "json_bytes": 72892,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "overflow-number",
+      "typed": false,
+      "json_bytes": 72909,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "typed-bool",
+      "typed": true,
+      "json_bytes": 121,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "typed-decimal",
+      "typed": true,
+      "json_bytes": 120,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "too-wide-cell",
+      "typed": false,
+      "json_bytes": 262255,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "too-wide-columns",
+      "typed": false,
+      "json_bytes": 358,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "no-columns",
+      "typed": false,
+      "json_bytes": 99,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "name": "duplicate-head",
+      "typed": false,
+      "json_bytes": 72968,
+      "accepted": false,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    }
+  ],
+  "independent_wire_refusals": [
+    {
+      "name": "valid",
+      "wire_bytes": 98364,
+      "accepted": true,
+      "sha256": "8d15acd8b13225dfb44804f769bf6d5c69c7b1c10729eb6c15fa0356d24b77cd"
+    },
+    {
+      "name": "late-count",
+      "wire_bytes": 98364,
+      "accepted": false,
+      "sha256": "69f2f3a08eadc1ceff96e87cd1cc6389d4cc6201b255725a1726cbe52280bce5"
+    },
+    {
+      "name": "late-truncated",
+      "wire_bytes": 98363,
+      "accepted": false,
+      "sha256": "c705e263a661b7dc64b3997688d5199494d8419204961114696cdfcd96de4c34"
+    },
+    {
+      "name": "late-width",
+      "wire_bytes": 98364,
+      "accepted": false,
+      "sha256": "321ba1480f40f3c99a1e9c43f8edfbd8b43cf1aa4c4857054b57754e5a0fd584"
+    },
+    {
+      "name": "late-length",
+      "wire_bytes": 98364,
+      "accepted": false,
+      "sha256": "475d9973216752c3ee12e27bebb5dec29b4fcc15a05e75c57dab24cf7cb81c31"
+    },
+    {
+      "name": "late-negative-length",
+      "wire_bytes": 98363,
+      "accepted": false,
+      "sha256": "4c3ceec41a16d3488778f8724224efd73d34a552321972c438787917d83c24bc"
+    },
+    {
+      "name": "late-extra-data",
+      "wire_bytes": 98376,
+      "accepted": false,
+      "sha256": "e7f536e2b6dfe48d3d3fd6c4118c963e32a8a4db65f32460c36afcabb4352574"
+    },
+    {
+      "name": "late-second-description",
+      "wire_bytes": 98383,
+      "accepted": false,
+      "sha256": "6ad5dcd43a2b1a1fd88f87330c927d2ce6aa6f921bf0f8f31e8c0a912f266ac2"
+    },
+    {
+      "name": "late-command",
+      "wire_bytes": 98352,
+      "accepted": false,
+      "sha256": "96a180c738c5c01b91668ae04b4438c1335c56876b712b31fc47cc6c6176c992"
+    },
+    {
+      "name": "missing-command",
+      "wire_bytes": 98347,
+      "accepted": false,
+      "sha256": "6ca763a062e5b0c4ac23ded3f7576790885a73f3472f56e42a3f2b88b9a1b358"
+    },
+    {
+      "name": "late-row-tail",
+      "wire_bytes": 98365,
+      "accepted": false,
+      "sha256": "aebb013cc07819b2d6707ccb5bb64caf32eb5720aadedc12d37235cd526a4bb7"
+    }
+  ],
+  "extended_format_differential": [
+    {
+      "mode": "ثنائي",
+      "accepted": true,
+      "json_bytes": 453140,
+      "wire_bytes": 477132,
+      "wire_sha256": "33a9fd348853732e3d560577e836c486a3b2d3fcdf27e875e1be061f40c9f956"
+    },
+    {
+      "mode": "مختلط",
+      "accepted": true,
+      "json_bytes": 453140,
+      "wire_bytes": 477132,
+      "wire_sha256": "c4774d07d5c7321a662440c219ad061fee537f8eb7447a3cb1654df136589f0f"
+    },
+    {
+      "mode": "نص-ثنائي",
+      "accepted": true,
+      "json_bytes": 453140,
+      "wire_bytes": 579132,
+      "wire_sha256": "f0649c76a2cdc2d768d91d68e34d814d8f1fcafc9a60cbedd903fb9b49319ef3"
+    },
+    {
+      "mode": "صيغ-خطأ",
+      "accepted": false,
+      "json_bytes": 453140,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "mode": "حصة",
+      "accepted": false,
+      "json_bytes": 201,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "mode": "ثنائي",
+      "accepted": false,
+      "json_bytes": 453161,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "mode": "ثنائي",
+      "accepted": false,
+      "json_bytes": 453179,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    },
+    {
+      "mode": "ثنائي",
+      "accepted": false,
+      "json_bytes": 262249,
+      "wire_bytes": 0,
+      "wire_sha256": null
+    }
+  ],
+  "actual_reference_text_wire_conversion": [
+    {
+      "fixture": "fixture-text-group-hash-wide",
+      "mode": "نص",
+      "head": "046e76d6d585006ae59a4f078a659315ddf3b783317c3895895f5b45635395d7",
+      "rows": 4097,
+      "json_bytes": 101444,
+      "wire_bytes": 150583,
+      "wire_sha256": "3b9897052c608f3b70fec4e6e0b5046fa2d6999617c8347fa4e9ca25a9cc1672",
+      "client_bytes": 84927,
+      "client_sha256": "23b86eec29f55424842e6ec6343348a86da25362c8e20d8e3f30757cf1e034e9"
+    },
+    {
+      "fixture": "fixture-text-group-hash-wide",
+      "mode": "أنواع",
+      "head": "046e76d6d585006ae59a4f078a659315ddf3b783317c3895895f5b45635395d7",
+      "rows": 4097,
+      "json_bytes": 101444,
+      "wire_bytes": 150583,
+      "wire_sha256": "e4867885abef4ebc7a3e298283dfa4a7693d88c86ae5f16c7fe4d1f39637a438",
+      "client_bytes": 84927,
+      "client_sha256": "23b86eec29f55424842e6ec6343348a86da25362c8e20d8e3f30757cf1e034e9"
+    },
+    {
+      "fixture": "fixture-text-group-adaptive-wide",
+      "mode": "نص",
+      "head": "5df9688269bd8adac7c9835fb9a99da520749a2e570e8a455e50f0a7d1af158c",
+      "rows": 8193,
+      "json_bytes": 204988,
+      "wire_bytes": 303279,
+      "wire_sha256": "528fe58e25d206a1bc4d26a071b912779e4d1a479c67429a0755621ec8ffb7c3",
+      "client_bytes": 172087,
+      "client_sha256": "e21549e0dd9dc3c6b88f8257d35fa860b6798a4267f16f75246ef9c1f96ade7c"
+    },
+    {
+      "fixture": "fixture-text-group-adaptive-wide",
+      "mode": "أنواع",
+      "head": "5df9688269bd8adac7c9835fb9a99da520749a2e570e8a455e50f0a7d1af158c",
+      "rows": 8193,
+      "json_bytes": 204988,
+      "wire_bytes": 303279,
+      "wire_sha256": "85773c97c542e742b446d0299dff800d2aa19324717f0606a4d46cfb0652c29f",
+      "client_bytes": 172087,
+      "client_sha256": "e21549e0dd9dc3c6b88f8257d35fa860b6798a4267f16f75246ef9c1f96ade7c"
+    },
+    {
+      "fixture": "fixture-summary-multiwindow",
+      "mode": "نص",
+      "head": "5d65a7385950a8ff9a96fb6cd28079e48942cd0b4edb76a1d4cbc0f6286e276c",
+      "rows": 24576,
+      "json_bytes": 1340698,
+      "wire_bytes": 1586434,
+      "wire_sha256": "f599f7bae32170ba7298b594a030dd8d33316b843a20d8c642a0f8b369f213de",
+      "client_bytes": 1193118,
+      "client_sha256": "63855359dc33b32a18d5d95cde1dfdebfd5496c85ca2b1c461afaee1fa35dcef"
+    },
+    {
+      "fixture": "fixture-summary-multiwindow",
+      "mode": "أنواع",
+      "head": "5d65a7385950a8ff9a96fb6cd28079e48942cd0b4edb76a1d4cbc0f6286e276c",
+      "rows": 24576,
+      "json_bytes": 1340698,
+      "wire_bytes": 1586434,
+      "wire_sha256": "ee51fd049d1c25c4b183f112765661cdfdac35f9c380054b2f9d2283c9066002",
+      "client_bytes": 1193118,
+      "client_sha256": "63855359dc33b32a18d5d95cde1dfdebfd5496c85ca2b1c461afaee1fa35dcef"
+    }
+  ],
+  "actual_client_results": {
+    "grouped": [
+      "REAL_PSQL_EXTENDED_LARGE_PASS wide burhan 4097",
+      "REAL_PSQL_EXTENDED_LARGE_PASS wide burhan_typed 4097",
+      "REAL_PGX_EXTENDED_LARGE_PASS wide 4097",
+      "SMALL_EXTENDED_UNCHANGED wide",
+      "REAL_PSQL_EXTENDED_LARGE_PASS spill burhan 8193",
+      "REAL_PSQL_EXTENDED_LARGE_PASS spill burhan_typed 8193",
+      "REAL_PGX_EXTENDED_LARGE_PASS spill 8193",
+      "SMALL_EXTENDED_UNCHANGED spill",
+      "REAL_EXTENDED_LARGE_GUEST_DONE"
+    ],
+    "dense": [
+      "REAL_PSQL_EXTENDED_LARGE_PASS dense burhan 24576",
+      "REAL_PSQL_EXTENDED_LARGE_PASS dense burhan_typed 24576",
+      "REAL_PGX_EXTENDED_LARGE_PASS dense 24576",
+      "SMALL_EXTENDED_UNCHANGED dense",
+      "REAL_EXTENDED_LARGE_GUEST_DONE"
+    ],
+    "interleave_and_lifecycle": [
+      "PASS 49152 interleaved text/binary rows, exact boundary, Close/Sync, reuse, disconnect",
+      "LISTENER_FD_BEFORE 4 AFTER 4",
+      "PROOF_CALL_MARKERS 5",
+      "NATIVE_INTERLEAVE_RECONNECT_PASS",
+      "INTERLEAVE_GUEST_DONE"
+    ],
+    "actual_reduced_quota_test_and_recovery": [
+      "PASS aggregate quota refused second live portal, Sync reclaimed quota, rebind and close",
+      "LISTENER_FD_BEFORE 4 AFTER 4",
+      "PROOF_CALL_MARKERS 3",
+      "QUOTA_RECONNECT_PASS",
+      "QUOTA_GUEST_DONE"
+    ],
+    "signed_bound_template_and_revoke_during_suspension": [
+      "REAL_SIGNED_EXTENDED_24576_PASS",
+      "SIGNED_EXTENDED_WRONG_BIND_REFUSED",
+      "ACTUAL_LARGE_PORTAL_SUSPENDED",
+      "PASS signed large portal binary 100 rows then revoked without further row",
+      "SIGNED_LISTENER_FD_BEFORE 4 AFTER 4",
+      "SIGNED_EXTENDED_RECOVERY",
+      "PINNED_HEAD_UNCHANGED",
+      "SIGNED_EXTENDED_GUEST_DONE"
+    ],
+    "small_and_simple_regressions": {
+      "pg-extended-reg-pg-large-pg-decimal-unsigned-regression.log": [
+        "PASS typed int8 bool NULL, stable metadata, binary and mixed formats, suspended rows, empty and legacy isolation",
+        "NATIVE_TYPED_PASS",
+        "PASS extended transaction Parse/Bind/Describe/Execute, NoData, 22 resumed rows, abort and prepared recovery",
+        "LEGACY_EXTENDED_TX_PASS",
+        "REAL_PSQL_TX_PASS",
+        "REAL_PGBENCH_READONLY_TX_PASS=simple",
+        "REAL_PGBENCH_READONLY_TX_PASS=extended",
+        "REAL_PGBENCH_READONLY_TX_PASS=prepared",
+        "PASS comment-only ping and strict non-empty rejection",
+        "PASS PostgreSQL extended native bind, injection, Sync recovery",
+        "PASS statement metadata, explicit OIDs and cached portal equivalence",
+        "PASS binary text int4 int8 bool, mixed result formats, safe recovery",
+        "PASS independent named portals, cached values, mixed formats, lifecycle",
+        "PASS 44 interleaved rows, exact boundary, empty, close and Sync suspension",
+        "PASS eight named statements, reuse, duplicate and capacity rejection",
+        "PASS named statement and live portal session isolation",
+        "PASS PostgreSQL wire malformed frames and recovery",
+        "EXISTING_NATIVE_WIRE_PASS",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ],
+      "pg-extended-reg-pg-large-pg-decimal-unsigned-wire-final.log": [
+        "PASS AVG OID1700 exact text/binary scale16, two portals",
+        "UNSIGNED_DECIMAL_NATIVE_BINARY_PARITY",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ],
+      "pg-extended-reg-pg-large-pg-auth-cancel-unsigned-regression.log": [
+        "PASS cancel wrong key/PID, fragmented simple and extended 57014, aborted transaction, idle/cross-session stale denial, queued connection",
+        "NATIVE_CANCEL_PASS",
+        "REAL_LIBPQ_CANCEL_PASS",
+        "REAL_LIBPQ_RECOVERY",
+        "PASS extended transaction Parse/Bind/Describe/Execute, NoData, 22 resumed rows, abort and prepared recovery",
+        "PASS comment-only ping and strict non-empty rejection",
+        "PASS PostgreSQL extended native bind, injection, Sync recovery",
+        "PASS statement metadata, explicit OIDs and cached portal equivalence",
+        "PASS binary text int4 int8 bool, mixed result formats, safe recovery",
+        "PASS independent named portals, cached values, mixed formats, lifecycle",
+        "PASS 44 interleaved rows, exact boundary, empty, close and Sync suspension",
+        "PASS eight named statements, reuse, duplicate and capacity rejection",
+        "PASS named statement and live portal session isolation",
+        "PASS PostgreSQL wire malformed frames and recovery",
+        "EXISTING_NATIVE_WIRE_PASS",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ],
+      "pg-extended-reg-pg-large-result-signed-real.log": [
+        "REAL_SIGNED_TYPED_PSQL_PASS",
+        "REAL_SIGNED_TEXT_GROUP_DISTINCT_EXACT_BYTES_PASS",
+        "REAL_SIGNED_TEXT_GROUP_BOUND_PASS",
+        "REAL_SIGNED_TEXT_GROUP_BIND_TAMPER_REFUSED",
+        "LARGE_WIRE_CAPABILITY_REVOKED_NO_ROWS",
+        "DISTINCT_RECOVERY_PARITY",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ],
+      "pg-extended-reg-pg-large-result-malformed.log": [
+        "LATE_JSON_REJECTED_NO_ROWS width",
+        "LISTENER_RECOVERY width",
+        "LATE_JSON_REJECTED_NO_ROWS nul",
+        "LISTENER_RECOVERY nul",
+        "LATE_JSON_REJECTED_NO_ROWS truncate",
+        "LISTENER_RECOVERY truncate",
+        "MALFORMED_GUEST_DONE"
+      ]
+    }
+  },
+  "log_sha256": {
+    "pg-large-extended-simple-diff.log": "19f5a8490aad65467eaa9644c1eb76826b1669650365244a0b80389102efebf7",
+    "pg-large-extended-wire-refusals.log": "657ab4ecd41652c6e4bac57939d641a9feba012de4111f0a1d015c1568a7cf26",
+    "pg-large-extended-format-diff.log": "118c0387de94dd3d1590f92ed3c211ca15a5e923c53070844befa5cf1fed191b",
+    "pg-large-extended-real-drivers.log": "cfb6e2c6fa9baf7f3f6754f5b7fbcde9b27b4b9f0521cca42c2bc4aff69cfed2",
+    "pg-large-extended-dense-real.log": "9bfaec748c22f50c6b2a814347eab1171569904ada9fc27ab1fbd8b9a17e92ae",
+    "pg-large-extended-interleave.log": "1c53f58002c3edb07159d34bb3429963ff73e3ecfdd604a50f863930601b31d6",
+    "pg-large-extended-quota.log": "36f4a46ce6618a7306c8e3e183e0d8be360db0526ed47b3b8f9ca585d3c7cc00",
+    "pg-large-extended-signed-resume-v2.log": "553fccb6ee6980fe64678133af8e2c5b917fe625bb8046a77e244bb04b4439f0",
+    "pg-extended-reg-pg-large-pg-decimal-unsigned-regression.log": "3a0e78de6b12d7af079a90314fb802c9c17af753dbb5633524515512a7674569",
+    "pg-extended-reg-pg-large-pg-decimal-unsigned-wire-final.log": "72c2337a55208dbcd01dd7959571c8d0f5403202c61cb86db6a11d88db3c8840",
+    "pg-extended-reg-pg-large-pg-auth-cancel-unsigned-regression.log": "e9790783cb77ddef42c6a6559e0bfd296c45e38fdcd0077d970efe54b65e95ba",
+    "pg-extended-reg-pg-large-result-signed-real.log": "1b6778682b93b233374c59c209c1ea3d9f7f2060e897eb1dcb27a57ca36bf471",
+    "pg-extended-reg-pg-large-result-malformed.log": "f6b1b0a920057576642f29ad8fe55765e04a9d3b4d7308396ea33a338287d6ac"
+  },
+  "limitations": [
+    "Compound large cells are not covered yet; parser supports scalar cells only. Quotas are explicit and the existing portal slot count remains.",
+    "Old bridge rejected complete wide extended responses; no baseline throughput equivalent to new full query.",
+    "Actual psql 17.12 and pgx/usql in one QEMU local lab; no production claim.",
+    "Revoke between batches prevents additional rows but cannot recall already delivered data."
+  ]
+}
