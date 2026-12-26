@@ -75,14 +75,14 @@ The penultimate argument is the optional directory for relocated PostgreSQL libr
 
 [استيراد أولي متدفق](../docs/استيراد-دلو-خام-WAL8-P4.فقرة): 1,141 ورقة، تدقيق WAL6/7/8، أربعة قطوع وكتابة فعلية بعد الاستيراد.
 
-[تحويل دلو متعدد الدفعات](../docs/تحويل-دلو-متعدد-الدفعات-WAL8-P4.فقرة): 582 صفحة، 586 ورقة (512 + 74)، تحقق بايتي وأربع قطوع؛ [النتائج](results/wal8-stream-multi-bucket.json).
+[تحويل دلو متعدد الدفعات](../docs/تحويل-دلو-متعدد-الدفعات-WAL8-P4.فقرة): 582 صفحة، 586 ورقة (512 + 74)، تحقق بايتي وأربع قطوع؛ [النتائج](results/wal8-stream-multi-bucket.جيسون).
 
-[تدفق دلو T الخام](../docs/تدفق-دلو-معاملات-T-WAL8-P4.فقرة): 4,866,510 بايت، 87 صفحة، تحقق إيصالات وتفرّد و3 قطوع؛ [النتائج](results/wal8-stream-raw-t.json).
+[تدفق دلو T الخام](../docs/تدفق-دلو-معاملات-T-WAL8-P4.فقرة): 4,866,510 بايت، 87 صفحة، تحقق إيصالات وتفرّد و3 قطوع؛ [النتائج](results/wal8-stream-raw-t.جيسون).
 
 [إقرار النقل لعضو مستبعد](../docs/لحاق-المستبعد-WAL8-P2.فقرة): تطابقت الرؤوس والإيصالات والبراهين الأربع بعد تصحيح خانة اللحاق.
 
-[الاستطلاع الموقع قبل الانتخاب](../docs/استطلاع-WAL8-P2.فقرة): تطابق أربع عقد في المدة الأولى، مع تحقق النصابين محليًا وحصيلة الشبكة والإغلاق في [النتائج](results/wal8-prevote.json).
+[الاستطلاع الموقع قبل الانتخاب](../docs/استطلاع-WAL8-P2.فقرة): تطابق أربع عقد في المدة الأولى، مع تحقق النصابين محليًا وحصيلة الشبكة والإغلاق في [النتائج](results/wal8-prevote.جيسون).
 
-[واجهة PostgreSQL المحلية](../docs/واجهة-PostgreSQL-محلية-P3.فقرة): جلسات psql 17.12 حقيقية في ضيف معزول، مع اختبار التأطير والرفض وتنظيف المراحل؛ [البسيط](results/wal8-postgresql-wire.json) و[الممتد ذو المعلمات](results/wal8-postgresql-wire-extended.json) و[العبارات المسماة](results/wal8-postgresql-wire-prepared.json) و[وصف العبارات](results/wal8-postgresql-wire-describe.json) و[الصيغ الثنائية](results/wal8-postgresql-wire-binary.json) و[البوابات المتعددة](results/wal8-postgresql-wire-portals.json) و[الإرسال المتدرج](results/wal8-postgresql-wire-suspension.json) و[عميل pgbench المستقل](results/wal8-postgresql-wire-pgbench.json).
+[واجهة PostgreSQL المحلية](../docs/واجهة-PostgreSQL-محلية-P3.فقرة): جلسات psql 17.12 حقيقية في ضيف معزول، مع اختبار التأطير والرفض وتنظيف المراحل؛ [البسيط](results/wal8-postgresql-wire.جيسون) و[الممتد ذو المعلمات](results/wal8-postgresql-wire-extended.جيسون) و[العبارات المسماة](results/wal8-postgresql-wire-prepared.جيسون) و[وصف العبارات](results/wal8-postgresql-wire-describe.جيسون) و[الصيغ الثنائية](results/wal8-postgresql-wire-binary.جيسون) و[البوابات المتعددة](results/wal8-postgresql-wire-portals.جيسون) و[الإرسال المتدرج](results/wal8-postgresql-wire-suspension.جيسون) و[عميل pgbench المستقل](results/wal8-postgresql-wire-pgbench.جيسون).
 
-[HTTP المحلي للقراءة](../docs/واجهة-HTTP-محلية-P3.فقرة): curl8.14.1 وعميل برهان الأصلي في ضيف بلا NIC. [النتائج](results/wal8-http-local.json) و[استرجاع البرهان](results/wal8-http-proof.json).
+[HTTP المحلي للقراءة](../docs/واجهة-HTTP-محلية-P3.فقرة): curl8.14.1 وعميل برهان الأصلي في ضيف بلا NIC. [النتائج](results/wal8-http-local.جيسون) و[استرجاع البرهان](results/wal8-http-proof.جيسون).

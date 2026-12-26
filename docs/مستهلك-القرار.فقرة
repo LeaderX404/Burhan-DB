@@ -65,7 +65,7 @@
 | escapes | صحيح | رأس-مثبت | سماح |
 | historical-true | صحيح | تاريخي | حجز |
 
-الطلبات السابقة من سلسلة اصطناعية موقعة [عينة المستهلك](../tests/fixtures/decision/consumer-chain.json) و[طلبات منشأة ببرهان](../tests/fixtures/decision/consumer-requests.ndjson)، و[خرج التطبيق الفعلي](../أمثلة/قرارات-تطبيق-مستهلك.ndjson). المصدر الأخير في البرهان يحوي اقتباسًا وشرطة عكسية ومحارف تبويب وسطر وراجع. نجح استخراجها وفحصها وعرضها دون تغيير التقرير. لا يوجد مفتاح خاص في العينة.
+الطلبات السابقة من سلسلة اصطناعية موقعة [عينة المستهلك](../tests/fixtures/decision/consumer-chain.جيسون) و[طلبات منشأة ببرهان](../tests/fixtures/decision/consumer-requests.جيسون-سطري)، و[خرج التطبيق الفعلي](../أمثلة/قرارات-تطبيق-مستهلك.جيسون-سطري). المصدر الأخير في البرهان يحوي اقتباسًا وشرطة عكسية ومحارف تبويب وسطر وراجع. نجح استخراجها وفحصها وعرضها دون تغيير التقرير. لا يوجد مفتاح خاص في العينة.
 
 ## النقل والموارد
 
@@ -83,8 +83,8 @@
 /tmp/bdb-test-core < tests/مستهلك-قرار.برهان > /tmp/bdb-test-consumer.hex
 /tmp/bdb-test-packer /tmp/bdb-test-consumer.hex /tmp/bdb-test-consumer
 mkdir /tmp/bdb-false-frames
-/tmp/bdb-corrupt-consumer /absolute/أمثلة/قرارات-تطبيق-مستهلك.ndjson /tmp/bdb-false-frames
-/tmp/bdb-test-consumer /tmp/bdb-consumer /tmp/bdb-verify /tmp/bdb-attest /tmp/bdb-batch-format /tmp/bdb-consumer-logic /tmp/bdb-extractor /absolute/tests/fixtures/decision/consumer-chain.json /absolute/tests/fixtures/decision/consumer-requests.ndjson /absolute/أمثلة/قرارات-تطبيق-مستهلك.ndjson /tmp/bdb-fake-consumer /tmp/bdb-false-frames /tmp/bdb-consumer-lab-new
+/tmp/bdb-corrupt-consumer /absolute/أمثلة/قرارات-تطبيق-مستهلك.جيسون-سطري /tmp/bdb-false-frames
+/tmp/bdb-test-consumer /tmp/bdb-consumer /tmp/bdb-verify /tmp/bdb-attest /tmp/bdb-batch-format /tmp/bdb-consumer-logic /tmp/bdb-extractor /absolute/tests/fixtures/decision/consumer-chain.جيسون /absolute/tests/fixtures/decision/consumer-requests.جيسون-سطري /absolute/أمثلة/قرارات-تطبيق-مستهلك.جيسون-سطري /tmp/bdb-fake-consumer /tmp/bdb-false-frames /tmp/bdb-consumer-lab-new
 ```
 
 نفذنا الاختبار عبر أنبوبين ببرهان: 4 إطارات × 8 طلبات مطابقة بايتًا للتقرير الكامل، وإطار صحيح قبل طلب مكرر مرفوض، و25 حالة رفض دون إطار نجاح: طول مفرط وغير قياسي، رأس وجسم مبتوران، JSON داخلي معطوب، مفاتيح مكررة، تبديل ترتيب ومعرف وموضوع ونسخة ورأس وعدد أحداث، جواب مكرر أو ناقص، حالة منتحلة، برهان مفقود أو دخيل أو عقدة يتيمة أو نوع صفة غير صالح، وثلاثة تسلسلات UTF-8 بايتية غير صالحة (بادئة غير قانونية، ترميز زائد، بديل surrogate)، وانقطاع المشرف. تُشغّل المشرف المعطوب في الاختبار فقط ولا تستعمله في التطبيق.
@@ -112,4 +112,4 @@ mkdir /tmp/bdb-false-frames
 
 حمل العينة العامة الصغيرة: 36 إطارًا × 8 طلبات (288 قرارًا)، كل خرج التطبيق مطابق بايتًا، وسيط الإطار 117ms وp95 192ms، جاهزية 36ms. حجم التقرير المركب لدفعة 256 يقارب 511 kB عشريًا (511285 بايت)، وغلاف السياسة 536379 بايت. لا ندعي تحسن زمن أول طلب؛ الجاهزية تُضاف إليه، والتحقق البنيوي له كلفة ظاهرة مقارنة بالنقل المباشر. هذه قياسات مختبرية صغيرة وليست نتيجة إنتاج أو مقارنة مع PostgreSQL.
 
-[نتائج قابلة للفحص وحالة إعادة البناء](../bench/results/decision-consumer.json).
+[نتائج قابلة للفحص وحالة إعادة البناء](../bench/results/decision-consumer.جيسون).

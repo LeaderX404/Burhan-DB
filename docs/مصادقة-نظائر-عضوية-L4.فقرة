@@ -20,10 +20,10 @@
 في دليل خاص جديد للإطارات شغل:
 ```text
 seed1 اختبار_عينات_نقل_عضوية.برهان -o /tmp/bdb-wire-fixtures
-/tmp/bdb-wire-fixtures /absolute/path/to/tests/fixtures/membership/wire-vote.json
+/tmp/bdb-wire-fixtures /absolute/path/to/tests/fixtures/membership/wire-vote.جيسون
 core < tests/غلاف-عضوية.برهان > /tmp/bdb-wire-test.hex
 packer /tmp/bdb-wire-test.hex /tmp/bdb-wire-test
-/tmp/bdb-wire-test /absolute/verify /absolute/parser /absolute/wrapper /absolute/logic /absolute/proof /absolute/attest /absolute/candidate /absolute/23.pem /absolute/frames
+/tmp/bdb-wire-test /absolute/verify /absolute/parser /absolute/wrapper /absolute/logic /absolute/proof /absolute/attest /absolute/candidate /absolute/23.مفتاح-عام /absolute/frames
 ```
 نفّذ أمر بناء الاختبار من جذر المصدر، وأمر الاختبار من دليل عمل خاص. الاختبار العام لا يحتاج مفتاحًا خاصًا، ويرفض ثلاثة ردود دون تغيير حالة المرشح، ثم يقبل الرد الصحيح ويثبت القيادة، ثم يعيد الرد نفسه بلا تكرار قيد القيادة. لا تستخدم مفاتيح fixture العامة في تشغيل حقيقي.
 
@@ -31,4 +31,4 @@ packer /tmp/bdb-wire-test.hex /tmp/bdb-wire-test
 
 أربع عمليات مستقلة على مضيف واحد، هويات 11 و23 و37 و59، مفاتيح Ed25519 مختبرية فعلية. خرج الانتخاب من المحرك لا من رسائل اصطناعية. وصل رد التصويت الموقع فانتخب 11. اقترح القائد قيد checkpoint فعليًا بجسم L4 موقع ومتاح في مخازن الاختبار؛ أرسل إلحاقًا صادرًا عن المحرك، وثبت القيد 2 بأغلبية الأصل. تلقته العقد الأربع، ثم ثبت المشترك في القيد 3 والنهائي في 4 بعد رسائل الإلحاق الموقعة. استلم 59 رسالة تصويت موقعة من 37 بالمدة 999 بعد استبعاده، فبقيت مدته 1 ولم يصدر صوت. في 11 حالة رفض لم تتغير حالة القرص ولم يخرج رد؛ شملت التوقيع المحرّف، مفتاح توقيع آخر، هوية المرسل غير المطابقة للأمر المثبت، مفتاح الرد المحلي الخاطئ، الوجهة الخاطئة، الترميز المشوَّه، الإطار المبتور أو المتجاوز للحد، إعادة الرد لطلب بتحدٍ آخر، توقيع الرد المحرف، وتسلسل ACK مختلف مع توقيع حقيقي. اختبار قبول التصويت المستقل المكتوب ببرهان نجح كذلك. هذه النتيجة تستخدم مسار stdin نفسه المزمع ربطه بـSSH، وليست بعد تجربة اتصال SSH.
 
-[سجل النتائج](../bench/results/l4-membership-wire.json).
+[سجل النتائج](../bench/results/l4-membership-wire.جيسون).

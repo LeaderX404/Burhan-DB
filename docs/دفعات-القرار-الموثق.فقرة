@@ -31,14 +31,14 @@
 
 ## إعادة اختبار العقد
 
-[عينات الطلبات](../tests/fixtures/decision/batch-requests.ndjson) وناتجها الفعلي [دفعة قرارات موثقة](../أمثلة/دفعة-قرارات-موثقة.ndjson) ناتجان من سلسلة القرار الموقعة الاصطناعية السابقة. تستخرج السلسلة العامة بـ`اختبار_عينات_أجسام_عضوية.برهان` من chain.json كما في الدليل السابق، وتستعمل نفس بصمات الناشر والتأسيس والرأس ونقطتين. لا يحتاج المستهلك إلى مفتاح خاص.
+[عينات الطلبات](../tests/fixtures/decision/batch-requests.جيسون-سطري) وناتجها الفعلي [دفعة قرارات موثقة](../أمثلة/دفعة-قرارات-موثقة.جيسون-سطري) ناتجان من سلسلة القرار الموقعة الاصطناعية السابقة. تستخرج السلسلة العامة بـ`اختبار_عينات_أجسام_عضوية.برهان` من chain.جيسون كما في الدليل السابق، وتستعمل نفس بصمات الناشر والتأسيس والرأس ونقطتين. لا يحتاج المستهلك إلى مفتاح خاص.
 
 ```text
 /absolute/seed1 دفعة_قرار_موثق_منطق.برهان -o /tmp/bdb-batch-format
 /absolute/seed1 اختبار_فساد_دفعة_قرار.برهان -o /tmp/bdb-batch-bad
 /tmp/bdb-test-core < tests/دفعة-قرار-موثق.برهان > /tmp/bdb-batch-test.hex
 /tmp/bdb-test-packer /tmp/bdb-batch-test.hex /tmp/bdb-batch-test
-/tmp/bdb-batch-test /absolute/verify /absolute/attest /tmp/bdb-batch-format /absolute/fixtures-generator /absolute/tests/fixtures/decision/chain.json /absolute/tests/fixtures/decision/batch-requests.ndjson /absolute/أمثلة/دفعة-قرارات-موثقة.ndjson /tmp/bdb-batch-bad /absolute/decision-hold /tmp/bdb-batch-lab-new
+/tmp/bdb-batch-test /absolute/verify /absolute/attest /tmp/bdb-batch-format /absolute/fixtures-generator /absolute/tests/fixtures/decision/chain.جيسون /absolute/tests/fixtures/decision/batch-requests.جيسون-سطري /absolute/أمثلة/دفعة-قرارات-موثقة.جيسون-سطري /tmp/bdb-batch-bad /absolute/decision-hold /tmp/bdb-batch-lab-new
 ```
 
 `decision-hold` هو `tests/انتظار-قرار-موثق.برهان` بعد بنائه. نجح اختبار أصلي مستقل: تطابق التقرير وقبول تدقيقه، 11 رفضًا بلا خرج بما في ذلك طلب متأخر خاطئ، وتبديل الطلبات في سباق متحكم به بعد التحقق من السلسلة وقبل تشغيل المنسق؛ بقي التقرير مطابقًا للطلبات المرحلية، ورفضت محاولة جديدة على المصدر المبدل. أعيد اختبار القرار الفردي (12 رفضًا وسباق اللقطة). كما رُفضت محاولة منسق مختبري لإنتاج 65 MiB دون خرج ودون دليل مؤقت إضافي، بواسطة حد ملف الرد.
@@ -65,4 +65,4 @@
 
 لفصل مراحل العمل، قسنا المنسق منفردًا بأوضاع فتح اللقطة والتحقق من الطلبات، ثم بناء الفهرس، ثم حساب الأجوبة وعدد عقدها دون JSON، ثم إخراج التقرير كاملًا. عند 1024 سؤالًا كانت الأزمنة المستقلة 1688/2590/2642/7489ms على الترتيب؛ لا تُجمع القياسات المستقلة أو تُفصل بالطرح بوصفها توقيتًا داخليًا دقيقًا. للتحقق من الذروة، أُعيدت دفعة 1024 على النسخة ذات حصة ملف الرد ونجح تدقيقها وطابقت البايتات. جميع هذه النتائج استهلكت بيانات اصطناعية فقط.
 
-[بيان القياسات والتطابق](../bench/results/decision-signed-batch.json).
+[بيان القياسات والتطابق](../bench/results/decision-signed-batch.جيسون).
