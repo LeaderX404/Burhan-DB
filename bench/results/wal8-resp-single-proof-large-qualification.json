@@ -1,0 +1,125 @@
+{
+  "base_commit": "21a58d4c3461752d58348b3b9fc4af7b968f6ee1",
+  "scope": "operator-configurable individual RESP2 GET; local synthetic WAL8 only",
+  "source_sha256": {
+    "خادم_HTTP_محلي.burhan": "4a785fe5fc9c1eb3ca1ceef17e4e89247662bf9f8cfe8afaea9684a7a0dd0f06",
+    "tests/برهان-RESP2-فردي-كبير-P4.burhan": "8d37e6bb87e657a674c95fbe05ee05f61a72f9c1232c22807f565d9944d212fb",
+    "tests/دفعة-برهان-RESP2-موقعة-P4.burhan": "15256cf5ba82a11286c6d30dfd5170a69cb69c23b93c5c28fead35a9223e6cb4"
+  },
+  "binary_sha256": {
+    "resp-single-large-gateway-v1": "b1e5946aa425614ae13bf15ee407b8788e6a4c5f1e51b95e78916d927883ed30",
+    "resp-single-native-v1": "a9e93d4b3ba3587dcdcd38fc45df75e14675186ebde9f0687e7e6ab851d998f3",
+    "resp-single-signed-client-v1": "4d7f3431a19d24e6d7fb51fabf61bb0ad543a2c1f4c30c3b25f2b95c9edc1eb8",
+    "single-proof-large-validator-v1": "0bd15075d35d1a41f9a973952a02c07fdb9c9988c41dbe471d8f392971f588bd"
+  },
+  "native_wire_cases": [
+    {
+      "name": "actual320",
+      "payload": 89316,
+      "wire": 89326,
+      "sha256": "57e0686c0534f474deb6f812e62bc7fd4aec293ace85578b5b9a49f267b97d0a"
+    },
+    {
+      "name": "actual1280",
+      "payload": 357719,
+      "wire": 357730,
+      "sha256": "9257e4e060895bd9be98670bed04b4145638c8f228d9e8c18033e454e116084d"
+    },
+    {
+      "name": "65537",
+      "payload": 65537,
+      "wire": 65547,
+      "sha256": "a5e46adc9075d498774c56b7a961754ed330f758bb9bb009ae165cb586a3b01b"
+    },
+    {
+      "name": "999999",
+      "payload": 999999,
+      "wire": 1000010,
+      "sha256": "46bd2c3ba905125ffb60b8e945ef387728dc75d9da881b2870c99b2aa6c78f4a"
+    },
+    {
+      "name": "1000000",
+      "payload": 1000000,
+      "wire": 1000012,
+      "sha256": "9379bc8ed07120850e1ef31be772a4887c0a8b674bc23c9125962ec216e4dc00"
+    },
+    {
+      "name": "1048576",
+      "payload": 1048576,
+      "wire": 1048588,
+      "sha256": "079a82c8ffa127ae82e6a83d518a0dbfa1bad55d16c4034e227b2c8f6f0546a5"
+    }
+  ],
+  "signed_guest": {
+    "wire_bytes": 357730,
+    "payload_bytes": 357719,
+    "wire_sha256": "9257e4e060895bd9be98670bed04b4145638c8f228d9e8c18033e454e116084d",
+    "revoked_wire_prefix_bytes": 65545,
+    "exact_prefix": true,
+    "durable_epoch": 8,
+    "fd_before": 4,
+    "fd_after": 4,
+    "log": [
+      "0000000000000007",
+      "450e8f40b7e17517be6c2b995631c8240f121cd03b0078df88a8509a42171144",
+      "PASS signed full sealed RESP2 GET",
+      "PASS revoked RESP2 prefix bytes=65545",
+      "PASS denied old capability and recovered fresh signed session",
+      "",
+      "0000000000000008",
+      "7bb88b6e7a0c6a6aad76410c925cec381a0e46f20078774bc22e0fd7cf024904",
+      "FD_BEFORE=4 FD_AFTER=4",
+      "RESP_SINGLE_LARGE_SIGNED_DONE",
+      "[  188.069072] reboot: Power down"
+    ]
+  },
+  "unsigned_redis_cli_guest": {
+    "log": [
+      "redis-cli 8.0.2",
+      "COMMAND=GET proof:17:other RC=1 BYTES=0",
+      "COMMAND=GET proof:1:other RC=0 BYTES=5773",
+      "FD_BEFORE=4 FD_AFTER=4",
+      "COMMAND=GET proof:17:other RC=1 BYTES=0",
+      "FD_BEFORE=4 FD_AFTER=4",
+      "COMMAND=GET proof:17:other RC=1 BYTES=0",
+      "FD_BEFORE=4 FD_AFTER=4",
+      "COMMAND=GET proof:17:other RC=1 BYTES=0",
+      "FD_BEFORE=4 FD_AFTER=4",
+      "COMMAND=GET proof:17:other RC=0 BYTES=89317",
+      "808bedce8f457da8f79cbbe7987f3b3848837ec9b24b4f0f58218c3cd6cc4af5  /tmp/reply",
+      "COMMAND=MGET proof:17:other RC=1 BYTES=0",
+      "COMMAND=GET proof:1:other RC=0 BYTES=5773",
+      "COMMAND=PING RC=0 BYTES=5",
+      "COMMAND=GET proof:17:other RC=0 BYTES=89317",
+      "FD_BEFORE=4 FD_AFTER=4",
+      "RESP_SINGLE_UNSIGNED_DONE",
+      "[  119.967933] reboot: Power down"
+    ],
+    "version": "8.0.2",
+    "accepted_payload_bytes": 89316,
+    "client_file_bytes_with_newline": 89317,
+    "client_file_sha256": "808bedce8f457da8f79cbbe7987f3b3848837ec9b24b4f0f58218c3cd6cc4af5",
+    "refusals_without_success_payload": 5
+  },
+  "signed_mget_regression_guest": {
+    "log": [
+      "0000000000000007",
+      "499160f9999711439e07bd6a6c0c59abe129373ded8be8e8ddc9d097d3427ec4",
+      "PASS signed full sealed RESP2 MGET",
+      "PASS revoked RESP2 prefix bytes=65536",
+      "PASS denied old capability and recovered fresh signed session",
+      "",
+      "0000000000000008",
+      "63644aa3fc1fe0c7983fe48ec0213e5396d01bac4321a87ae718d584047f60c0",
+      "FD_BEFORE=4 FD_AFTER=4",
+      "RESP_BATCH_LARGE_SIGNED_DONE",
+      "[  164.086263] reboot: Power down"
+    ],
+    "wire_bytes": 312799,
+    "revoked_prefix_bytes": 65536,
+    "exact_prefix": true,
+    "durable_epoch": 8,
+    "fd_before": 4,
+    "fd_after": 4
+  }
+}
