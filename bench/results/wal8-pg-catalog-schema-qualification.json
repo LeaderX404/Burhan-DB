@@ -1,0 +1,82 @@
+{
+  "scope": "Local psql 17.12 virtual public schema only; no physical PostgreSQL schema, role or publication.",
+  "base_commit": "2fc8ee4bfa63431d17bbe06b9cc691696d447148",
+  "source_sha256": "3136a1d61d46ba0b8f55e07f65f9f9f20a3bcdb41b6edf064fa3d399176cb2a7",
+  "elf_sha256": "dcd61ede4f5515e530e04f8223075a58897abe0446339850999854f6d1b9d643",
+  "elf_bytes": 132195,
+  "native_test": {
+    "source_sha256": "83227ef6c3e9050f0e01c96e2158ae7b6fac7cb1bc155b7e6dbe61ced6b506f0",
+    "elf_sha256": "e2bea3bae27526cdc8c2a2ed274d8d280c926d3671cd39481c4ce176ba6508c3",
+    "matching_rows": 5,
+    "empty_results": 10,
+    "altered_queries_refused": 9
+  },
+  "baseline": {
+    "guest_log_sha256": "154097f1a4cde8468b427b5fd00e3789394d92d6345d22a58dcf8a62561c19eb"
+  },
+  "actual_psql_cases": [
+    {
+      "command": "dn",
+      "before_returncode": 1,
+      "after_returncode": 0,
+      "rows": 1,
+      "publication_followup": false
+    },
+    {
+      "command": "dn public",
+      "before_returncode": 1,
+      "after_returncode": 0,
+      "rows": 1,
+      "publication_followup": true
+    },
+    {
+      "command": "dn pub*",
+      "before_returncode": 1,
+      "after_returncode": 0,
+      "rows": 1,
+      "publication_followup": true
+    },
+    {
+      "command": "dn missing",
+      "before_returncode": 1,
+      "after_returncode": 0,
+      "rows": 0,
+      "publication_followup": true
+    },
+    {
+      "command": "dn \"public\"",
+      "before_returncode": 1,
+      "after_returncode": 0,
+      "rows": 1,
+      "publication_followup": true
+    }
+  ],
+  "native_and_regression": {
+    "guest_log_sha256": "4e7f6de08b3cb5bd4205ae8689f14d7c5d110f9e5cdac8454f0d58560b0327b3",
+    "markers": [
+      "PASS schema discovery (5 rows, 10 empty, 9 refusals, recovery)",
+      "PASS catalog patterns (32 matching rows, 4 empty results, 6 refusals, recovery)",
+      "PASS relation detail (19 exact rows, 6 altered templates refused, recovery)",
+      "PASS discovery template (4 x 15 rows, prepared discovery, 5 altered queries refused, recovery)",
+      "NATIVE_PATTERN_AND_REGRESSION_PASS",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ]
+  },
+  "signed_exact_schema_and_revocation": {
+    "guest_log_sha256": "f186db5f3ac5cb0e25e2e0158e64bf10f1219236453c6a34c2861c94331c57a8",
+    "markers": [
+      "REAL_SIGNED_PATTERN_EXACT_BYTES_PASS",
+      "PATTERN_REVOCATION_RC=2",
+      "PATTERN_CAPABILITY_REVOKED_NO_ROWS",
+      "PATTERN_RECOVERY_PARITY",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ]
+  },
+  "limits": [
+    "Fixed virtual schema and bounded ASCII literal/prefix only.",
+    "Secondary exact publication discovery returns zero rows; no publication engine or general catalog.",
+    "No general SQL, public TCP or production claim."
+  ]
+}
