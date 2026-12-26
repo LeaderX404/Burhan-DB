@@ -1,0 +1,894 @@
+{
+  "scope": "Exact source and event_id COUNT DISTINCT on proof_events, no output before full verification and final auth; laboratory only.",
+  "base_commit": "39fc6415fd5abd42d4ab4408274ba8e48536ea21",
+  "source_sha256": "5a929dcafe5f2cdefe419a1daa7ca6258f2b5246f2b7f581657524d1e85364cc",
+  "binaries": {
+    "sql-distinct-general-v2": {
+      "sha256": "cddb2b9ba40aa0ca0cf0a557ecc46bd9ca58f1d93b76d7f089440ff925ed708a",
+      "bytes": 279469
+    },
+    "sql-distinct-general-baseline": {
+      "sha256": "cc8da59416e6b9ac7da5028f378b96f11b3f687632c6e379e3e4f7b9e3acf1ad",
+      "bytes": 267032
+    },
+    "sql-mixed-distinct-v1": {
+      "sha256": "cc8da59416e6b9ac7da5028f378b96f11b3f687632c6e379e3e4f7b9e3acf1ad",
+      "bytes": 267032
+    },
+    "sql-distinct-source-native-test-v2": {
+      "sha256": "f0fc165f383ec3f636fda2648aac6e117f2c6adebd05e6dab972009fa4b953da",
+      "bytes": 284845
+    },
+    "sql-distinct-source-native-fallback": {
+      "sha256": "c4a7ca5caccd5f897b78bed671105b651bb5c87076962a384e14580ba3ab072a",
+      "bytes": 284816
+    },
+    "distinct-source-fixture-final-v2": {
+      "sha256": "a87c5d7352d948e26a63a9955f9216d82d7e60fdcd8834e950884626731ab7a2",
+      "bytes": 277125
+    },
+    "index-summary-budget-v2": {
+      "sha256": "07da12be3834c1ef18a9d9d7ac24169b0924c506f019c2a438c1db733482c058",
+      "bytes": 271693
+    },
+    "radix-prefix-v1": {
+      "sha256": "3fa7563d310c04735edc8cc93f030ab28d0a02854f0e613c15406aab6f0201e0",
+      "bytes": 54299
+    },
+    "sql-mixed-distinct-builder": {
+      "sha256": "2489807d85738bf32f20252e6905158ae3e01303528da628046b88c2d24a4b63",
+      "bytes": 16691
+    },
+    "packer-summary-final": {
+      "sha256": "858dbeb3d11e3e389bdef70e2afcd30f645692944a606a6214ab82f5424b604b",
+      "bytes": 155265
+    },
+    "burhan-sql": {
+      "sha256": "1b893d9ea6a8f78609a564e5a122d65168ae6d2dc35e9e84f840922ca0998d59",
+      "bytes": 111173
+    },
+    "burhan-sql-read": {
+      "sha256": "bf4d56d6a84dca35943ebd4954c472e577a144e0dd9b0c2ca797b435aea7ac29",
+      "bytes": 223300
+    },
+    "burhan-sql-search": {
+      "sha256": "9f0d69fec7f1189433a86bc0ad945bcd4f3aa854e6c054c13b23d9b377cfef7a",
+      "bytes": 195333
+    },
+    "distinct-general-SQL-عد-مصادر-ومعرفات-WAL8": {
+      "sha256": "95c664b6c3d1285b41cc7a5d2d056d91c1ac6da3265ed690a75a775f1e8c5e81",
+      "bytes": 24128
+    },
+    "distinct-general-SQL-تجميع-مختلط-فريد-WAL8": {
+      "sha256": "440c443a2099e0a0b26f5d506ab79d254d82bb5febd217f605c7260caef069af",
+      "bytes": 29193
+    },
+    "distinct-general-SQL-عد-فريد-مجموع-WAL8": {
+      "sha256": "f9c44e9acf091ac016dc020a095ef198e49dae5adaed7967aca5a5fd174e2702",
+      "bytes": 27826
+    },
+    "distinct-general-SQL-عد-فريد-WAL8": {
+      "sha256": "69dcc4e65fb61a8d275687b973957e4b20097e842181d23eea9b91152b6b30ee",
+      "bytes": 19127
+    }
+  },
+  "baseline_rebuilt_identical": true,
+  "native": {
+    "accepted": 465,
+    "rejected": 135,
+    "full_read_router": true,
+    "sort_cases": {
+      "records": 4107,
+      "unique_grouped": 2054,
+      "malformed_text_rejected": 11,
+      "corrupt_runs_rejected": 3,
+      "anonymous_and_forced_unlink_fallback_pass": true,
+      "independent_sha256_reference_pass": true,
+      "temporary_residue": false
+    }
+  },
+  "differential": {
+    "comparisons": 724,
+    "rows": 54427,
+    "fixtures": [
+      {
+        "fixture": "extrema-mixed-real-ada9",
+        "head": "95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5",
+        "rows": 5,
+        "raw_distinct_sources": 4,
+        "raw_distinct_sources_by_sign": {
+          "+": 3,
+          "-": 1
+        },
+        "comparisons": 200,
+        "comparisons_sha256": "7fe61f040eeb44ab1582f1e59f5a286231e2163267e53bd4f4a04fc713f523bc"
+      },
+      {
+        "fixture": "fixture",
+        "head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+        "rows": 22,
+        "raw_distinct_sources": 1,
+        "raw_distinct_sources_by_sign": {
+          "+": 1,
+          "-": 0
+        },
+        "comparisons": 200,
+        "comparisons_sha256": "d422abfc5df30486768311c32f9d1ce3c51fe7ebdbc2e22d0f5bb1ec0f6c0cbd"
+      },
+      {
+        "fixture": "fixture-distinct-source-escaped-final",
+        "head": "43441fb551d6aa5fb3ef7b49300a61befdb318248b22675323ac0ee5485f07f9",
+        "rows": 192,
+        "raw_distinct_sources": 10,
+        "raw_distinct_sources_by_sign": {
+          "+": 10,
+          "-": 10
+        },
+        "comparisons": 200,
+        "comparisons_sha256": "9bf12bea9b7953425d0840b43a4a28c41cf58159b253be1358db9487c91bcff3"
+      },
+      {
+        "fixture": "fixture-extrema-large-final-p4eO",
+        "head": "002043fa341a32c321a3111c6c95e85b4b1bbe6e5d5e526d03f3698cb0c7dd97",
+        "rows": 5056,
+        "raw_distinct_sources": 1,
+        "raw_distinct_sources_by_sign": {
+          "+": 1,
+          "-": 0
+        },
+        "comparisons": 31,
+        "comparisons_sha256": "c88f9788c96ce5a04502d02e00fb8798392bd6cc528bdb50b859dbef9dcb5bde"
+      },
+      {
+        "fixture": "fixture-summary-multiwindow",
+        "head": "5d65a7385950a8ff9a96fb6cd28079e48942cd0b4edb76a1d4cbc0f6286e276c",
+        "rows": 24576,
+        "raw_distinct_sources": 1,
+        "raw_distinct_sources_by_sign": {
+          "+": 1,
+          "-": 0
+        },
+        "comparisons": 31,
+        "comparisons_sha256": "f4690419eabab390abda9e212fe34a9e7de538c5fd5dcb60c14a4ee69b412ba9"
+      },
+      {
+        "fixture": "fixture-summary-mixed-sparse",
+        "head": "f5ceb958fcf18f95f70b8246c78f562244a4e024eabdf018cefee2d9acaccf0a",
+        "rows": 12288,
+        "raw_distinct_sources": 1,
+        "raw_distinct_sources_by_sign": {
+          "+": 1,
+          "-": 1
+        },
+        "comparisons": 31,
+        "comparisons_sha256": "3f6f918f40af7db400c486fab51d7d15249e1a3751c8853a5289a788a9acd988"
+      },
+      {
+        "fixture": "fixture-distinct-source-varied",
+        "head": "82c7a61fc086873893db56dc14beac3f2ceaa026092addd3e18c9821b42cb8b3",
+        "rows": 12288,
+        "raw_distinct_sources": 696,
+        "raw_distinct_sources_by_sign": {
+          "+": 348,
+          "-": 348
+        },
+        "comparisons": 31,
+        "comparisons_sha256": "1e0945864bcdef20991967fd0b777a77f747bec28b1a697d103ecbafc1443dc3"
+      }
+    ]
+  },
+  "prior_describe": {
+    "comparisons": 6943,
+    "accepted": 3774,
+    "rejected": 3169
+  },
+  "prior_runtime": {
+    "comparisons": 206,
+    "accepted": 142,
+    "rejected": 64
+  },
+  "source_corruption": [
+    {
+      "fixture": "extrema-mixed-real-ada9",
+      "page": 0,
+      "missing": false,
+      "executable": "sql-distinct-general-v2",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "extrema-mixed-real-ada9",
+      "page": 0,
+      "missing": false,
+      "executable": "burhan-sql",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "extrema-mixed-real-ada9",
+      "page": 0,
+      "missing": false,
+      "executable": "burhan-sql-read",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "extrema-mixed-real-ada9",
+      "page": 0,
+      "missing": false,
+      "executable": "sql-distinct-general-v2",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "extrema-mixed-real-ada9",
+      "page": 0,
+      "missing": false,
+      "executable": "burhan-sql",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "extrema-mixed-real-ada9",
+      "page": 0,
+      "missing": false,
+      "executable": "burhan-sql-read",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "extrema-mixed-real-ada9",
+      "page": 0,
+      "missing": false,
+      "executable": "sql-distinct-general-v2",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "extrema-mixed-real-ada9",
+      "page": 0,
+      "missing": false,
+      "executable": "burhan-sql",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "extrema-mixed-real-ada9",
+      "page": 0,
+      "missing": false,
+      "executable": "burhan-sql-read",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "extrema-mixed-real-ada9",
+      "page": 0,
+      "missing": true,
+      "executable": "sql-distinct-general-v2",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "extrema-mixed-real-ada9",
+      "page": 0,
+      "missing": true,
+      "executable": "burhan-sql",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "extrema-mixed-real-ada9",
+      "page": 0,
+      "missing": true,
+      "executable": "burhan-sql-read",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "extrema-mixed-real-ada9",
+      "page": 0,
+      "missing": true,
+      "executable": "sql-distinct-general-v2",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "extrema-mixed-real-ada9",
+      "page": 0,
+      "missing": true,
+      "executable": "burhan-sql",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "extrema-mixed-real-ada9",
+      "page": 0,
+      "missing": true,
+      "executable": "burhan-sql-read",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "extrema-mixed-real-ada9",
+      "page": 0,
+      "missing": true,
+      "executable": "sql-distinct-general-v2",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "extrema-mixed-real-ada9",
+      "page": 0,
+      "missing": true,
+      "executable": "burhan-sql",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "extrema-mixed-real-ada9",
+      "page": 0,
+      "missing": true,
+      "executable": "burhan-sql-read",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-escaped-final",
+      "page": 2,
+      "missing": false,
+      "executable": "sql-distinct-general-v2",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-escaped-final",
+      "page": 2,
+      "missing": false,
+      "executable": "burhan-sql",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-escaped-final",
+      "page": 2,
+      "missing": false,
+      "executable": "burhan-sql-read",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-escaped-final",
+      "page": 2,
+      "missing": false,
+      "executable": "sql-distinct-general-v2",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-escaped-final",
+      "page": 2,
+      "missing": false,
+      "executable": "burhan-sql",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-escaped-final",
+      "page": 2,
+      "missing": false,
+      "executable": "burhan-sql-read",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-escaped-final",
+      "page": 2,
+      "missing": false,
+      "executable": "sql-distinct-general-v2",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-escaped-final",
+      "page": 2,
+      "missing": false,
+      "executable": "burhan-sql",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-escaped-final",
+      "page": 2,
+      "missing": false,
+      "executable": "burhan-sql-read",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-escaped-final",
+      "page": 2,
+      "missing": true,
+      "executable": "sql-distinct-general-v2",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-escaped-final",
+      "page": 2,
+      "missing": true,
+      "executable": "burhan-sql",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-escaped-final",
+      "page": 2,
+      "missing": true,
+      "executable": "burhan-sql-read",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-escaped-final",
+      "page": 2,
+      "missing": true,
+      "executable": "sql-distinct-general-v2",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-escaped-final",
+      "page": 2,
+      "missing": true,
+      "executable": "burhan-sql",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-escaped-final",
+      "page": 2,
+      "missing": true,
+      "executable": "burhan-sql-read",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-escaped-final",
+      "page": 2,
+      "missing": true,
+      "executable": "sql-distinct-general-v2",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-escaped-final",
+      "page": 2,
+      "missing": true,
+      "executable": "burhan-sql",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-escaped-final",
+      "page": 2,
+      "missing": true,
+      "executable": "burhan-sql-read",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": false,
+      "executable": "sql-distinct-general-v2",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": false,
+      "executable": "burhan-sql",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": false,
+      "executable": "burhan-sql-read",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": false,
+      "executable": "sql-distinct-general-v2",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": false,
+      "executable": "burhan-sql",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": false,
+      "executable": "burhan-sql-read",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": false,
+      "executable": "sql-distinct-general-v2",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": false,
+      "executable": "burhan-sql",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": false,
+      "executable": "burhan-sql-read",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": true,
+      "executable": "sql-distinct-general-v2",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": true,
+      "executable": "burhan-sql",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": true,
+      "executable": "burhan-sql-read",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": true,
+      "executable": "sql-distinct-general-v2",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": true,
+      "executable": "burhan-sql",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": true,
+      "executable": "burhan-sql-read",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": true,
+      "executable": "sql-distinct-general-v2",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": true,
+      "executable": "burhan-sql",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": true,
+      "executable": "burhan-sql-read",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    }
+  ],
+  "id_summary_corruption": [
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": false,
+      "executable": "sql-distinct-general-v2",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": false,
+      "executable": "burhan-sql",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": false,
+      "executable": "burhan-sql-read",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": false,
+      "executable": "sql-distinct-general-v2",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": false,
+      "executable": "burhan-sql",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": false,
+      "executable": "burhan-sql-read",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": false,
+      "executable": "sql-distinct-general-v2",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": false,
+      "executable": "burhan-sql",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": false,
+      "executable": "burhan-sql-read",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": true,
+      "executable": "sql-distinct-general-v2",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": true,
+      "executable": "burhan-sql",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": true,
+      "executable": "burhan-sql-read",
+      "suffix": "",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": true,
+      "executable": "sql-distinct-general-v2",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": true,
+      "executable": "burhan-sql",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": true,
+      "executable": "burhan-sql-read",
+      "suffix": " LIMIT 0",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": true,
+      "executable": "sql-distinct-general-v2",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": true,
+      "executable": "burhan-sql",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "fixture": "fixture-distinct-source-varied",
+      "page": 382,
+      "missing": true,
+      "executable": "burhan-sql-read",
+      "suffix": " LIMIT 1 OFFSET 3",
+      "return_code": 1,
+      "stdout_bytes": 0
+    }
+  ],
+  "search_unit_refused_before_stage": true,
+  "actual_qemu_unsigned": [
+    "0",
+    "+|128|128|10|12352",
+    "-|64|64|10|6176",
+    "10|192|192",
+    "+|10|128|128",
+    "-|10|64|64",
+    "REAL_PSQL_SOURCE_DISTINCT_PASS",
+    "+|10|128",
+    "-|10|64",
+    "REAL_PGX_SOURCE_DISTINCT_PASS",
+    "PINNED_HEAD_UNCHANGED",
+    "GUEST_DONE",
+    "[   23.224198] reboot: Power down",
+    ""
+  ],
+  "actual_qemu_signed": [
+    "0",
+    "0000000000000007",
+    "6a0f0834ae67f3d21320136446ecad5cfe98eb2706c27fb63a2ad3b108e73d46",
+    "REAL_SIGNED_TYPED_PSQL_PASS",
+    "REAL_SIGNED_SOURCE_DISTINCT_EXACT_BYTES_PASS",
+    "+|22|1|22|253",
+    "REAL_SIGNED_SOURCE_BOUND_PASS",
+    "ERROR:  Capability refused",
+    "REAL_SIGNED_SOURCE_BIND_TAMPER_REFUSED",
+    "DISTINCT_REVOCATION_RC=2",
+    "psql: error: connection to server on socket \"/root/pg/.s.PGSQL.6543\" failed: ERROR:  Revocation policy refused",
+    "0000000000000008",
+    "a144512b866d507cf1b9080a24023bc4f3fb01735ed89fb48ba8caa06f57e056",
+    "DISTINCT_CAPABILITY_REVOKED_NO_ROWS",
+    "DISTINCT_RECOVERY_PARITY",
+    "PINNED_HEAD_UNCHANGED",
+    "GUEST_DONE",
+    "[   18.607386] reboot: Power down",
+    ""
+  ],
+  "laboratory_log_sha256": {
+    "sql-distinct-general-id-corrupt.log": "f1d0d7941ad92506a7cf5315eb2c1de2ba77acbff671a41a4f7f25e535fd6ef2",
+    "sql-distinct-general-corrupt.log": "36c28e06de127afaea2197894fee9fdb30e9c4559ebdfa88b7828a9aa0fd67df",
+    "sql-distinct-general-signed-bound.log": "4124b1623379e1bca601275b56b4814e1a031ade856db25be1c88a68bbabc85f",
+    "sql-distinct-general-real-drivers.log": "96184acb490bc02aebeb2814a96c18e1e9882b4103b98900566cb9f989fe64a4",
+    "sql-distinct-general-prior-runtime.log": "f5c83f85611681dc5d3671bf711dbfbd37a4a9f363b10b3569f8b5b71a224224",
+    "sql-distinct-general-prior-syntax.log": "79db5ad48883a9a4e054b4ab11bf801b3c8a710d6f4d6473840d3a50a6e520b8",
+    "sql-distinct-general-diff.log": "789c70926e76cfff414a81585c10ec17ce194e5215d315d68236044fba3d4385",
+    "sql-distinct-general-native.log": "9f74da359f7c65f43e5cd27783bf30de439156897aa7f5f4d60df3550d7c76bf"
+  },
+  "limitations": [
+    "No arbitrary text columns or GROUP BY source; no official TPC or production qualification",
+    "Spill storage subject to host filesystem space and overall query resource/access limits. No physical memory benchmark."
+  ]
+}
