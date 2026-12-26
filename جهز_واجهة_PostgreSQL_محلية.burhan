@@ -4,7 +4,7 @@
 اجعل أ = "other"
 اجعل ب = "عربيّ"
 اجعل نمط = لينكس_وسيط(2)
-مقطع_اشترط(مجلد != لاشيء و (نمط == لاشيء أو نمط == "multiple" أو نمط == "batch-budget" أو نمط == "batch-budget-large" أو نمط == "single-proof-large" أو نمط == "single-proof-wide" أو نمط == "paged-aggregate" أو نمط == "paged-aggregate-large") و لينكس_وسيط(3) == لاشيء، "يلزم مجلد مصدر خاص وفارغ [multiple | batch-budget | batch-budget-large | single-proof-large | single-proof-wide | paged-aggregate | paged-aggregate-large].")
+مقطع_اشترط(مجلد != لاشيء و (نمط == لاشيء أو نمط == "multiple" أو نمط == "batch-budget" أو نمط == "batch-budget-large" أو نمط == "single-proof-large" أو نمط == "single-proof-wide" أو نمط == "single-proof-mebibyte" أو نمط == "single-proof-mebibyte-near" أو نمط == "paged-aggregate" أو نمط == "paged-aggregate-large") و لينكس_وسيط(3) == لاشيء، "يلزم مجلد مصدر خاص وفارغ [multiple | batch-budget | batch-budget-large | single-proof-large | single-proof-wide | single-proof-mebibyte | single-proof-mebibyte-near | paged-aggregate | paged-aggregate-large].")
 اجعل أجيال = 23
 اجعل أحداث = 1
 إن نمط == "multiple"
@@ -21,6 +21,12 @@
     اجعل أحداث = 20
 وإلا إن نمط == "single-proof-wide"
     اجعل أجيال = 65
+    اجعل أحداث = 20
+وإلا إن نمط == "single-proof-mebibyte"
+    اجعل أجيال = 129
+    اجعل أحداث = 20
+وإلا إن نمط == "single-proof-mebibyte-near"
+    اجعل أجيال = 181
     اجعل أحداث = 20
 وإلا إن نمط == "paged-aggregate"
     اجعل أجيال = 16
@@ -57,6 +63,6 @@
 لينكس_أنشئ_ثنائي(مجلد + "/segment-0.bws"، لينكس_سداسي(خام)، 384)
 # العينة الكبيرة تستعمل أداة الرأس الاختبارية الأصلية المتدفقة على الملف الناتج،
 # حتى لا يعاد تخصيص النص السداسي الضخم في مخزن البذرة نفسه.
-إن نمط != "paged-aggregate-large"
+إن نمط != "paged-aggregate-large" و نمط != "single-proof-mebibyte-near"
     لينكس_أنشئ_ثنائي(مجلد + "/head.bws"، لينكس_سداسي(مقطع_رأس(هوية، 1، [أجيال، أجيال * أحداث]، مقطع_جمع(خام)))، 384)
 نهاية
