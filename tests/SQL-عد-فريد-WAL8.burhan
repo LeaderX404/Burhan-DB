@@ -196,7 +196,7 @@
     استعلم(وسائط، "reject-5"، "SELECT COUNT(*),COUNT(DISTINCT kind) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4"، 0)
     استعلم(وسائط، "reject-6"، "SELECT kind,COUNT(DISTINCT sign) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4"، 0)
     استعلم(وسائط، "reject-7"، "SELECT DISTINCT COUNT(DISTINCT kind) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4"، 0)
-    استعلم(وسائط، "reject-8"، "SELECT COUNT(DISTINCT kind) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY kind"، 0)
+    استعلم(وسائط، "reject-8"، "SELECT COUNT(DISTINCT kind) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY event_id"، 0)
     استعلم(وسائط، "reject-9"، "SELECT COUNT(DISTINCT kind) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 HAVING COUNT(*)>0"، 0)
     استعلم(وسائط، "reject-10"، "SELECT COUNT(DISTINCT kind) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 ORDER BY kind"، 0)
     استعلم(وسائط، "reject-11"، "SELECT COUNT(DISTINCT kind) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 ORDER BY COUNT(DISTINCT kind)"، 0)
