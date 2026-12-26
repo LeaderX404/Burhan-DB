@@ -1,0 +1,99 @@
+{
+  "scope": "Local PostgreSQL protocol, bounded SQL-standard information_schema.schemata projection/filter; virtual schema only.",
+  "base_commit": "a231c97d270f3c3d00a836d7eac9893e9f8e206f",
+  "source_sha256": "52beeb6c2e3cb6c88357398eb6b9b02e59865530592a8a857d7517936760964a",
+  "elf_sha256": "09fbf0ee12278de34fbd8998f5d0f0ab85959374c862ab20787b4a5362e34d06",
+  "elf_bytes": 135071,
+  "native_test": {
+    "source_sha256": "31eb8718d407d57f7dfd92d6304e4cadee0012dba5b1f6a8370eece98fe9eceb",
+    "elf_sha256": "33f3618db3694dc1b4b9156299c5f1b3f74946ac6ec0d2ab0a39e7ae76c6c3dd",
+    "matching_rows": 8,
+    "empty_results": 5,
+    "altered_queries_refused": 7,
+    "typed_bound_portals": true
+  },
+  "baseline": {
+    "guest_log_sha256": "5082ecb8c80fdbcd9696cdab800fa5f4b3c8edb22d69147b5423dab2a5946fb4"
+  },
+  "actual_psql_cases": [
+    {
+      "query": "SELECT schema_name FROM information_schema.schemata ORDER BY schema_name",
+      "before_returncode": 1,
+      "after_returncode": 0,
+      "result": "public"
+    },
+    {
+      "query": "SELECT schema_name, schema_owner FROM information_schema.schemata",
+      "before_returncode": 1,
+      "after_returncode": 0,
+      "result": "public|burhan"
+    },
+    {
+      "query": "select schema_owner from information_schema.schemata where schema_name = 'public'",
+      "before_returncode": 1,
+      "after_returncode": 0,
+      "result": "burhan"
+    },
+    {
+      "query": "SELECT schema_name FROM information_schema.schemata WHERE schema_name = 'missing'",
+      "before_returncode": 1,
+      "after_returncode": 0,
+      "result": ""
+    },
+    {
+      "query": "SELECT schema_name, schema_owner FROM information_schema.schemata WHERE schema_owner = 'burhan' ORDER BY schema_name",
+      "before_returncode": 1,
+      "after_returncode": 0,
+      "result": "public|burhan"
+    },
+    {
+      "query": "SELECT schema_name FROM information_schema.schemata WHERE schema_name = 'PUBLIC'",
+      "before_returncode": 1,
+      "after_returncode": 0,
+      "result": ""
+    }
+  ],
+  "native_and_regression": {
+    "guest_log_sha256": "bba74079960b9c3bb70de9ae3190619bf5a0b9d41b9ebe38d668b583ab8275ef",
+    "markers": [
+      "PASS standard schemas (8 matching rows, 5 empty, 7 refusals, typed bound portals, recovery)",
+      "PASS schema discovery (5 rows, 10 empty, 9 refusals, recovery)",
+      "PASS catalog patterns (32 matching rows, 4 empty results, 6 refusals, recovery)",
+      "PASS relation detail (19 exact rows, 6 altered templates refused, recovery)",
+      "PASS discovery template (4 x 15 rows, prepared discovery, 5 altered queries refused, recovery)",
+      "NATIVE_PATTERN_AND_REGRESSION_PASS",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ]
+  },
+  "signed_exact_and_revocation": {
+    "guest_log_sha256": "9920ebce288485944c893ec5cb6d485fbef355a2abbcfac703627c5cec84c333",
+    "markers": [
+      "REAL_SIGNED_PATTERN_EXACT_BYTES_PASS",
+      "PATTERN_REVOCATION_RC=2",
+      "PATTERN_CAPABILITY_REVOKED_NO_ROWS",
+      "PATTERN_RECOVERY_PARITY",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ]
+  },
+  "signed_real_psql_bound": {
+    "guest_log_sha256": "c259c33f71305c2be58140dbebf0b54ca49dc7c6d16f9eef89789cfe536b2f76",
+    "markers": [
+      "SIGNED_BOUND_SCHEMA_RC=0",
+      "public|burhan",
+      "SIGNED_BOUND_SCHEMA_PASS",
+      "REAL_SIGNED_PATTERN_EXACT_BYTES_PASS",
+      "PATTERN_REVOCATION_RC=2",
+      "PATTERN_CAPABILITY_REVOKED_NO_ROWS",
+      "PATTERN_RECOVERY_PARITY",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ]
+  },
+  "limits": [
+    "Single virtual public schema only; no physical roles or schemas.",
+    "Three projections, one equality, optional ascending ordering, ASCII text literal subset.",
+    "No general SQL, public TCP or production claim."
+  ]
+}
