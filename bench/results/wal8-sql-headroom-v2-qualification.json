@@ -1,0 +1,273 @@
+{
+  "scope": "Source-native SQL code compaction, exact syntax/runtime parity. No new semantics, runtime speed or production claim.",
+  "base_commit": "80686f5c1ac2b96a7e90c9662815f196e5d807c4",
+  "source_sha256": "a26cc8fbfb018b4b87daa6eeb19b563b9d86d6b6b994afdfd87a30f071eacc94",
+  "full": {
+    "before_sha256": "132deb47adbb620f284ca03c6f0e81705dae7bbeb344ebf646bb2f1b1cd8fa6b",
+    "after_sha256": "cd002a53dbd2ec2aba66276c16da8dfea65e760ac202923c6e51ffcfdc119f3e",
+    "before_code_bytes": 260611,
+    "after_code_bytes": 258158,
+    "saved_bytes": 2453,
+    "before_headroom": 1533,
+    "after_headroom": 3986,
+    "headroom_factor": 2.6001304631441617
+  },
+  "units": {
+    "read": {
+      "before_code_bytes": 203790,
+      "after_code_bytes": 201989,
+      "before_elf_sha256": "cbb85b1c04643510a3ddb57e488573074d8a7ef30dbcd1d915ed7ab1f4594c0a",
+      "after_elf_sha256": "279e9d9eb459b108f75d87dc735bce4609a1d7c18ea20e37c5405c1913c8c590"
+    },
+    "search": {
+      "before_code_bytes": 189238,
+      "after_code_bytes": 188457,
+      "before_elf_sha256": "4219c6a45ad20a0756215618560d3b58ccd5e6809e9fb72b9e41953aaeb5bb1e",
+      "after_elf_sha256": "00e4ebacf6913e46dd2f1382d0647d983a27b986786ca75f7845d227583434c4"
+    },
+    "router": {
+      "before_code_bytes": 104898,
+      "after_code_bytes": 104349,
+      "before_elf_sha256": "c5d79ea5640c823f83ea74cdc53215ba5c3c7af4aadd14d429134fcff1467b18",
+      "after_elf_sha256": "b71b3c2d356cdba4be7711d4de543018702eb3bdfe476bbe2774c374a4ee3f72"
+    }
+  },
+  "syntax": {
+    "cases": 6943,
+    "accepted": 3774,
+    "refused": 3169,
+    "seed": 174,
+    "groups": {
+      "SQL-WAL8.burhan": {
+        "accepted": 6,
+        "refused": 5
+      },
+      "SQL-أثر-حقول-WAL8.burhan": {
+        "accepted": 110,
+        "refused": 7
+      },
+      "SQL-أدوار-مسار-شاهد-WAL8.burhan": {
+        "accepted": 119,
+        "refused": 7
+      },
+      "SQL-إبطال-مباشر.burhan": {
+        "accepted": 5,
+        "refused": 0
+      },
+      "SQL-إسقاط-فريد-WAL8.burhan": {
+        "accepted": 20,
+        "refused": 13
+      },
+      "SQL-اختزال-قطع-WAL8.burhan": {
+        "accepted": 137,
+        "refused": 11
+      },
+      "SQL-تجميع-WAL8.burhan": {
+        "accepted": 6,
+        "refused": 6
+      },
+      "SQL-ترتيب-اعتماد-WAL8.burhan": {
+        "accepted": 140,
+        "refused": 8
+      },
+      "SQL-تفويض-WAL8.burhan": {
+        "accepted": 3,
+        "refused": 0
+      },
+      "SQL-تكافؤ-المحلل.burhan": {
+        "accepted": 23,
+        "refused": 35
+      },
+      "SQL-توابع-عودية-WAL8.burhan": {
+        "accepted": 80,
+        "refused": 8
+      },
+      "SQL-جبهة-قطع-WAL8.burhan": {
+        "accepted": 217,
+        "refused": 16
+      },
+      "SQL-حجب-جماعي-WAL8.burhan": {
+        "accepted": 115,
+        "refused": 19
+      },
+      "SQL-حدود-التجميع.burhan": {
+        "accepted": 39,
+        "refused": 15
+      },
+      "SQL-دفعة-حجب-WAL8.burhan": {
+        "accepted": 158,
+        "refused": 16
+      },
+      "SQL-ربط-WAL8.burhan": {
+        "accepted": 37,
+        "refused": 17
+      },
+      "SQL-ربط-سببي-WAL8.burhan": {
+        "accepted": 43,
+        "refused": 12
+      },
+      "SQL-ربط-عضوية-WAL8.burhan": {
+        "accepted": 96,
+        "refused": 12
+      },
+      "SQL-ربط-نسخ-WAL8.burhan": {
+        "accepted": 55,
+        "refused": 8
+      },
+      "SQL-صفوف-WAL8.burhan": {
+        "accepted": 5,
+        "refused": 6
+      },
+      "SQL-عد-ربط-WAL8.burhan": {
+        "accepted": 45,
+        "refused": 12
+      },
+      "SQL-علاقات-مؤهلة.burhan": {
+        "accepted": 64,
+        "refused": 60
+      },
+      "SQL-قطع-أدنى-WAL8.burhan": {
+        "accepted": 144,
+        "refused": 11
+      },
+      "SQL-قطع-برهاني-WAL8.burhan": {
+        "accepted": 124,
+        "refused": 14
+      },
+      "SQL-قطع-متفرع-WAL8.burhan": {
+        "accepted": 226,
+        "refused": 14
+      },
+      "SQL-قطع-موجه-WAL8.burhan": {
+        "accepted": 161,
+        "refused": 13
+      },
+      "SQL-قطع-موزون-WAL8.burhan": {
+        "accepted": 187,
+        "refused": 16
+      },
+      "SQL-مجموعات-WAL8.burhan": {
+        "accepted": 32,
+        "refused": 13
+      },
+      "SQL-محاكاة-حجب-WAL8.burhan": {
+        "accepted": 94,
+        "refused": 5
+      },
+      "SQL-مسار-شاهد-WAL8.burhan": {
+        "accepted": 98,
+        "refused": 9
+      },
+      "SQL-وحدات-مستقلة.burhan": {
+        "accepted": 13,
+        "refused": 0
+      },
+      "SQL-وصول-عودي-WAL8.burhan": {
+        "accepted": 70,
+        "refused": 9
+      },
+      "focused-template": {
+        "accepted": 16,
+        "refused": 0
+      },
+      "wrong-param-type": {
+        "accepted": 0,
+        "refused": 162
+      },
+      "missing-type": {
+        "accepted": 0,
+        "refused": 16
+      },
+      "extra-type": {
+        "accepted": 0,
+        "refused": 16
+      },
+      "parameter-index": {
+        "accepted": 0,
+        "refused": 16
+      },
+      "case-mutation": {
+        "accepted": 514,
+        "refused": 136
+      },
+      "whitespace-terminator": {
+        "accepted": 518,
+        "refused": 132
+      },
+      "second-statement": {
+        "accepted": 0,
+        "refused": 650
+      },
+      "word-boundary-mutation": {
+        "accepted": 0,
+        "refused": 650
+      },
+      "missing-comma": {
+        "accepted": 54,
+        "refused": 510
+      },
+      "missing-parenthesis": {
+        "accepted": 0,
+        "refused": 484
+      }
+    },
+    "corpus_sha256": "ff85f697c4a65911cdd8311747fab8eb75996b899a639711e2f02f3ee8ad3543",
+    "outcomes_sha256": "38731461d4e0dbaf9870b396aa6b56a35fa0ee38e7b6671cf416e6de0c75a7b9",
+    "note": "exact process status, stdout, stderr comparison of --describe on both native binaries; no execution/data access. Mutations may be valid under original grammar. Runtime bind enforcement tested separately."
+  },
+  "runtime": {
+    "cases": 206,
+    "accepted": 142,
+    "refused": 64,
+    "groups": {
+      "fixture": 55,
+      "impact": 135,
+      "frontier": 9,
+      "large": 1,
+      "synthetic-window": 6
+    },
+    "results_sha256": "bca99f9c6718fd0f4b630f954585f55b4c96cc26e6af91be327775469e82b06e",
+    "exact_status_stdout_stderr": true
+  },
+  "native": {
+    "parser": {
+      "accept": 47,
+      "refuse": 67,
+      "elf_sha256": "cae33108168e6943648031e8021c3c80abe0bf4121e0f8aabc7095677984e1ba"
+    },
+    "unit": {
+      "routing_parity": 14,
+      "profile_parity": 14,
+      "family_refusals": 14,
+      "sealed_spoof_parity": 3,
+      "security_refusals": 14,
+      "elf_sha256": "054305365df803afca3a427e4e7ab2c8ca6d1b843d7b3ff1208e8987da511adb"
+    },
+    "size_guard": {
+      "source_sha256": "0aebeb31bc426258b53a7ed599cbbf6501f2f7dab85b3bcd4ae67ade120bf105",
+      "elf_sha256": "6273e2bc242803f989dbc7bcfab42ba4ba2db308f380422482631ecdacbed25f",
+      "relative_pass": true,
+      "same_size_refused": true,
+      "wrong_mode_refused": true,
+      "historical_default_pass": true
+    }
+  },
+  "signed_guest": {
+    "guest_log_sha256": "08980f8d18a23178fc1be830401e3b5cef0384a2dfc6996833af80b11ca4a681",
+    "markers": [
+      "REAL_SIGNED_DISTINCT_EXACT_BYTES_PASS",
+      "REAL_SIGNED_DECIMAL_PASS",
+      "SIGNED_TYPED_NATIVE_BINARY_PARITY",
+      "SIGNED_TYPED_INFLIGHT_REVOCATION_NO_RESUME",
+      "SIGNED_TYPED_RECOVERY_PARITY",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ],
+    "matched_rows": 44
+  },
+  "qualification_note": "An unmerged candidate had an accidental recursive numeric output helper, caught in runtime parity; corrected and all comparisons rerun on final binary.",
+  "limits": [
+    "No compiler or packer modifications.",
+    "No traffic to production, no benchmark speed claim."
+  ]
+}
