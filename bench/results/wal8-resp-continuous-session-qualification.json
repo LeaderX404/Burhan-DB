@@ -1,0 +1,92 @@
+{
+  "scope": "Local RESP2 session lifetime opt-in; isolated QEMU Unix socket; no production or public TCP, no throughput/TPC claim",
+  "base_commit": "8b3acb68af4b7eb987439840c480d759e492d7a5",
+  "server": {
+    "source_sha256": "30b204cdeebb3ffa78ba4e230afbe6615c448ee14eab0b828cd2aac731313740",
+    "elf_sha256": "bd6a9b7131ce51151361cc8b0f7902325484f875548042ed941416b1543d03fd"
+  },
+  "unsigned": {
+    "guest_log_sha256": "46eb48112f15d46b9d55e3b922f7aa9a505441e47d684a97a8ce1f2d8271e8be",
+    "markers": [
+      "LEGACY_RESP_LIMIT_PASS",
+      "REAL_REDIS_CONTINUOUS_600_PASS",
+      "NATIVE_RESP_CONTINUOUS_SHORT_PASS",
+      "PASS RESP incomplete frame deadline seconds=30",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ],
+    "lines": [
+      "PASS legacy RESP2 closes after 32 commands",
+      "PASS RESP2 continuous 600 commands and actual proof on one socket",
+      "PASS RESP incomplete frame deadline seconds=30"
+    ]
+  },
+  "monotonic_long_session": {
+    "guest_log_sha256": "6aab0aab32fe3c00042ba8d9644990b6032e7d1a1bb416262a609a3a3dedce9e",
+    "markers": [
+      "REAL_REDIS_CONTINUOUS_600_PASS",
+      "PASS RESP2 actual monotonic session >180 seconds and proof recovery",
+      "NATIVE_RESP_CONTINUOUS_LONG_PASS"
+    ],
+    "lines": [
+      "PASS legacy RESP2 closes after 32 commands",
+      "PASS RESP2 actual monotonic session >180 seconds and proof recovery",
+      "PASS RESP2 continuous 600 commands and actual proof on one socket"
+    ]
+  },
+  "signed": {
+    "guest_log_sha256": "d9fba69da2b1db71d4a1e642b888720e23a3be6138620cdb84f83ee050fd64fe",
+    "markers": [
+      "PASS continuous signed RESP 600 PING, 34 exact GET, durable revocation, independent MGET, active stop",
+      "SIGNED_CONTINUOUS_ACTIVE_STOP_PASS",
+      "DURABLE_EPOCH_8_PASS",
+      "SIGNED_DURABLE_RESTART_PASS",
+      "SIGNED_LEGACY_PASS",
+      "HTTP_MODE_REFUSED",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ],
+    "lines": [
+      "PASS continuous signed RESP 600 PING, 34 exact GET, durable revocation, independent MGET, active stop",
+      "SERVER_RC=0",
+      "PASS signed RESP exact replay, case/key/route/order mismatch, AUTH clearing and new session",
+      "SERVER_RC=0"
+    ]
+  },
+  "http_regression": {
+    "guest_log_sha256": "5829f65d5536dd83145224c63d55c27dab4d1f9f4f303fb836f40fa724f79198",
+    "markers": [
+      "HTTP_CASE=sql-initial HTTP_CODE=200",
+      "HTTP_CASE=proof-initial HTTP_CODE=200",
+      "HTTP_CASE=batch-initial HTTP_CODE=200",
+      "HTTP_CASE=revoked-proof HTTP_CODE=403",
+      "HTTP_CASE=rollback HTTP_CODE=403",
+      "HTTP_CASE=recovery HTTP_CODE=200",
+      "SIGNED_HTTP_LEGACY_PASS",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ],
+    "lines": [
+      "HTTP_CASE=sql-initial HTTP_CODE=200",
+      "HTTP_CASE=proof-initial HTTP_CODE=200",
+      "HTTP_CASE=batch-initial HTTP_CODE=200",
+      "HTTP_CASE=revoked-proof HTTP_CODE=403",
+      "HTTP_CASE=rollback HTTP_CODE=403",
+      "HTTP_CASE=recovery HTTP_CODE=200",
+      "SERVER_RC=0"
+    ]
+  },
+  "native_test_sha256": {
+    "unsigned_source": "c376fb9af67d2c6f859178d6edee9b638ec5c46b8b154ed858432597d910fa72",
+    "unsigned_elf": "205490fadd35b2b5b2dff2e4db05c5c1948c9b1c825b7ae0eb6ae4853a984e07",
+    "signed_source": "622270bc71d65292cdfacd9b2aff7383c84fe16ac373ede47c3ee9790230b9ea",
+    "signed_elf": "e9831a4a572db0ef1c4f5e50816225c5566f35b5a3e47c29f077d89b68cc1371",
+    "frame_timeout_elf": "703ff87f0a969c8a99d8763f1ec1836be6738f68ab1a066a2c1754860b98bbaa"
+  },
+  "limits": [
+    "Legacy 32 commands and 180s unchanged; operator opt-in only.",
+    "Absolute 30s frame and 120s worker/authorization budget unchanged, all per-frame and proof resource caps retained.",
+    "Sequential same-UID Unix socket only, no general Redis compatibility.",
+    "Long monotonic test stop marker used incorrect permissions; rejected by server. Correct stop and pinned head independently qualified in unsigned and signed guests."
+  ]
+}
