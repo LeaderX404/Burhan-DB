@@ -1351,6 +1351,9 @@
         نهاية
     نهاية
     إن قارن == 61
+        إن ليس كلمة(788532032) و كلمة_خلف(أ، ف، "table_name")
+            أرجع 25
+        نهاية
         إن كلمة_خلف(أ، ف، "subject") أو كلمة_خلف(أ، ف، "state") أو كلمة_خلف(أ، ف، "kind") أو كلمة_خلف(أ، ف، "sign") أو كلمة_خلف(أ، ف، "relation") أو كلمة_خلف(أ، ف، "direction") أو كلمة_خلف(أ، ف، "impact_kind") أو كلمة_خلف(أ، ف، "cut_target")
             أرجع 25
         نهاية
@@ -2042,6 +2045,334 @@
     أرجع أ + 5 + ن - أصل
 نهاية
 
+# كتالوج إسقاطات اللهجة المحلية، لا يدعي وجود علاقات مخزنة أو SQL عامة.
+دالة اسم_علاقة_كتالوج_PG(رقم)
+    إن رقم == 1
+        أرجع "decisions"
+    نهاية
+    إن رقم == 2
+        أرجع "proof_cut"
+    نهاية
+    إن رقم == 3
+        أرجع "proof_cut_frontier"
+    نهاية
+    إن رقم == 4
+        أرجع "proof_cut_minimum"
+    نهاية
+    إن رقم == 5
+        أرجع "proof_cut_minimum_directed"
+    نهاية
+    إن رقم == 6
+        أرجع "proof_cut_minimum_guided"
+    نهاية
+    إن رقم == 7
+        أرجع "proof_cut_reduce"
+    نهاية
+    إن رقم == 8
+        أرجع "proof_cut_weighted"
+    نهاية
+    إن رقم == 9
+        أرجع "proof_dependency"
+    نهاية
+    إن رقم == 10
+        أرجع "proof_events"
+    نهاية
+    إن رقم == 11
+        أرجع "proof_impact"
+    نهاية
+    إن رقم == 12
+        أرجع "proof_path"
+    نهاية
+    إن رقم == 13
+        أرجع "proof_reachable"
+    نهاية
+    إن رقم == 14
+        أرجع "proof_withholding"
+    نهاية
+    إن رقم == 15
+        أرجع "proof_withholding_batch"
+    نهاية
+    أرجع ""
+نهاية
+
+دالة أعمدة_كتالوج_PG(رقم)
+    إن رقم == 1
+        أرجع "subject generation event_version state confidence proof support refute conflicts pending"
+    نهاية
+    إن رقم == 2
+        أرجع "target_count covered_count is_cut inclusion_minimal essential_seeds redundant_seeds uncovered_roots exclusive_witnesses"
+    نهاية
+    إن رقم == 3
+        أرجع "candidate_count frontier_count checks_used status frontier_complete is_cut lower_count lower_cost mandatory_count mandatory_cost guide_passes lower_witnesses lower_witness_costs uncovered_roots frontier"
+    نهاية
+    إن رقم == 4
+        أرجع "candidate_count best_count lower_bound upper_bound checks_used status is_cut optimal kept_seeds removed_seeds uncovered_roots exclusive_witnesses"
+    نهاية
+    إن رقم == 5
+        أرجع "candidate_count best_count lower_bound upper_bound checks_used status is_cut optimal kept_seeds removed_seeds uncovered_roots exclusive_witnesses mandatory_count guide_passes lower_witnesses"
+    نهاية
+    إن رقم == 6
+        أرجع "candidate_count best_count lower_bound upper_bound checks_used status is_cut optimal kept_seeds removed_seeds uncovered_roots exclusive_witnesses mandatory_count guide_passes lower_witnesses"
+    نهاية
+    إن رقم == 7
+        أرجع "initial_count kept_count checks_used status is_cut inclusion_minimal kept_seeds removed_seeds uncovered_roots exclusive_witnesses"
+    نهاية
+    إن رقم == 8
+        أرجع "candidate_count best_count best_cost lower_cost upper_cost checks_used status is_cut optimal kept_seeds removed_seeds uncovered_roots exclusive_witnesses mandatory_count mandatory_cost guide_passes lower_witnesses lower_witness_costs"
+    نهاية
+    إن رقم == 9
+        أرجع "event_id affected_support_count affected_refute_count affected_pending_count projected_state"
+    نهاية
+    إن رقم == 10
+        أرجع "subject generation event_id event_subject kind sign source base_event complete evidence conditions missing origin supersedes parents contradicts rationale"
+    نهاية
+    إن رقم == 11
+        أرجع "event_id depth proof_depth impact_kind"
+    نهاية
+    إن رقم == 12
+        أرجع "event_id depth previous_event_id edge_kinds"
+    نهاية
+    إن رقم == 13
+        أرجع "event_id depth"
+    نهاية
+    إن رقم == 14
+        أرجع "original_state projected_state retained_support retained_refute retained_pending affected_support affected_refute affected_pending"
+    نهاية
+    إن رقم == 15
+        أرجع "subject original_state projected_state retained_support retained_refute retained_pending affected_support affected_refute affected_pending present_seeds absent_seeds"
+    نهاية
+    أرجع ""
+نهاية
+
+# جزّئ إلى كلمات ASCII وعلامات ترقيم محددة؛ النص الحرفي لا يطبّع.
+دالة صنف_كتالوج_PG(أ، ن، وصفي)
+    اجعل ف = 0
+    اجعل طول = 0
+    ضع(803082500، 0)
+    طالما ف < ن
+        إن فراغ(بايت(أ + ف))
+            اجعل ف = ف + 1
+            تابع
+        نهاية
+        اجعل ح = بايت(أ + ف)
+        إن ح == 59
+            اجعل ف = ف + 1
+            طالما ف < ن و فراغ(بايت(أ + ف))
+                اجعل ف = ف + 1
+            نهاية
+            إن ف != ن
+                أرجع 0
+            نهاية
+            توقف
+        نهاية
+        إن طول
+            ضع_بايت(803082000 + طول، 32)
+            اجعل طول = طول + 1
+        نهاية
+        إن طول >= 400
+            أرجع 0
+        نهاية
+        إن ح == 39
+            ضع_بايت(803082000 + طول، 39)
+            اجعل طول = طول + 1
+            اجعل ف = ف + 1
+            طالما ف < ن و بايت(أ + ف) != 39
+                اجعل ح = بايت(أ + ف)
+                إن (ح < 97 أو ح > 122) و (ح < 65 أو ح > 90) و ح != 95
+                    أرجع 0
+                نهاية
+                إن طول >= 400
+                    أرجع 0
+                نهاية
+                ضع_بايت(803082000 + طول، ح)
+                اجعل طول = طول + 1
+                اجعل ف = ف + 1
+            نهاية
+            إن ف >= ن
+                أرجع 0
+            نهاية
+            ضع_بايت(803082000 + طول، 39)
+            اجعل طول = طول + 1
+            اجعل ف = ف + 1
+        وإلا إن ح == 36
+            إن ليس وصفي أو ف + 1 >= ن أو بايت(أ + ف + 1) != 49
+                أرجع 0
+            نهاية
+            ضع_بايت(803082000 + طول، 36)
+            ضع_بايت(803082001 + طول، 49)
+            اجعل طول = طول + 2
+            اجعل ف = ف + 2
+        وإلا إن ح == 44 أو ح == 46 أو ح == 61
+            ضع_بايت(803082000 + طول، ح)
+            اجعل طول = طول + 1
+            اجعل ف = ف + 1
+        وإلا
+            اجعل بدء = ف
+            طالما ف < ن
+                اجعل ح = صغير(بايت(أ + ف))
+                إن (ح < 97 أو ح > 122) و ح != 95
+                    توقف
+                نهاية
+                إن طول >= 400
+                    أرجع 0
+                نهاية
+                ضع_بايت(803082000 + طول، ح)
+                اجعل طول = طول + 1
+                اجعل ف = ف + 1
+            نهاية
+            إن ف == بدء
+                أرجع 0
+            نهاية
+        نهاية
+    نهاية
+    ضع_بايت(803082000 + طول، 0)
+    اجعل نصه = 803082000
+    إن اسم(نصه، "select table_name from information_schema . tables where table_schema = 'public' order by table_name") أو اسم(نصه، "select table_name from information_schema . tables where table_schema = 'public'")
+        أرجع 1
+    نهاية
+    إن اسم(نصه، "select table_name , table_type from information_schema . tables where table_schema = 'public' order by table_name") أو اسم(نصه، "select table_name , table_type from information_schema . tables where table_schema = 'public'")
+        أرجع 2
+    نهاية
+    اجعل بادئة = "select column_name , data_type , ordinal_position from information_schema . columns where table_schema = 'public' and table_name = "
+    اجعل ح = حجم(بادئة)
+    إن طول <= ح أو ليس مطابق(نصه، بادئة، ح)
+        أرجع 0
+    نهاية
+    اجعل أ = نصه + ح
+    إن وصفي و (اسم(أ، "$1 order by ordinal_position") أو اسم(أ، "$1"))
+        ضع(803082500، -1)
+        أرجع 3
+    نهاية
+    إن بايت(أ) != 39
+        أرجع 0
+    نهاية
+    اجعل ف = 1
+    طالما بايت(أ + ف) != 0 و بايت(أ + ف) != 39
+        اجعل ف = ف + 1
+    نهاية
+    إن بايت(أ + ف) != 39 أو (ليس اسم(أ + ف + 1، "") و ليس اسم(أ + ف + 1، " order by ordinal_position"))
+        أرجع 0
+    نهاية
+    # لا يسمح برمز معلمة ضمن اسم حرفي؛ الاسم غير المعروف يعطي صفر صفوف.
+    اجعل رقم = 1
+    طالما رقم <= 15
+        اجعل علاقة = اسم_علاقة_كتالوج_PG(رقم)
+        إن حجم(علاقة) == ف - 1 و مطابق(أ + 1، علاقة، ف - 1)
+            ضع(803082500، رقم)
+            توقف
+        نهاية
+        اجعل رقم = رقم + 1
+    نهاية
+    أرجع 3
+نهاية
+
+دالة حقل_كتالوج_PG(أ، اسمه)
+    انسخ(أ، اسمه، حجم(اسمه) + 1)
+    اجعل أ = أ + حجم(اسمه) + 1
+    اجعل ف = 0
+    طالما ف < 18
+        ضع_بايت(أ + ف، 0)
+        اجعل ف = ف + 1
+    نهاية
+    كبرى(أ + 6، 25)
+    اجعل ف = 10
+    طالما ف < 16
+        ضع_بايت(أ + ف، 255)
+        اجعل ف = ف + 1
+    نهاية
+    أرجع أ + 18
+نهاية
+
+دالة قيمة_كتالوج_PG(أ، نصه)
+    اجعل ن = حجم(نصه)
+    كبرى(أ، ن)
+    انسخ(أ + 4، نصه، ن)
+    أرجع أ + 4 + ن
+نهاية
+
+دالة نوع_كتالوج_PG(عمود)
+    إن ليس كلمة(788580032)
+        أرجع "text"
+    نهاية
+    اجعل oid = نوع_نتيجة_PG(عمود)
+    إن oid == 20
+        أرجع "bigint"
+    نهاية
+    إن oid == 16
+        أرجع "boolean"
+    نهاية
+    إن oid == 1700
+        أرجع "numeric"
+    نهاية
+    أرجع "text"
+نهاية
+
+دالة رد_كتالوج_PG(أمر)
+    اجعل أصل = 795400000
+    ضع_بايت(أصل، 84)
+    ضع_بايت(أصل + 5، 0)
+    ضع_بايت(أصل + 6، أمر)
+    اجعل أ = أصل + 7
+    إن أمر == 3
+        اجعل أ = حقل_كتالوج_PG(أ، "column_name")
+        اجعل أ = حقل_كتالوج_PG(أ، "data_type")
+        اجعل أ = حقل_كتالوج_PG(أ، "ordinal_position")
+    وإلا
+        اجعل أ = حقل_كتالوج_PG(أ، "table_name")
+        إن أمر == 2
+            اجعل أ = حقل_كتالوج_PG(أ، "table_type")
+        نهاية
+    نهاية
+    كبرى(أصل + 1، أ - أصل - 1)
+    ضع(796300148، أ - أصل)
+    اجعل صفوف = 0
+    إن أمر < 3
+        طالما صفوف < 15
+            اجعل رأس = أ
+            ضع_بايت(أ، 68)
+            ضع_بايت(أ + 5، 0)
+            ضع_بايت(أ + 6، أمر)
+            اجعل أ = قيمة_كتالوج_PG(أ + 7، اسم_علاقة_كتالوج_PG(صفوف + 1))
+            إن أمر == 2
+                اجعل أ = قيمة_كتالوج_PG(أ، "VIEW")
+            نهاية
+            كبرى(رأس + 1، أ - رأس - 1)
+            اجعل صفوف = صفوف + 1
+        نهاية
+    وإلا
+        اجعل سجل = أعمدة_كتالوج_PG(كلمة(803082500))
+        اجعل ف = 0
+        طالما بايت(سجل + ف) != 0
+            اجعل بدء = ف
+            طالما بايت(سجل + ف) != 0 و بايت(سجل + ف) != 32
+                اجعل ف = ف + 1
+            نهاية
+            انسخ(803082600، سجل + بدء، ف - بدء)
+            ضع_بايت(803082600 + ف - بدء، 0)
+            اجعل رأس = أ
+            ضع_بايت(أ، 68)
+            ضع_بايت(أ + 5، 0)
+            ضع_بايت(أ + 6، 3)
+            اجعل أ = قيمة_كتالوج_PG(أ + 7، 803082600)
+            اجعل أ = قيمة_كتالوج_PG(أ، نوع_كتالوج_PG(803082600))
+            اجعل صفوف = صفوف + 1
+            عشري(صفوف، 803082700)
+            اجعل أ = قيمة_كتالوج_PG(أ، 803082700)
+            كبرى(رأس + 1، أ - رأس - 1)
+            إن بايت(سجل + ف) == 32
+                اجعل ف = ف + 1
+            نهاية
+        نهاية
+    نهاية
+    ضع_بايت(أ، 67)
+    انسخ(803082700، "SELECT "، 7)
+    عشري(صفوف، 803082707)
+    اجعل ن = حجم(803082700) + 1
+    كبرى(أ + 1، 4 + ن)
+    انسخ(أ + 5، 803082700، ن)
+    أرجع أ + 5 + ن - أصل
+نهاية
+
 دالة رد_تام(مقبس، وسائط، عنوان، ن)
     إن كلمة(788532032) و ليس كلمة(788532036)
         خطأ_شبكة(مقبس، "42501"، "Capability required")
@@ -2059,6 +2390,10 @@
         اجعل وصف_جلسة = صنف_وصف_جلسة_PG(عنوان، ن)
         إن وصف_جلسة
             أرجع رد_وصف_جلسة_PG(وصف_جلسة)
+        نهاية
+        اجعل كتالوج = صنف_كتالوج_PG(عنوان، ن، 0)
+        إن كتالوج
+            أرجع رد_كتالوج_PG(كتالوج)
         نهاية
     نهاية
     إن كلمة(788532032)
@@ -2128,6 +2463,9 @@
 
 # وضع burhan_typed الاختياري: أسماء إسقاط SQL معيارية، لا نستنتج نوعًا من قيمة صف.
 دالة نوع_نتيجة_PG(أ)
+    إن اسم(أ، "ordinal_position")
+        أرجع 20
+    نهاية
     إن اسم(أ، "avg_event_id")
         أرجع 1700
     نهاية
@@ -2522,6 +2860,29 @@
             ضع_بايت(795200005، 0)
             ضع_بايت(795200006، 0)
             إن ليس إطار(مقبس، 116، 2)
+                أرجع 0
+            نهاية
+            أرجع أرسل(مقبس، 795400000، كلمة(796300148))
+        نهاية
+    نهاية
+    إن ليس كلمة(788532032)
+        اجعل كتالوج = صنف_كتالوج_PG(خانة + 512، كلمة(خانة + 72)، 1)
+        إن كتالوج و ((عدد == 0 و كلمة(803082500) != -1) أو (عدد == 1 و كتالوج == 3 و كلمة(803082500) == -1 و كلمة(خانة + 84) == 25))
+            إن رقم_طلب() == 0
+                خطأ_شبكة(مقبس، "54000"، "Query budget exhausted")
+                أرجع -1
+            نهاية
+            رد_كتالوج_PG(كتالوج)
+            إن كلمة(788580032) و ليس وصف_أنواع_PG(795400000، كلمة(796300148)، 0)
+                خطأ_شبكة(مقبس، "22000"، "Invalid catalog description")
+                أرجع -1
+            نهاية
+            ضع_بايت(795200005، 0)
+            ضع_بايت(795200006، عدد)
+            إن عدد
+                كبرى(795200007، 25)
+            نهاية
+            إن ليس إطار(مقبس، 116، 2 + عدد * 4)
                 أرجع 0
             نهاية
             أرجع أرسل(مقبس، 795400000، كلمة(796300148))
