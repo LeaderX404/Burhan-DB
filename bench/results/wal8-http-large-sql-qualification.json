@@ -1,0 +1,156 @@
+{
+  "scope": "Local HTTP /v1/sql large canonical JSON; sealed and byte-comparison verification; signed policy refresh between chunks. Explicit budgets; not production.",
+  "base_commit": "c181124cd353fb8b53f3c365f5b8e85c81df768d",
+  "toolchain_source_commit": "cdadecf1bc124ecdddf6f28470899af624535706",
+  "sources_sha256": {
+    "خادم_HTTP_محلي.burhan": "176f77bfc9cb4e77ac57b774e43c5f818aab3f10ab6d10df5c746f231da2e020",
+    "tests/رد-HTTP-كبير-P4.burhan": "fcba3b84f59c0a273dc286ec2b1616f18b189384eedf5a71fe3d601a4496f971",
+    "tests/عامل-رد-HTTP-كبير-P4.burhan": "8377495bfe6c3a5d31e320f354ba8ec0285fdadb811efbcafcaf39c7ea517f78"
+  },
+  "binaries": {
+    "http-large-v2": {
+      "sha256": "c816fb4a76ed43acbd8d804ca8bd3f78f6964290039e89e572df3575cde83b08",
+      "bytes": 81241
+    },
+    "http-large-native-v2": {
+      "sha256": "8c1b88e7c0bf90cc5dc386945b632374dd50fd5b85f2a9498e5c23188fe288c4",
+      "bytes": 82412
+    },
+    "http-large-worker": {
+      "sha256": "6d2d5b4df07acdb932a995c009f503dfc4bf42b4f9deb7f16cfc5e3568858a6c",
+      "bytes": 6710
+    },
+    "sql-actual": {
+      "sha256": "15c8c47223079af01f5ab72ea72e99360aa332414ab0db8453f56933ccaae243",
+      "bytes": 301053
+    },
+    "http-validator": {
+      "sha256": "289ab19498802b44db852a7a4a4a777ec6fe3711b9bb149abeffcfef93417191",
+      "bytes": 177588
+    },
+    "checkpoint": {
+      "sha256": "784c9a6b71d3d5d62dd59054dafeea31cbe765b120419433591ed307b8f642d8",
+      "bytes": 20147
+    },
+    "index": {
+      "sha256": "07da12be3834c1ef18a9d9d7ac24169b0924c506f019c2a438c1db733482c058",
+      "bytes": 271693
+    },
+    "radix": {
+      "sha256": "3fa7563d310c04735edc8cc93f030ab28d0a02854f0e613c15406aab6f0201e0",
+      "bytes": 54299
+    },
+    "bucket-page": {
+      "sha256": "33244dcdaaf7b0c1647d788728e82e3b36a6cd31a555aff568e391915fb1275c",
+      "bytes": 348452
+    }
+  },
+  "direct_cases": [
+    {
+      "name": "large-compound",
+      "input_bytes": 397903,
+      "accepted": true,
+      "output_bytes": 277898,
+      "sha256": "a0628ff9105b84c8a7f66be911adecc164c394da93c28dea90d698e2ff1748cf"
+    },
+    {
+      "name": "wide",
+      "input_bytes": 2000155,
+      "accepted": true,
+      "output_bytes": 2000155,
+      "sha256": "213115326fc1048cfae77bf418b60bb511dc8f078b6568ce98fdf816651cd8b1"
+    },
+    {
+      "name": "unicode-columns",
+      "input_bytes": 922,
+      "accepted": true,
+      "output_bytes": 402,
+      "sha256": "c11f0175544c62c9833c3af3d6dc5decec89d507e2d4c74cb1100c7c5000f20d"
+    },
+    {
+      "name": "late-duplicate",
+      "input_bytes": 175126,
+      "accepted": false,
+      "output_bytes": 0,
+      "sha256": null
+    },
+    {
+      "name": "late-truncated",
+      "input_bytes": 175105,
+      "accepted": false,
+      "output_bytes": 0,
+      "sha256": null
+    },
+    {
+      "name": "late-overflow",
+      "input_bytes": 175127,
+      "accepted": false,
+      "output_bytes": 0,
+      "sha256": null
+    },
+    {
+      "name": "extra",
+      "input_bytes": 175111,
+      "accepted": false,
+      "output_bytes": 0,
+      "sha256": null
+    },
+    {
+      "name": "wrong-head",
+      "input_bytes": 175109,
+      "accepted": false,
+      "output_bytes": 0,
+      "sha256": null
+    },
+    {
+      "name": "wide-row",
+      "input_bytes": 262254,
+      "accepted": false,
+      "output_bytes": 0,
+      "sha256": null
+    },
+    {
+      "name": "invalid-utf8",
+      "input_bytes": 175112,
+      "accepted": false,
+      "output_bytes": 0,
+      "sha256": null
+    }
+  ],
+  "synthetic_live": {
+    "rows": 24576,
+    "bytes": 2089076,
+    "sha256": "4ab33656d243e4d236b0a6b0584fe2b439219857ae7a9acd1e5275eb91e79efc",
+    "late_bad_http_code": 500,
+    "revocation_http_partial_bytes": 131072,
+    "revocation_curl_exit": 18
+  },
+  "real_wal8": {
+    "fixture_head": "5d65a7385950a8ff9a96fb6cd28079e48942cd0b4edb76a1d4cbc0f6286e276c",
+    "rows": 24576,
+    "raw_bytes": 1340698,
+    "canonical_bytes": 1340697,
+    "canonical_sha256": "d21b87d379ab94bf51165c13095284ab8b50496eee55452d4c3303e1af930cfb",
+    "actual_unsigned_and_signed": true,
+    "default_engine_refusal": "تجاوز مخزن تشغيل برهان\nعامل الاستعلام رفض المدخل؛ لا جواب.\nلم ينجح الاستعلام المبرهن؛ لا نتيجة SQL.\n"
+  },
+  "guest_logs": {
+    "http-large-live-v2": "HTTP_RESPONSE=SELECT large:200\n4ab33656d243e4d236b0a6b0584fe2b439219857ae7a9acd1e5275eb91e79efc  /tmp/reply\nHTTP_RESPONSE=SELECT malformed:500\nHTTP_RESPONSE=SELECT small:200\nHTTP_RESPONSE=SELECT large:200\nFD_BEFORE=4 FD_AFTER=4\nUNSIGNED_LARGE_PASS\n0000000000000007\na703343b8bdedbf542882e0099f8b0d1f6d9aa6aa9e56ced32c2d72a8109efd2\nHTTP_RESPONSE=SELECT large:403\nHTTP_RESPONSE=SELECT large:200\nSIGNED_FULL_MATCH\nHTTP_RESPONSE=SELECT malformed:500\nREVOKED_STREAM_RC=18 HTTP_CODE=200 BYTES=131072\n0000000000000008\n5c05562b04bc8f2da6bc17e65403aae1f2febfdc6273a05060377ec224c39762\nHTTP_RESPONSE=SELECT small:200\nHTTP_RESPONSE=SELECT large:403\nFD_BEFORE=4 FD_AFTER=4\nHTTP_LARGE_GUEST_DONE\n[   53.507596] reboot: Power down\n",
+    "http-large-real-live": "REAL_WAL8_HTTP_24576_PASS\nd21b87d379ab94bf51165c13095284ab8b50496eee55452d4c3303e1af930cfb  /tmp/reply\nREAL_SMALL_LEGACY_PASS\nFD_BEFORE=4 FD_AFTER=4\n0000000000000007\n8a935f1d79092d617a653c66bd91a250cbcad7dc6804438aac8caa6a03bf4cdc\nREAL_SIGNED_WAL8_24576_PASS\nd21b87d379ab94bf51165c13095284ab8b50496eee55452d4c3303e1af930cfb  /tmp/reply\n0000000000000007\n8a935f1d79092d617a653c66bd91a250cbcad7dc6804438aac8caa6a03bf4cdc\nFD_BEFORE=4 FD_AFTER=4\nREAL_LARGE_GUEST_DONE\n[   76.018022] reboot: Power down\n"
+  },
+  "budgets": {
+    "sql_raw_bytes": 67108864,
+    "sql_canonical_bytes": 134217728,
+    "row_bytes": 262144,
+    "columns": 64,
+    "absolute_json_depth": 20,
+    "auth_recheck_bytes": 65536
+  },
+  "limitations": [
+    "HTTP SQL only; proof and RESP2 previous caps unchanged",
+    "default engine can still refuse wide query; optional fast mode qualified",
+    "separate verification pass uses same canonical grammar, not a separate implementation",
+    "fixed engineering budgets; not a claim of full budget qualification",
+    "local virtual guests; no production service"
+  ]
+}
