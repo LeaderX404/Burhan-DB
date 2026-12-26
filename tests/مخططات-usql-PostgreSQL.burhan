@@ -1,0 +1,127 @@
+# يلحق بعملاء الواجهة والكتالوج والاكتشاف والتفصيل.
+دالة وصف_usql(مقبس، صيغة)
+    أكد(إطار_رد(مقبس) == 84 و بايت(795100006) == 2، "غياب وصف usql.")
+    اجعل أ = حقل_كتالوج(795100007، "schema_name"، 25، 65535، صيغة)
+    اجعل أ = حقل_كتالوج(أ، "catalog_name"، 25، 65535، صيغة)
+    أكد(أ == 795100005 + كلمة(788540000)، "بقايا وصف usql.")
+نهاية
+
+دالة صف_usql(مقبس)
+    أكد(إطار_رد(مقبس) == 68 و بايت(795100006) == 2، "غياب صف usql.")
+    اجعل أ = طابق_قيمة_كتالوج(795100007، "public")
+    اجعل أ = طابق_قيمة_كتالوج(أ، "burhan_typed")
+    أكد(أ == 795100005 + كلمة(788540000)، "بقايا صف usql.")
+نهاية
+
+دالة تحقق_usql(مقبس، نصه، مطابق)
+    استعلام_كشف(مقبس، نصه، 0)
+    وصف_usql(مقبس، 0)
+    إن مطابق
+        صف_usql(مقبس)
+    نهاية
+    اكتمال_تفصيل(مقبس)
+نهاية
+
+دالة قيمة_usql(أ، نصه)
+    كبرى(أ، حجم(نصه))
+    انسخ(أ + 4، نصه، حجم(نصه))
+    أرجع أ + 4 + حجم(نصه)
+نهاية
+
+دالة ربط_usql(مقبس، بوابة، عبارة، عدد، أول، نمط)
+    اجعل أ = 795000005
+    انسخ(أ، بوابة، حجم(بوابة) + 1)
+    اجعل أ = أ + حجم(بوابة) + 1
+    انسخ(أ، عبارة، حجم(عبارة) + 1)
+    اجعل أ = أ + حجم(عبارة) + 1
+    ضع_بايت(أ، 0)
+    ضع_بايت(أ + 1، 0)
+    ضع_بايت(أ + 2، 0)
+    ضع_بايت(أ + 3، عدد)
+    اجعل أ = قيمة_usql(أ + 4، أول)
+    اجعل أ = قيمة_usql(أ، "pg_toast")
+    اجعل أ = قيمة_usql(أ، "information_schema")
+    إن عدد == 4
+        اجعل أ = قيمة_usql(أ، نمط)
+    نهاية
+    ضع_بايت(أ، 0)
+    ضع_بايت(أ + 1، 1)
+    ضع_بايت(أ + 2، 0)
+    ضع_بايت(أ + 3، 1)
+    أرسل_إطار(مقبس، 66، أ + 4 - 795000005)
+    أكد(إطار_رد(مقبس) == 50، "ربط usql مرفوض.")
+نهاية
+
+دالة وصف_عبارة_usql(مقبس، عبارة، عدد)
+    ضع_بايت(795000005، 83)
+    انسخ(795000006، عبارة، حجم(عبارة) + 1)
+    أرسل_إطار(مقبس، 68، حجم(عبارة) + 2)
+    أكد(إطار_رد(مقبس) == 116 و كلمة(788540000) == 2 + عدد * 4 و بايت(795100006) == عدد، "عدد أنواع usql مختلف.")
+    اجعل ف = 0
+    طالما ف < عدد
+        أكد(فك(795100007 + 4 * ف) == 25، "نوع معلمة usql غير نصي.")
+        اجعل ف = ف + 1
+    نهاية
+    وصف_usql(مقبس، 0)
+نهاية
+
+دالة مدخل(وسائط)
+    أكد(كلمة(وسائط) == 2، "يلزم مسار المقبس.")
+    اجعل مقبس = اتصل(كلمة(وسائط + 8))
+    بدء_كتالوج(مقبس)
+    جاهزية(مقبس)
+    تحقق_usql(مقبس، "SELECT schema_name, catalog_name FROM information_schema.schemata WHERE schema_name NOT IN ('pg_catalog', 'pg_toast', 'information_schema') ORDER BY catalog_name, schema_name"، 1)
+    تحقق_usql(مقبس، "SELECT schema_name, catalog_name FROM information_schema.schemata WHERE schema_name NOT IN ('pg_catalog', 'pg_toast', 'information_schema') AND schema_name LIKE 'public' ORDER BY catalog_name, schema_name"، 1)
+    تحقق_usql(مقبس، "SELECT schema_name, catalog_name FROM information_schema.schemata WHERE schema_name NOT IN ('pg_catalog', 'pg_toast', 'information_schema') AND schema_name LIKE 'pub%' ORDER BY catalog_name, schema_name"، 1)
+    تحقق_usql(مقبس، "SELECT schema_name, catalog_name FROM information_schema.schemata WHERE schema_name NOT IN ('pg_catalog', 'pg_toast', 'information_schema') AND schema_name LIKE 'p_blic' ORDER BY catalog_name, schema_name"، 1)
+    تحقق_usql(مقبس، "SELECT schema_name, catalog_name FROM information_schema.schemata WHERE schema_name NOT IN ('pg_catalog', 'pg_toast', 'information_schema') AND schema_name LIKE '%' ORDER BY catalog_name, schema_name"، 1)
+    تحقق_usql(مقبس، "SELECT schema_name, catalog_name FROM information_schema.schemata WHERE schema_name NOT IN ('pg_catalog', 'pg_toast', 'information_schema') AND schema_name LIKE 'missing' ORDER BY catalog_name, schema_name"، 0)
+    تحقق_usql(مقبس، "SELECT schema_name, catalog_name FROM information_schema.schemata WHERE schema_name NOT IN ('pg_catalog', 'pg_toast', 'information_schema') AND schema_name LIKE 'PUB%' ORDER BY catalog_name, schema_name"، 0)
+    تحقق_usql(مقبس، "SELECT schema_name, catalog_name FROM information_schema.schemata WHERE schema_name NOT IN ('pg_catalog', 'pg_toast', 'information_schema') AND schema_name LIKE 'publicx%' ORDER BY catalog_name, schema_name"، 0)
+    تحقق_usql(مقبس، "SELECT schema_name, catalog_name FROM information_schema.schemata WHERE schema_name NOT IN ('pg_catalog', 'pg_toast', 'information_schema') AND schema_name LIKE '' ORDER BY catalog_name, schema_name"، 0)
+    استعلام_كشف(مقبس، "SELECT schema_name, catalog_name FROM information_schema.schemata WHERE schema_name NOT IN ('public', 'pg_toast', 'information_schema') ORDER BY catalog_name, schema_name"، 0)
+    أكد(إطار_رد(مقبس) == 69 و إطار_رد(مقبس) == 90، "قبول طلب usql محرف.")
+    تحقق_usql(مقبس، "SELECT schema_name, catalog_name FROM information_schema.schemata WHERE schema_name NOT IN ('pg_catalog', 'pg_toast', 'information_schema') AND schema_name LIKE 'p%lic' ORDER BY catalog_name, schema_name"، 1)
+    استعلام_كشف(مقبس، "SELECT schema_name, catalog_name FROM information_schema.schemata WHERE schema_name LIKE 'public' ESCAPE 'x' ORDER BY catalog_name, schema_name"، 0)
+    أكد(إطار_رد(مقبس) == 69 و إطار_رد(مقبس) == 90، "قبول طلب usql محرف.")
+    استعلام_كشف(مقبس، "SELECT schema_name, catalog_name FROM information_schema.schemata WHERE schema_name NOT IN ('pg_catalog', 'pg_toast', 'information_schema') ORDER BY catalog_name, schema_name; SELECT 1"، 0)
+    أكد(إطار_رد(مقبس) == 69 و إطار_رد(مقبس) == 90، "قبول طلب usql محرف.")
+    استعلام_كشف(مقبس، "SELECT schema_name, catalog_name FROM information_schema.schemata WHERE schema_name NOT IN ('pg_catalog', 'pg_toast', 'information_schema') AND schema_name LIKE 'public' OR schema_name = 'public' ORDER BY catalog_name, schema_name"، 0)
+    أكد(إطار_رد(مقبس) == 69 و إطار_رد(مقبس) == 90، "قبول طلب usql محرف.")
+    تحقق_usql(مقبس، "SELECT schema_name, catalog_name FROM information_schema.schemata ORDER BY catalog_name, schema_name"، 1)
+    تحقق_usql(مقبس، "SELECT schema_name, catalog_name FROM information_schema.schemata WHERE schema_name LIKE 'public*' ORDER BY catalog_name, schema_name"، 0)
+    Parse_اسم(مقبس، "three"، "SELECT schema_name, catalog_name FROM information_schema.schemata WHERE schema_name NOT IN ($1, $2, $3) ORDER BY catalog_name, schema_name")
+    أكد(إطار_رد(مقبس) == 49، "Parse ثلاثة مرفوض.")
+    وصف_عبارة_usql(مقبس، "three"، 3)
+    Parse_اسم(مقبس، "four"، "SELECT schema_name, catalog_name FROM information_schema.schemata WHERE schema_name NOT IN ($1, $2, $3) AND schema_name LIKE $4 ORDER BY catalog_name, schema_name")
+    أكد(إطار_رد(مقبس) == 49، "Parse أربعة مرفوض.")
+    وصف_عبارة_usql(مقبس، "four"، 4)
+    ربط_usql(مقبس، "all"، "three"، 3، "pg_catalog"، "")
+    ربط_usql(مقبس، "prefix"، "four"، 4، "pg_catalog"، "pub%")
+    ربط_usql(مقبس، "empty"، "four"، 4، "pg_catalog"، "missing")
+    Execute_دفعة(مقبس، "empty"، 0)
+    أكد(إطار_رد(مقبس) == 67، "اسم غير مطابق أعاد صفًا.")
+    Execute_دفعة(مقبس، "prefix"، 0)
+    صف_usql(مقبس)
+    أكد(إطار_رد(مقبس) == 67، "إكمال بادئة usql مفقود.")
+    Execute_دفعة(مقبس، "all"، 0)
+    صف_usql(مقبس)
+    أكد(إطار_رد(مقبس) == 67، "إكمال قائمة usql مفقود.")
+    مزامنة(مقبس)
+    ربط_usql(مقبس، "bad"، "four"، 4، "public"، "public")
+    Execute_دفعة(مقبس، "bad"، 0)
+    أكد(إطار_رد(مقبس) == 69، "تغيير الاستبعاد لم يرفض.")
+    مزامنة(مقبس)
+    ربط_usql(مقبس، "inject"، "four"، 4، "pg_catalog"، "public' OR 'a'='a")
+    Execute_دفعة(مقبس، "inject"، 0)
+    أكد(إطار_رد(مقبس) == 69، "حقن usql لم يرفض.")
+    مزامنة(مقبس)
+    تحقق_usql(مقبس، "SELECT schema_name, catalog_name FROM information_schema.schemata WHERE schema_name NOT IN ('pg_catalog', 'pg_toast', 'information_schema') ORDER BY catalog_name, schema_name"، 1)
+    أرسل_إطار(مقبس، 88، 0)
+    توقع_إغلاق(مقبس)
+    اجعل رسالة = "PASS usql schemas (10 matching rows, 6 empty, 6 refusals, three/four typed parameters, recovery)"
+    نداء(1، 1، رسالة، حجم(رسالة))
+    ضع_بايت(788529660، 10)
+    نداء(1، 1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
