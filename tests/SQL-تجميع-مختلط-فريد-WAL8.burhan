@@ -1,0 +1,221 @@
+# اختبار التجميع المختلط على إغلاق O/R/D/V الفعلي.
+دالة خدمة_آلة(رمز)
+    أرجع 0
+نهاية
+
+دالة حجم(أ)
+    اجعل ن = 0
+    طالما بايت(أ + ن) != 0
+        اجعل ن = ن + 1
+    نهاية
+    أرجع ن
+نهاية
+
+دالة ماثل(أ، ب، ن)
+    اجعل ف = 0
+    طالما ف < ن
+        إن بايت(أ + ف) != بايت(ب + ف)
+            أرجع 0
+        نهاية
+        اجعل ف = ف + 1
+    نهاية
+    أرجع 1
+نهاية
+
+دالة اكتب(واصف، أ، ن)
+    طالما ن > 0
+        اجعل ح = نداء(1، واصف، أ، ن)
+        إن ح == -4
+            تابع
+        نهاية
+        إن ح <= 0
+            نداء(60، 2، 0، 0)
+        نهاية
+        اجعل أ = أ + ح
+        اجعل ن = ن - ح
+    نهاية
+نهاية
+
+دالة اشترط(شرط، نصه)
+    إن ليس شرط
+        اكتب(2، نصه، حجم(نصه))
+        ضع_بايت(788529660، 10)
+        اكتب(2، 788529660، 1)
+        نداء(60، 1، 0، 0)
+    نهاية
+نهاية
+
+دالة مسار(قاعدة، اسم، خرج)
+    اجعل ن = حجم(قاعدة)
+    اشترط(ن + حجم(اسم) < 1023، "مسار اختبار طويل.")
+    انسخ(خرج، قاعدة، ن)
+    ضع_بايت(خرج + ن، 47)
+    انسخ(خرج + ن + 1، اسم، حجم(اسم) + 1)
+نهاية
+
+دالة عينة(مسار، نصه)
+    اجعل واصف = نداء(2، مسار، 193، 384)
+    اشترط(واصف >= 0، "تعذر إنشاء طلب الاختبار.")
+    اجعل ف = 0
+    طالما ف < حجم(نصه)
+        اجعل ح = بايت(نصه + ف)
+        إن ح == 94
+            اجعل ح = 34
+        وإلا إن ح == 126
+            اجعل ح = 10
+        نهاية
+        ضع_بايت(789577728 + ف، ح)
+        اجعل ف = ف + 1
+    نهاية
+    اكتب(واصف، 789577728، ف)
+    نداء(3، واصف، 0، 0)
+نهاية
+
+دالة محتوى(مسار، خرج)
+    اجعل واصف = نداء(2، مسار، 0، 0)
+    اشترط(واصف >= 0، "تعذر فتح سجل اختبار المعاملات.")
+    اجعل ن = 0
+    طالما ن < 65536
+        اجعل ح = نداء(0، واصف، خرج + ن، 65536 - ن)
+        إن ح == -4
+            تابع
+        نهاية
+        اشترط(ح >= 0، "تعذرت قراءة سجل اختبار المعاملات.")
+        إن ح == 0
+            نداء(3، واصف، 0، 0)
+            أرجع ن
+        نهاية
+        اجعل ن = ن + ح
+    نهاية
+    اشترط(0، "سجل اختبار أكبر من الحد.")
+    أرجع 0
+نهاية
+
+دالة نفذ_أداة(برنامج، وسيط1، وسيط2، وسيط3، وسيط4، وسيط5، وسيط6، وسيط7، وسيط8، وسيط9، وسيط10، وسيط11، وسيط12، وسيط13، وسيط14، وسيط15، وسيط16)
+    ضع(788530176، برنامج)
+    ضع(788530184، وسيط1)
+    ضع(788530192، وسيط2)
+    ضع(788530200، وسيط3)
+    ضع(788530208، وسيط4)
+    ضع(788530216، وسيط5)
+    ضع(788530224، وسيط6)
+    ضع(788530232، وسيط7)
+    ضع(788530240، وسيط8)
+    ضع(788530248، وسيط9)
+    ضع(788530256، وسيط10)
+    ضع(788530264، وسيط11)
+    ضع(788530272، وسيط12)
+    ضع(788530280، وسيط13)
+    ضع(788530288، وسيط14)
+    ضع(788530296، وسيط15)
+    ضع(788530304، وسيط16)
+    ضع(788530312، 0)
+    اجعل ح = نداء(57، 0، 0، 0)
+    اشترط(ح >= 0، "فشل بدء أداة الشهادة.")
+    إن ح == 0
+        اجعل واصف = نداء(2، "reply"، 577، 384)
+        إن واصف < 0 أو نداء(33، واصف، 1، 0) < 0
+            نداء(60، 126، 0، 0)
+        نهاية
+        نداء(3، واصف، 0، 0)
+        نداء(59، برنامج، 788530176، 788529640)
+        نداء(60، 126، 0، 0)
+    نهاية
+    اجعل ع = -4
+    طالما ع == -4
+        اجعل ع = نداء_أربعة(61، ح، 788529632، 0، 0)
+    نهاية
+    اشترط(ع == ح، "تعذر انتظار أداة الشهادة.")
+    أرجع كلمة(788529632)
+نهاية
+
+
+
+
+دالة استعلم(وسائط، اسم_مرحلة، طلب، متوقع)
+    مسار(كلمة(وسائط + 40)، اسم_مرحلة، 788540000)
+    مسار(كلمة(وسائط + 40)، "query.sql"، 788541024)
+    نداء(87، 788541024، 0، 0)
+    عينة(788541024، طلب)
+    اجعل ح = نفذ_أداة(كلمة(وسائط + 8)، كلمة(وسائط + 12)، كلمة(وسائط + 16)، كلمة(وسائط + 20)، كلمة(وسائط + 24)، كلمة(وسائط + 28)، كلمة(وسائط + 32)، كلمة(وسائط + 36)، 788540000، 788541024، 0، 0، 0، 0، 0، 0، 0)
+    اجعل ن = محتوى("reply"، 790000000)
+    إن متوقع == 0
+        اشترط(ح != 0 و ن == 0، "رفض SQL أعاد نتيجة أو نجاحًا.")
+        اشترط(نداء(2، 788540000، 720896، 0) == -2، "تعليمة SQL مرفوضة بدأت مرحلة.")
+    وإلا
+        اشترط(ح == 0، "فشل SQL المدعوم.")
+        اجعل ف = 0
+        طالما ف < حجم(متوقع)
+            اجعل ج = بايت(متوقع + ف)
+            إن ج == 94
+                اجعل ج = 34
+            نهاية
+            اشترط(بايت(790000000 + ف) == ج، "نتيجة SQL مخالفة.")
+            اجعل ف = ف + 1
+        نهاية
+        اشترط(ن == ف + 1 و بايت(790000000 + ف) == 10، "خرج SQL غير كامل.")
+    نهاية
+نهاية
+
+دالة مدخل(وسائط)
+    اشترط(كلمة(وسائط) == 10، "اختبار التجميعات المختلطة /sql /فهرس /source /objects /tree /radix مرساة /bucket /مختبر")
+    اشترط(نداء(80، كلمة(وسائط + 40)، 0، 0) == 0، "تعذر دخول المختبر.")
+    استعلم(وسائط، "mixed-0"، "SELECT COUNT(*),COUNT(DISTINCT kind),COUNT(DISTINCT sign),COUNT(DISTINCT complete),SUM(event_id),MIN(event_id),MAX(event_id),AVG(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4"، "{^columns^:[^count^,^count^,^count^,^count^,^sum_event_id^,^min_event_id^,^max_event_id^,^avg_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[5,4,2,2,45,7,11,^9.0000000000000000^]]}")
+    استعلم(وسائط، "mixed-1"، "SELECT COUNT(DISTINCT kind),COUNT(DISTINCT sign),COUNT(DISTINCT complete),COUNT(*),SUM(event_id),MIN(event_id),MAX(event_id),AVG(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4"، "{^columns^:[^count^,^count^,^count^,^count^,^sum_event_id^,^min_event_id^,^max_event_id^,^avg_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[4,2,2,5,45,7,11,^9.0000000000000000^]]}")
+    استعلم(وسائط، "mixed-2"، "SELECT COUNT(DISTINCT kind),COUNT(DISTINCT kind),COUNT(*) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4"، "{^columns^:[^count^,^count^,^count^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[4,4,5]]}")
+    استعلم(وسائط، "mixed-3"، "SELECT COUNT(*),COUNT(DISTINCT kind),SUM(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4"، "{^columns^:[^count^,^count^,^sum_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[5,4,45]]}")
+    استعلم(وسائط، "mixed-4"، "SELECT COUNT(DISTINCT kind),COUNT(*),SUM(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4"، "{^columns^:[^count^,^count^,^sum_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[4,5,45]]}")
+    استعلم(وسائط، "mixed-5"، "SELECT COUNT(*),COUNT(DISTINCT complete),SUM(event_id),MIN(event_id),MAX(event_id),AVG(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 AND event_id<0"، "{^columns^:[^count^,^count^,^sum_event_id^,^min_event_id^,^max_event_id^,^avg_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[0,0,null,null,null,null]]}")
+    استعلم(وسائط، "mixed-6"، "SELECT kind,COUNT(*),COUNT(DISTINCT kind),COUNT(DISTINCT sign),COUNT(DISTINCT complete),SUM(event_id),MIN(event_id),MAX(event_id),AVG(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY kind ORDER BY kind"، "{^columns^:[^kind^,^count^,^count^,^count^,^count^,^sum_event_id^,^min_event_id^,^max_event_id^,^avg_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[^D^,1,1,1,1,9,9,9,^9.0000000000000000^],[^O^,2,1,2,1,18,7,11,^9.0000000000000000^],[^R^,1,1,1,1,8,8,8,^8.0000000000000000^],[^V^,1,1,1,1,10,10,10,^10.0000000000000000^]]}")
+    استعلم(وسائط، "mixed-7"، "SELECT COUNT(DISTINCT kind),COUNT(DISTINCT sign),COUNT(DISTINCT complete),COUNT(*),SUM(event_id),AVG(event_id),kind FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 AND sign='+' GROUP BY kind ORDER BY kind DESC LIMIT 2 OFFSET 1"، "{^columns^:[^count^,^count^,^count^,^count^,^sum_event_id^,^avg_event_id^,^kind^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[1,1,1,1,8,^8.0000000000000000^,^R^],[1,1,1,1,7,^7.0000000000000000^,^O^]]}")
+    استعلم(وسائط، "mixed-8"، "SELECT sign,COUNT(*),COUNT(DISTINCT kind),COUNT(DISTINCT sign),COUNT(DISTINCT complete),SUM(event_id),MIN(event_id),MAX(event_id),AVG(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY sign ORDER BY sign"، "{^columns^:[^sign^,^count^,^count^,^count^,^count^,^sum_event_id^,^min_event_id^,^max_event_id^,^avg_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[^+^,4,4,1,2,34,7,10,^8.5000000000000000^],[^-^,1,1,1,1,11,11,11,^11.0000000000000000^]]}")
+    استعلم(وسائط، "mixed-9"، "SELECT COUNT(DISTINCT kind),COUNT(DISTINCT sign),COUNT(DISTINCT complete),COUNT(*),SUM(event_id),AVG(event_id),sign FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 AND sign='+' GROUP BY sign ORDER BY sign DESC LIMIT 2 OFFSET 1"، "{^columns^:[^count^,^count^,^count^,^count^,^sum_event_id^,^avg_event_id^,^sign^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[]}")
+    استعلم(وسائط، "mixed-10"، "SELECT complete,COUNT(*),COUNT(DISTINCT kind),COUNT(DISTINCT sign),COUNT(DISTINCT complete),SUM(event_id),MIN(event_id),MAX(event_id),AVG(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY complete ORDER BY complete"، "{^columns^:[^complete^,^count^,^count^,^count^,^count^,^sum_event_id^,^min_event_id^,^max_event_id^,^avg_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[false,1,1,1,1,8,8,8,^8.0000000000000000^],[true,4,3,2,1,37,7,11,^9.2500000000000000^]]}")
+    استعلم(وسائط، "mixed-11"، "SELECT COUNT(DISTINCT kind),COUNT(DISTINCT sign),COUNT(DISTINCT complete),COUNT(*),SUM(event_id),AVG(event_id),complete FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 AND sign='+' GROUP BY complete ORDER BY complete DESC LIMIT 2 OFFSET 1"، "{^columns^:[^count^,^count^,^count^,^count^,^sum_event_id^,^avg_event_id^,^complete^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[1,1,1,1,8,^8.0000000000000000^,false]]}")
+    استعلم(وسائط، "mixed-12"، "SELECT kind,sign,COUNT(*),COUNT(DISTINCT kind),COUNT(DISTINCT sign),COUNT(DISTINCT complete),SUM(event_id),MIN(event_id),MAX(event_id),AVG(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY kind,sign ORDER BY kind,sign"، "{^columns^:[^kind^,^sign^,^count^,^count^,^count^,^count^,^sum_event_id^,^min_event_id^,^max_event_id^,^avg_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[^D^,^+^,1,1,1,1,9,9,9,^9.0000000000000000^],[^O^,^+^,1,1,1,1,7,7,7,^7.0000000000000000^],[^O^,^-^,1,1,1,1,11,11,11,^11.0000000000000000^],[^R^,^+^,1,1,1,1,8,8,8,^8.0000000000000000^],[^V^,^+^,1,1,1,1,10,10,10,^10.0000000000000000^]]}")
+    استعلم(وسائط، "mixed-13"، "SELECT COUNT(DISTINCT kind),COUNT(DISTINCT sign),COUNT(DISTINCT complete),COUNT(*),SUM(event_id),AVG(event_id),kind,sign FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 AND sign='+' GROUP BY kind,sign ORDER BY kind DESC,sign DESC LIMIT 2 OFFSET 1"، "{^columns^:[^count^,^count^,^count^,^count^,^sum_event_id^,^avg_event_id^,^kind^,^sign^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[1,1,1,1,8,^8.0000000000000000^,^R^,^+^],[1,1,1,1,7,^7.0000000000000000^,^O^,^+^]]}")
+    استعلم(وسائط، "mixed-14"، "SELECT kind,complete,COUNT(*),COUNT(DISTINCT kind),COUNT(DISTINCT sign),COUNT(DISTINCT complete),SUM(event_id),MIN(event_id),MAX(event_id),AVG(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY kind,complete ORDER BY kind,complete"، "{^columns^:[^kind^,^complete^,^count^,^count^,^count^,^count^,^sum_event_id^,^min_event_id^,^max_event_id^,^avg_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[^D^,true,1,1,1,1,9,9,9,^9.0000000000000000^],[^O^,true,2,1,2,1,18,7,11,^9.0000000000000000^],[^R^,false,1,1,1,1,8,8,8,^8.0000000000000000^],[^V^,true,1,1,1,1,10,10,10,^10.0000000000000000^]]}")
+    استعلم(وسائط، "mixed-15"، "SELECT COUNT(DISTINCT kind),COUNT(DISTINCT sign),COUNT(DISTINCT complete),COUNT(*),SUM(event_id),AVG(event_id),kind,complete FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 AND sign='+' GROUP BY kind,complete ORDER BY kind DESC,complete DESC LIMIT 2 OFFSET 1"، "{^columns^:[^count^,^count^,^count^,^count^,^sum_event_id^,^avg_event_id^,^kind^,^complete^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[1,1,1,1,8,^8.0000000000000000^,^R^,false],[1,1,1,1,7,^7.0000000000000000^,^O^,true]]}")
+    استعلم(وسائط، "mixed-16"، "SELECT sign,complete,COUNT(*),COUNT(DISTINCT kind),COUNT(DISTINCT sign),COUNT(DISTINCT complete),SUM(event_id),MIN(event_id),MAX(event_id),AVG(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY sign,complete ORDER BY sign,complete"، "{^columns^:[^sign^,^complete^,^count^,^count^,^count^,^count^,^sum_event_id^,^min_event_id^,^max_event_id^,^avg_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[^+^,false,1,1,1,1,8,8,8,^8.0000000000000000^],[^+^,true,3,3,1,1,26,7,10,^8.6666666666666667^],[^-^,true,1,1,1,1,11,11,11,^11.0000000000000000^]]}")
+    استعلم(وسائط، "mixed-17"، "SELECT COUNT(DISTINCT kind),COUNT(DISTINCT sign),COUNT(DISTINCT complete),COUNT(*),SUM(event_id),AVG(event_id),sign,complete FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 AND sign='+' GROUP BY sign,complete ORDER BY sign DESC,complete DESC LIMIT 2 OFFSET 1"، "{^columns^:[^count^,^count^,^count^,^count^,^sum_event_id^,^avg_event_id^,^sign^,^complete^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[1,1,1,1,8,^8.0000000000000000^,^+^,false]]}")
+    استعلم(وسائط، "mixed-18"، "SELECT kind,sign,complete,COUNT(*),COUNT(DISTINCT kind),COUNT(DISTINCT sign),COUNT(DISTINCT complete),SUM(event_id),MIN(event_id),MAX(event_id),AVG(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY kind,sign,complete ORDER BY kind,sign,complete"، "{^columns^:[^kind^,^sign^,^complete^,^count^,^count^,^count^,^count^,^sum_event_id^,^min_event_id^,^max_event_id^,^avg_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[^D^,^+^,true,1,1,1,1,9,9,9,^9.0000000000000000^],[^O^,^+^,true,1,1,1,1,7,7,7,^7.0000000000000000^],[^O^,^-^,true,1,1,1,1,11,11,11,^11.0000000000000000^],[^R^,^+^,false,1,1,1,1,8,8,8,^8.0000000000000000^],[^V^,^+^,true,1,1,1,1,10,10,10,^10.0000000000000000^]]}")
+    استعلم(وسائط، "mixed-19"، "SELECT COUNT(DISTINCT kind),COUNT(DISTINCT sign),COUNT(DISTINCT complete),COUNT(*),SUM(event_id),AVG(event_id),kind,sign,complete FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 AND sign='+' GROUP BY kind,sign,complete ORDER BY kind DESC,sign DESC,complete DESC LIMIT 2 OFFSET 1"، "{^columns^:[^count^,^count^,^count^,^count^,^sum_event_id^,^avg_event_id^,^kind^,^sign^,^complete^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[1,1,1,1,8,^8.0000000000000000^,^R^,^+^,false],[1,1,1,1,7,^7.0000000000000000^,^O^,^+^,true]]}")
+    استعلم(وسائط، "mixed-20"، "SELECT sign,COUNT(*),COUNT(DISTINCT kind),SUM(event_id),AVG(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY sign HAVING COUNT(DISTINCT kind)>1 AND SUM(event_id)>=30 ORDER BY COUNT(DISTINCT kind) DESC,sign"، "{^columns^:[^sign^,^count^,^count^,^sum_event_id^,^avg_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[^+^,4,4,34,^8.5000000000000000^]]}")
+    استعلم(وسائط، "mixed-21"، "SELECT sign,COUNT(*),SUM(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY sign HAVING COUNT(DISTINCT kind)=1 ORDER BY COUNT(DISTINCT complete),sign"، "{^columns^:[^sign^,^count^,^sum_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[^-^,1,11]]}")
+    استعلم(وسائط، "mixed-22"، "SELECT sign,COUNT(*),COUNT(DISTINCT kind) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY sign ORDER BY COUNT(DISTINCT complete) DESC,sign"، "{^columns^:[^sign^,^count^,^count^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[^+^,4,4],[^-^,1,1]]}")
+    استعلم(وسائط، "mixed-23"، "SELECT sign,COUNT(*),COUNT(DISTINCT kind) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY sign ORDER BY COUNT(*) DESC,sign"، "{^columns^:[^sign^,^count^,^count^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[^+^,4,4],[^-^,1,1]]}")
+    استعلم(وسائط، "mixed-24"، "SELECT sign,COUNT(*),COUNT(DISTINCT kind),SUM(event_id),MIN(event_id),MAX(event_id),AVG(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY sign HAVING AVG(event_id)>=9 ORDER BY MIN(event_id) DESC,sign"، "{^columns^:[^sign^,^count^,^count^,^sum_event_id^,^min_event_id^,^max_event_id^,^avg_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[^-^,1,1,11,11,11,^11.0000000000000000^]]}")
+    استعلم(وسائط، "mixed-25"، "SELECT COUNT(*),COUNT(DISTINCT kind),COUNT(DISTINCT sign),SUM(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 HAVING COUNT(DISTINCT complete)>1"، "{^columns^:[^count^,^count^,^count^,^sum_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[5,4,2,45]]}")
+    استعلم(وسائط، "mixed-26"، "SELECT COUNT(*),COUNT(DISTINCT kind),SUM(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 AND event_id<0 HAVING COUNT(DISTINCT kind)=0"، "{^columns^:[^count^,^count^,^sum_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[0,0,null]]}")
+    استعلم(وسائط، "mixed-27"، "SELECT COUNT(*),COUNT(DISTINCT kind),SUM(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 AND event_id<0 HAVING SUM(event_id)>0"، "{^columns^:[^count^,^count^,^sum_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[]}")
+    استعلم(وسائط، "mixed-28"، "SELECT sign,COUNT(*),COUNT(DISTINCT sign),SUM(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 AND event_id<0 GROUP BY sign"، "{^columns^:[^sign^,^count^,^count^,^sum_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[]}")
+    استعلم(وسائط، "mixed-29"، "SELECT sign,COUNT(*),COUNT(DISTINCT kind),SUM(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY sign ORDER BY sign LIMIT 0"، "{^columns^:[^sign^,^count^,^count^,^sum_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[]}")
+    استعلم(وسائط، "mixed-30"، "SELECT sign,COUNT(*),COUNT(DISTINCT kind),SUM(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY sign ORDER BY sign LIMIT 1 OFFSET 10"، "{^columns^:[^sign^,^count^,^count^,^sum_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[]}")
+    استعلم(وسائط، "mixed-31"، "SELECT COUNT(*),COUNT(DISTINCT complete),SUM(event_id),MIN(event_id),MAX(event_id),AVG(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 AND complete=false"، "{^columns^:[^count^,^count^,^sum_event_id^,^min_event_id^,^max_event_id^,^avg_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[1,1,8,8,8,^8.0000000000000000^]]}")
+    استعلم(وسائط، "mixed-32"، "SELECT COUNT(*),COUNT(DISTINCT kind),SUM(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 AND kind='O'"، "{^columns^:[^count^,^count^,^sum_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[2,1,18]]}")
+    استعلم(وسائط، "mixed-33"، "SELECT COUNT(*),COUNT(DISTINCT kind),SUM(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 AND event_id>=8 AND event_id<=10"، "{^columns^:[^count^,^count^,^sum_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[3,3,27]]}")
+    استعلم(وسائط، "mixed-34"، "SELECT COUNT(*),COUNT(DISTINCT kind),SUM(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 HAVING COUNT(DISTINCT sign)=2 AND COUNT(*)>2"، "{^columns^:[^count^,^count^,^sum_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[5,4,45]]}")
+    استعلم(وسائط، "mixed-35"، "SELECT sign,COUNT(*),COUNT(DISTINCT kind),SUM(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY sign ORDER BY SUM(event_id) DESC,sign"، "{^columns^:[^sign^,^count^,^count^,^sum_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[^+^,4,4,34],[^-^,1,1,11]]}")
+    استعلم(وسائط، "mixed-36"، "SELECT sign,COUNT(*),COUNT(DISTINCT kind),SUM(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY sign HAVING COUNT(DISTINCT complete)>0 ORDER BY COUNT(DISTINCT sign) DESC,sign"، "{^columns^:[^sign^,^count^,^count^,^sum_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[^+^,4,4,34],[^-^,1,1,11]]}")
+    استعلم(وسائط، "mixed-37"، "SELECT COUNT(DISTINCT kind),COUNT(DISTINCT sign),COUNT(DISTINCT complete) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4"، "{^columns^:[^count^,^count^,^count^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[[4,2,2]]}")
+    استعلم(وسائط، "mixed-38"، "SELECT COUNT(*),COUNT(DISTINCT kind),SUM(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 LIMIT 1 OFFSET 1"، "{^columns^:[^count^,^count^,^sum_event_id^],^head^:^95f60481d247c4b02a34238dcad7cd5823d4d0c54570177b777432b0f78e79c5^,^rows^:[]}")
+    استعلم(وسائط، "reject-0"، "SELECT COUNT(DISTINCT event_id),COUNT(*) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4"، 0)
+    استعلم(وسائط، "reject-1"، "SELECT COUNT(DISTINCT source),SUM(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4"، 0)
+    استعلم(وسائط، "reject-2"، "SELECT COUNT(DISTINCT kind,sign) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4"، 0)
+    استعلم(وسائط، "reject-3"، "SELECT COUNT(DISTINCT *) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4"، 0)
+    استعلم(وسائط، "reject-4"، "SELECT event_id,COUNT(DISTINCT kind),SUM(event_id) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY sign"، 0)
+    استعلم(وسائط، "reject-5"، "SELECT kind,COUNT(*),COUNT(DISTINCT sign) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4"، 0)
+    استعلم(وسائط، "reject-6"، "SELECT COUNT(DISTINCT kind),COUNT(*) FROM decisions WHERE subject='x' AND generation=1"، 0)
+    استعلم(وسائط، "reject-7"، "SELECT DISTINCT COUNT(DISTINCT kind),COUNT(*) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4"، 0)
+    استعلم(وسائط، "reject-8"، "SELECT sign,COUNT(DISTINCT kind),COUNT(*) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY sign,sign"، 0)
+    استعلم(وسائط، "reject-9"، "SELECT sign,COUNT(DISTINCT kind),COUNT(*) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY sign ORDER BY COUNT(DISTINCT kind),COUNT(DISTINCT kind)"، 0)
+    استعلم(وسائط، "reject-10"، "SELECT sign,COUNT(DISTINCT kind),COUNT(*) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 GROUP BY sign HAVING COUNT(DISTINCT source)>0"، 0)
+    استعلم(وسائط، "reject-11"، "SELECT COUNT(DISTINCT kind),COUNT(*) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 UNION SELECT event_id FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4"، 0)
+    استعلم(وسائط، "reject-12"، "SELECT COUNT(DISTINCT kind),COUNT(*) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4; SELECT event_id FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4"، 0)
+    استعلم(وسائط، "reject-13"، "SELECT COUNT(DISTINCT kind),COUNT(*) FROM proof_events WHERE subject='اختبار-نتيجة' AND generation=4 ORDER BY COUNT(DISTINCT kind)"، 0)
+    اجعل تقرير = "PASS mixed aggregates: 39 accept, 14 reject"
+    اكتب(1، تقرير، حجم(تقرير))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
