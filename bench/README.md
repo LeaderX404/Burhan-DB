@@ -38,16 +38,16 @@ The harness includes indexed reads in its byte-for-byte gate. It times eight sep
 
 Build the [native test runner](../tests/README.md) before running this check. The same historical data is available from the [native fixture generator](ترتيب/README.md).
 
-[أرقام المقارنة على فرع الترحيل وعيناتها الخام](results/NATIVE-COMPARISON.md).
+[أرقام المقارنة على فرع الترحيل وعيناتها الخام](results/NATIVE-COMPARISON.فقرة).
 
 ## Native batch executor
 
-`قياس_أصلي.burhan` compiles with the Burhan native core, not the application seed alone. It reads the same trusted `BURHAN-PROOF-TILE/1` file, binds it byte-for-byte to the supplied snapshot, checks the axes, and returns a complete receipt batch. It emits no partial stdout if a late request fails. This is **a specialized proof projection**, not a general query executor. The native path caps the proof tile at 600,000 bytes, the request file at 1,048,575 bytes and 10,000 requests, and the output at 4 MiB. It assumes trusted index files; format checks are not cryptographic authentication of stored proof cells.
+`قياس_أصلي.برهان` compiles with the Burhan native core, not the application seed alone. It reads the same trusted `BURHAN-PROOF-TILE/1` file, binds it byte-for-byte to the supplied snapshot, checks the axes, and returns a complete receipt batch. It emits no partial stdout if a late request fails. This is **a specialized proof projection**, not a general query executor. The native path caps the proof tile at 600,000 bytes, the request file at 1,048,575 bytes and 10,000 requests, and the output at 4 MiB. It assumes trusted index files; format checks are not cryptographic authentication of stored proof cells.
 
 After [building the native core and test runner](../tests/README.md), from the repository root:
 
 ```text
-/tmp/bdb-test-core < قياس_أصلي.burhan > /tmp/bdb-native-index.hex
+/tmp/bdb-test-core < قياس_أصلي.برهان > /tmp/bdb-native-index.hex
 /tmp/bdb-test-packer /tmp/bdb-native-index.hex /tmp/bdb-native-index
 /tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-index-native-test فهرس /tmp/bdb-native-index
 taskset -c 2 /tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-native-pg-repeat قياس /usr/lib/postgresql/17/bin /usr/share/postgresql/17 repeat 2000 8 /tmp/bdb-native-repeat.json - /tmp/bdb-native-index
@@ -56,33 +56,33 @@ taskset -c 2 /tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-native-pg-unique ق�
 
 The penultimate argument is the optional directory for relocated PostgreSQL libraries, or `-` to leave it unset. With a native executor as the last argument, the runner times **both** the original and native index paths and checks that both match direct evaluation and the PostgreSQL receipts. Index construction remains a separate recorded cost.
 
-[نتائج قارئ البلاطة الأصلي ونشر اللقطات](results/NATIVE-PROOF-SPEED.md).
+[نتائج قارئ البلاطة الأصلي ونشر اللقطات](results/NATIVE-PROOF-SPEED.فقرة).
 
 ## مقارنة حية متعددة القراء
 
-[PostgreSQL 17.12 مع 1 و4 و16 قارئًا](../docs/مقارنة-حية-للقراءة.md): 10752 جوابًا كاملًا متطابقًا على 256 و8192 حدثًا؛ الخادم الحقيقي يتقدم في الحمل المتوازي.
+[PostgreSQL 17.12 مع 1 و4 و16 قارئًا](../docs/مقارنة-حية-للقراءة.فقرة): 10752 جوابًا كاملًا متطابقًا على 256 و8192 حدثًا؛ الخادم الحقيقي يتقدم في الحمل المتوازي.
 
 ## P4 — دفتر الطلبات المبرهن
-[قياس الطلب والدفع المحلي](../docs/دفتر-طلبات-P4.md): 32 إيصالًا و254 برهانًا مطابقًا مع PostgreSQL 17.12؛ المجموعة الرباعية أبطأ من الفردية في WAL8، لا نتيجة TPC-C أو عتاد إنتاجي.
+[قياس الطلب والدفع المحلي](../docs/دفتر-طلبات-P4.فقرة): 32 إيصالًا و254 برهانًا مطابقًا مع PostgreSQL 17.12؛ المجموعة الرباعية أبطأ من الفردية في WAL8، لا نتيجة TPC-C أو عتاد إنتاجي.
 
-[تحويل وإلحاق الدلاء بنافذة ثابتة](../docs/تحويل-دلو-متدفق-WAL8-P4.md): تطابق بايتي وستة قطوع، اختبار تحويل مباشر لـ 10,332,766 بايت من صفوف اصطناعية.
+[تحويل وإلحاق الدلاء بنافذة ثابتة](../docs/تحويل-دلو-متدفق-WAL8-P4.فقرة): تطابق بايتي وستة قطوع، اختبار تحويل مباشر لـ 10,332,766 بايت من صفوف اصطناعية.
 
-[الدلو الخام المبرهن المتدفق](../docs/دلو-خام-بث-WAL8-P4.md): قراءة ونسخ واستعادة متطابقة لـ 24,576 مشاهدة في تمثيل خام بديل لدفتر مختبري.
+[الدلو الخام المبرهن المتدفق](../docs/دلو-خام-بث-WAL8-P4.فقرة): قراءة ونسخ واستعادة متطابقة لـ 24,576 مشاهدة في تمثيل خام بديل لدفتر مختبري.
 
-[تأهيل استعادة انتقال النصاب بأربع عقد](../docs/عضوية-نصاب-WAL8-P2.md): رؤوس وإيصالات وبراهين وإيقاف متطابق بعد إعادة التشغيل؛ لا ادعاء باجتياز الانتقال المتصل الأول.
+[تأهيل استعادة انتقال النصاب بأربع عقد](../docs/عضوية-نصاب-WAL8-P2.فقرة): رؤوس وإيصالات وبراهين وإيقاف متطابق بعد إعادة التشغيل؛ لا ادعاء باجتياز الانتقال المتصل الأول.
 
-[كتابة الدلو الخام الكبير](../docs/كتابة-دلو-خام-WAL8-P4.md): تحويل 4,750,878 بايتًا وإضافة قيد فعلي، إعادة الإيصال والتدقيق والبرهان مطابقون، ثلاثة قطوع SIGKILL.
+[كتابة الدلو الخام الكبير](../docs/كتابة-دلو-خام-WAL8-P4.فقرة): تحويل 4,750,878 بايتًا وإضافة قيد فعلي، إعادة الإيصال والتدقيق والبرهان مطابقون، ثلاثة قطوع SIGKILL.
 
-[استيراد أولي متدفق](../docs/استيراد-دلو-خام-WAL8-P4.md): 1,141 ورقة، تدقيق WAL6/7/8، أربعة قطوع وكتابة فعلية بعد الاستيراد.
+[استيراد أولي متدفق](../docs/استيراد-دلو-خام-WAL8-P4.فقرة): 1,141 ورقة، تدقيق WAL6/7/8، أربعة قطوع وكتابة فعلية بعد الاستيراد.
 
-[تحويل دلو متعدد الدفعات](../docs/تحويل-دلو-متعدد-الدفعات-WAL8-P4.md): 582 صفحة، 586 ورقة (512 + 74)، تحقق بايتي وأربع قطوع؛ [النتائج](results/wal8-stream-multi-bucket.json).
+[تحويل دلو متعدد الدفعات](../docs/تحويل-دلو-متعدد-الدفعات-WAL8-P4.فقرة): 582 صفحة، 586 ورقة (512 + 74)، تحقق بايتي وأربع قطوع؛ [النتائج](results/wal8-stream-multi-bucket.json).
 
-[تدفق دلو T الخام](../docs/تدفق-دلو-معاملات-T-WAL8-P4.md): 4,866,510 بايت، 87 صفحة، تحقق إيصالات وتفرّد و3 قطوع؛ [النتائج](results/wal8-stream-raw-t.json).
+[تدفق دلو T الخام](../docs/تدفق-دلو-معاملات-T-WAL8-P4.فقرة): 4,866,510 بايت، 87 صفحة، تحقق إيصالات وتفرّد و3 قطوع؛ [النتائج](results/wal8-stream-raw-t.json).
 
-[إقرار النقل لعضو مستبعد](../docs/لحاق-المستبعد-WAL8-P2.md): تطابقت الرؤوس والإيصالات والبراهين الأربع بعد تصحيح خانة اللحاق.
+[إقرار النقل لعضو مستبعد](../docs/لحاق-المستبعد-WAL8-P2.فقرة): تطابقت الرؤوس والإيصالات والبراهين الأربع بعد تصحيح خانة اللحاق.
 
-[الاستطلاع الموقع قبل الانتخاب](../docs/استطلاع-WAL8-P2.md): تطابق أربع عقد في المدة الأولى، مع تحقق النصابين محليًا وحصيلة الشبكة والإغلاق في [النتائج](results/wal8-prevote.json).
+[الاستطلاع الموقع قبل الانتخاب](../docs/استطلاع-WAL8-P2.فقرة): تطابق أربع عقد في المدة الأولى، مع تحقق النصابين محليًا وحصيلة الشبكة والإغلاق في [النتائج](results/wal8-prevote.json).
 
-[واجهة PostgreSQL المحلية](../docs/واجهة-PostgreSQL-محلية-P3.md): جلسات psql 17.12 حقيقية في ضيف معزول، مع اختبار التأطير والرفض وتنظيف المراحل؛ [البسيط](results/wal8-postgresql-wire.json) و[الممتد ذو المعلمات](results/wal8-postgresql-wire-extended.json) و[العبارات المسماة](results/wal8-postgresql-wire-prepared.json) و[وصف العبارات](results/wal8-postgresql-wire-describe.json) و[الصيغ الثنائية](results/wal8-postgresql-wire-binary.json) و[البوابات المتعددة](results/wal8-postgresql-wire-portals.json) و[الإرسال المتدرج](results/wal8-postgresql-wire-suspension.json) و[عميل pgbench المستقل](results/wal8-postgresql-wire-pgbench.json).
+[واجهة PostgreSQL المحلية](../docs/واجهة-PostgreSQL-محلية-P3.فقرة): جلسات psql 17.12 حقيقية في ضيف معزول، مع اختبار التأطير والرفض وتنظيف المراحل؛ [البسيط](results/wal8-postgresql-wire.json) و[الممتد ذو المعلمات](results/wal8-postgresql-wire-extended.json) و[العبارات المسماة](results/wal8-postgresql-wire-prepared.json) و[وصف العبارات](results/wal8-postgresql-wire-describe.json) و[الصيغ الثنائية](results/wal8-postgresql-wire-binary.json) و[البوابات المتعددة](results/wal8-postgresql-wire-portals.json) و[الإرسال المتدرج](results/wal8-postgresql-wire-suspension.json) و[عميل pgbench المستقل](results/wal8-postgresql-wire-pgbench.json).
 
-[HTTP المحلي للقراءة](../docs/واجهة-HTTP-محلية-P3.md): curl8.14.1 وعميل برهان الأصلي في ضيف بلا NIC. [النتائج](results/wal8-http-local.json) و[استرجاع البرهان](results/wal8-http-proof.json).
+[HTTP المحلي للقراءة](../docs/واجهة-HTTP-محلية-P3.فقرة): curl8.14.1 وعميل برهان الأصلي في ضيف بلا NIC. [النتائج](results/wal8-http-local.json) و[استرجاع البرهان](results/wal8-http-proof.json).
