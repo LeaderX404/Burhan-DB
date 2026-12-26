@@ -1,0 +1,99 @@
+# يلحق بعملاء الواجهة والكتالوج والاكتشاف والتفصيل.
+دالة وصف_مخطط_قياسي(مقبس، أمر، صيغة)
+    أكد(إطار_رد(مقبس) == 84، "غياب وصف المخطط القياسي.")
+    اجعل عدد = 1
+    إن أمر == 12
+        اجعل عدد = 2
+    نهاية
+    أكد(بايت(795100006) == عدد، "عدد أعمدة المخطط مختلف.")
+    اجعل أ = 795100007
+    إن أمر != 11
+        اجعل أ = حقل_كتالوج(أ، "schema_name"، 25، 65535، صيغة)
+    نهاية
+    إن أمر != 10
+        اجعل أ = حقل_كتالوج(أ، "schema_owner"، 25، 65535، صيغة)
+    نهاية
+    أكد(أ == 795100005 + كلمة(788540000)، "بقايا وصف المخطط.")
+نهاية
+
+دالة صف_مخطط_قياسي(مقبس، أمر)
+    أكد(إطار_رد(مقبس) == 68، "غياب صف المخطط القياسي.")
+    اجعل أ = 795100007
+    إن أمر != 11
+        اجعل أ = طابق_قيمة_كتالوج(أ، "public")
+    نهاية
+    إن أمر != 10
+        اجعل أ = طابق_قيمة_كتالوج(أ، "burhan")
+    نهاية
+    أكد(أ == 795100005 + كلمة(788540000)، "بقايا صف المخطط.")
+نهاية
+
+دالة تحقق_مخطط_قياسي(مقبس، نصه، أمر، موجود)
+    استعلام_كشف(مقبس، نصه، 0)
+    وصف_مخطط_قياسي(مقبس، أمر، 0)
+    إن موجود
+        صف_مخطط_قياسي(مقبس، أمر)
+    نهاية
+    اكتمال_تفصيل(مقبس)
+نهاية
+
+دالة مدخل(وسائط)
+    أكد(كلمة(وسائط) == 2، "يلزم مسار المقبس.")
+    اجعل مقبس = اتصل(كلمة(وسائط + 8))
+    بدء_كتالوج(مقبس)
+    جاهزية(مقبس)
+    تحقق_مخطط_قياسي(مقبس، "SELECT schema_name FROM information_schema.schemata ORDER BY schema_name"، 10، 1)
+    تحقق_مخطط_قياسي(مقبس، "SELECT schema_name, schema_owner FROM information_schema.schemata"، 12، 1)
+    تحقق_مخطط_قياسي(مقبس، "select schema_owner from information_schema.schemata where schema_name = 'public'"، 11، 1)
+    تحقق_مخطط_قياسي(مقبس، "SELECT schema_name FROM information_schema.schemata WHERE schema_name = 'missing'"، 10، 0)
+    تحقق_مخطط_قياسي(مقبس، "SELECT schema_name, schema_owner FROM information_schema.schemata WHERE schema_owner = 'burhan' ORDER BY schema_name"، 12، 1)
+    تحقق_مخطط_قياسي(مقبس، "SELECT schema_name FROM information_schema.schemata WHERE schema_name = 'PUBLIC'"، 10، 0)
+    تحقق_مخطط_قياسي(مقبس، "SELECT schema_name FROM information_schema.schemata WHERE schema_owner = 'not_owner'"، 10، 0)
+    تحقق_مخطط_قياسي(مقبس، "SELECT schema_owner FROM information_schema.schemata ORDER BY schema_owner;"، 11، 1)
+    تحقق_مخطط_قياسي(مقبس، "SELECT schema_name, schema_owner FROM information_schema.schemata WHERE schema_name = ''"، 12، 0)
+    تحقق_مخطط_قياسي(مقبس، "SELECT SCHEMA_NAME FROM INFORMATION_SCHEMA.SCHEMATA;"، 10، 1)
+    استعلام_كشف(مقبس، "SELECT * FROM information_schema.schemata"، 0)
+    أكد(إطار_رد(مقبس) == 69 و إطار_رد(مقبس) == 90، "قبول طلب غير مدعوم.")
+    استعلام_كشف(مقبس، "SELECT schema_name FROM information_schema.schemata WHERE schema_name = 'public' OR schema_name = 'missing'"، 0)
+    أكد(إطار_رد(مقبس) == 69 و إطار_رد(مقبس) == 90، "قبول طلب غير مدعوم.")
+    استعلام_كشف(مقبس، "SELECT schema_name FROM information_schema.schemata WHERE schema_name = 'public'; SELECT 1"، 0)
+    أكد(إطار_رد(مقبس) == 69 و إطار_رد(مقبس) == 90، "قبول طلب غير مدعوم.")
+    استعلام_كشف(مقبس، "SELECT schema_name FROM information_schema.schemata WHERE schema_name LIKE 'pub'"، 0)
+    أكد(إطار_رد(مقبس) == 69 و إطار_رد(مقبس) == 90، "قبول طلب غير مدعوم.")
+    استعلام_كشف(مقبس، "SELECT schema_owner FROM information_schema.schemata ORDER BY schema_name DESC"، 0)
+    أكد(إطار_رد(مقبس) == 69 و إطار_رد(مقبس) == 90، "قبول طلب غير مدعوم.")
+    استعلام_كشف(مقبس، "SELECT schema_name FROM information_schema.schemata WHERE schema_name = $1"، 0)
+    أكد(إطار_رد(مقبس) == 69 و إطار_رد(مقبس) == 90، "قبول طلب غير مدعوم.")
+
+    Parse_اسم(مقبس، "cols"، "SELECT schema_name, schema_owner FROM information_schema.schemata WHERE schema_name = $1 ORDER BY schema_name")
+    أكد(إطار_رد(مقبس) == 49، "Parse المخطط مرفوض.")
+    ضع_بايت(795000005، 83)
+    انسخ(795000006، "cols"، 5)
+    أرسل_إطار(مقبس، 68، 6)
+    أكد(إطار_رد(مقبس) == 116 و كلمة(788540000) == 6 و بايت(795100006) == 1 و فك(795100007) == 25، "وصف معلمة المخطط مختلف.")
+    وصف_مخطط_قياسي(مقبس، 12، 0)
+    ربط_كتالوج(مقبس، "match"، "public"، 1)
+    ربط_كتالوج(مقبس، "missing"، "missing"، 0)
+    ضع_بايت(795000005، 80)
+    انسخ(795000006، "match"، 6)
+    أرسل_إطار(مقبس، 68، 7)
+    وصف_مخطط_قياسي(مقبس، 12، 1)
+    Execute_دفعة(مقبس، "missing"، 0)
+    أكد(إطار_رد(مقبس) == 67، "اسم مجهول أعاد صفًا.")
+    Execute_دفعة(مقبس، "match"، 0)
+    صف_مخطط_قياسي(مقبس، 12)
+    أكد(إطار_رد(مقبس) == 67، "إكمال المخطط مفقود.")
+    مزامنة(مقبس)
+    ربط_كتالوج(مقبس، "bad"، "public' OR 'a'='a"، 0)
+    Execute_دفعة(مقبس، "bad"، 0)
+    أكد(إطار_رد(مقبس) == 69، "حقن المخطط لم يرفض.")
+    مزامنة(مقبس)
+    تحقق_مخطط_قياسي(مقبس، "SELECT schema_name FROM information_schema.schemata"، 10، 1)
+    أرسل_إطار(مقبس، 88، 0)
+    توقع_إغلاق(مقبس)
+    اجعل رسالة = "PASS standard schemas (8 matching rows, 5 empty, 7 refusals, typed bound portals, recovery)"
+    نداء(1، 1، رسالة، حجم(رسالة))
+    ضع_بايت(788529660، 10)
+    نداء(1، 1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
