@@ -5,8 +5,13 @@ tests/fixtures/decision/*.json text eol=lf
 tests/fixtures/decision/*.ndjson text eol=lf
 # قفل مصادر حزمة القرار يثبت بايتات البناء حتى على Git مع autocrlf.
 *.burhan text eol=lf
+*.برهان text eol=lf linguist-language=Burhan linguist-detectable=true
 tools/package-sources.sha256 text eol=lf
 # إشعارات التوزيع تُغلّف ببايتاتها المثبتة.
 LICENSE text eol=lf
 LICENSING.md text eol=lf
 release-notices/** text eol=lf
+
+# امتدادات عربية مطابقة لمسودة امتداد؛ ملفات الترخيص والبيانات المثبتة تستثنى.
+*.فقرة text eol=lf
+*.نص text eol=lf
