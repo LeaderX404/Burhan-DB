@@ -1414,7 +1414,7 @@
 
 دالة إطار_RESP(مقبس)
     ضع(788555000، الآن() + 30)
-    إن كلمة(788555004) < كلمة(788555000)
+    إن ليس كلمة(788555020) و كلمة(788555004) < كلمة(788555000)
         ضع(788555000، كلمة(788555004))
     نهاية
     اجعل ح = لقطة_RESP(مقبس، 788555008، 1)
@@ -1542,7 +1542,7 @@
 
 دالة أجل_تفويض_RESP()
     ضع(788532020، الآن() + 120)
-    إن كلمة(788555004) < كلمة(788532020)
+    إن ليس كلمة(788555020) و كلمة(788555004) < كلمة(788532020)
         ضع(788532020، كلمة(788555004))
     نهاية
 نهاية
@@ -1717,7 +1717,10 @@
     امح_رمز_RESP()
     ضع(788555004، الآن() + 180)
     اجعل دور = 0
-    طالما دور < 32 و الآن() < كلمة(788555004)
+    طالما كلمة(788555020) أو (دور < 32 و الآن() < كلمة(788555004))
+        إن كلمة(788555020) و توقف_مستمر()
+            أرجع 0
+        نهاية
         اجعل عدد = إطار_RESP(مقبس)
         إن عدد == 0
             أرجع 0
@@ -1725,7 +1728,12 @@
         إن عدد < 0
             أرجع سطر_HTTP(مقبس، "-ERR invalid RESP frame")
         نهاية
-        اجعل دور = دور + 1
+        إن كلمة(788555020) و توقف_مستمر()
+            أرجع 0
+        نهاية
+        إن ليس كلمة(788555020)
+            اجعل دور = دور + 1
+        نهاية
         اجعل نجح = 0
         إن أمر_RESP("ping") و عدد == 1
             اجعل نجح = سطر_HTTP(مقبس، "+PONG")
@@ -1757,7 +1765,7 @@
 
 دالة مدخل(وسائط)
     إن كلمة(وسائط) != 12 و كلمة(وسائط) != 13 و كلمة(وسائط) != 14 و كلمة(وسائط) != 17 و كلمة(وسائط) != 21 و كلمة(وسائط) != 23
-        فشل("خادم HTTP /دليل-خاص /SQL /index /source /objects /tree /radix head /bucket /validator عدد-اتصالات|مستمر [/proof-validator [resp2 | http-authorized | resp2-authorized gateway-key pin audience | http-authorized-policy | resp2-authorized-policy gateway-key pin audience /policy /policy.sig epoch digest | http-authorized-policy-durable | resp2-authorized-policy-durable gateway-key pin audience /policy /policy.sig epoch digest /checkpoint-tool /checkpoint-dir]]")
+        فشل("خادم HTTP /دليل-خاص /SQL /index /source /objects /tree /radix head /bucket /validator عدد-اتصالات|مستمر|مستمر-جلسات [/proof-validator [resp2 | http-authorized | resp2-authorized gateway-key pin audience | http-authorized-policy | resp2-authorized-policy gateway-key pin audience /policy /policy.sig epoch digest | http-authorized-policy-durable | resp2-authorized-policy-durable gateway-key pin audience /policy /policy.sig epoch digest /checkpoint-tool /checkpoint-dir]]")
     نهاية
     اجعل RESP = كلمة(وسائط) == 14
     ضع(788532024، 0)
@@ -1844,6 +1852,12 @@
     اجعل حد = 0
     إن اسم(عدد، "مستمر")
         ضع(788530936، 1)
+    وإلا إن اسم(عدد، "مستمر-جلسات")
+        إن ليس RESP
+            فشل("الجلسات المستمرة مخصصة لناقل RESP2.")
+        نهاية
+        ضع(788530936، 1)
+        ضع(788555020، 1)
     وإلا
         اجعل ف = 0
         طالما بايت(عدد + ف) != 0
