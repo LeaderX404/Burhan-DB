@@ -1,0 +1,99 @@
+{
+  "scope": "local unsigned Unix-socket PostgreSQL CancelRequest for active worker, no public TCP or writer",
+  "base_commit": "a7c3450d9512f21cb220454968f45b9cf3a571da",
+  "server": {
+    "source_sha256": "50bc8228e2fef5267f3d0af6e8aa8deb09b6718473ad9e3685c245ded265f685",
+    "elf_sha256": "2ec327a49c0dfb4ee1cfdb187902684079cce41b8bdd16ccfb19f0af00dcc914",
+    "code_bytes": 84223
+  },
+  "native_tests": {
+    "source_sha256": "bd6a07a07bd7f987ef2c8093d6bf485dd3932be43ae6f89c0486f81b962d59ef",
+    "elf_sha256": "72302c5ba4feeb43a9941603ba9b302e85d8f4fbbd7ee18ee196300a420cd6e9",
+    "delay_worker_source_sha256": "a0dc664aba7aab91f7fb38b1f05a7da144a2e39ce906343926274e7d679c0ba0",
+    "delay_worker_elf_sha256": "7f68cef309d567303d2fb7f3b5a395f9e00dfebce2cf24250ec39c98a9aeba84",
+    "asserts": [
+      "BackendKeyData issued after successful unsigned startup",
+      "wrong key and wrong PID refused without affecting current result",
+      "fragmented correctly authenticated cancellation: no row or command before SQLSTATE 57014",
+      "simple and extended canceled read enters E, rollback and commit failed transaction restores I",
+      "idle cancellation cannot reach next request",
+      "previous session key cannot affect next connection",
+      "normal deferred connection receives intact startup and data",
+      "new key in new session",
+      "query restored after cancel"
+    ],
+    "guest_log_sha256": "a379af9c7a065b15f14eaea703d2c17f121f0ea22269e3d6cebff66c18a1bf55",
+    "markers": [
+      "NATIVE_CANCEL_PASS",
+      "REAL_LIBPQ_CANCEL_PASS",
+      "REAL_LIBPQ_RECOVERY",
+      "CANCEL_DELAY_WORKERS_NOT_LIVE=",
+      "EXISTING_NATIVE_WIRE_PASS",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ],
+    "logged_delay_worker_pids_no_longer_live": 8,
+    "native_regression_pass_lines": [
+      "PASS cancel wrong key/PID, fragmented simple and extended 57014, aborted transaction, idle/cross-session stale denial, queued connection",
+      "PASS extended transaction Parse/Bind/Describe/Execute, NoData, 22 resumed rows, abort and prepared recovery",
+      "PASS comment-only ping and strict non-empty rejection",
+      "PASS PostgreSQL extended native bind, injection, Sync recovery",
+      "PASS statement metadata, explicit OIDs and cached portal equivalence",
+      "PASS binary text int4 int8 bool, mixed result formats, safe recovery",
+      "PASS independent named portals, cached values, mixed formats, lifecycle",
+      "PASS 44 interleaved rows, exact boundary, empty, close and Sync suspension",
+      "PASS eight named statements, reuse, duplicate and capacity rejection",
+      "PASS named statement and live portal session isolation",
+      "PASS PostgreSQL wire malformed frames and recovery"
+    ]
+  },
+  "real_psql_libpq": {
+    "version": "17.12",
+    "cancel_request_sent": true,
+    "canceled_without_output": true,
+    "recovered_count_22": true,
+    "pinned_head_sha256": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0"
+  },
+  "signed_qemu_regression": {
+    "read": {
+      "sha256": "a4db65b4db2b46e91f2404b9bde7874eae8fed932a8a0b62f7ee6c03d454fbec",
+      "markers": [
+        "PINNED_PACKAGE_ACTIVATED",
+        "SIGNED_BATCH_FULL_PG_HTTP_PARITY",
+        "SIGNED_TRANSACTION_CONTROL_NO_BYPASS",
+        "SIGNED_EXTENDED_TRANSACTION_CONTROL_NO_BYPASS",
+        "SIGNED_BATCH_DENSE_MEMBERSHIP_PARITY",
+        "SIGNED_BATCH_BOUND_TEMPLATE_PARITY",
+        "SIGNED_BATCH_SUBJECT_AND_SEED_TAMPER_REFUSED",
+        "SIGNED_BATCH_GLOBAL_ABSENCE_DENIED",
+        "BATCH_SECOND_ACTUAL_ENGINE_ENTERED",
+        "SIGNED_BATCH_INFLIGHT_REVOCATION_NO_PARTIAL",
+        "GUEST_DONE"
+      ]
+    },
+    "search": {
+      "sha256": "567525f9f5bac27abaea726cdc14dcd5b1f933aef75e4646f5e5dd39f55b1ddc",
+      "markers": [
+        "PINNED_PACKAGE_ACTIVATED",
+        "SIGNED_FRONTIER_64BIT_PARITY",
+        "SIGNED_FRONTIER_NULL_AND_BOUNDED_PARITY",
+        "SIGNED_PROOF_FRONTIER_ZERO_SUCCESS",
+        "SIGNED_PROOF_FRONTIER_PERMUTATION_AND_DUPLICATE_REFUSAL",
+        "SIGNED_FRONTIER_COST_TAMPER_REFUSED",
+        "SIGNED_FRONTIER_GUIDE_BUDGET_TAMPER_REFUSED",
+        "SIGNED_PROOF_FRONTIER_BUDGET_TAMPER_REFUSED",
+        "SIGNED_PROOF_FRONTIER_TARGET_TAMPER_REFUSED",
+        "SIGNED_PROOF_FRONTIER_TEMPLATE_AND_BOUND_PARITY",
+        "SIGNED_PROOF_FRONTIER_TRANSPORT_REVOCATION",
+        "REACH_ACTUAL_ENGINE_ENTERED",
+        "SIGNED_PROOF_FRONTIER_MIXED_PARITY_AND_RIGHT_INFLIGHT_DENIAL",
+        "GUEST_DONE"
+      ]
+    }
+  },
+  "limits": [
+    "Only same UID local unsigned Unix socket, BackendKeyData 32-bit random key, PID matched, no arbitrary PID kill; signed sessions have no key or new cancellation authority.",
+    "Eight FIFO deferred connections, fragmented packet scanned while active; no promise of cancellation under saturation or uninterruptible I/O; cancellation of active worker not already delivered results.",
+    "No remote TCP, write, or production qualification."
+  ]
+}
