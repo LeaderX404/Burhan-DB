@@ -1,0 +1,302 @@
+# تأهيل أسماء العلاقات في وصف SQL الأصلي، ولا يفتح بيانات السجل.
+دالة خدمة_آلة(رمز)
+    أرجع 0
+نهاية
+
+دالة حجم(أ)
+    اجعل ن = 0
+    طالما بايت(أ + ن) != 0
+        اجعل ن = ن + 1
+    نهاية
+    أرجع ن
+نهاية
+
+دالة ماثل(أ، ب، ن)
+    اجعل ف = 0
+    طالما ف < ن
+        إن بايت(أ + ف) != بايت(ب + ف)
+            أرجع 0
+        نهاية
+        اجعل ف = ف + 1
+    نهاية
+    أرجع 1
+نهاية
+
+دالة اكتب(واصف، أ، ن)
+    طالما ن > 0
+        اجعل ح = نداء(1، واصف، أ، ن)
+        إن ح == -4
+            تابع
+        نهاية
+        إن ح <= 0
+            نداء(60، 2، 0، 0)
+        نهاية
+        اجعل أ = أ + ح
+        اجعل ن = ن - ح
+    نهاية
+نهاية
+
+دالة اشترط(شرط، نصه)
+    إن ليس شرط
+        اكتب(2، نصه، حجم(نصه))
+        ضع_بايت(788529660، 10)
+        اكتب(2، 788529660، 1)
+        نداء(60، 1، 0، 0)
+    نهاية
+نهاية
+
+دالة مسار(قاعدة، اسم، خرج)
+    اجعل ن = حجم(قاعدة)
+    اشترط(ن + حجم(اسم) < 1023، "مسار اختبار طويل.")
+    انسخ(خرج، قاعدة، ن)
+    ضع_بايت(خرج + ن، 47)
+    انسخ(خرج + ن + 1، اسم، حجم(اسم) + 1)
+نهاية
+
+دالة عينة(مسار، نصه)
+    اجعل واصف = نداء(2، مسار، 193، 384)
+    اشترط(واصف >= 0، "تعذر إنشاء طلب الاختبار.")
+    اجعل ف = 0
+    طالما ف < حجم(نصه)
+        اجعل ح = بايت(نصه + ف)
+        إن ح == 94
+            اجعل ح = 34
+        وإلا إن ح == 126
+            اجعل ح = 10
+        نهاية
+        ضع_بايت(789577728 + ف، ح)
+        اجعل ف = ف + 1
+    نهاية
+    اكتب(واصف، 789577728، ف)
+    نداء(3، واصف، 0، 0)
+نهاية
+
+دالة محتوى(مسار، خرج)
+    اجعل واصف = نداء(2، مسار، 0، 0)
+    اشترط(واصف >= 0، "تعذر فتح سجل اختبار المعاملات.")
+    اجعل ن = 0
+    طالما ن < 65536
+        اجعل ح = نداء(0، واصف، خرج + ن، 65536 - ن)
+        إن ح == -4
+            تابع
+        نهاية
+        اشترط(ح >= 0، "تعذرت قراءة سجل اختبار المعاملات.")
+        إن ح == 0
+            نداء(3، واصف، 0، 0)
+            أرجع ن
+        نهاية
+        اجعل ن = ن + ح
+    نهاية
+    اشترط(0، "سجل اختبار أكبر من الحد.")
+    أرجع 0
+نهاية
+
+دالة نفذ_أداة(برنامج، وسيط1، وسيط2، وسيط3، وسيط4، وسيط5، وسيط6، وسيط7، وسيط8، وسيط9، وسيط10، وسيط11، وسيط12، وسيط13، وسيط14، وسيط15، وسيط16)
+    ضع(788530176، برنامج)
+    ضع(788530184، وسيط1)
+    ضع(788530192، وسيط2)
+    ضع(788530200، وسيط3)
+    ضع(788530208، وسيط4)
+    ضع(788530216، وسيط5)
+    ضع(788530224، وسيط6)
+    ضع(788530232، وسيط7)
+    ضع(788530240، وسيط8)
+    ضع(788530248، وسيط9)
+    ضع(788530256، وسيط10)
+    ضع(788530264، وسيط11)
+    ضع(788530272، وسيط12)
+    ضع(788530280، وسيط13)
+    ضع(788530288، وسيط14)
+    ضع(788530296، وسيط15)
+    ضع(788530304، وسيط16)
+    ضع(788530312، 0)
+    اجعل ح = نداء(57، 0، 0، 0)
+    اشترط(ح >= 0، "فشل بدء أداة الشهادة.")
+    إن ح == 0
+        اجعل واصف = نداء(2، "reply"، 577، 384)
+        إن واصف < 0 أو نداء(33، واصف، 1، 0) < 0
+            نداء(60، 126، 0، 0)
+        نهاية
+        نداء(3، واصف، 0، 0)
+        نداء(59، برنامج، 788530176، 788529640)
+        نداء(60، 126، 0، 0)
+    نهاية
+    اجعل ع = -4
+    طالما ع == -4
+        اجعل ع = نداء_أربعة(61، ح، 788529632، 0، 0)
+    نهاية
+    اشترط(ع == ح، "تعذر انتظار أداة الشهادة.")
+    أرجع كلمة(788529632)
+نهاية
+
+
+
+
+دالة اختبر_وصف_مؤهل(برنامج، طلب، متوقع)
+    نداء(87، "query.sql"، 0، 0)
+    عينة("query.sql"، طلب)
+    اجعل ح = نفذ_أداة(برنامج، "--describe"، 788540000، "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"، ""، 0، 0، 0، 0، 0، 0، 0، 0، 0، 0، 0، 0)
+    اجعل ن = محتوى("reply"، 790000000)
+    إن متوقع == 0
+        اشترط(ح != 0 و ن == 0، "وصف علاقة غير صالحة أعاد نتيجة.")
+    وإلا
+        اشترط(ح == 0، "وصف علاقة مؤهلة صالحة رُفض.")
+        اجعل ف = 0
+        طالما ف < حجم(متوقع)
+            اجعل ج = بايت(متوقع + ف)
+            إن ج == 94
+                اجعل ج = 34
+            نهاية
+            اشترط(بايت(790000000 + ف) == ج، "وصف علاقة مؤهلة مختلف.")
+            اجعل ف = ف + 1
+        نهاية
+        اشترط(ن == ف + 1 و بايت(790000000 + ف) == 10، "وصف SQL غير كامل.")
+    نهاية
+نهاية
+
+دالة مدخل(وسائط)
+    اشترط(كلمة(وسائط) == 3، "اختبار /sql /مختبر-خاص.")
+    اجعل برنامج = كلمة(وسائط + 8)
+    مسار(كلمة(وسائط + 12)، "query.sql"، 788540000)
+    اشترط(نداء(80، كلمة(وسائط + 12)، 0، 0) == 0، "تعذر دخول مختبر الوصف.")
+    اختبر_وصف_مؤهل(برنامج، "SELECT * FROM decisions WHERE subject='other' AND generation=23"، "{^columns^:[^subject^,^generation^,^event_version^,^state^,^confidence^,^proof^,^support^,^refute^,^conflicts^,^pending^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT * FROM public.decisions WHERE subject='other' AND generation=23"، "{^columns^:[^subject^,^generation^,^event_version^,^state^,^confidence^,^proof^,^support^,^refute^,^conflicts^,^pending^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT * FROM PUBLIC . DECISIONS WHERE subject='other' AND generation=23"، "{^columns^:[^subject^,^generation^,^event_version^,^state^,^confidence^,^proof^,^support^,^refute^,^conflicts^,^pending^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT * FROM ^public^.^decisions^ WHERE subject='other' AND generation=23"، "{^columns^:[^subject^,^generation^,^event_version^,^state^,^confidence^,^proof^,^support^,^refute^,^conflicts^,^pending^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT * FROM ^decisions^ WHERE subject='other' AND generation=23"، "{^columns^:[^subject^,^generation^,^event_version^,^state^,^confidence^,^proof^,^support^,^refute^,^conflicts^,^pending^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT * FROM private.decisions WHERE subject='other' AND generation=23"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT * FROM ^PUBLIC^.^decisions^ WHERE subject='other' AND generation=23"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT * FROM public.decisions.extra WHERE subject='other' AND generation=23"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT * FROM ^DECISIONS^ WHERE subject='other' AND generation=23"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT target_count,covered_count,is_cut,inclusion_minimal,essential_seeds,redundant_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut WHERE subject='اختبار-نتيجة' AND generation=8 AND cut_target='all' AND seed IN (7,11,15)"، "{^columns^:[^target_count^,^covered_count^,^is_cut^,^inclusion_minimal^,^essential_seeds^,^redundant_seeds^,^uncovered_roots^,^exclusive_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT target_count,covered_count,is_cut,inclusion_minimal,essential_seeds,redundant_seeds,uncovered_roots,exclusive_witnesses FROM public.proof_cut WHERE subject='اختبار-نتيجة' AND generation=8 AND cut_target='all' AND seed IN (7,11,15)"، "{^columns^:[^target_count^,^covered_count^,^is_cut^,^inclusion_minimal^,^essential_seeds^,^redundant_seeds^,^uncovered_roots^,^exclusive_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT target_count,covered_count,is_cut,inclusion_minimal,essential_seeds,redundant_seeds,uncovered_roots,exclusive_witnesses FROM PUBLIC . PROOF_CUT WHERE subject='اختبار-نتيجة' AND generation=8 AND cut_target='all' AND seed IN (7,11,15)"، "{^columns^:[^target_count^,^covered_count^,^is_cut^,^inclusion_minimal^,^essential_seeds^,^redundant_seeds^,^uncovered_roots^,^exclusive_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT target_count,covered_count,is_cut,inclusion_minimal,essential_seeds,redundant_seeds,uncovered_roots,exclusive_witnesses FROM ^public^.^proof_cut^ WHERE subject='اختبار-نتيجة' AND generation=8 AND cut_target='all' AND seed IN (7,11,15)"، "{^columns^:[^target_count^,^covered_count^,^is_cut^,^inclusion_minimal^,^essential_seeds^,^redundant_seeds^,^uncovered_roots^,^exclusive_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT target_count,covered_count,is_cut,inclusion_minimal,essential_seeds,redundant_seeds,uncovered_roots,exclusive_witnesses FROM ^proof_cut^ WHERE subject='اختبار-نتيجة' AND generation=8 AND cut_target='all' AND seed IN (7,11,15)"، "{^columns^:[^target_count^,^covered_count^,^is_cut^,^inclusion_minimal^,^essential_seeds^,^redundant_seeds^,^uncovered_roots^,^exclusive_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT target_count,covered_count,is_cut,inclusion_minimal,essential_seeds,redundant_seeds,uncovered_roots,exclusive_witnesses FROM private.proof_cut WHERE subject='اختبار-نتيجة' AND generation=8 AND cut_target='all' AND seed IN (7,11,15)"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT target_count,covered_count,is_cut,inclusion_minimal,essential_seeds,redundant_seeds,uncovered_roots,exclusive_witnesses FROM ^PUBLIC^.^proof_cut^ WHERE subject='اختبار-نتيجة' AND generation=8 AND cut_target='all' AND seed IN (7,11,15)"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT target_count,covered_count,is_cut,inclusion_minimal,essential_seeds,redundant_seeds,uncovered_roots,exclusive_witnesses FROM public.proof_cut.extra WHERE subject='اختبار-نتيجة' AND generation=8 AND cut_target='all' AND seed IN (7,11,15)"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT target_count,covered_count,is_cut,inclusion_minimal,essential_seeds,redundant_seeds,uncovered_roots,exclusive_witnesses FROM ^PROOF_CUT^ WHERE subject='اختبار-نتيجة' AND generation=8 AND cut_target='all' AND seed IN (7,11,15)"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,frontier_count,checks_used,status,frontier_complete,is_cut,lower_count,lower_cost,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs,uncovered_roots,frontier FROM proof_cut_frontier WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,1),(78,1),(79,10)) AND max_checks=0 AND max_guides=0"، "{^columns^:[^candidate_count^,^frontier_count^,^checks_used^,^status^,^frontier_complete^,^is_cut^,^lower_count^,^lower_cost^,^mandatory_count^,^mandatory_cost^,^guide_passes^,^lower_witnesses^,^lower_witness_costs^,^uncovered_roots^,^frontier^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,frontier_count,checks_used,status,frontier_complete,is_cut,lower_count,lower_cost,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs,uncovered_roots,frontier FROM public.proof_cut_frontier WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,1),(78,1),(79,10)) AND max_checks=0 AND max_guides=0"، "{^columns^:[^candidate_count^,^frontier_count^,^checks_used^,^status^,^frontier_complete^,^is_cut^,^lower_count^,^lower_cost^,^mandatory_count^,^mandatory_cost^,^guide_passes^,^lower_witnesses^,^lower_witness_costs^,^uncovered_roots^,^frontier^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,frontier_count,checks_used,status,frontier_complete,is_cut,lower_count,lower_cost,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs,uncovered_roots,frontier FROM PUBLIC . PROOF_CUT_FRONTIER WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,1),(78,1),(79,10)) AND max_checks=0 AND max_guides=0"، "{^columns^:[^candidate_count^,^frontier_count^,^checks_used^,^status^,^frontier_complete^,^is_cut^,^lower_count^,^lower_cost^,^mandatory_count^,^mandatory_cost^,^guide_passes^,^lower_witnesses^,^lower_witness_costs^,^uncovered_roots^,^frontier^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,frontier_count,checks_used,status,frontier_complete,is_cut,lower_count,lower_cost,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs,uncovered_roots,frontier FROM ^public^.^proof_cut_frontier^ WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,1),(78,1),(79,10)) AND max_checks=0 AND max_guides=0"، "{^columns^:[^candidate_count^,^frontier_count^,^checks_used^,^status^,^frontier_complete^,^is_cut^,^lower_count^,^lower_cost^,^mandatory_count^,^mandatory_cost^,^guide_passes^,^lower_witnesses^,^lower_witness_costs^,^uncovered_roots^,^frontier^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,frontier_count,checks_used,status,frontier_complete,is_cut,lower_count,lower_cost,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs,uncovered_roots,frontier FROM ^proof_cut_frontier^ WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,1),(78,1),(79,10)) AND max_checks=0 AND max_guides=0"، "{^columns^:[^candidate_count^,^frontier_count^,^checks_used^,^status^,^frontier_complete^,^is_cut^,^lower_count^,^lower_cost^,^mandatory_count^,^mandatory_cost^,^guide_passes^,^lower_witnesses^,^lower_witness_costs^,^uncovered_roots^,^frontier^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,frontier_count,checks_used,status,frontier_complete,is_cut,lower_count,lower_cost,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs,uncovered_roots,frontier FROM private.proof_cut_frontier WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,1),(78,1),(79,10)) AND max_checks=0 AND max_guides=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,frontier_count,checks_used,status,frontier_complete,is_cut,lower_count,lower_cost,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs,uncovered_roots,frontier FROM ^PUBLIC^.^proof_cut_frontier^ WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,1),(78,1),(79,10)) AND max_checks=0 AND max_guides=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,frontier_count,checks_used,status,frontier_complete,is_cut,lower_count,lower_cost,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs,uncovered_roots,frontier FROM public.proof_cut_frontier.extra WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,1),(78,1),(79,10)) AND max_checks=0 AND max_guides=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,frontier_count,checks_used,status,frontier_complete,is_cut,lower_count,lower_cost,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs,uncovered_roots,frontier FROM ^PROOF_CUT_FRONTIER^ WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,1),(78,1),(79,10)) AND max_checks=0 AND max_guides=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut_minimum WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0"، "{^columns^:[^candidate_count^,^best_count^,^lower_bound^,^upper_bound^,^checks_used^,^status^,^is_cut^,^optimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM public.proof_cut_minimum WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0"، "{^columns^:[^candidate_count^,^best_count^,^lower_bound^,^upper_bound^,^checks_used^,^status^,^is_cut^,^optimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM PUBLIC . PROOF_CUT_MINIMUM WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0"، "{^columns^:[^candidate_count^,^best_count^,^lower_bound^,^upper_bound^,^checks_used^,^status^,^is_cut^,^optimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM ^public^.^proof_cut_minimum^ WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0"، "{^columns^:[^candidate_count^,^best_count^,^lower_bound^,^upper_bound^,^checks_used^,^status^,^is_cut^,^optimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM ^proof_cut_minimum^ WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0"، "{^columns^:[^candidate_count^,^best_count^,^lower_bound^,^upper_bound^,^checks_used^,^status^,^is_cut^,^optimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM private.proof_cut_minimum WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM ^PUBLIC^.^proof_cut_minimum^ WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM public.proof_cut_minimum.extra WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM ^PROOF_CUT_MINIMUM^ WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,guide_passes,lower_witnesses FROM proof_cut_minimum_directed WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0 AND max_guides=0"، "{^columns^:[^candidate_count^,^best_count^,^lower_bound^,^upper_bound^,^checks_used^,^status^,^is_cut^,^optimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^,^mandatory_count^,^guide_passes^,^lower_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,guide_passes,lower_witnesses FROM public.proof_cut_minimum_directed WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0 AND max_guides=0"، "{^columns^:[^candidate_count^,^best_count^,^lower_bound^,^upper_bound^,^checks_used^,^status^,^is_cut^,^optimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^,^mandatory_count^,^guide_passes^,^lower_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,guide_passes,lower_witnesses FROM PUBLIC . PROOF_CUT_MINIMUM_DIRECTED WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0 AND max_guides=0"، "{^columns^:[^candidate_count^,^best_count^,^lower_bound^,^upper_bound^,^checks_used^,^status^,^is_cut^,^optimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^,^mandatory_count^,^guide_passes^,^lower_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,guide_passes,lower_witnesses FROM ^public^.^proof_cut_minimum_directed^ WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0 AND max_guides=0"، "{^columns^:[^candidate_count^,^best_count^,^lower_bound^,^upper_bound^,^checks_used^,^status^,^is_cut^,^optimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^,^mandatory_count^,^guide_passes^,^lower_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,guide_passes,lower_witnesses FROM ^proof_cut_minimum_directed^ WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0 AND max_guides=0"، "{^columns^:[^candidate_count^,^best_count^,^lower_bound^,^upper_bound^,^checks_used^,^status^,^is_cut^,^optimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^,^mandatory_count^,^guide_passes^,^lower_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,guide_passes,lower_witnesses FROM private.proof_cut_minimum_directed WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0 AND max_guides=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,guide_passes,lower_witnesses FROM ^PUBLIC^.^proof_cut_minimum_directed^ WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0 AND max_guides=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,guide_passes,lower_witnesses FROM public.proof_cut_minimum_directed.extra WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0 AND max_guides=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,guide_passes,lower_witnesses FROM ^PROOF_CUT_MINIMUM_DIRECTED^ WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0 AND max_guides=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,guide_passes,lower_witnesses FROM proof_cut_minimum_guided WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0 AND max_guides=0"، "{^columns^:[^candidate_count^,^best_count^,^lower_bound^,^upper_bound^,^checks_used^,^status^,^is_cut^,^optimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^,^mandatory_count^,^guide_passes^,^lower_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,guide_passes,lower_witnesses FROM public.proof_cut_minimum_guided WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0 AND max_guides=0"، "{^columns^:[^candidate_count^,^best_count^,^lower_bound^,^upper_bound^,^checks_used^,^status^,^is_cut^,^optimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^,^mandatory_count^,^guide_passes^,^lower_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,guide_passes,lower_witnesses FROM PUBLIC . PROOF_CUT_MINIMUM_GUIDED WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0 AND max_guides=0"، "{^columns^:[^candidate_count^,^best_count^,^lower_bound^,^upper_bound^,^checks_used^,^status^,^is_cut^,^optimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^,^mandatory_count^,^guide_passes^,^lower_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,guide_passes,lower_witnesses FROM ^public^.^proof_cut_minimum_guided^ WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0 AND max_guides=0"، "{^columns^:[^candidate_count^,^best_count^,^lower_bound^,^upper_bound^,^checks_used^,^status^,^is_cut^,^optimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^,^mandatory_count^,^guide_passes^,^lower_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,guide_passes,lower_witnesses FROM ^proof_cut_minimum_guided^ WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0 AND max_guides=0"، "{^columns^:[^candidate_count^,^best_count^,^lower_bound^,^upper_bound^,^checks_used^,^status^,^is_cut^,^optimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^,^mandatory_count^,^guide_passes^,^lower_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,guide_passes,lower_witnesses FROM private.proof_cut_minimum_guided WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0 AND max_guides=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,guide_passes,lower_witnesses FROM ^PUBLIC^.^proof_cut_minimum_guided^ WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0 AND max_guides=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,guide_passes,lower_witnesses FROM public.proof_cut_minimum_guided.extra WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0 AND max_guides=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,lower_bound,upper_bound,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,guide_passes,lower_witnesses FROM ^PROOF_CUT_MINIMUM_GUIDED^ WHERE subject='قطع-مثال' AND generation=11 AND cut_target='support' AND seed IN (77,78,79) AND max_checks=0 AND max_guides=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT initial_count,kept_count,checks_used,status,is_cut,inclusion_minimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM proof_cut_reduce WHERE subject='اختبار-نتيجة' AND generation=8 AND cut_target='all' AND seed IN (7,9,11,14,15,20,69,72) AND max_checks=0"، "{^columns^:[^initial_count^,^kept_count^,^checks_used^,^status^,^is_cut^,^inclusion_minimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT initial_count,kept_count,checks_used,status,is_cut,inclusion_minimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM public.proof_cut_reduce WHERE subject='اختبار-نتيجة' AND generation=8 AND cut_target='all' AND seed IN (7,9,11,14,15,20,69,72) AND max_checks=0"، "{^columns^:[^initial_count^,^kept_count^,^checks_used^,^status^,^is_cut^,^inclusion_minimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT initial_count,kept_count,checks_used,status,is_cut,inclusion_minimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM PUBLIC . PROOF_CUT_REDUCE WHERE subject='اختبار-نتيجة' AND generation=8 AND cut_target='all' AND seed IN (7,9,11,14,15,20,69,72) AND max_checks=0"، "{^columns^:[^initial_count^,^kept_count^,^checks_used^,^status^,^is_cut^,^inclusion_minimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT initial_count,kept_count,checks_used,status,is_cut,inclusion_minimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM ^public^.^proof_cut_reduce^ WHERE subject='اختبار-نتيجة' AND generation=8 AND cut_target='all' AND seed IN (7,9,11,14,15,20,69,72) AND max_checks=0"، "{^columns^:[^initial_count^,^kept_count^,^checks_used^,^status^,^is_cut^,^inclusion_minimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT initial_count,kept_count,checks_used,status,is_cut,inclusion_minimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM ^proof_cut_reduce^ WHERE subject='اختبار-نتيجة' AND generation=8 AND cut_target='all' AND seed IN (7,9,11,14,15,20,69,72) AND max_checks=0"، "{^columns^:[^initial_count^,^kept_count^,^checks_used^,^status^,^is_cut^,^inclusion_minimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT initial_count,kept_count,checks_used,status,is_cut,inclusion_minimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM private.proof_cut_reduce WHERE subject='اختبار-نتيجة' AND generation=8 AND cut_target='all' AND seed IN (7,9,11,14,15,20,69,72) AND max_checks=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT initial_count,kept_count,checks_used,status,is_cut,inclusion_minimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM ^PUBLIC^.^proof_cut_reduce^ WHERE subject='اختبار-نتيجة' AND generation=8 AND cut_target='all' AND seed IN (7,9,11,14,15,20,69,72) AND max_checks=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT initial_count,kept_count,checks_used,status,is_cut,inclusion_minimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM public.proof_cut_reduce.extra WHERE subject='اختبار-نتيجة' AND generation=8 AND cut_target='all' AND seed IN (7,9,11,14,15,20,69,72) AND max_checks=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT initial_count,kept_count,checks_used,status,is_cut,inclusion_minimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses FROM ^PROOF_CUT_REDUCE^ WHERE subject='اختبار-نتيجة' AND generation=8 AND cut_target='all' AND seed IN (7,9,11,14,15,20,69,72) AND max_checks=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,best_cost,lower_cost,upper_cost,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs FROM proof_cut_weighted WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,1),(78,1),(79,10)) AND max_checks=0 AND max_guides=0"، "{^columns^:[^candidate_count^,^best_count^,^best_cost^,^lower_cost^,^upper_cost^,^checks_used^,^status^,^is_cut^,^optimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^,^mandatory_count^,^mandatory_cost^,^guide_passes^,^lower_witnesses^,^lower_witness_costs^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,best_cost,lower_cost,upper_cost,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs FROM public.proof_cut_weighted WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,1),(78,1),(79,10)) AND max_checks=0 AND max_guides=0"، "{^columns^:[^candidate_count^,^best_count^,^best_cost^,^lower_cost^,^upper_cost^,^checks_used^,^status^,^is_cut^,^optimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^,^mandatory_count^,^mandatory_cost^,^guide_passes^,^lower_witnesses^,^lower_witness_costs^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,best_cost,lower_cost,upper_cost,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs FROM PUBLIC . PROOF_CUT_WEIGHTED WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,1),(78,1),(79,10)) AND max_checks=0 AND max_guides=0"، "{^columns^:[^candidate_count^,^best_count^,^best_cost^,^lower_cost^,^upper_cost^,^checks_used^,^status^,^is_cut^,^optimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^,^mandatory_count^,^mandatory_cost^,^guide_passes^,^lower_witnesses^,^lower_witness_costs^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,best_cost,lower_cost,upper_cost,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs FROM ^public^.^proof_cut_weighted^ WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,1),(78,1),(79,10)) AND max_checks=0 AND max_guides=0"، "{^columns^:[^candidate_count^,^best_count^,^best_cost^,^lower_cost^,^upper_cost^,^checks_used^,^status^,^is_cut^,^optimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^,^mandatory_count^,^mandatory_cost^,^guide_passes^,^lower_witnesses^,^lower_witness_costs^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,best_cost,lower_cost,upper_cost,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs FROM ^proof_cut_weighted^ WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,1),(78,1),(79,10)) AND max_checks=0 AND max_guides=0"، "{^columns^:[^candidate_count^,^best_count^,^best_cost^,^lower_cost^,^upper_cost^,^checks_used^,^status^,^is_cut^,^optimal^,^kept_seeds^,^removed_seeds^,^uncovered_roots^,^exclusive_witnesses^,^mandatory_count^,^mandatory_cost^,^guide_passes^,^lower_witnesses^,^lower_witness_costs^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,best_cost,lower_cost,upper_cost,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs FROM private.proof_cut_weighted WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,1),(78,1),(79,10)) AND max_checks=0 AND max_guides=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,best_cost,lower_cost,upper_cost,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs FROM ^PUBLIC^.^proof_cut_weighted^ WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,1),(78,1),(79,10)) AND max_checks=0 AND max_guides=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,best_cost,lower_cost,upper_cost,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs FROM public.proof_cut_weighted.extra WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,1),(78,1),(79,10)) AND max_checks=0 AND max_guides=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT candidate_count,best_count,best_cost,lower_cost,upper_cost,checks_used,status,is_cut,optimal,kept_seeds,removed_seeds,uncovered_roots,exclusive_witnesses,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs FROM ^PROOF_CUT_WEIGHTED^ WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,1),(78,1),(79,10)) AND max_checks=0 AND max_guides=0"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM proof_dependency WHERE subject='اختبار-نتيجة' AND generation=8"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM public.proof_dependency WHERE subject='اختبار-نتيجة' AND generation=8"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM PUBLIC . PROOF_DEPENDENCY WHERE subject='اختبار-نتيجة' AND generation=8"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM ^public^.^proof_dependency^ WHERE subject='اختبار-نتيجة' AND generation=8"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM ^proof_dependency^ WHERE subject='اختبار-نتيجة' AND generation=8"، "{^columns^:[^event_id^,^affected_support_count^,^affected_refute_count^,^affected_pending_count^,^projected_state^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM private.proof_dependency WHERE subject='اختبار-نتيجة' AND generation=8"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM ^PUBLIC^.^proof_dependency^ WHERE subject='اختبار-نتيجة' AND generation=8"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM public.proof_dependency.extra WHERE subject='اختبار-نتيجة' AND generation=8"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,affected_support_count,affected_refute_count,affected_pending_count,projected_state FROM ^PROOF_DEPENDENCY^ WHERE subject='اختبار-نتيجة' AND generation=8"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT * FROM proof_events WHERE subject='other' AND generation=23"، "{^columns^:[^subject^,^generation^,^event_id^,^event_subject^,^kind^,^sign^,^source^,^base_event^,^complete^,^evidence^,^conditions^,^missing^,^origin^,^supersedes^,^parents^,^contradicts^,^rationale^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT * FROM public.proof_events WHERE subject='other' AND generation=23"، "{^columns^:[^subject^,^generation^,^event_id^,^event_subject^,^kind^,^sign^,^source^,^base_event^,^complete^,^evidence^,^conditions^,^missing^,^origin^,^supersedes^,^parents^,^contradicts^,^rationale^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT * FROM PUBLIC . PROOF_EVENTS WHERE subject='other' AND generation=23"، "{^columns^:[^subject^,^generation^,^event_id^,^event_subject^,^kind^,^sign^,^source^,^base_event^,^complete^,^evidence^,^conditions^,^missing^,^origin^,^supersedes^,^parents^,^contradicts^,^rationale^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT * FROM ^public^.^proof_events^ WHERE subject='other' AND generation=23"، "{^columns^:[^subject^,^generation^,^event_id^,^event_subject^,^kind^,^sign^,^source^,^base_event^,^complete^,^evidence^,^conditions^,^missing^,^origin^,^supersedes^,^parents^,^contradicts^,^rationale^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT * FROM ^proof_events^ WHERE subject='other' AND generation=23"، "{^columns^:[^subject^,^generation^,^event_id^,^event_subject^,^kind^,^sign^,^source^,^base_event^,^complete^,^evidence^,^conditions^,^missing^,^origin^,^supersedes^,^parents^,^contradicts^,^rationale^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT * FROM private.proof_events WHERE subject='other' AND generation=23"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT * FROM ^PUBLIC^.^proof_events^ WHERE subject='other' AND generation=23"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT * FROM public.proof_events.extra WHERE subject='other' AND generation=23"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT * FROM ^PROOF_EVENTS^ WHERE subject='other' AND generation=23"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth,proof_depth,impact_kind FROM proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth,proof_depth,impact_kind FROM public.proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth,proof_depth,impact_kind FROM PUBLIC . PROOF_IMPACT WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth,proof_depth,impact_kind FROM ^public^.^proof_impact^ WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth,proof_depth,impact_kind FROM ^proof_impact^ WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7"، "{^columns^:[^event_id^,^depth^,^proof_depth^,^impact_kind^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth,proof_depth,impact_kind FROM private.proof_impact WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth,proof_depth,impact_kind FROM ^PUBLIC^.^proof_impact^ WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth,proof_depth,impact_kind FROM public.proof_impact.extra WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth,proof_depth,impact_kind FROM ^PROOF_IMPACT^ WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth,previous_event_id,edge_kinds FROM proof_path WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=69 AND target=20 AND relation='derivation' AND direction='ancestors' ORDER BY depth ASC"، "{^columns^:[^event_id^,^depth^,^previous_event_id^,^edge_kinds^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth,previous_event_id,edge_kinds FROM public.proof_path WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=69 AND target=20 AND relation='derivation' AND direction='ancestors' ORDER BY depth ASC"، "{^columns^:[^event_id^,^depth^,^previous_event_id^,^edge_kinds^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth,previous_event_id,edge_kinds FROM PUBLIC . PROOF_PATH WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=69 AND target=20 AND relation='derivation' AND direction='ancestors' ORDER BY depth ASC"، "{^columns^:[^event_id^,^depth^,^previous_event_id^,^edge_kinds^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth,previous_event_id,edge_kinds FROM ^public^.^proof_path^ WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=69 AND target=20 AND relation='derivation' AND direction='ancestors' ORDER BY depth ASC"، "{^columns^:[^event_id^,^depth^,^previous_event_id^,^edge_kinds^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth,previous_event_id,edge_kinds FROM ^proof_path^ WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=69 AND target=20 AND relation='derivation' AND direction='ancestors' ORDER BY depth ASC"، "{^columns^:[^event_id^,^depth^,^previous_event_id^,^edge_kinds^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth,previous_event_id,edge_kinds FROM private.proof_path WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=69 AND target=20 AND relation='derivation' AND direction='ancestors' ORDER BY depth ASC"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth,previous_event_id,edge_kinds FROM ^PUBLIC^.^proof_path^ WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=69 AND target=20 AND relation='derivation' AND direction='ancestors' ORDER BY depth ASC"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth,previous_event_id,edge_kinds FROM public.proof_path.extra WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=69 AND target=20 AND relation='derivation' AND direction='ancestors' ORDER BY depth ASC"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth,previous_event_id,edge_kinds FROM ^PROOF_PATH^ WHERE subject='اختبار-نتيجة' AND generation=7 AND seed=69 AND target=20 AND relation='derivation' AND direction='ancestors' ORDER BY depth ASC"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth FROM proof_reachable WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7"، "{^columns^:[^event_id^,^depth^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth FROM public.proof_reachable WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7"، "{^columns^:[^event_id^,^depth^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth FROM PUBLIC . PROOF_REACHABLE WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7"، "{^columns^:[^event_id^,^depth^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth FROM ^public^.^proof_reachable^ WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7"، "{^columns^:[^event_id^,^depth^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth FROM ^proof_reachable^ WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7"، "{^columns^:[^event_id^,^depth^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth FROM private.proof_reachable WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth FROM ^PUBLIC^.^proof_reachable^ WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth FROM public.proof_reachable.extra WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT event_id,depth FROM ^PROOF_REACHABLE^ WHERE subject='اختبار-نتيجة' AND generation=8 AND seed=7"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM proof_withholding WHERE subject='window-valid' AND generation=1 AND seed IN (3,8193,16383)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM public.proof_withholding WHERE subject='window-valid' AND generation=1 AND seed IN (3,8193,16383)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM PUBLIC . PROOF_WITHHOLDING WHERE subject='window-valid' AND generation=1 AND seed IN (3,8193,16383)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM ^public^.^proof_withholding^ WHERE subject='window-valid' AND generation=1 AND seed IN (3,8193,16383)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM ^proof_withholding^ WHERE subject='window-valid' AND generation=1 AND seed IN (3,8193,16383)"، "{^columns^:[^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM private.proof_withholding WHERE subject='window-valid' AND generation=1 AND seed IN (3,8193,16383)"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM ^PUBLIC^.^proof_withholding^ WHERE subject='window-valid' AND generation=1 AND seed IN (3,8193,16383)"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM public.proof_withholding.extra WHERE subject='window-valid' AND generation=1 AND seed IN (3,8193,16383)"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending FROM ^PROOF_WITHHOLDING^ WHERE subject='window-valid' AND generation=1 AND seed IN (3,8193,16383)"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ('اختبار-نتيجة','اختبار-دليل','دليل-ثان','unknown') AND generation=8 AND seed IN (7,8)"، "{^columns^:[^subject^,^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^,^present_seeds^,^absent_seeds^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM public.proof_withholding_batch WHERE subject IN ('اختبار-نتيجة','اختبار-دليل','دليل-ثان','unknown') AND generation=8 AND seed IN (7,8)"، "{^columns^:[^subject^,^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^,^present_seeds^,^absent_seeds^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM PUBLIC . PROOF_WITHHOLDING_BATCH WHERE subject IN ('اختبار-نتيجة','اختبار-دليل','دليل-ثان','unknown') AND generation=8 AND seed IN (7,8)"، "{^columns^:[^subject^,^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^,^present_seeds^,^absent_seeds^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM ^public^.^proof_withholding_batch^ WHERE subject IN ('اختبار-نتيجة','اختبار-دليل','دليل-ثان','unknown') AND generation=8 AND seed IN (7,8)"، "{^columns^:[^subject^,^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^,^present_seeds^,^absent_seeds^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM ^proof_withholding_batch^ WHERE subject IN ('اختبار-نتيجة','اختبار-دليل','دليل-ثان','unknown') AND generation=8 AND seed IN (7,8)"، "{^columns^:[^subject^,^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^,^present_seeds^,^absent_seeds^],^head^:^aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa^,^rows^:[]}")
+    اختبر_وصف_مؤهل(برنامج، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM private.proof_withholding_batch WHERE subject IN ('اختبار-نتيجة','اختبار-دليل','دليل-ثان','unknown') AND generation=8 AND seed IN (7,8)"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM ^PUBLIC^.^proof_withholding_batch^ WHERE subject IN ('اختبار-نتيجة','اختبار-دليل','دليل-ثان','unknown') AND generation=8 AND seed IN (7,8)"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM public.proof_withholding_batch.extra WHERE subject IN ('اختبار-نتيجة','اختبار-دليل','دليل-ثان','unknown') AND generation=8 AND seed IN (7,8)"، 0)
+    اختبر_وصف_مؤهل(برنامج، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM ^PROOF_WITHHOLDING_BATCH^ WHERE subject IN ('اختبار-نتيجة','اختبار-دليل','دليل-ثان','unknown') AND generation=8 AND seed IN (7,8)"، 0)
+    اجعل رسالة = "PASS 75 qualified SQL descriptions, 60 invalid schema/name refusals"
+    اكتب(1، رسالة، حجم(رسالة))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية

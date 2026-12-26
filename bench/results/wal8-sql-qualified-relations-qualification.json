@@ -1,0 +1,151 @@
+{
+  "scope": "Unqualified/public-qualified and quoted exact relation identifiers only; no general column quoting, schema, DDL or deployment.",
+  "base_commit": "6fb01a22d45b725a0fde9c6beb42b3d1f76c241a",
+  "source_sha256": "63a1f72f4c378f360ba7b340c92e4a14f9d60c3fbaa16ebf180b5d1e5ff35b7a",
+  "native_test_source_sha256": "31619dbe7cfc47a2da7defef726ae45f5ba9d3db69eca6fbf404a54a8c55f6b2",
+  "native_test_elf_sha256": "d30b8daf89a424d7a157fa6c18dc66282969d4383d093ab98e6aa67d8eef26d7",
+  "generator_elf_sha256": "2489807d85738bf32f20252e6905158ae3e01303528da628046b88c2d24a4b63",
+  "profiles": {
+    "full": {
+      "elf_sha256": "cd21d4bd26f8e3d1bd17077a357e2ee9f6e203946999e849f3f25066627dfff5",
+      "code_bytes": 260022,
+      "headroom_to_262144": 2122
+    },
+    "router": {
+      "elf_sha256": "8c23bb0b8bec6e50e2ee6da1d7bd94ff21de1e5376175a55b3e45d06d82e1d30",
+      "code_bytes": 104309,
+      "headroom_to_262144": 157835
+    },
+    "read": {
+      "elf_sha256": "ffa8886f3c9c336e7768ebfb59719c55f1537485a85562a5ca376a9a51710440",
+      "code_bytes": 203201,
+      "headroom_to_262144": 58943
+    },
+    "search": {
+      "elf_sha256": "573c9656f10ef2d05bff411c4da8ec314928b9afb645e4ee8613b81c75681d4c",
+      "code_bytes": 188649,
+      "headroom_to_262144": 73495
+    }
+  },
+  "native_describe_cases": {
+    "full": {
+      "accepted": 75,
+      "refused": 60,
+      "log_sha256": "9e49a1819004199dbdb428dca8501ba046612e4915a3f4441790bc9c90d07f72"
+    },
+    "router": {
+      "accepted": 75,
+      "refused": 60,
+      "log_sha256": "9e49a1819004199dbdb428dca8501ba046612e4915a3f4441790bc9c90d07f72"
+    },
+    "read": {
+      "accepted": 75,
+      "refused": 60,
+      "log_sha256": "9e49a1819004199dbdb428dca8501ba046612e4915a3f4441790bc9c90d07f72"
+    },
+    "search": {
+      "accepted": 75,
+      "refused": 60,
+      "log_sha256": "9e49a1819004199dbdb428dca8501ba046612e4915a3f4441790bc9c90d07f72"
+    }
+  },
+  "actual_router_parity": [
+    {
+      "case": "count",
+      "unqualified": "SELECT COUNT(*) FROM proof_events WHERE subject='other' AND generation=23",
+      "qualified": "SELECT COUNT(*) FROM \"public\".\"proof_events\" WHERE subject='other' AND generation=23",
+      "rows": 1,
+      "stdout_sha256": "51ea42e02dd9d98e37480cf18689ac1477ec517a34d9ccfa3f14d836c34f56ac",
+      "executions": 4
+    },
+    {
+      "case": "aggregate",
+      "unqualified": "SELECT AVG(event_id),COUNT(*) FROM proof_events WHERE subject='other' AND generation=23",
+      "qualified": "SELECT AVG(event_id),COUNT(*) FROM \"public\".\"proof_events\" WHERE subject='other' AND generation=23",
+      "rows": 1,
+      "stdout_sha256": "218723d9c731ed063c3fdaef3e2e45ad88a4cbe8d9cab46fce037604b123dd2e",
+      "executions": 4
+    },
+    {
+      "case": "set",
+      "unqualified": "SELECT event_id FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=3 UNION SELECT event_id FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=20 ORDER BY event_id",
+      "qualified": "SELECT event_id FROM \"public\".\"proof_events\" WHERE subject='other' AND generation=23 AND event_id<=3 UNION SELECT event_id FROM \"public\".\"proof_events\" WHERE subject='other' AND generation=23 AND event_id>=20 ORDER BY event_id",
+      "rows": 6,
+      "stdout_sha256": "7eafe15e77cf731be877a39901349b3f235be3d0fed91f6a1133f47f6fee7879",
+      "executions": 4
+    },
+    {
+      "case": "join",
+      "unqualified": "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM proof_events WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind",
+      "qualified": "SELECT l.event_id AS left_event_id,r.event_id AS right_event_id FROM (SELECT event_id,kind,sign,complete FROM \"public\".\"proof_events\" WHERE subject='other' AND generation=23 AND event_id<=2) AS l INNER JOIN (SELECT event_id,kind,sign,complete FROM \"public\".\"proof_events\" WHERE subject='other' AND generation=23 AND event_id>=3 AND event_id<=5) AS r ON l.kind=r.kind",
+      "rows": 6,
+      "stdout_sha256": "f04f40e132a9b3c7058f3e9ccc98dcbf48b1a78b0d40d6000de3616c921828e6",
+      "executions": 4
+    },
+    {
+      "case": "search",
+      "unqualified": "SELECT candidate_count,frontier_count,checks_used,status,frontier_complete,is_cut,lower_count,lower_cost,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs,uncovered_roots,frontier FROM proof_cut_frontier WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,2147483647),(78,2147483647)) AND max_checks=0 AND max_guides=0",
+      "qualified": "SELECT candidate_count,frontier_count,checks_used,status,frontier_complete,is_cut,lower_count,lower_cost,mandatory_count,mandatory_cost,guide_passes,lower_witnesses,lower_witness_costs,uncovered_roots,frontier FROM \"public\".\"proof_cut_frontier\" WHERE subject='قطع-مثال' AND generation=11 AND cut_target='all' AND candidate IN ((77,2147483647),(78,2147483647)) AND max_checks=0 AND max_guides=0",
+      "rows": 1,
+      "stdout_sha256": "9875a892609a159a57ddad158418390f70aab49a39120eff798010680d65925a",
+      "executions": 4
+    }
+  ],
+  "guests": {
+    "sql-qualified-real-drivers-final": {
+      "sha256": "409c8c67fb08a5bb2665b125826ab8b2d0397283b53f8565802c225fe23e5778",
+      "markers": [
+        "REAL_PSQL_QUALIFIED_PASS",
+        "REAL_PGX_QUALIFIED_PASS",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "sql-qualified-signed-regression": {
+      "sha256": "5dfbce16977d6d3915724a975dc8cfcbcf8aece199f936895622c9bcf809c94e",
+      "markers": [
+        "REAL_SIGNED_QUALIFIED_EXACT_BYTES_PASS",
+        "REAL_SIGNED_DECIMAL_PASS",
+        "SIGNED_TYPED_NATIVE_BINARY_PARITY",
+        "SIGNED_TYPED_INFLIGHT_REVOCATION_NO_RESUME",
+        "SIGNED_TYPED_RECOVERY_PARITY",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "sql-qualified-unsigned-regression": {
+      "sha256": "77e1625ce39e1032572f1725d8ca23c0a2a7dcbb506fac51017649ce7b202b3e",
+      "markers": [
+        "NATIVE_TYPED_PASS",
+        "LEGACY_EXTENDED_TX_PASS",
+        "REAL_PSQL_TX_PASS",
+        "EXISTING_NATIVE_WIRE_PASS",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE",
+        "REAL_PGBENCH_READONLY_TX_PASS=simple",
+        "REAL_PGBENCH_READONLY_TX_PASS=extended",
+        "REAL_PGBENCH_READONLY_TX_PASS=prepared"
+      ]
+    }
+  },
+  "pgbench": {
+    "simple": {
+      "transactions": 5,
+      "failed": 0,
+      "mean_latency_ms": 980.061,
+      "tps_without_connection": 1.020345
+    },
+    "extended": {
+      "transactions": 5,
+      "failed": 0,
+      "mean_latency_ms": 964.946,
+      "tps_without_connection": 1.036328
+    },
+    "prepared": {
+      "transactions": 5,
+      "failed": 0,
+      "mean_latency_ms": 917.326,
+      "tps_without_connection": 1.090125
+    }
+  }
+}
