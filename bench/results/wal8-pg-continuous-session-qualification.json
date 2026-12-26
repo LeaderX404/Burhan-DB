@@ -1,0 +1,135 @@
+{
+  "scope": "Explicit opt-in local continuous PostgreSQL session in persistent listener. Sequential single listener, not unlimited input/output/concurrency or production.",
+  "base_commit": "0b5ae9d95688b7bd0363ee6990735a653d41968b",
+  "server": {
+    "source_sha256": "47f66c483f389e028810e1f8c14b8ec436226feee13f362b02c0a324c21e8957",
+    "elf_sha256": "2e533f33aff60ee255832772e189823493944edfbd4be013557a2383bc5c2a40"
+  },
+  "native_unsigned": {
+    "source_sha256": "83882df353a5f2d31bcfbc4ba024e9e8b7041ad6e38f1361f771f974abfbd79b",
+    "elf_sha256": "ffa887a9b5dd2a8946540e99f5315085bab50fab9fb13af7c2bcf93ec9abc4d1"
+  },
+  "native_signed": {
+    "source_sha256": "8ab010658c90c324a1f0881315cd00e7aa1a7bec6f86119f78ab48c10da0a351",
+    "elf_sha256": "cf0ab4ac763d46ebe457cbefba7c1b7677cbd7f3c040d43b3d481298e0aa2b37"
+  },
+  "sql_elf_sha256": "cd21d4bd26f8e3d1bd17077a357e2ee9f6e203946999e849f3f25066627dfff5",
+  "guests": {
+    "pg-continuous-unsigned-final": {
+      "sha256": "1661809dd2deddaa8ca4593262b94e486fdd0709f1bc3aab207991c1159af419",
+      "markers": [
+        "NATIVE_CONTINUOUS_600_PASS",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE",
+        "REAL_PGBENCH_CONTINUOUS_PASS=simple",
+        "REAL_PGBENCH_CONTINUOUS_PASS=extended",
+        "REAL_PGBENCH_CONTINUOUS_PASS=prepared"
+      ]
+    },
+    "pg-continuous-signed-run": {
+      "sha256": "1ad3d59dc09b0c3d322626ef3999b6bd48b5025f195bb6e4052e8daca3b6a407",
+      "markers": [
+        "SIGNED_CONTINUOUS_520_66_REVOCATION_PASS",
+        "SIGNED_UNRELATED_RECOVERY_PASS",
+        "SIGNED_ACTIVE_STOP_PASS",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-continuous-options-gates": {
+      "sha256": "8944af2d1c3cd1e6aa0e963846642008e6d02bbd2d40801dbcbdc48757c3943e",
+      "markers": [
+        "BOUNDED_CONTINUOUS_REFUSED_LEGACY_RECOVERS",
+        "CONTINUOUS_DUPLICATE_UNKNOWN_UNSIGNED_CANCEL_REFUSED",
+        "CONTINUOUS_OPTION_RECOVERY",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-continuous-combined-cancel": {
+      "sha256": "194792e252f9ee188e244d533143b70b9bfd2f05470be72c24169bf94c0c61e6",
+      "markers": [
+        "REAL_COMBINED_CONTINUOUS_LIBPQ_CANCEL_PASS",
+        "REAL_SIGNED_LIBPQ_RECOVERY",
+        "DURABLE_POLICY_UNCHANGED",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-continuous-legacy-signed-regression": {
+      "sha256": "54ab18d9e0a023051ab1ae23958c1b49af1aee571461a36cfd984e9cc947bc57",
+      "markers": [
+        "REAL_SIGNED_DECIMAL_PASS",
+        "SIGNED_TYPED_NATIVE_BINARY_PARITY",
+        "SIGNED_TYPED_INFLIGHT_REVOCATION_NO_RESUME",
+        "SIGNED_TYPED_RECOVERY_PARITY",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-continuous-legacy-unsigned-regression": {
+      "sha256": "2719e5fe97911c30c4960c95005bcf75471ff3fc837ad928ede6c86af3b67ec8",
+      "markers": [
+        "NATIVE_TYPED_PASS",
+        "LEGACY_EXTENDED_TX_PASS",
+        "REAL_PSQL_TX_PASS",
+        "EXISTING_NATIVE_WIRE_PASS",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE",
+        "REAL_PGBENCH_READONLY_TX_PASS=simple",
+        "REAL_PGBENCH_READONLY_TX_PASS=extended",
+        "REAL_PGBENCH_READONLY_TX_PASS=prepared"
+      ]
+    }
+  },
+  "pgbench_metadata_continuous": {
+    "simple": {
+      "transactions": 600,
+      "failed": 0,
+      "mean_latency_ms": 0.678,
+      "tps_without_connection": 1473.850213
+    },
+    "extended": {
+      "transactions": 600,
+      "failed": 0,
+      "mean_latency_ms": 1.629,
+      "tps_without_connection": 613.742932
+    },
+    "prepared": {
+      "transactions": 600,
+      "failed": 0,
+      "mean_latency_ms": 1.459,
+      "tps_without_connection": 685.362597
+    }
+  },
+  "pgbench_legacy_data": {
+    "simple": {
+      "transactions": 5,
+      "failed": 0,
+      "mean_latency_ms": 848.104,
+      "tps_without_connection": 1.179101
+    },
+    "extended": {
+      "transactions": 5,
+      "failed": 0,
+      "mean_latency_ms": 697.155,
+      "tps_without_connection": 1.434402
+    },
+    "prepared": {
+      "transactions": 5,
+      "failed": 0,
+      "mean_latency_ms": 723.19,
+      "tps_without_connection": 1.382762
+    }
+  },
+  "native_session": {
+    "legacy_successful_queries": 64,
+    "legacy_65th_refused": true,
+    "continuous_metadata_requests": 600,
+    "subsequent_data_count": 22,
+    "signed_sync_frames": 520,
+    "signed_authorized_metadata_requests": 66,
+    "revocation_rows_after": 0,
+    "operator_active_stop_no_additional_rows": true
+  }
+}
