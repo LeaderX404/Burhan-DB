@@ -1,0 +1,107 @@
+{
+  "scope": "Exact explicitly authorized local session metadata and relation catalog; no implicit capability exception, data proof, write or TCP.",
+  "base_commit": "a0eebf690cfb4811af65238a25c131fe12edc6c2",
+  "server": {
+    "source_sha256": "f1b07b90fdcfab5ac9cc27dc7ee356db4f02b674b1602f9450779940cb46b08f",
+    "elf_sha256": "a0e90086415451a09932e8625daa6efe9c418fee64204b278fd142387c62306b"
+  },
+  "native_client": {
+    "source_sha256": "14b73e48bfe437ab18f8b41ef3b52dbd67446246c17d9475a1e49e90253162e6",
+    "elf_sha256": "b4ecacbb39730c65ea860ca64cbfaedce43758df7f1f1b681937fb167b3c1cc5"
+  },
+  "guests": {
+    "pg-signed-metadata-run": {
+      "sha256": "db0080e8b6da5770187bc8ad393a82f0c9bb65930390f620ee61597a2e7335dc",
+      "markers": [
+        "REAL_SIGNED_TYPED_PSQL_PASS",
+        "SIGNED_CATALOG_MISMATCH_REFUSED",
+        "REAL_SIGNED_CATALOG_PASS",
+        "REAL_SIGNED_SHOW_PASS",
+        "REAL_SIGNED_DATABASE_NAME_PASS",
+        "REAL_SIGNED_DECIMAL_PASS",
+        "SIGNED_CATALOG_NATIVE_BINARY_PARITY",
+        "SIGNED_CATALOG_INFLIGHT_REVOCATION_NO_RESUME",
+        "SIGNED_TYPED_RECOVERY_PARITY",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-signed-metadata-capability-isolation": {
+      "sha256": "c66ddf6a72bdc6fb732dca1281b9ef3c977c397a5723c83403a7a532f666e9a2",
+      "markers": [
+        "METADATA_CANNOT_READ_DATA",
+        "METADATA_REVOKED_RECONNECT_REFUSED",
+        "UNRELATED_DATA_CAPABILITY_RECOVERED",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-signed-metadata-unsigned-catalog": {
+      "sha256": "7436fbabff286f5986a16a4df412a7e2524618ba92605f411621087dad08a1de",
+      "markers": [
+        "NATIVE_CATALOG_WIRE_PASS",
+        "REAL_PSQL_CATALOG_RELATIONS_PASS",
+        "REAL_PSQL_CATALOG_COLUMNS_PASS",
+        "LEGACY_CATALOG_WIRE_TYPE_PASS",
+        "REAL_PGX_CATALOG_PASS",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-signed-metadata-legacy-signed-regression": {
+      "sha256": "d873f668025b239c35026dfaed30459de661425b4ea262c102b7a9d29457e3c0",
+      "markers": [
+        "REAL_SIGNED_DECIMAL_PASS",
+        "SIGNED_TYPED_NATIVE_BINARY_PARITY",
+        "SIGNED_TYPED_INFLIGHT_REVOCATION_NO_RESUME",
+        "SIGNED_TYPED_RECOVERY_PARITY",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-signed-metadata-unsigned-regression": {
+      "sha256": "23479b2fae7737780c7558b97ec1e1ef9cf1654ffc4082067985c2067b347fc6",
+      "markers": [
+        "NATIVE_TYPED_PASS",
+        "LEGACY_EXTENDED_TX_PASS",
+        "REAL_PSQL_TX_PASS",
+        "EXISTING_NATIVE_WIRE_PASS",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE",
+        "REAL_PGBENCH_READONLY_TX_PASS=simple",
+        "REAL_PGBENCH_READONLY_TX_PASS=extended",
+        "REAL_PGBENCH_READONLY_TX_PASS=prepared"
+      ]
+    }
+  },
+  "pgbench": {
+    "simple": {
+      "transactions": 5,
+      "failed": 0,
+      "mean_latency_ms": 1302.536,
+      "tps_without_connection": 0.767733
+    },
+    "extended": {
+      "transactions": 5,
+      "failed": 0,
+      "mean_latency_ms": 1311.451,
+      "tps_without_connection": 0.762514
+    },
+    "prepared": {
+      "transactions": 5,
+      "failed": 0,
+      "mean_latency_ms": 806.954,
+      "tps_without_connection": 1.239228
+    }
+  },
+  "signed_catalog": {
+    "simple_relations": 15,
+    "native_interleaved_rows": 20,
+    "binary_rows_before_revocation": 3,
+    "rows_after_revocation": 0,
+    "bound_tamper_refused": true,
+    "metadata_capability_cannot_read_data": true,
+    "revoked_metadata_reconnect_refused": true,
+    "unrelated_data_capability_recovered": true
+  }
+}
