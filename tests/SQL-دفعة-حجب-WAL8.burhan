@@ -262,7 +262,17 @@
     استعلم(وسائط، "batch-92"، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ('اختبار-دليل','دليل-ثان') AND generation=8 AND seed IN (8)"، -1)
     استعلم(وسائط، "batch-93"، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ('unknown') AND generation=8 AND seed IN (7)"، -1)
     استعلم(وسائط، "batch-94"، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('اختبار-نتيجة','اختبار-دليل') AND generation=8 AND seed IN (8) LIMIT 0"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[]}")
-    اجعل تقرير = "PASS batch actual (91 accept, 4 refuse)"
+    استعلم(وسائط، "membership-real-0"، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ('اختبار-نتيجة','اختبار-دليل','دليل-ثان','unknown') AND generation=8 AND seed IN (72,71,70,69,68,67,66,65,64,63,62,61,60,59,58,57,56,55,54,53,52,51,50,49,48,47,46,45,44,43,42,41,40,39,38,37,36,35,34,33,32,31,30,29,28,27,26,25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7)"، "{^columns^:[^subject^,^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^,^present_seeds^,^absent_seeds^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[^اختبار-نتيجة^,^متناقض^,^مجهول^,[],[],[],[13,18,69,70,71,72],[11,15],[19,21],[7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72],[]],[^اختبار-دليل^,^صحيح^,^مجهول^,[],[],[],[7],[],[],[7],[8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72]],[^دليل-ثان^,^صحيح^,^مجهول^,[],[],[],[16],[],[],[16],[7,8,9,10,11,12,13,14,15,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72]],[^unknown^,^مجهول^,^مجهول^,[],[],[],[],[],[],[],[7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72]]]}")
+    استعلم(وسائط، "membership-real-1"، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('اختبار-نتيجة','اختبار-دليل','دليل-ثان','unknown') AND generation=8 AND seed IN (72,71,70,69,68,67,66,65,64,63,62,61,60,59,58,57,56,55,54,53,52,51,50,49,48,47,46,45,44,43,42,41,40,39,38,37,36,35,34,33,32,31,30,29,28,27,26,25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[4]]}")
+    استعلم(وسائط، "membership-real-2"، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ('اختبار-نتيجة','اختبار-دليل','دليل-ثان','unknown') AND generation=8 AND seed IN (20,19,18,17,16,15,14,13,12,11,10,9,8,7)"، "{^columns^:[^subject^,^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^,^present_seeds^,^absent_seeds^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[^اختبار-نتيجة^,^متناقض^,^مجهول^,[],[],[],[13,18,69,70,71,72],[11,15],[19,21],[7,8,9,10,11,12,13,14,15,16,17,18,19,20],[]],[^اختبار-دليل^,^صحيح^,^مجهول^,[],[],[],[7],[],[],[7],[8,9,10,11,12,13,14,15,16,17,18,19,20]],[^دليل-ثان^,^صحيح^,^مجهول^,[],[],[],[16],[],[],[16],[7,8,9,10,11,12,13,14,15,17,18,19,20]],[^unknown^,^مجهول^,^مجهول^,[],[],[],[],[],[],[],[7,8,9,10,11,12,13,14,15,16,17,18,19,20]]]}")
+    استعلم(وسائط، "membership-real-3"، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('اختبار-نتيجة','اختبار-دليل','دليل-ثان','unknown') AND generation=8 AND seed IN (20,19,18,17,16,15,14,13,12,11,10,9,8,7)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[4]]}")
+    استعلم(وسائط، "membership-real-4"، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ('اختبار-نتيجة','اختبار-دليل','دليل-ثان','unknown') AND generation=8 AND seed IN (24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8)"، "{^columns^:[^subject^,^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^,^present_seeds^,^absent_seeds^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[^اختبار-نتيجة^,^متناقض^,^مجهول^,[],[],[],[13,18,69,70,71,72],[11,15],[19,21],[8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],[]],[^اختبار-دليل^,^صحيح^,^صحيح^,[7],[],[],[],[],[],[],[8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24]],[^دليل-ثان^,^صحيح^,^مجهول^,[],[],[],[16],[],[],[16],[8,9,10,11,12,13,14,15,17,18,19,20,21,22,23,24]],[^unknown^,^مجهول^,^مجهول^,[],[],[],[],[],[],[],[8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24]]]}")
+    استعلم(وسائط، "membership-real-5"، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('اختبار-نتيجة','اختبار-دليل','دليل-ثان','unknown') AND generation=8 AND seed IN (24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[4]]}")
+    استعلم(وسائط، "membership-real-6"، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ('اختبار-نتيجة','اختبار-دليل','دليل-ثان','unknown') AND generation=8 AND seed IN (15,14,13,12,11,10,9,8,7)"، "{^columns^:[^subject^,^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^,^present_seeds^,^absent_seeds^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[^اختبار-نتيجة^,^متناقض^,^مجهول^,[],[],[],[13,18,69,70,71,72],[11,15],[19,21],[7,8,9,10,11,12,13,14,15],[]],[^اختبار-دليل^,^صحيح^,^مجهول^,[],[],[],[7],[],[],[7],[8,9,10,11,12,13,14,15]],[^دليل-ثان^,^صحيح^,^صحيح^,[16],[],[],[],[],[],[],[7,8,9,10,11,12,13,14,15]],[^unknown^,^مجهول^,^مجهول^,[],[],[],[],[],[],[],[7,8,9,10,11,12,13,14,15]]]}")
+    استعلم(وسائط، "membership-real-7"، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('اختبار-نتيجة','اختبار-دليل','دليل-ثان','unknown') AND generation=8 AND seed IN (15,14,13,12,11,10,9,8,7)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[4]]}")
+    استعلم(وسائط، "membership-real-8"، "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ('اختبار-نتيجة','اختبار-دليل','دليل-ثان','unknown') AND generation=8 AND seed IN (14,13,12,11,10,9,8,7)"، "{^columns^:[^subject^,^original_state^,^projected_state^,^retained_support^,^retained_refute^,^retained_pending^,^affected_support^,^affected_refute^,^affected_pending^,^present_seeds^,^absent_seeds^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[^اختبار-نتيجة^,^متناقض^,^باطل^,[],[15],[],[13,18,69,70,71,72],[11],[19,21],[7,8,9,10,11,12,13,14],[]],[^اختبار-دليل^,^صحيح^,^مجهول^,[],[],[],[7],[],[],[7],[8,9,10,11,12,13,14]],[^دليل-ثان^,^صحيح^,^صحيح^,[16],[],[],[],[],[],[],[7,8,9,10,11,12,13,14]],[^unknown^,^مجهول^,^مجهول^,[],[],[],[],[],[],[],[7,8,9,10,11,12,13,14]]]}")
+    استعلم(وسائط، "membership-real-9"، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('اختبار-نتيجة','اختبار-دليل','دليل-ثان','unknown') AND generation=8 AND seed IN (14,13,12,11,10,9,8,7)"، "{^columns^:[^count^],^head^:^c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643^,^rows^:[[4]]}")
+    اجعل تقرير = "PASS batch actual membership (101 accept, 4 refuse)"
     اكتب(1، تقرير، حجم(تقرير))
     ضع_بايت(788529660، 10)
     اكتب(1، 788529660، 1)
@@ -292,6 +302,40 @@
     نهاية
     اجعل نصه = ") AND generation=1 AND seed IN (1)"
     انسخ(خرج، نصه، حجم(نصه) + 1)
+    أرجع 790200000
+نهاية
+
+# كتابة طلب كثيف بترتيب معكوس؛ القائمة تتجاوز 4096 بذرة،
+# وتختبر كلفة التقاطع والكتابة في إغلاق واسع وإغلاق صغير معًا.
+دالة جهز_بذور_عضوية(صدر، عدد، قفزة، زائد)
+    اجعل خرج = 790200000
+    انسخ(خرج، صدر، حجم(صدر))
+    اجعل خرج = خرج + حجم(صدر)
+    اجعل ف = عدد - 1
+    طالما ف >= 0
+        إن ف != عدد - 1
+            ضع_بايت(خرج، 44)
+            اجعل خرج = خرج + 1
+        نهاية
+        اجعل قيمة = 1 + ف * قفزة
+        اجعل مقام = 1
+        طالما قيمة // مقام >= 10
+            اجعل مقام = مقام * 10
+        نهاية
+        طالما مقام
+            ضع_بايت(خرج، 48 + قيمة // مقام)
+            اجعل خرج = خرج + 1
+            اجعل قيمة = قيمة % مقام
+            اجعل مقام = مقام // 10
+        نهاية
+        اجعل ف = ف - 1
+    نهاية
+    إن زائد
+        انسخ(خرج، ",65537"، 6)
+        اجعل خرج = خرج + 6
+    نهاية
+    ضع_بايت(خرج، 41)
+    ضع_بايت(خرج + 1، 0)
     أرجع 790200000
 نهاية
 
@@ -331,13 +375,38 @@
     استعلم_عامل(وسائط، كلمة(وسائط + 44)، "batch-31"، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('a') AND generation=1 AND seed = 1"، 0)
     استعلم_عامل(وسائط، كلمة(وسائط + 44)، "batch-32"، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('a',) AND generation=1 AND seed IN (1)"، 0)
     استعلم_عامل(وسائط، كلمة(وسائط + 44)، "batch-wide-subjects"، جهز_دفعة_واسعة()، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[4097]]}")
-    اجعل تقرير = "PASS batch synthetic (9 accept, 25 refuse)"
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "membership-bits-7"، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('wide','disjoint','first') AND generation=1 AND seed IN (1,2,3,4,5,6,7)"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[3]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "membership-bits-8"، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('wide','disjoint','first') AND generation=1 AND seed IN (1,2,3,4,5,6,7,8)"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[3]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "membership-bits-9"، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('wide','disjoint','first') AND generation=1 AND seed IN (1,2,3,4,5,6,7,8,9)"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[3]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "membership-bits-15"، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('wide','disjoint','first') AND generation=1 AND seed IN (1,2,3,4,5,6,7,8,9,10,11,12,13,14,15)"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[3]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "membership-bits-16"، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('wide','disjoint','first') AND generation=1 AND seed IN (1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16)"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[3]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "membership-bits-17"، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('wide','disjoint','first') AND generation=1 AND seed IN (1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17)"، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[3]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "membership-absent-8"، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('wide','disjoint','first') AND generation=1 AND seed IN (1,2,3,4,5,6,7,65537) LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "membership-absent-9"، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('wide','disjoint','first') AND generation=1 AND seed IN (1,2,3,4,5,6,7,8,65537) LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "membership-absent-17"، "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('wide','disjoint','first') AND generation=1 AND seed IN (1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,65537) LIMIT 0"، -1)
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "membership-dense"، جهز_بذور_عضوية("SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('wide','disjoint','first') AND generation=1 AND seed IN ("، 10000، 1، 0)، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[3]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "membership-gapped"، جهز_بذور_عضوية("SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('wide','disjoint','first') AND generation=1 AND seed IN ("، 7500، 3، 0)، "{^columns^:[^count^],^head^:^eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0^,^rows^:[[3]]}")
+    استعلم_عامل(وسائط، كلمة(وسائط + 44)، "membership-absent"، جهز_بذور_عضوية("SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('wide','disjoint','first') AND generation=1 AND seed IN ("، 10000، 1، 1)، -1)
+    اجعل تقرير = "PASS batch synthetic membership (17 accept, 29 refuse)"
     اكتب(1، تقرير، حجم(تقرير))
     ضع_بايت(788529660، 10)
     اكتب(1، 788529660، 1)
     نداء(60، 0، 0، 0)
 نهاية
+دالة اختبر_عضوية_كبيرة(وسائط)
+    اشترط(نداء(80، كلمة(وسائط + 40)، 0، 0) == 0، "تعذر دخول المختبر.")
+    استعلم(وسائط، "membership-large"، جهز_بذور_عضوية("SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('other','عربيّ','unknown') AND generation=80 AND seed IN ("، 5120، 1، 0)، "{^columns^:[^count^],^head^:^002043fa341a32c321a3111c6c95e85b4b1bbe6e5d5e526d03f3698cb0c7dd97^,^rows^:[[3]]}")
+    اجعل تقرير = "PASS authenticated dense membership (1 accept)"
+    اكتب(1، تقرير، حجم(تقرير))
+    ضع_بايت(788529660، 10)
+    اكتب(1، 788529660، 1)
+    نداء(60، 0، 0، 0)
+نهاية
+
 دالة مدخل(وسائط)
+    إن كلمة(وسائط) == 12 و ماثل(كلمة(وسائط + 48)، "large"، 6)
+        اختبر_عضوية_كبيرة(وسائط)
+    نهاية
     اشترط(كلمة(وسائط) == 11 أو كلمة(وسائط) == 12، "استعمال اختبار دفعة حجب.")
     إن كلمة(وسائط) == 12
         اختبر_فعلي(وسائط)
