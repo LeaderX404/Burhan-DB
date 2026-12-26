@@ -1,0 +1,109 @@
+{
+  "scope": "unsigned local read-only Simple Query transaction control on externally pinned WAL8 head; no writer or network deployment; signed mode unchanged",
+  "base_commit": "867f54a2a7e6848d628670ca09c3e9b0af6377c0",
+  "server": {
+    "source_sha256": "8dec6a6a76d88058f20bae0066272544b5dcc211fe89845415c8668bf4d54dd7",
+    "elf_sha256": "e27fea29e5554cdff192f3fbddda0d0be71f54db1acc89169857386c6c79d8d8",
+    "code_bytes": 77144
+  },
+  "wire_test": {
+    "source_sha256": "45ac8bcc42397aa95d228b9365ebb04cb19cc3229888b034339b8cc75ed1f0bb",
+    "elf_sha256": "83b762be1e851c41b7e78c39672c0d5acff1b46aea2d5f150c234891e19e6738",
+    "resumed_rows": 22,
+    "asserts": [
+      "ReadyForQuery I/T/E",
+      "BEGIN commit rollback",
+      "named portal through Sync and simple Query",
+      "post-commit portal refusal and named statement reuse",
+      "write refusal and aborted transaction 25P02",
+      "read write refusal 25006, including aborted transaction ordering",
+      "compound control/SQL rejected",
+      "extended control no execution",
+      "extended bind error aborts transaction",
+      "new session I and data parity"
+    ],
+    "prior_native_suites": [
+      "PASS pinned read-only transactions, 22 resumed rows, failed transaction, rollback and session isolation",
+      "PASS comment-only ping and strict non-empty rejection",
+      "PASS PostgreSQL extended native bind, injection, Sync recovery",
+      "PASS statement metadata, explicit OIDs and cached portal equivalence",
+      "PASS binary text int4 int8 bool, mixed result formats, safe recovery",
+      "PASS independent named portals, cached values, mixed formats, lifecycle",
+      "PASS 44 interleaved rows, exact boundary, empty, close and Sync suspension",
+      "PASS eight named statements, reuse, duplicate and capacity rejection",
+      "PASS named statement and live portal session isolation",
+      "PASS PostgreSQL wire malformed frames and recovery"
+    ]
+  },
+  "native_classifier": {
+    "source_sha256": "c49addeb69d07a378c621cf150d50d7d2b6047c4ca77af455f1766b05acef4e4",
+    "elf_sha256": "fb7b6442b30a05adb50b1a38b1754a1b69b5369539f984cd32485dafb0874abb",
+    "cases": 53,
+    "result": "PASS native read-only transaction classifier (53 cases)"
+  },
+  "guest_unsigned": {
+    "sha256": "325f1c31083f4169047e35267a3346b28670dbeac7921d36abd7332953bdd933",
+    "markers": [
+      "NATIVE_TX_PASS",
+      "REAL_PSQL_TX_PASS",
+      "REAL_PGBENCH_READONLY_TX_PASS",
+      "EXISTING_NATIVE_WIRE_PASS",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ],
+    "fixture_head_sha256": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+    "real_psql_17_12": true,
+    "three_exact_counts_22": true,
+    "simple_and_extended_read_within_transaction": true,
+    "pgbench": {
+      "version": "17.12",
+      "mode": "simple",
+      "transactions": 5,
+      "failed": 0,
+      "mean_latency_ms": 742.434,
+      "tps_without_connection": 1.346921,
+      "local_serial_functional_load_not_TPC_or_speed_comparison": true
+    }
+  },
+  "signed_qemu_regression": {
+    "read": {
+      "sha256": "ef445ad06d953f77de6bfe6a3a9c228a9ca9292ea538319ccd0a9c31a7ad9d72",
+      "markers": [
+        "PINNED_PACKAGE_ACTIVATED",
+        "SIGNED_BATCH_FULL_PG_HTTP_PARITY",
+        "SIGNED_TRANSACTION_CONTROL_NO_BYPASS",
+        "SIGNED_BATCH_DENSE_MEMBERSHIP_PARITY",
+        "SIGNED_BATCH_BOUND_TEMPLATE_PARITY",
+        "SIGNED_BATCH_SUBJECT_AND_SEED_TAMPER_REFUSED",
+        "SIGNED_BATCH_GLOBAL_ABSENCE_DENIED",
+        "BATCH_SECOND_ACTUAL_ENGINE_ENTERED",
+        "SIGNED_BATCH_INFLIGHT_REVOCATION_NO_PARTIAL",
+        "GUEST_DONE"
+      ]
+    },
+    "search": {
+      "sha256": "ca77199ac72316a2d9db405f8cf60985ea7f063becc8e20d2c2544bd3a01f198",
+      "markers": [
+        "PINNED_PACKAGE_ACTIVATED",
+        "SIGNED_FRONTIER_64BIT_PARITY",
+        "SIGNED_FRONTIER_NULL_AND_BOUNDED_PARITY",
+        "SIGNED_PROOF_FRONTIER_ZERO_SUCCESS",
+        "SIGNED_PROOF_FRONTIER_PERMUTATION_AND_DUPLICATE_REFUSAL",
+        "SIGNED_FRONTIER_COST_TAMPER_REFUSED",
+        "SIGNED_FRONTIER_GUIDE_BUDGET_TAMPER_REFUSED",
+        "SIGNED_PROOF_FRONTIER_BUDGET_TAMPER_REFUSED",
+        "SIGNED_PROOF_FRONTIER_TARGET_TAMPER_REFUSED",
+        "SIGNED_PROOF_FRONTIER_TEMPLATE_AND_BOUND_PARITY",
+        "SIGNED_PROOF_FRONTIER_TRANSPORT_REVOCATION",
+        "REACH_ACTUAL_ENGINE_ENTERED",
+        "SIGNED_PROOF_FRONTIER_MIXED_PARITY_AND_RIGHT_INFLIGHT_DENIAL",
+        "GUEST_DONE"
+      ]
+    }
+  },
+  "limitations": [
+    "Unsigned Unix socket, Simple Query control only; explicit Parse/Bind/Execute control rejected at or before execution.",
+    "No write transactions, changing head, arbitrary isolation levels, savepoint, chaining, remote TCP, or new signed authorization grant.",
+    "No independent host or production qualification."
+  ]
+}
