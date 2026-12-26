@@ -1,0 +1,135 @@
+{
+  "scope": "signed typed local Unix socket; signed capability/template/policy unchanged; no TCP/write/control/cancel authority",
+  "base_commit": "cc1eae4a824351f9deb994ee3d33b39b90a9b719",
+  "server": {
+    "source_sha256": "002d79cd10d3327b7bf364104724e37c5da7ddde72b6f1dc0f68b18f529cab9a",
+    "elf_sha256": "0a644173ba0ee03ba014f9aee93cdd32f2621ed463a81482de4cc86558853628",
+    "code_bytes": 93490
+  },
+  "native_transform": {
+    "cases": 16,
+    "result": "PASS typed result native int8 bounds, bool, NULL, malformed row and overflow refusal (16 cases)",
+    "elf_sha256": "d22139bbd9c8122addfc598fbac06dfdb37aa238e935eb9d8570f94988c1a2fc"
+  },
+  "native_signed_typed": {
+    "source_sha256": "cb72cda4042f8cfb09bb3cf4ea8ddea1a47c3be9c05e9578bc401838bd1b7a8c",
+    "elf_sha256": "77975ba1f947b1bb19f1dc546b6e215314b44a0bb29afad5906715cc1ba79dd6",
+    "interleaved_rows": 44,
+    "binary_rows_before_revocation": 3,
+    "rows_after_revocation": 0,
+    "actual_durable_policy_checkpoint": true,
+    "real_psql_signed_typed": true,
+    "recovery": true,
+    "guest": {
+      "sha256": "1ef40fa7f023ed962353a8e137c488ce3538789f3e193169679453a4fc45955a",
+      "markers": [
+        "REAL_SIGNED_TYPED_PSQL_PASS",
+        "SIGNED_TYPED_NATIVE_BINARY_PARITY",
+        "SIGNED_TYPED_INFLIGHT_REVOCATION_NO_RESUME",
+        "SIGNED_TYPED_RECOVERY_PARITY",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    }
+  },
+  "mode_isolation_unsigned_to_signed": {
+    "sha256": "d05122bfcfc15536ed8f02e418601b6e45be8db9243db3c9fe4ef39abf84a9c3",
+    "markers": [
+      "UNSIGNED_CANNOT_SELECT_SIGNED_TYPED",
+      "UNSIGNED_RECOVERY_PARITY",
+      "GUEST_DONE"
+    ]
+  },
+  "unsigned_regression": {
+    "sha256": "40894613af9d710ca2962a29e1b2109d68bb6da387aae7724c73e533de083237",
+    "markers": [
+      "NATIVE_TYPED_PASS",
+      "LEGACY_EXTENDED_TX_PASS",
+      "REAL_PSQL_TX_PASS",
+      "REAL_PGBENCH_READONLY_TX_PASS=simple",
+      "REAL_PGBENCH_READONLY_TX_PASS=extended",
+      "REAL_PGBENCH_READONLY_TX_PASS=prepared",
+      "EXISTING_NATIVE_WIRE_PASS",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ],
+    "pgbench": {
+      "simple": {
+        "transactions": 5,
+        "failed": 0,
+        "mean_latency_ms": 927.235,
+        "tps_without_connection": 1.078475
+      },
+      "extended": {
+        "transactions": 5,
+        "failed": 0,
+        "mean_latency_ms": 740.562,
+        "tps_without_connection": 1.350327
+      },
+      "prepared": {
+        "transactions": 5,
+        "failed": 0,
+        "mean_latency_ms": 773.9,
+        "tps_without_connection": 1.292157
+      }
+    }
+  },
+  "signed_regression": {
+    "read": {
+      "sha256": "0e475c05fa4bf9364f89450a495b6c6631a70b7307a656acf3e25f8d106dfaa9",
+      "markers": [
+        "PINNED_PACKAGE_ACTIVATED",
+        "GUEST_DONE",
+        "INFLIGHT",
+        "SIGNED_TYPED_MODE_NO_DOWNGRADE",
+        "SIGNED_EXTENDED_TRANSACTION_CONTROL_NO_BYPASS"
+      ],
+      "all_protocol_markers": [
+        "PINNED_PACKAGE_ACTIVATED",
+        "SIGNED_BATCH_FULL_PG_HTTP_PARITY",
+        "SIGNED_TYPED_MODE_NO_DOWNGRADE",
+        "SIGNED_TRANSACTION_CONTROL_NO_BYPASS",
+        "SIGNED_EXTENDED_TRANSACTION_CONTROL_NO_BYPASS",
+        "SIGNED_BATCH_DENSE_MEMBERSHIP_PARITY",
+        "SIGNED_BATCH_BOUND_TEMPLATE_PARITY",
+        "SIGNED_BATCH_SUBJECT_AND_SEED_TAMPER_REFUSED",
+        "SIGNED_BATCH_GLOBAL_ABSENCE_DENIED",
+        "BATCH_SECOND_ACTUAL_ENGINE_ENTERED",
+        "SIGNED_BATCH_INFLIGHT_REVOCATION_NO_PARTIAL",
+        "GUEST_DONE"
+      ]
+    },
+    "search": {
+      "sha256": "ce51e62149f8db61d1c38e1457d0e7f642bd20b6b9362549e634e74dbbf0338a",
+      "markers": [
+        "PINNED_PACKAGE_ACTIVATED",
+        "GUEST_DONE",
+        "INFLIGHT",
+        "SIGNED_TYPED_64BIT_BOOL_PARITY"
+      ],
+      "all_protocol_markers": [
+        "PINNED_PACKAGE_ACTIVATED",
+        "SIGNED_FRONTIER_64BIT_PARITY",
+        "SIGNED_TYPED_64BIT_BOOL_PARITY",
+        "SIGNED_FRONTIER_NULL_AND_BOUNDED_PARITY",
+        "SIGNED_PROOF_FRONTIER_ZERO_SUCCESS",
+        "SIGNED_PROOF_FRONTIER_PERMUTATION_AND_DUPLICATE_REFUSAL",
+        "SIGNED_FRONTIER_COST_TAMPER_REFUSED",
+        "SIGNED_FRONTIER_GUIDE_BUDGET_TAMPER_REFUSED",
+        "SIGNED_PROOF_FRONTIER_BUDGET_TAMPER_REFUSED",
+        "SIGNED_PROOF_FRONTIER_TARGET_TAMPER_REFUSED",
+        "SIGNED_PROOF_FRONTIER_TEMPLATE_AND_BOUND_PARITY",
+        "SIGNED_PROOF_FRONTIER_TRANSPORT_REVOCATION",
+        "REACH_ACTUAL_ENGINE_ENTERED",
+        "SIGNED_PROOF_FRONTIER_MIXED_PARITY_AND_RIGHT_INFLIGHT_DENIAL",
+        "GUEST_DONE"
+      ]
+    }
+  },
+  "actual_signed_cost_int8": 4294967294,
+  "limits": [
+    "Local signed typed database cannot be selected on unsigned server, nor can signed server select unsigned typed database.",
+    "No control or cancel authority in signed database, no write or TCP, fixed typed scalar catalog and 256 KiB response bound.",
+    "Functional local regression, not production or TPC qualification."
+  ]
+}
