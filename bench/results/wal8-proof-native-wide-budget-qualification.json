@@ -1,0 +1,387 @@
+{
+  "base_commit": "070320f4ed4a3d5d142d0ede64089b815c2085a2",
+  "source_sha256": {
+    "خادم_HTTP_محلي.burhan": "f212508cf5ea0525ff913c8d719f8acc9b724cdc61d291768b20b85088b83d6b",
+    "tests/حصص-مشاهدات-واسعة-P4.burhan": "dfb2d8525cc83f5ea8ffd4a0aa37d730a77aedb4ec2a2cb79350fae9e4daec10",
+    "tests/دفعة-برهان-RESP2-موقعة-P4.burhan": "1d631a6db34607a4ef3165b1e20f9cb5273f68c5c2a3d265c1d558c3a9b01e7c"
+  },
+  "binary_sha256": {
+    "proof-observation-wide-gateway-v2": "f23674fe73c397c83d223c92679d4708defdbfadfbb6603a54c5b3260da1dff3",
+    "proof-observation-wide-native": "1249bb3f2b8aaa238a93d136e10ae65cb1736b87b9ba037869ed30785a9dbe5b",
+    "proof-observation-wide-signed-client": "26c7e1ce98341a3e52ed8c15f54af78d900148924b3d72c870c52e4e9f6454eb",
+    "proof-observation-wide-gateway-v1": "b46fd2a7cd29656d8e9cdb499d3cb6251b5b880a03e4555614ce6f3442866a3f",
+    "proof-mebibyte-validator-v3": "d6a1631889ae0b0a47f494e42dd98868746ca0090428e9fffbb54aeb78932e5d",
+    "proof-adaptive-index-v1": "e75ccba2e774f6f50d152dd7e745de183c729d09662d7b953b65bcbc90e080a8",
+    "proof-generation-cache-worker-v2": "2e1cde6105641106dcab42bea85b43f7ae2c2c8fbe1ed0297b9848c4f82f332b"
+  },
+  "configured_max": 16777216,
+  "general_max": 1048576,
+  "default_max": 65536,
+  "batch_total_max": 4194304,
+  "deadline_seconds": 120,
+  "fixture": {
+    "head": "5d65a7385950a8ff9a96fb6cd28079e48942cd0b4edb76a1d4cbc0f6286e276c",
+    "events": 24640,
+    "generations": 385,
+    "observations": 24576,
+    "raw_bytes": 4966870,
+    "raw_sha256": "9ec3be7fdd4216c9ee31d675b4eaa1f92e4cf6c60ba31b3b7a684a29f11c4a4c",
+    "wrapper_bytes": 4966971,
+    "wrapper_sha256": "6d59e754de9ddd68f8ad2d1965469af2520195f12430fe649cd0a979745d1180",
+    "small_bytes": 12840,
+    "small_sha256": "d771e74378cfa66c0e3ddac08a20685d0572c8620a81cc8d6b8781785e69757b"
+  },
+  "startup_refusals": [
+    {
+      "case": "single-raw-min",
+      "args": [
+        "ميزانية-برهان",
+        "65535",
+        "65536"
+      ],
+      "refused": true,
+      "error": "ميزانية البرهان الفردي غير صالحة."
+    },
+    {
+      "case": "single-out-min",
+      "args": [
+        "ميزانية-برهان",
+        "65536",
+        "65535"
+      ],
+      "refused": true,
+      "error": "ميزانية البرهان الفردي غير صالحة."
+    },
+    {
+      "case": "single-raw-max-plus",
+      "args": [
+        "ميزانية-برهان",
+        "1048577",
+        "1048576"
+      ],
+      "refused": true,
+      "error": "ميزانية البرهان الفردي غير صالحة."
+    },
+    {
+      "case": "single-out-max-plus",
+      "args": [
+        "ميزانية-برهان",
+        "1048576",
+        "1048577"
+      ],
+      "refused": true,
+      "error": "ميزانية البرهان الفردي غير صالحة."
+    },
+    {
+      "case": "single-leading-zero",
+      "args": [
+        "ميزانية-برهان",
+        "01048576",
+        "1048576"
+      ],
+      "refused": true,
+      "error": "ميزانية البرهان الفردي غير صالحة."
+    },
+    {
+      "case": "single-plus",
+      "args": [
+        "ميزانية-برهان",
+        "+1048576",
+        "1048576"
+      ],
+      "refused": true,
+      "error": "ميزانية البرهان الفردي غير صالحة."
+    },
+    {
+      "case": "single-overflow",
+      "args": [
+        "ميزانية-برهان",
+        "99999999999",
+        "1048576"
+      ],
+      "refused": true,
+      "error": "ميزانية البرهان الفردي غير صالحة."
+    },
+    {
+      "case": "single-missing",
+      "args": [
+        "ميزانية-برهان",
+        "1048576"
+      ],
+      "refused": true,
+      "error": "خادم HTTP /دليل-خاص /SQL /index /source /objects /tree /radix head /bucket /validator عدد-اتصالات|مستمر|مستمر-سريع|مستمر-جلسات [/proof-validator [resp2 | http-authorized | resp2-authorized gateway-key pin audience | http-authorized-policy | resp2-authorized-policy gateway-key pin audience /policy /policy.sig epoch digest | http-authorized-policy-durable | resp2-authorized-policy-durable gateway-key pin audience /policy /policy.sig epoch digest /checkpoint-tool /checkpoint-dir]] [ميزانية-نتائج JSON-bytes sealed-json-bytes] [ميزانية-برهان raw-bytes sealed-bytes | ميزانية-مشاهدات raw-bytes sealed-bytes] [ميزانية-دفعة-برهان raw-item item total]"
+    },
+    {
+      "case": "batch-raw-min",
+      "args": [
+        "ميزانية-دفعة-برهان",
+        "65535",
+        "65536",
+        "65536"
+      ],
+      "refused": true,
+      "error": "ميزانية دفعة البرهان غير صالحة."
+    },
+    {
+      "case": "batch-item-min",
+      "args": [
+        "ميزانية-دفعة-برهان",
+        "65536",
+        "65535",
+        "65536"
+      ],
+      "refused": true,
+      "error": "ميزانية دفعة البرهان غير صالحة."
+    },
+    {
+      "case": "batch-total-min",
+      "args": [
+        "ميزانية-دفعة-برهان",
+        "65536",
+        "65536",
+        "65535"
+      ],
+      "refused": true,
+      "error": "ميزانية دفعة البرهان غير صالحة."
+    },
+    {
+      "case": "batch-raw-max-plus",
+      "args": [
+        "ميزانية-دفعة-برهان",
+        "1048577",
+        "1048576",
+        "4194304"
+      ],
+      "refused": true,
+      "error": "ميزانية دفعة البرهان غير صالحة."
+    },
+    {
+      "case": "batch-item-max-plus",
+      "args": [
+        "ميزانية-دفعة-برهان",
+        "1048576",
+        "1048577",
+        "4194304"
+      ],
+      "refused": true,
+      "error": "ميزانية دفعة البرهان غير صالحة."
+    },
+    {
+      "case": "batch-total-max-plus",
+      "args": [
+        "ميزانية-دفعة-برهان",
+        "1048576",
+        "1048576",
+        "4194305"
+      ],
+      "refused": true,
+      "error": "ميزانية دفعة البرهان غير صالحة."
+    },
+    {
+      "case": "batch-leading-zero",
+      "args": [
+        "ميزانية-دفعة-برهان",
+        "01048576",
+        "1048576",
+        "4194304"
+      ],
+      "refused": true,
+      "error": "ميزانية دفعة البرهان غير صالحة."
+    },
+    {
+      "case": "batch-overflow",
+      "args": [
+        "ميزانية-دفعة-برهان",
+        "1048576",
+        "1048576",
+        "99999999999"
+      ],
+      "refused": true,
+      "error": "ميزانية دفعة البرهان غير صالحة."
+    },
+    {
+      "case": "batch-missing",
+      "args": [
+        "ميزانية-دفعة-برهان",
+        "1048576",
+        "1048576"
+      ],
+      "refused": true,
+      "error": "خادم HTTP /دليل-خاص /SQL /index /source /objects /tree /radix head /bucket /validator عدد-اتصالات|مستمر|مستمر-سريع|مستمر-جلسات [/proof-validator [resp2 | http-authorized | resp2-authorized gateway-key pin audience | http-authorized-policy | resp2-authorized-policy gateway-key pin audience /policy /policy.sig epoch digest | http-authorized-policy-durable | resp2-authorized-policy-durable gateway-key pin audience /policy /policy.sig epoch digest /checkpoint-tool /checkpoint-dir]] [ميزانية-نتائج JSON-bytes sealed-json-bytes] [ميزانية-برهان raw-bytes sealed-bytes | ميزانية-مشاهدات raw-bytes sealed-bytes] [ميزانية-دفعة-برهان raw-item item total]"
+    },
+    {
+      "case": "single-duplicate",
+      "args": [
+        "ميزانية-برهان",
+        "1048576",
+        "1048576",
+        "ميزانية-برهان",
+        "1048576",
+        "1048576"
+      ],
+      "refused": true,
+      "error": "ميزانية البرهان الفردي غير صالحة."
+    },
+    {
+      "case": "batch-duplicate",
+      "args": [
+        "ميزانية-دفعة-برهان",
+        "1048576",
+        "1048576",
+        "4194304",
+        "ميزانية-دفعة-برهان",
+        "1048576",
+        "1048576",
+        "4194304"
+      ],
+      "refused": true,
+      "error": "ميزانية دفعة البرهان غير صالحة."
+    },
+    {
+      "case": "wide-raw-min",
+      "args": [
+        "ميزانية-مشاهدات",
+        "65535",
+        "65536"
+      ],
+      "refused": true,
+      "error": "ميزانية المشاهدات الأصلية غير صالحة."
+    },
+    {
+      "case": "wide-out-min",
+      "args": [
+        "ميزانية-مشاهدات",
+        "65536",
+        "65535"
+      ],
+      "refused": true,
+      "error": "ميزانية المشاهدات الأصلية غير صالحة."
+    },
+    {
+      "case": "wide-raw-max-plus",
+      "args": [
+        "ميزانية-مشاهدات",
+        "16777217",
+        "16777216"
+      ],
+      "refused": true,
+      "error": "ميزانية المشاهدات الأصلية غير صالحة."
+    },
+    {
+      "case": "wide-out-max-plus",
+      "args": [
+        "ميزانية-مشاهدات",
+        "16777216",
+        "16777217"
+      ],
+      "refused": true,
+      "error": "ميزانية المشاهدات الأصلية غير صالحة."
+    },
+    {
+      "case": "wide-overflow",
+      "args": [
+        "ميزانية-مشاهدات",
+        "9999999999999",
+        "65536"
+      ],
+      "refused": true,
+      "error": "ميزانية المشاهدات الأصلية غير صالحة."
+    },
+    {
+      "case": "wide-leading-zero",
+      "args": [
+        "ميزانية-مشاهدات",
+        "016777216",
+        "16777216"
+      ],
+      "refused": true,
+      "error": "ميزانية المشاهدات الأصلية غير صالحة."
+    },
+    {
+      "case": "wide-plus",
+      "args": [
+        "ميزانية-مشاهدات",
+        "16777216",
+        "+16777216"
+      ],
+      "refused": true,
+      "error": "ميزانية المشاهدات الأصلية غير صالحة."
+    },
+    {
+      "case": "wide-empty",
+      "args": [
+        "ميزانية-مشاهدات",
+        "",
+        "65536"
+      ],
+      "refused": true,
+      "error": "ميزانية المشاهدات الأصلية غير صالحة."
+    },
+    {
+      "case": "wide-missing",
+      "args": [
+        "ميزانية-مشاهدات",
+        "65536"
+      ],
+      "refused": true,
+      "error": "خادم HTTP /دليل-خاص /SQL /index /source /objects /tree /radix head /bucket /validator عدد-اتصالات|مستمر|مستمر-سريع|مستمر-جلسات [/proof-validator [resp2 | http-authorized | resp2-authorized gateway-key pin audience | http-authorized-policy | resp2-authorized-policy gateway-key pin audience /policy /policy.sig epoch digest | http-authorized-policy-durable | resp2-authorized-policy-durable gateway-key pin audience /policy /policy.sig epoch digest /checkpoint-tool /checkpoint-dir]] [ميزانية-نتائج JSON-bytes sealed-json-bytes] [ميزانية-برهان raw-bytes sealed-bytes | ميزانية-مشاهدات raw-bytes sealed-bytes] [ميزانية-دفعة-برهان raw-item item total]"
+    },
+    {
+      "case": "wide-duplicate",
+      "args": [
+        "ميزانية-مشاهدات",
+        "16777216",
+        "16777216",
+        "ميزانية-مشاهدات",
+        "65536",
+        "65536"
+      ],
+      "refused": true,
+      "error": "ميزانية المشاهدات الأصلية غير صالحة."
+    },
+    {
+      "case": "wide-old-duplicate",
+      "args": [
+        "ميزانية-مشاهدات",
+        "16777216",
+        "16777216",
+        "ميزانية-برهان",
+        "1048576",
+        "1048576"
+      ],
+      "refused": true,
+      "error": "ميزانية المشاهدات الأصلية غير صالحة."
+    },
+    {
+      "case": "old-wide-duplicate",
+      "args": [
+        "ميزانية-برهان",
+        "1048576",
+        "1048576",
+        "ميزانية-مشاهدات",
+        "16777216",
+        "16777216"
+      ],
+      "refused": true,
+      "error": "ميزانية البرهان الفردي غير صالحة."
+    }
+  ],
+  "native_tests": [
+    "PASS distinct native proof budgets",
+    "PASS sealed wide observation proof",
+    "PASS individual proof quotas",
+    "PASS independent batch quotas",
+    "PASS exact previous 1009640-byte seal",
+    "PASS exact previous 3586772-byte batch seal"
+  ],
+  "integration_logs": {
+    "unsigned": "WIDE_RESPONSE=old-bound REQUEST=/root/request CODE=500 TTFB=13.622511 TOTAL=13.636210 BYTES=26\nFD_BEFORE=4 FD_AFTER=4\nWIDE_RESPONSE=raw-short REQUEST=/root/request CODE=500 TTFB=13.734306 TOTAL=13.742547 BYTES=26\nFD_BEFORE=4 FD_AFTER=4\nWIDE_RESPONSE=output-short REQUEST=/root/request CODE=500 TTFB=16.461479 TOTAL=16.467656 BYTES=26\nWIDE_RESPONSE=output-short REQUEST=/root/small-request CODE=200 TTFB=4.396273 TOTAL=4.399056 BYTES=12840\nd771e74378cfa66c0e3ddac08a20685d0572c8620a81cc8d6b8781785e69757b  /tmp/reply\nFD_BEFORE=4 FD_AFTER=4\nWIDE_RESPONSE=exact REQUEST=/root/request CODE=200 TTFB=16.587072 TOTAL=16.659711 BYTES=4966971\n6d59e754de9ddd68f8ad2d1965469af2520195f12430fe649cd0a979745d1180  /tmp/reply\nWIDE_RESPONSE=exact REQUEST=/root/small-request CODE=200 TTFB=4.366554 TOTAL=4.378250 BYTES=12840\nd771e74378cfa66c0e3ddac08a20685d0572c8620a81cc8d6b8781785e69757b  /tmp/reply\nFD_BEFORE=4 FD_AFTER=4\nWIDE_RESPONSE=max REQUEST=/root/request CODE=200 TTFB=19.057117 TOTAL=19.148231 BYTES=4966971\n6d59e754de9ddd68f8ad2d1965469af2520195f12430fe649cd0a979745d1180  /tmp/reply\nFD_BEFORE=4 FD_AFTER=4\nREFERENCE_CALLS=2\nPROOF_WIDE_OBSERVATION_UNSIGNED_DONE\n[  112.849045] reboot: Power down\n",
+    "signed_http": "0000000000000007\n1cca3c48691d7f2f6a4f0bff19eb44e26caf491fe4b2f908a62fa694cae46332\nSIGNED_RESPONSE=/root/request CODE=403 TOTAL=0.555559\nSIGNED_RESPONSE=/root/request CODE=200 TOTAL=44.154285\nSIGNED_PROOF_EXACT BYTES=4966971\n6d59e754de9ddd68f8ad2d1965469af2520195f12430fe649cd0a979745d1180  /tmp/reply\nREVOKED_STREAM_RC=18 HTTP_CODE=200 BYTES=131072\n0000000000000008\nadb832407646e22b79947989cfd7d7485fe2fd7b1ba94bc32c7ec8100f3eb072\nANCHOR_ADVANCED_DURING_STREAM\nSIGNED_RESPONSE=/root/small-request CODE=200 TOTAL=4.110456\n0000000000000008\nadb832407646e22b79947989cfd7d7485fe2fd7b1ba94bc32c7ec8100f3eb072\nSIGNED_RESPONSE=/root/request CODE=403 TOTAL=0.195035\nFD_BEFORE=4 FD_AFTER=4\nPROOF_WIDE_OBSERVATION_SIGNED_HTTP_DONE\nREFERENCE_PATH_CALLS\nreference\n[   83.093958] reboot: Power down\n",
+    "signed_resp": "0000000000000007\n81b1ea37d4e35e6f6f5106a29fca72099296752476bea98bb6770d51260190f7\nPASS signed full sealed RESP2 GET\nPASS revoked RESP2 prefix bytes=65546\nPASS denied old capability and recovered fresh signed session\n\n0000000000000008\n630fc3c4db8804940339aa0092d170c833a2ae76c65574574f945ce818241d67\nFD_BEFORE=4 FD_AFTER=4\nPROOF_WIDE_OBSERVATION_SIGNED_RESP_DONE\nREFERENCE_PATH_CALLS\nreference\n[   50.987904] reboot: Power down\n",
+    "mixed": "WIDE_RESPONSE=mixed REQUEST=/root/request CODE=200 TTFB=20.802090 TOTAL=20.807662 BYTES=97910\nf98c2589c61eab3911bed49f6ed86426c9e24bd7e132ad544753bd7813ae92ea  /tmp/reply\nFD_BEFORE=4 FD_AFTER=4\nPROOF_WIDE_MIXED_FALLBACK_DONE\n[   29.693962] reboot: Power down\n",
+    "faults": "WIDE_RESPONSE=faults REQUEST=/root/request CODE=500 TTFB=2.675019 TOTAL=2.680136 BYTES=26\nWIDE_RESPONSE=faults REQUEST=/root/request CODE=500 TTFB=2.384492 TOTAL=2.385032 BYTES=26\nWIDE_RESPONSE=faults REQUEST=/root/small-request CODE=200 TTFB=3.226896 TOTAL=3.230553 BYTES=12840\nd771e74378cfa66c0e3ddac08a20685d0572c8620a81cc8d6b8781785e69757b  /tmp/reply\nWIDE_RESPONSE=faults REQUEST=/root/request CODE=200 TTFB=11.789443 TOTAL=11.833390 BYTES=4966971\n6d59e754de9ddd68f8ad2d1965469af2520195f12430fe649cd0a979745d1180  /tmp/reply\nFD_BEFORE=4 FD_AFTER=4\nPROOF_WIDE_FAULTS_DONE\n[   28.298561] reboot: Power down\n",
+    "previous_signed_mget": "0000000000000007\nb0ac256711e15eaa92270b3d8f37b5aa3fa2e500a99fd9094f35398901df5ca5\nPASS signed full sealed RESP2 MGET\nPASS revoked RESP2 prefix bytes=65536\nPASS denied old capability and recovered fresh signed session\n\n0000000000000008\n5a713932ff57d04b34c4a63e957c365702460f5ac520015c6fcbcd6315b791d6\nFD_BEFORE=4 FD_AFTER=4\nPROOF_MEBIBYTE_BATCH_RESP_SIGNED_DONE\n[  126.428049] reboot: Power down\n"
+  },
+  "signed_resp_wire_bytes": 4966983,
+  "previous_signed_mget_wire_bytes": 723196
+}
