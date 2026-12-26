@@ -1,0 +1,94 @@
+{
+  "scope": "Nonverbose exact psql 17.12 relation detail for 15 fixed virtual catalog relations, not general pg_catalog/DDL/ORM or physical metadata",
+  "base_commit": "f552451918b70fd1cc7a622ea37704ba2ea671b3",
+  "source_sha256": "3355ce0096155f759984c6392ad83366b57f1d312c2a67f676bfadb5fe28888f",
+  "elf_sha256": "b2e7d947d324cea549bb9103edb1568307e80f789758e19ed789e2f5fbd15cfe",
+  "native_code_bytes": 120178,
+  "native_test": {
+    "source_sha256": "57c116f6c3f3a7987bbcae439b227853e2392d14d041a2bb426609aed0030af3",
+    "elf_sha256": "50d4b3db97f71964c1bd77f374960bc8924bd7e0501ae81838a5f961cf2396dc",
+    "exact_rows": 19,
+    "altered_queries_refused": 6
+  },
+  "baseline": {
+    "guest_log_sha256": "760f286b9d9bd5dbf9dd2c2bef2907dbbc85a81df7ff41e7d56ca885825889f2",
+    "markers": [
+      "REAL_PSQL_DISCOVERY_15_PASS",
+      "DESCRIBE_ONE_RC=1",
+      "CATALOG_CONTROL_15_PASS",
+      "CATALOG_CONTROL_17_PASS",
+      "PINNED_CONTROL_22_PASS",
+      "GUEST_DONE"
+    ]
+  },
+  "actual_psql": {
+    "guest_log_sha256": "01da9deb7642870c8ac8c1a9309fbe1ebd46edecb06c4e49e6069c3055534f17",
+    "markers": [
+      "REAL_PSQL_DISCOVERY_15_PASS",
+      "DESCRIBE_ONE_RC=0",
+      "REAL_PSQL_DETAIL_PROOF_PASS",
+      "REAL_PSQL_ALL_15_DETAILS_PASS",
+      "REAL_PSQL_LEGACY_TYPES_PASS",
+      "CATALOG_CONTROL_15_PASS",
+      "CATALOG_CONTROL_17_PASS",
+      "PINNED_CONTROL_22_PASS",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ]
+  },
+  "relation_fields": {
+    "decisions": 10,
+    "proof_cut": 8,
+    "proof_cut_frontier": 15,
+    "proof_cut_minimum": 12,
+    "proof_cut_minimum_directed": 15,
+    "proof_cut_minimum_guided": 15,
+    "proof_cut_reduce": 10,
+    "proof_cut_weighted": 18,
+    "proof_dependency": 5,
+    "proof_events": 17,
+    "proof_impact": 4,
+    "proof_path": 4,
+    "proof_reachable": 2,
+    "proof_withholding": 8,
+    "proof_withholding_batch": 11
+  },
+  "native_and_regression": {
+    "guest_log_sha256": "0aac7b853130d8556f63cca34d28f587618786bbaab521fdf823421677107864",
+    "markers": [
+      "PASS relation detail (19 exact rows, 6 altered templates refused, recovery)",
+      "PASS discovery template (4 x 15 rows, prepared discovery, 5 altered queries refused, recovery)",
+      "PASS catalog bound parameter, typed binary ordinal, interleaved portals, unknown empty, injection refused",
+      "REAL_PSQL_ALL_15_DETAILS_PASS",
+      "REAL_PSQL_LEGACY_TYPES_PASS",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ]
+  },
+  "signed_independent_capabilities_and_revocation": {
+    "guest_log_sha256": "94e5f566e43382fafbd328c587c4d2cf4cdf12e18e7fe8c9bcb935f6e101ecf2",
+    "markers": [
+      "REAL_SIGNED_DETAIL_COLUMNS_EXACT_PASS",
+      "REAL_SIGNED_DETAIL_OID_PASS",
+      "REAL_SIGNED_DETAIL_PROPS_PASS",
+      "DETAIL_REVOCATION_RC=2",
+      "DETAIL_CAPABILITY_REVOKED_NO_ROWS",
+      "DETAIL_RECOVERY_PARITY",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ]
+  },
+  "catalog_control": {
+    "relations": 15,
+    "fields": 154,
+    "proof_events_fields": 17,
+    "pinned_count": 22
+  },
+  "limits": [
+    "Synthetic fixed OID identifiers 16001-16015, no physical PostgreSQL metadata.",
+    "Exact lookup of known names only, not arbitrary regex or unknown schema; verbose detail not supported.",
+    "No invented stored view definition, SQL defaults or physical constraints.",
+    "Each signed request needs its own exact capability, no catalog authorization bypass.",
+    "Local isolated QEMU only; no public TCP or production service."
+  ]
+}
