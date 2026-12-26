@@ -1,0 +1,4477 @@
+{
+  "scope": "native SQL independent read/search execution profiles from canonical Burhan source; direct execution with signed gates; automatic routing NOT implemented or deployed",
+  "base_commit": "a53f4594fba6014f083fcfa5087c58677b439d38",
+  "build": {
+    "packer_limit_code_bytes": 262144,
+    "sizes": [
+      {
+        "binary": "sql-compact-final",
+        "native_code_bytes": 246495,
+        "free_code_bytes": 15649,
+        "elf_bytes": 250591,
+        "elf_sha256": "dc58805a6b7f72d725f0c82e8195f36cdd1537647a7978b2dab3cf9e53cde1a9",
+        "hex_sha256": "c7eb72e0c07630b0259fd23016b05f95abc417f2ef76123ec37e0c7caed04c10"
+      },
+      {
+        "binary": "sql-profiles-full",
+        "native_code_bytes": 247199,
+        "free_code_bytes": 14945,
+        "elf_bytes": 251295,
+        "elf_sha256": "4866e7786ae8ae8e363d073e2fe8cd0b1478be2b60287d0bb1baf472198b5be3",
+        "hex_sha256": "2c405e16c5939d64e7e1d69a9002d035a75f88b818967d43f29630dcb8815a61"
+      },
+      {
+        "binary": "sql-read-profile",
+        "native_code_bytes": 192878,
+        "free_code_bytes": 69266,
+        "elf_bytes": 196974,
+        "elf_sha256": "98c324f2950fdfa1dcbb4c56ee6690873b818352eaf37d64be79be6defda6498",
+        "hex_sha256": "26d59091ab202100dd77c488a583cbec2c06a823aa8890b367f5387817583594"
+      },
+      {
+        "binary": "sql-search-profile",
+        "native_code_bytes": 178326,
+        "free_code_bytes": 83818,
+        "elf_bytes": 182422,
+        "elf_sha256": "074c6cf5d781a9c0f5577e8b329b95ac21cbfe6b48fbf7534bd50d4de3f15974",
+        "hex_sha256": "c557270ce2d4604a30fc605e739908574749710465e4a21dd377ef07c2f31351"
+      },
+      {
+        "binary": "sql-profile-builder",
+        "native_code_bytes": 10101,
+        "free_code_bytes": 252043,
+        "elf_bytes": 14197,
+        "elf_sha256": "667689ff1afccf6126829a218f1e1073a7d9f919875781bcfb6016a79434cd04",
+        "hex_sha256": "32cd26c43fa3fcfcfa0d88f5e57732f5dfe32adab60ee353e6c440bb40902eb4"
+      }
+    ],
+    "builder_independent_qualification": {
+      "canonical_source_sha256": "05a4c87797e21514e56e66502b5044495515479f639c1202763475b9788afff4",
+      "canonical_functions": 324,
+      "profiles": [
+        {
+          "profile": "read",
+          "reachable_functions": 259,
+          "excluded_functions": 65,
+          "source_sha256": "f7438c47181f21600a3f16a4c06ec284147a8808c95c2333ee461f401f0bde6e",
+          "exact_source_slices": 258,
+          "binary_bytes": 196974,
+          "code_bytes": 192878,
+          "functions": [
+            "أضف_أعمدة_SQL",
+            "أضف_عمود_SQL",
+            "أضف_مرجع_وصول_SQL",
+            "أغلق_SQL",
+            "أفرغ_دلو_سببي_SQL",
+            "أفرغ_عضوية_دفعة_SQL",
+            "أفرغ_نافذة_جذور_SQL",
+            "أفرغ_نتائج_جذور_SQL",
+            "ألحق_جذر_حجب_SQL",
+            "إسقاط_SQL",
+            "إعداد_سياسة_SQL",
+            "إيصال_إبطال",
+            "ابحث_إبطال_مرتب",
+            "ابحث_بذرة_دفعة_SQL",
+            "ابحث_جذر_حجب_SQL",
+            "ابحث_عقدة_دفعة_SQL",
+            "ابحث_عقدة_وصول_SQL",
+            "ابن_مسار_SQL",
+            "اجتز_أثر_SQL",
+            "اجتز_توابع_SQL",
+            "اجتز_حجب_جماعي_SQL",
+            "اجتز_وصول_SQL",
+            "اجمع_DAG_اعتماد_SQL",
+            "اجمع_حاصل_ربط_SQL",
+            "اجمع_ذراع_SQL",
+            "اجمع_صف_SQL",
+            "اجمع_عضوية_دفعة_SQL",
+            "اجمع_غابة_اعتماد_SQL",
+            "اجمع_مراجع_وصول_SQL",
+            "احسب_اعتماد_SQL",
+            "احسب_متوسط_SQL",
+            "احفظ_ذراع_SQL",
+            "اختم_بايتات_جبهة_SQL",
+            "اختم_سجلا_SQL",
+            "اختم_طلب_SQL",
+            "اختم_معرفات_SQL",
+            "اخرج_SQL",
+            "اخرج_أدوار_مسار_SQL",
+            "اخرج_بذور_دفعة_SQL",
+            "اخرج_تجميع_SQL",
+            "اخرج_جذور_حجب_SQL",
+            "اخرج_حكم_حجب_SQL",
+            "اخرج_رد_SQL",
+            "اخرج_صفحة_ربط_SQL",
+            "اخرج_صفوف_SQL",
+            "اخرج_عدد_اعتماد_SQL",
+            "ادفع_اعتماد_SQL",
+            "ادمج_معرفات_SQL",
+            "ارفض_أصلي",
+            "استعد_ذراع_SQL",
+            "اسم",
+            "اسم_أثر_SQL",
+            "اسم_عمود_SQL",
+            "افحص_واصف",
+            "اقتباس_SQL",
+            "اقرأ_آباء_اعتماد_SQL",
+            "اقرأ_أعمدة_SQL",
+            "اقرأ_تام",
+            "اقرأ_طلب_SQL",
+            "اقرأ_عدادات_اعتماد_SQL",
+            "اقرأ_قالب_PG",
+            "اقرأ_موضع_وصول_SQL",
+            "اقرأ_وقت_إبطال",
+            "اكتب",
+            "اكتب_إيصال_إبطال",
+            "اكتب_زوج_SQL",
+            "اكتب_متوسط_SQL",
+            "اكتب_مجموع_SQL",
+            "اكتب_معرف_مجموعات_SQL",
+            "اكتب_موضع_سببي_SQL",
+            "امح_ثمانية_SQL",
+            "امح_ذراع_SQL",
+            "انتظر_عامل_محلي",
+            "انه_عامل_محلي",
+            "باقي_عامل_محلي",
+            "بايت_رد_SQL",
+            "بت_بذرة_دفعة_SQL",
+            "بت_مجموعة_SQL",
+            "بدء_تجزئة_تفويض",
+            "بذور_حجب_SQL",
+            "بصمة_تفويض",
+            "بصمة_قصيرة_تفويض",
+            "تجاهل_SQL",
+            "تحقق_HAVING_SQL",
+            "تحقق_توقيع_تفويض",
+            "تحقق_حافة_مسار_SQL",
+            "تحقق_ذراع_SQL",
+            "تحقق_ذراع_ربط_SQL",
+            "تحقق_رمز_نقل",
+            "تحقق_سجل_ربط_SQL",
+            "تحقق_سجل_سببي_SQL",
+            "تحقق_سياسة_إبطال",
+            "تحقق_عدادات_اعتماد_SQL",
+            "تحقق_عضوية_حجب_SQL",
+            "تحقق_قدرة_SQL",
+            "تحقق_قدرة_نقل",
+            "تحقق_ملخص_عد_ربط_SQL",
+            "تحقق_موضوع_دفعة_SQL",
+            "تحقق_وثيقة_إبطال",
+            "تحقق_وقت_تفويض",
+            "تخط_قيمة_رد_SQL",
+            "تخط_نص_رد_SQL",
+            "ترتيب_يمين_سببي_SQL",
+            "تقدم_SQL",
+            "تقدم_رد_SQL",
+            "توقع_SQL",
+            "توقع_أعمدة_SQL",
+            "توقع_رد_SQL",
+            "توقع_رمز_SQL",
+            "توقع_مؤهل_SQL",
+            "ثبت_أب_عامل_محلي",
+            "ثبت_جذور_حجب_SQL",
+            "ثبت_سداسي_تفويض",
+            "ثبت_هوية_إبطال",
+            "ثبت_هوية_إبطال_لقطة",
+            "جهز_بذور_دفعة_SQL",
+            "جيل_نطاق_SQL",
+            "حالي_SQL",
+            "حالي_رد_SQL",
+            "حجم",
+            "حجم_يقبل",
+            "حد_حدث_SQL",
+            "حد_سببي_SQL",
+            "حد_صفوف_برهان_SQL",
+            "حد_مجموع_SQL",
+            "حد_مرساة_SQL",
+            "حدد_عضوية_دفعة_SQL",
+            "حرف_SQL",
+            "حرف_خرج_SQL",
+            "حكم_حجب_SQL",
+            "حلل_SQL",
+            "حلل_أثر_SQL",
+            "حلل_أدنى_قطع_SQL",
+            "حلل_اختزال_SQL",
+            "حلل_اعتماد_SQL",
+            "حلل_تجميع_SQL",
+            "حلل_جبهة_قطع_SQL",
+            "حلل_حجب_SQL",
+            "حلل_دفعة_حجب_SQL",
+            "حلل_ذراع_SQL",
+            "حلل_ربط_SQL",
+            "حلل_قائمة_ربط_SQL",
+            "حلل_قطع_SQL",
+            "حلل_وصول_SQL",
+            "خام_برهان_SQL",
+            "خانة_تفويض",
+            "خدمة_آلة",
+            "خرج_SQL",
+            "رأس_خرج_SQL",
+            "رؤوس_ربط_SQL",
+            "رسالة",
+            "رقم_SQL",
+            "رقم_صف_SQL",
+            "رقم_مفتاح_SQL",
+            "رمز_SQL",
+            "رمز_فئة_SQL",
+            "زد_اعتماد_SQL",
+            "ساعة_عامل_محلي",
+            "سجل_عضوية_حجب_SQL",
+            "سطر_حالة_إبطال",
+            "سلف_مسار_SQL",
+            "شغل_مرساة_إبطال",
+            "صالح_UTF8_SQL",
+            "صغير_SQL",
+            "صفحة_أثر_SQL",
+            "صفحة_اعتماد_SQL",
+            "صفحة_مسار_SQL",
+            "صفحة_وصول_SQL",
+            "صنف_جذور_حجب_SQL",
+            "ضع_سلف_مسار_SQL",
+            "ضع_مسافة_إثبات_أثر_SQL",
+            "ضع_مسافة_وصول_SQL",
+            "ضغط_تفويض",
+            "طابق_رد_SQL",
+            "طابق_صف_SQL",
+            "طابق_نص_صف_SQL",
+            "طبق_سياسة_SQL",
+            "عد_أثر_SQL",
+            "عد_إسقاط_SQL",
+            "عد_ذراع_ربط_SQL",
+            "عد_سببي_SQL",
+            "عدد_صف_SQL",
+            "عشري",
+            "عقدة_وصول_SQL",
+            "علّم_عضوية_دفعة_SQL",
+            "عمود_SQL",
+            "غلف_سداسي_تفويض",
+            "فئة_أثر_SQL",
+            "فراغ_SQL",
+            "فراغ_رد_SQL",
+            "فراغ_قائمة_SQL",
+            "فهرس_اعتماد_SQL",
+            "فهرس_رد_SQL",
+            "فهرس_صف_SQL",
+            "فهرس_صفوف_SQL",
+            "فهرس_مضغوط_SQL",
+            "فهرس_ملخص_SQL",
+            "فهرس_وصول_SQL",
+            "فهرس_يمين_ربط_SQL",
+            "فهرس_يمين_سببي_SQL",
+            "قائمة_ربط_SQL",
+            "قارن_بصمة_إبطال",
+            "قارن_جذر_حجب_SQL",
+            "قارن_حقل_تفويض",
+            "قارن_كسر_SQL",
+            "قارن_مجموع_SQL",
+            "قارن_مجموعة_SQL",
+            "قبل_مجموعة_SQL",
+            "قدم_مرساة_إبطال",
+            "قناة_تفويض",
+            "قناة_خاصة_SQL",
+            "قياس_SQL",
+            "قيمة_فئة_SQL",
+            "كبرى_تجزئة_تفويض",
+            "كلمة_SQL",
+            "لوغاريتم_عضوية_SQL",
+            "ماثل_تفويض",
+            "مجال_قدرة_مسموح",
+            "مدخل",
+            "مر_radix_سببي_SQL",
+            "مر_صفحة_ربط_SQL",
+            "مر_صفحة_سببي_SQL",
+            "مر_صفحة_عضوية_عكس_SQL",
+            "مرشحو_وزن_SQL",
+            "مسار_قناة_تفويض",
+            "مسار_مجموعات_SQL",
+            "مسافة_إثبات_أثر_SQL",
+            "مسافة_وصول_SQL",
+            "معرف_إسقاط_SQL",
+            "معرف_مجموعات_SQL",
+            "معلمة_وصف_SQL",
+            "مفتاح_رد_SQL",
+            "مقارنة_وقت_تفويض",
+            "ملف_تفويض",
+            "موضع_سجل_ربط_SQL",
+            "موضوعات_دفعة_SQL",
+            "نافذة_جذور_SQL",
+            "نص_SQL",
+            "نص_خرج_SQL",
+            "نطاق_سببي_SQL",
+            "نطاق_موضوع_SQL",
+            "نطاق_هدف_SQL",
+            "نفذ_أثر_SQL",
+            "نفذ_اعتماد_SQL",
+            "نفذ_برهان_SQL",
+            "نفذ_تشفير_تفويض",
+            "نفذ_حجب_SQL",
+            "نفذ_دفعة_حجب_SQL",
+            "نفذ_ربط_SQL",
+            "نفذ_ربط_سببي_SQL",
+            "نفذ_عد_ربط_SQL",
+            "نفذ_مجموعات_SQL",
+            "نفذ_موضوع_دفعة_SQL",
+            "نفذ_وحدة_قراءة_SQL",
+            "نفذ_وصول_SQL",
+            "نم_عامل_محلي",
+            "وجه_استعلام_SQL",
+            "وصف_عبارة_SQL",
+            "وضع_سياسة_SQL"
+          ]
+        },
+        {
+          "profile": "search",
+          "reachable_functions": 234,
+          "excluded_functions": 90,
+          "source_sha256": "bb04f812ec5aae0b08e35e80aabcb31acc619afb86ab03738f0afe2bb16b2eb5",
+          "exact_source_slices": 233,
+          "binary_bytes": 182422,
+          "code_bytes": 178326,
+          "functions": [
+            "أدنى_قطع_SQL",
+            "أدنى_وزن_قطع_SQL",
+            "أسس_جبهة_قطع_SQL",
+            "أضف_أعمدة_SQL",
+            "أضف_عمود_SQL",
+            "أضف_مرجع_وصول_SQL",
+            "أضف_نقطة_جبهة_SQL",
+            "أغلق_SQL",
+            "أغلق_بحث_قطع_SQL",
+            "أفرغ_دلو_سببي_SQL",
+            "أفرغ_نافذة_جذور_SQL",
+            "أفرغ_نتائج_جذور_SQL",
+            "ألحق_جذر_حجب_SQL",
+            "أنقص_تكلفة_SQL",
+            "إزاحة_شواهد_جبهة_SQL",
+            "إسقاط_SQL",
+            "إطار_بحث_قطع_SQL",
+            "إعداد_سياسة_SQL",
+            "إيصال_إبطال",
+            "ابحث_إبطال_مرتب",
+            "ابحث_جذر_حجب_SQL",
+            "ابحث_عقدة_وصول_SQL",
+            "ابحث_مرشح_اختزال_SQL",
+            "اجتز_قطع_SQL",
+            "اجمع_مراجع_وصول_SQL",
+            "احجز_آباء_توجيه_SQL",
+            "احسب_تكلفة_نشطة_SQL",
+            "احفظ_ذراع_SQL",
+            "اختزل_قطع_SQL",
+            "اختم_بايتات_جبهة_SQL",
+            "اختم_سجلا_SQL",
+            "اختم_طلب_SQL",
+            "اخرج_تكاليف_شواهد_SQL",
+            "اخرج_جبهة_SQL",
+            "اخرج_حكم_حجب_SQL",
+            "اخرج_شواهد_توجيه_SQL",
+            "اخرج_عدد_اعتماد_SQL",
+            "اخرج_قائمة_قطع_SQL",
+            "اخرج_منطقي_قطع_SQL",
+            "ادمج_علامة_قطع_SQL",
+            "ارفض_أصلي",
+            "استعد_إخوة_بحث_SQL",
+            "اسم",
+            "اسم_عمود_SQL",
+            "افتح_قنوات_قطع_SQL",
+            "افحص_واصف",
+            "اقتباس_SQL",
+            "اقرأ_آباء_اعتماد_SQL",
+            "اقرأ_أدنى_SQL",
+            "اقرأ_أعمدة_SQL",
+            "اقرأ_تام",
+            "اقرأ_طلب_SQL",
+            "اقرأ_علامة_قطع_SQL",
+            "اقرأ_قالب_PG",
+            "اقرأ_موضع_وصول_SQL",
+            "اقرأ_نقطة_جبهة_SQL",
+            "اقرأ_وقت_إبطال",
+            "اكتب",
+            "اكتب_إيصال_إبطال",
+            "اكتب_مجموع_SQL",
+            "اكتب_موضع_سببي_SQL",
+            "امح_ذراع_SQL",
+            "انتظر_عامل_محلي",
+            "انه_عامل_محلي",
+            "باقي_عامل_محلي",
+            "بايت_رد_SQL",
+            "بت_عضوية_جبهة_SQL",
+            "بت_مجموعة_SQL",
+            "بحث_جبهة_SQL",
+            "بحث_وزن_قطع_SQL",
+            "بدء_تجزئة_تفويض",
+            "بذرة_قطع_موجودة_SQL",
+            "بذور_حجب_SQL",
+            "بصمة_تفويض",
+            "بصمة_قصيرة_تفويض",
+            "تال_توافق_قطع_SQL",
+            "تجاهل_SQL",
+            "تحقق_توقيع_تفويض",
+            "تحقق_ذراع_SQL",
+            "تحقق_ذراع_ربط_SQL",
+            "تحقق_رمز_نقل",
+            "تحقق_سجل_سببي_SQL",
+            "تحقق_سياسة_إبطال",
+            "تحقق_شهادة_وزن_SQL",
+            "تحقق_عضوية_حجب_SQL",
+            "تحقق_قدرة_SQL",
+            "تحقق_قدرة_نقل",
+            "تحقق_نقاط_جبهة_SQL",
+            "تحقق_وثيقة_إبطال",
+            "تحقق_وقت_تفويض",
+            "تخط_قيمة_رد_SQL",
+            "تخط_نص_رد_SQL",
+            "ترتيب_يمين_سببي_SQL",
+            "تقدم_SQL",
+            "تقدم_رد_SQL",
+            "تكلفة_مرشح_SQL",
+            "توقع_SQL",
+            "توقع_أعمدة_SQL",
+            "توقع_رد_SQL",
+            "توقع_رمز_SQL",
+            "توقع_مؤهل_SQL",
+            "ثبت_أب_عامل_محلي",
+            "ثبت_أفضل_وزن_SQL",
+            "ثبت_جذور_حجب_SQL",
+            "ثبت_سداسي_تفويض",
+            "ثبت_هوية_إبطال",
+            "ثبت_هوية_إبطال_لقطة",
+            "جذر_توجيه_قطع_SQL",
+            "جرب_نطاق_اختزال_SQL",
+            "جيل_نطاق_SQL",
+            "حالة_اختزال_SQL",
+            "حالي_SQL",
+            "حالي_رد_SQL",
+            "حجم",
+            "حجم_يقبل",
+            "حد_حدث_SQL",
+            "حد_صفوف_برهان_SQL",
+            "حد_مجموع_SQL",
+            "حد_مرساة_SQL",
+            "حرف_SQL",
+            "حرف_خرج_SQL",
+            "حزم_توجيه_قطع_SQL",
+            "حكم_حجب_SQL",
+            "حلل_SQL",
+            "حلل_أثر_SQL",
+            "حلل_أدنى_قطع_SQL",
+            "حلل_اختزال_SQL",
+            "حلل_اعتماد_SQL",
+            "حلل_تجميع_SQL",
+            "حلل_جبهة_قطع_SQL",
+            "حلل_حجب_SQL",
+            "حلل_دفعة_حجب_SQL",
+            "حلل_ذراع_SQL",
+            "حلل_ربط_SQL",
+            "حلل_قائمة_ربط_SQL",
+            "حلل_قطع_SQL",
+            "حلل_وصول_SQL",
+            "خام_برهان_SQL",
+            "خانة_تفويض",
+            "خدمة_آلة",
+            "خرج_SQL",
+            "خصص_بحث_قطع_SQL",
+            "خصص_جبهة_SQL",
+            "رأس_خرج_SQL",
+            "رؤوس_ربط_SQL",
+            "رسالة",
+            "رقم_SQL",
+            "رقم_صف_SQL",
+            "رقم_مفتاح_SQL",
+            "رمز_SQL",
+            "رمز_فئة_SQL",
+            "زد_تكلفة_SQL",
+            "ساعة_عامل_محلي",
+            "سجل_عضوية_حجب_SQL",
+            "سجل_قطع_SQL",
+            "سطر_حالة_إبطال",
+            "شغل_مرساة_إبطال",
+            "صالح_UTF8_SQL",
+            "صغير_SQL",
+            "صفر_تكلفة_SQL",
+            "صنف_اختزال_SQL",
+            "صنف_بذور_قطع_SQL",
+            "صنف_جذور_حجب_SQL",
+            "صنف_هدف_قطع_SQL",
+            "ضع_أدنى_SQL",
+            "ضع_علامة_قطع_SQL",
+            "ضغط_تفويض",
+            "طابق_رد_SQL",
+            "طابق_نص_صف_SQL",
+            "طبق_توافق_قطع_SQL",
+            "طبق_سياسة_SQL",
+            "طبقة_بحث_قطع_SQL",
+            "عد_إسقاط_SQL",
+            "عد_اختزال_SQL",
+            "عدد_صف_SQL",
+            "عشري",
+            "عضو_جبهة_SQL",
+            "عقدة_وصول_SQL",
+            "علم_آباء_بحث_SQL",
+            "عمود_SQL",
+            "غلف_سداسي_تفويض",
+            "غير_حالة_اختزال_SQL",
+            "فراغ_SQL",
+            "فراغ_رد_SQL",
+            "فراغ_قائمة_SQL",
+            "فهرس_اختزال_SQL",
+            "فهرس_اعتماد_SQL",
+            "فهرس_رد_SQL",
+            "فهرس_صف_SQL",
+            "فهرس_وصول_SQL",
+            "قارن_بصمة_إبطال",
+            "قارن_جذر_حجب_SQL",
+            "قارن_حقل_تفويض",
+            "قارن_مجموع_SQL",
+            "قدم_مرساة_إبطال",
+            "قناة_تفويض",
+            "قناة_خاصة_SQL",
+            "قياس_SQL",
+            "كبرى_تجزئة_تفويض",
+            "كلمة_SQL",
+            "ماثل_تفويض",
+            "مجال_قدرة_مسموح",
+            "مدخل",
+            "مر_radix_سببي_SQL",
+            "مر_اختزال_SQL",
+            "مر_ملاك_قطع_SQL",
+            "مرشح_اختزال_SQL",
+            "مرشحو_وزن_SQL",
+            "مسار_قناة_تفويض",
+            "معرف_إسقاط_SQL",
+            "معلمة_وصف_SQL",
+            "مفتاح_رد_SQL",
+            "مقارنة_وقت_تفويض",
+            "ملف_تفويض",
+            "موضع_سجل_ربط_SQL",
+            "موضوعات_دفعة_SQL",
+            "نافذة_جذور_SQL",
+            "نص_SQL",
+            "نص_خرج_SQL",
+            "نطاق_موضوع_SQL",
+            "نطاق_هدف_SQL",
+            "نفذ_اختزال_SQL",
+            "نفذ_برهان_SQL",
+            "نفذ_تشفير_تفويض",
+            "نفذ_جبهة_قطع_SQL",
+            "نفذ_قطع_SQL",
+            "نفذ_وحدة_بحث_SQL",
+            "نم_عامل_محلي",
+            "هيمنة_جبهة_SQL",
+            "وجه_استعلام_SQL",
+            "وصف_عبارة_SQL",
+            "وضع_سياسة_SQL",
+            "يقص_جبهة_SQL",
+            "يقص_حد_فرع_وزن_SQL"
+          ]
+        }
+      ],
+      "shared_functions": 170,
+      "refusals": [
+        {
+          "case": "duplicate",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "تعريف دالة SQL مكرر.\n"
+        },
+        {
+          "case": "missing-target",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "دالة لازمة للوحدة غير موجودة.\n"
+        },
+        {
+          "case": "missing-dispatch",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "وجهة SQL المعيارية غير موجودة.\n"
+        },
+        {
+          "case": "missing-entry",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "دالة لازمة للوحدة غير موجودة.\n"
+        },
+        {
+          "case": "top-level",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "تعليمة خارج تعريفات SQL.\n"
+        },
+        {
+          "case": "unfinished",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "تعريف دالة SQL غير مغلق.\n"
+        },
+        {
+          "case": "wrong-profile",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "وحدة SQL غير مدعومة.\n"
+        },
+        {
+          "case": "unterminated-string",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "تهريب أو نص متعدد الأسطر خارج نحو المولد.\n"
+        },
+        {
+          "case": "counterpart-reachable",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "وصلت الوحدة إلى وحدة التنفيذ المقابلة.\n"
+        },
+        {
+          "case": "no-final-newline",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "مصدر SQL يجب أن ينتهي بسطر.\n"
+        },
+        {
+          "case": "nul",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "ترميز مصدر SQL غير معياري.\n"
+        },
+        {
+          "case": "symlink",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "تعذر فتح مصدر وحدات SQL.\n"
+        }
+      ],
+      "note": "independent lexical closure model and exact original source slices; deterministic replay; comments/string literal lookalikes skipped"
+    },
+    "size_guard": [
+      "before_code_bytes:247199\nafter_code_bytes:192878\nfree_code_bytes:69266\nPASS native code size guard\n",
+      "before_code_bytes:247199\nafter_code_bytes:178326\nfree_code_bytes:83818\nPASS native code size guard\n"
+    ]
+  },
+  "profiles": {
+    "read": {
+      "modes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        16
+      ]
+    },
+    "search": {
+      "modes": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "common_metadata_and_auth_commands": true,
+    "common_canonical_source": true,
+    "automatic_router": false
+  },
+  "syntax_exact_parity": {
+    "cases": 6790,
+    "accepted": 3723,
+    "refused": 3067,
+    "seed": 174,
+    "groups": {
+      "SQL-WAL8.burhan": {
+        "accepted": 6,
+        "refused": 5
+      },
+      "SQL-أثر-حقول-WAL8.burhan": {
+        "accepted": 110,
+        "refused": 7
+      },
+      "SQL-أدوار-مسار-شاهد-WAL8.burhan": {
+        "accepted": 119,
+        "refused": 7
+      },
+      "SQL-إبطال-مباشر.burhan": {
+        "accepted": 5,
+        "refused": 0
+      },
+      "SQL-اختزال-قطع-WAL8.burhan": {
+        "accepted": 137,
+        "refused": 11
+      },
+      "SQL-تجميع-WAL8.burhan": {
+        "accepted": 6,
+        "refused": 6
+      },
+      "SQL-ترتيب-اعتماد-WAL8.burhan": {
+        "accepted": 140,
+        "refused": 8
+      },
+      "SQL-تفويض-WAL8.burhan": {
+        "accepted": 3,
+        "refused": 0
+      },
+      "SQL-تكافؤ-المحلل.burhan": {
+        "accepted": 23,
+        "refused": 35
+      },
+      "SQL-توابع-عودية-WAL8.burhan": {
+        "accepted": 80,
+        "refused": 8
+      },
+      "SQL-جبهة-قطع-WAL8.burhan": {
+        "accepted": 217,
+        "refused": 16
+      },
+      "SQL-حجب-جماعي-WAL8.burhan": {
+        "accepted": 115,
+        "refused": 19
+      },
+      "SQL-حدود-التجميع.burhan": {
+        "accepted": 39,
+        "refused": 15
+      },
+      "SQL-دفعة-حجب-WAL8.burhan": {
+        "accepted": 158,
+        "refused": 16
+      },
+      "SQL-ربط-WAL8.burhan": {
+        "accepted": 37,
+        "refused": 17
+      },
+      "SQL-ربط-سببي-WAL8.burhan": {
+        "accepted": 43,
+        "refused": 12
+      },
+      "SQL-ربط-عضوية-WAL8.burhan": {
+        "accepted": 96,
+        "refused": 12
+      },
+      "SQL-ربط-نسخ-WAL8.burhan": {
+        "accepted": 55,
+        "refused": 8
+      },
+      "SQL-صفوف-WAL8.burhan": {
+        "accepted": 5,
+        "refused": 6
+      },
+      "SQL-عد-ربط-WAL8.burhan": {
+        "accepted": 45,
+        "refused": 12
+      },
+      "SQL-قطع-أدنى-WAL8.burhan": {
+        "accepted": 144,
+        "refused": 11
+      },
+      "SQL-قطع-برهاني-WAL8.burhan": {
+        "accepted": 124,
+        "refused": 14
+      },
+      "SQL-قطع-متفرع-WAL8.burhan": {
+        "accepted": 226,
+        "refused": 14
+      },
+      "SQL-قطع-موجه-WAL8.burhan": {
+        "accepted": 161,
+        "refused": 13
+      },
+      "SQL-قطع-موزون-WAL8.burhan": {
+        "accepted": 187,
+        "refused": 16
+      },
+      "SQL-مجموعات-WAL8.burhan": {
+        "accepted": 32,
+        "refused": 13
+      },
+      "SQL-محاكاة-حجب-WAL8.burhan": {
+        "accepted": 94,
+        "refused": 5
+      },
+      "SQL-مسار-شاهد-WAL8.burhan": {
+        "accepted": 98,
+        "refused": 9
+      },
+      "SQL-وحدات-مستقلة.burhan": {
+        "accepted": 13,
+        "refused": 0
+      },
+      "SQL-وصول-عودي-WAL8.burhan": {
+        "accepted": 70,
+        "refused": 9
+      },
+      "focused-template": {
+        "accepted": 16,
+        "refused": 0
+      },
+      "wrong-param-type": {
+        "accepted": 0,
+        "refused": 162
+      },
+      "missing-type": {
+        "accepted": 0,
+        "refused": 16
+      },
+      "extra-type": {
+        "accepted": 0,
+        "refused": 16
+      },
+      "parameter-index": {
+        "accepted": 0,
+        "refused": 16
+      },
+      "case-mutation": {
+        "accepted": 533,
+        "refused": 117
+      },
+      "whitespace-terminator": {
+        "accepted": 533,
+        "refused": 117
+      },
+      "second-statement": {
+        "accepted": 0,
+        "refused": 650
+      },
+      "word-boundary-mutation": {
+        "accepted": 0,
+        "refused": 650
+      },
+      "missing-parenthesis": {
+        "accepted": 0,
+        "refused": 487
+      },
+      "missing-comma": {
+        "accepted": 53,
+        "refused": 512
+      }
+    },
+    "corpus_sha256": "c582da4c706dfdf19183cd5f8e9a36cadcc7658f06db092384db6d06169fb726",
+    "outcomes_sha256": "079b95c68510a30e2676b842f32f8d3f82b3ae41162cda73793778604e491267",
+    "note": "exact process status, stdout, stderr comparison of --describe on all four native binaries; no execution/data access. Mutations may be valid under original grammar. Runtime bind enforcement tested separately."
+  },
+  "runtime_exact_parity": {
+    "cases": 154,
+    "accepted": 117,
+    "refused": 37,
+    "outcomes": [
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "5ca65c21faf120a1704ae02eb392c95a1a8560f9f6598f0348ffbe7183c6bceb",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "32dadc68106f5ee3899c89b9dee1812c080bf274f406678def9d7dab3a56cb83"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "568df747ff1a0d806ddb977f93e2e8ad91f0897b3246b93d54f393da11661fe1",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "d033f231a438f8a29c5e5a2dda78d03c1734e1630e1fd45c8614fd6ffe0d91d7"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "fd2f46f3f3e63639fe02da05489ad9463612fb26646d2bc890ca557e42a66573",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "f6749abd9fde5b0b0facb88e267fbdcd1228851d556cffddb3422ecc6fdaa6ce"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "77431909ea3ebbde9b95c9acf9d32b9220d122d08d48eb18480d8f9fb8814d4b",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "375a22558d9fb6076a38ec14bc0fa545b6e3e02c8d0179b454af20805f01cbc7"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "e0f403290e1ceb8139827746bcfc16b3781ff07acc524a417cf73e16f76d64b9",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "32621d61743e8064eec087eb3a0ccc69cdfa5940c08fe972897047aaf49a9eab"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "235e5d0915b14f52c565b1dfb66ae93c5b182d95b832d3f7aa0d16b1715c1565",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "0c0c70ab15bfdeb05cf871e9d797b2cd4551819232e22d30c03b13ac35d0136e"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "740cef68e25a4757dfc155aa455b67728809c223d3f31ce5bff58a2099b3f114",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "f6749abd9fde5b0b0facb88e267fbdcd1228851d556cffddb3422ecc6fdaa6ce"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "7814ee10b4ef3bc382eeab64704d2ec08be5aaf99494e05662e9fe2999ac88e8",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "cc4ba8c95d673e64b027e5de82602a6d102b08d9471f4b4be3d886c47f8d169a"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "7922449488a8a7d2001b3d1c0d819c1536efd15230a0295832d9bdd44d9bb1ed",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "4aec9c5aeac5726f0029da34d03770b9f35969045bb57464c027c9a62b84fde0"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--sha-paged-stream",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "7922449488a8a7d2001b3d1c0d819c1536efd15230a0295832d9bdd44d9bb1ed",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "4aec9c5aeac5726f0029da34d03770b9f35969045bb57464c027c9a62b84fde0"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "03812ab296395e186daf5114ebaf89aa4b61fe58bdd6a5bdb4e417003278a2ad",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "4aec9c5aeac5726f0029da34d03770b9f35969045bb57464c027c9a62b84fde0"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "c0857804f65b100605c43a82b902d5c153768db126fb273a67ec0983328bf317",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "4d57d4fadef89c4ce71f9b9a40924bc632a6ad5ea72d11b26283adfabeb039e9"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "b0066f5eacdfb04f5fbc45f2528495be0de0cb711a9bcd75400833ad4b536ce7",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "23a53a664a3f278624a9fd97717fdd92f0c99a492ec8fae06d11f9483ab1ea45"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "c541c6ca0518c095f48554bf885ac62a0c150e712e29fa18e9fb41565e6b0910",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "99e4a9fe46da327f7df49b93e582ead806534bd487f6f3e6d4ba82e855df1de8"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "c340c9bc008ca0432ecbd924b6cd3534548fcd9d8e3fba18a84daf89082449e5",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "02eed88a48c68fe3b6fc4711342f09666a9a93037ea88dc0c5b557756026ce48"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "a1d39102ffa0cecc3047d188899bf25a037a0b2a88ecba85147f79df9b7f1f14",
+        "stdout_bytes": 109,
+        "stdout_sha256": "284dccd551cbc28238286899aca92a6dfabae6db59fdd757016ed60a24cf689d",
+        "stderr_sha256": "83b663cc9a006868e5f283aaa3ad8c7b2760344b7d97a2bf03a81712ffe660c7"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "9ff5e9371ef02061dd9e2baf1a7e5594b83414fabc0d62567833802935da1b94",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "3fee36a44adaad9c4610c0dcc089893bafc726d49a25bf8865a8a8eed5304839"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "a5e11483c9f1bc7a6a7978de7b134ad0d0fb18a68127853ec086155f7243fa6b",
+        "stdout_bytes": 166,
+        "stdout_sha256": "f04f40e132a9b3c7058f3e9ccc98dcbf48b1a78b0d40d6000de3616c921828e6",
+        "stderr_sha256": "83b663cc9a006868e5f283aaa3ad8c7b2760344b7d97a2bf03a81712ffe660c7"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--sha-paged-stream",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "a5e11483c9f1bc7a6a7978de7b134ad0d0fb18a68127853ec086155f7243fa6b",
+        "stdout_bytes": 166,
+        "stdout_sha256": "f04f40e132a9b3c7058f3e9ccc98dcbf48b1a78b0d40d6000de3616c921828e6",
+        "stderr_sha256": "83b663cc9a006868e5f283aaa3ad8c7b2760344b7d97a2bf03a81712ffe660c7"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "0e63f9f9dcdbf8cac2cb1b14869710aca91973a71cf459820ee94a3a4cfa5a0a",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "32dadc68106f5ee3899c89b9dee1812c080bf274f406678def9d7dab3a56cb83"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "148eece811fb8632319f6353e600523e7f5a68abf440f43c49cdcbc7f1effb74",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "39efd570e76b8c19c9a73c40219d8334055d4abdecc52e461d492280d5747e64"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "acdc60adda8a51e3b5e20377b0541e2d9ab7bb92fa8b88495be3789cecc8100b",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "0c0c70ab15bfdeb05cf871e9d797b2cd4551819232e22d30c03b13ac35d0136e"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "8f49d0d1a95a5be7dd8521b4be67cf22fa67edb6a6ca1e82869d3e80c8f7ec40",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "39efd570e76b8c19c9a73c40219d8334055d4abdecc52e461d492280d5747e64"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "fa06cc147edfd2cac5146f9101715a33d1280938917d2a112c0220044a89add3",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "f6749abd9fde5b0b0facb88e267fbdcd1228851d556cffddb3422ecc6fdaa6ce"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "bf98e420b570d0f3a90aa86c1bbb4352de5f3c6c63fe4762ca461bcb7a32cf5c",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "40862195879e43bf6cfcb31c1da6bd757cde839803100f4e3e119b92351d27ba"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "a3388a4ea20e57e5f3e2df9621251fb38f20b061210ce944e695d3d5c964351e",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "ba504717dd8c762ab07b17ba099133f5d36a676457479d69900d65e4d0f6a319"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "b4bb5d974ce79e991744d8fe02dbe329ecca6d366ba86911a3eed1b40b64dcf4",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "3065f54d570a29b8392d7110318f58dae029df56c4eb22b15c10569dfde13e61"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--sha-paged-stream",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "b4bb5d974ce79e991744d8fe02dbe329ecca6d366ba86911a3eed1b40b64dcf4",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "3065f54d570a29b8392d7110318f58dae029df56c4eb22b15c10569dfde13e61"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "b8f48683383cc65d710b6e5264956380c1c5d120c6cb09efdcacef0d64929c14",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "0c0c70ab15bfdeb05cf871e9d797b2cd4551819232e22d30c03b13ac35d0136e"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "e31b4fbcd064568d4a2ba420c24bf6d1a5a08b0ae34c78a8e5cb3c0617e58c94",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "375a22558d9fb6076a38ec14bc0fa545b6e3e02c8d0179b454af20805f01cbc7"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "9c0f3e8786ac9725176677db573ac3472ee65279239c00c18bdd5ec88bb158a1",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "d033f231a438f8a29c5e5a2dda78d03c1734e1630e1fd45c8614fd6ffe0d91d7"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "8ea1e1748112ae2b8e9f64411175cddd7d6c9ee5322f31fcbd28fea18a49a97d",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "f6749abd9fde5b0b0facb88e267fbdcd1228851d556cffddb3422ecc6fdaa6ce"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "0412c49da091b258dc5f477339db7ef7f39b7c01e82b486639956a28c13c8f14",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "34728217822cd015d319271d1bb1dd966730c94fd65f38d3786fc08b0754cafb"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "2930a30756ae4517418245238b917f0f6a42108fcc576e2b88963ca2406acd50",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "32dadc68106f5ee3899c89b9dee1812c080bf274f406678def9d7dab3a56cb83"
+      },
+      {
+        "group": "fixture",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "f989dc872a82001990efa6484e15dd5834c82e46177fba9a2cea9e81f719e01d",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "555ecf568bab985d4ce2ff98dca9a4fa8113228490c9a648ef4bae7c0e23b0ca"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "f60f69eb9cd17d7e18035aa67fbb4b9c0d08dfc0d2989706848674ed008d737d",
+        "stdout_bytes": 294,
+        "stdout_sha256": "24f05a1625316c62ccaa8e11ea3d2954956529d51c0dff757b165711f81efe65",
+        "stderr_sha256": "1f040fd8a1106fbe12e9afef75aa066fc125d700244739c870d22f626f737ac0"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--sha-paged-stream",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "f60f69eb9cd17d7e18035aa67fbb4b9c0d08dfc0d2989706848674ed008d737d",
+        "stdout_bytes": 294,
+        "stdout_sha256": "24f05a1625316c62ccaa8e11ea3d2954956529d51c0dff757b165711f81efe65",
+        "stderr_sha256": "1f040fd8a1106fbe12e9afef75aa066fc125d700244739c870d22f626f737ac0"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "ecd6125e1dddcf0ac75dc9bc255f6866847828b184eb1d04eb69ac8f2e961091",
+        "stdout_bytes": 234,
+        "stdout_sha256": "1780b98421f82cf8b59cc66b899cd7665d373f47e3f396035c0e9df1d854a6c8",
+        "stderr_sha256": "504280e63810394e07e12f4165c33564c8bc7b6a981e174702784834bf97f196"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "e516786564f4c84bcc7bc8b0b8a6fcc45e78913d41a57ce7a4c1a25175c3d7e5",
+        "stdout_bytes": 283,
+        "stdout_sha256": "fb5b5ba596380a27613e2e1b194756e3247bba851f2f3342c83c6f839c37574c",
+        "stderr_sha256": "504280e63810394e07e12f4165c33564c8bc7b6a981e174702784834bf97f196"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "d02f66de9d0d63f64f1f8e4cab1144ac54d06b6b1eac59de62dc082b92c2220c",
+        "stdout_bytes": 276,
+        "stdout_sha256": "23c5aeaca7b9248eb8efce06ce63cb346b1bb129df2477e8024cb5b1fb56b024",
+        "stderr_sha256": "504280e63810394e07e12f4165c33564c8bc7b6a981e174702784834bf97f196"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "fd00d892b802940f29b0f3e3528dc81573e77123898ccd6c23f06dce02017ba6",
+        "stdout_bytes": 109,
+        "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+        "stderr_sha256": "46952380a2a1524b89f3bf22683de765ff59f0ffe0dc6e0d7f42f73bec06acb8"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "7ad1d81a563e7e4dfab94f7fdde90e5c35a0b7bcb26329280dd49468a46c19f1",
+        "stdout_bytes": 234,
+        "stdout_sha256": "1780b98421f82cf8b59cc66b899cd7665d373f47e3f396035c0e9df1d854a6c8",
+        "stderr_sha256": "504280e63810394e07e12f4165c33564c8bc7b6a981e174702784834bf97f196"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "85a050028a625447691554105cdac61e5715a27140b8d20763cdc29adc99e78b",
+        "stdout_bytes": 109,
+        "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+        "stderr_sha256": "504280e63810394e07e12f4165c33564c8bc7b6a981e174702784834bf97f196"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "32f7db49819d64601b3cc5e3c1f507009edd597fa19c74bfdfbd5b88b212d3c7",
+        "stdout_bytes": 270,
+        "stdout_sha256": "ee2bfd2973dc0602d7f98cddf9b5e786e7bf9d4dda997322b46bccc6710effe8",
+        "stderr_sha256": "504280e63810394e07e12f4165c33564c8bc7b6a981e174702784834bf97f196"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "358289b92b4a13357aed709b70b5a9c83b632d37c3d57392622619dc4babacc9",
+        "stdout_bytes": 331,
+        "stdout_sha256": "a05c79256ea64fe51788351c55b45d8a906d0e887c5946edbe2388a3071de95b",
+        "stderr_sha256": "b80ef6122ac36f83dbf78f7ab6323905942f4ded84b199f7bb92c37007b47d07"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--sha-paged-stream",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "358289b92b4a13357aed709b70b5a9c83b632d37c3d57392622619dc4babacc9",
+        "stdout_bytes": 331,
+        "stdout_sha256": "a05c79256ea64fe51788351c55b45d8a906d0e887c5946edbe2388a3071de95b",
+        "stderr_sha256": "b80ef6122ac36f83dbf78f7ab6323905942f4ded84b199f7bb92c37007b47d07"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "e3abfc63c22af3fbc2207e0e73a8203876fe74821dbe3c1975ce298a2414bcbf",
+        "stdout_bytes": 109,
+        "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+        "stderr_sha256": "b80ef6122ac36f83dbf78f7ab6323905942f4ded84b199f7bb92c37007b47d07"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "1507e733720aa080662109262208604178dccc2c924f7b261402c2006b18c2b8",
+        "stdout_bytes": 429,
+        "stdout_sha256": "83894bc5808057c655bee297e1d72011a73efc98e2cfbb8d6eafc557ffc532b0",
+        "stderr_sha256": "b80ef6122ac36f83dbf78f7ab6323905942f4ded84b199f7bb92c37007b47d07"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "11d38f86644b327cbaa93edef472a451e0699d652b07d4cb49ca9170ad7bb9e4",
+        "stdout_bytes": 404,
+        "stdout_sha256": "782e2320b1810a375d20e0f131ed50dd20dec0e56f3a9ad1e3fc9514030d9a17",
+        "stderr_sha256": "b80ef6122ac36f83dbf78f7ab6323905942f4ded84b199f7bb92c37007b47d07"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "f10abc297e93c9fd7307fa5a410f82ee87643223495982ec86b0581d6a909ea0",
+        "stdout_bytes": 388,
+        "stdout_sha256": "4d4d2cbb1701a1bd3da4c42c9c82f5af80739f3d0a0c1b016c1200ae17a39bae",
+        "stderr_sha256": "b80ef6122ac36f83dbf78f7ab6323905942f4ded84b199f7bb92c37007b47d07"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "0601ba44a9289e8ff307e485a791fb445c04d7fc88915b271a762600007ddbc9",
+        "stdout_bytes": 453,
+        "stdout_sha256": "3762ffe25090315d6dd279fa64b272ae07207d9b28f16f8e5f4e455bb605992b",
+        "stderr_sha256": "b80ef6122ac36f83dbf78f7ab6323905942f4ded84b199f7bb92c37007b47d07"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "0ca4ea86d2b0a3ae212851359909de45854600fb1d1ccb4d125ff334ebe419b5",
+        "stdout_bytes": 331,
+        "stdout_sha256": "a05c79256ea64fe51788351c55b45d8a906d0e887c5946edbe2388a3071de95b",
+        "stderr_sha256": "b80ef6122ac36f83dbf78f7ab6323905942f4ded84b199f7bb92c37007b47d07"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "5b04c567d31dbbea8de303499b118de239e695572bc2071fb2ec45aaa5699200",
+        "stdout_bytes": 331,
+        "stdout_sha256": "a05c79256ea64fe51788351c55b45d8a906d0e887c5946edbe2388a3071de95b",
+        "stderr_sha256": "b80ef6122ac36f83dbf78f7ab6323905942f4ded84b199f7bb92c37007b47d07"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "9dac78a9d895a4f7fbac5da8a4f7a1dd5f975b3d94f84f0322b2641507f89274",
+        "stdout_bytes": 109,
+        "stdout_sha256": "450dfec6fab7b9aa752b00b403c5a946de916eca3b2c9a575b6c486569840075",
+        "stderr_sha256": "492cdaac6dffd234386ee5b855c199282856abc7088a817395bf410de1e7ea2a"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--sha-paged-stream",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "9dac78a9d895a4f7fbac5da8a4f7a1dd5f975b3d94f84f0322b2641507f89274",
+        "stdout_bytes": 109,
+        "stdout_sha256": "450dfec6fab7b9aa752b00b403c5a946de916eca3b2c9a575b6c486569840075",
+        "stderr_sha256": "492cdaac6dffd234386ee5b855c199282856abc7088a817395bf410de1e7ea2a"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "6c7e422c5070b242d5c762aba911528f47b2980f3d3a9c05c71afc7c2c6cdcba",
+        "stdout_bytes": 341,
+        "stdout_sha256": "278e9f5b6f99fd3c272723a95632e8a41585f55b328bce98a04fdc48023e65db",
+        "stderr_sha256": "492cdaac6dffd234386ee5b855c199282856abc7088a817395bf410de1e7ea2a"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "43125bd9371f24d4a7c84fcb3a5d3b6a35dce57ea21846c59233c74c36305530",
+        "stdout_bytes": 109,
+        "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+        "stderr_sha256": "492cdaac6dffd234386ee5b855c199282856abc7088a817395bf410de1e7ea2a"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "8c31f3a3fd0092bc37b4234cd40710194b8e5f2ff3dfcdda5ed030acafef3466",
+        "stdout_bytes": 268,
+        "stdout_sha256": "af0f6ad4c2eeef59a1e482857bb66f8eff19bdc49b27cf1f08bd0feb47b1d36d",
+        "stderr_sha256": "492cdaac6dffd234386ee5b855c199282856abc7088a817395bf410de1e7ea2a"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "510bd8b5a737d5439485dcc0bd989afb9d6c3bb5a688a1a399ebba508183be30",
+        "stdout_bytes": 109,
+        "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+        "stderr_sha256": "492cdaac6dffd234386ee5b855c199282856abc7088a817395bf410de1e7ea2a"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "e0836ce0b8f93c77fa0c05428a077bbb0b88c0e7df63d987eb44e2f906fbe4b0",
+        "stdout_bytes": 340,
+        "stdout_sha256": "a88d54c8bd47b9efad85bd3e0c4f8bc4b55c00ba5dbbfc606829d9e0addd6cf4",
+        "stderr_sha256": "492cdaac6dffd234386ee5b855c199282856abc7088a817395bf410de1e7ea2a"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "bdefa6541132805c5cf4c5d32290a31fcda6ae0eeb661f2543ad7c3b9d7ac6c8",
+        "stdout_bytes": 268,
+        "stdout_sha256": "af0f6ad4c2eeef59a1e482857bb66f8eff19bdc49b27cf1f08bd0feb47b1d36d",
+        "stderr_sha256": "492cdaac6dffd234386ee5b855c199282856abc7088a817395bf410de1e7ea2a"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "d61adc4957ded39618a19b074410ef7e73fb7c6194e0cb7e92913cf202200a88",
+        "stdout_bytes": 268,
+        "stdout_sha256": "af0f6ad4c2eeef59a1e482857bb66f8eff19bdc49b27cf1f08bd0feb47b1d36d",
+        "stderr_sha256": "492cdaac6dffd234386ee5b855c199282856abc7088a817395bf410de1e7ea2a"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "48ffc8d36d5026aa57b07c59f984be70d61bda25d723d7df18fa03f513a405df",
+        "stdout_bytes": 109,
+        "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--sha-paged-stream",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "48ffc8d36d5026aa57b07c59f984be70d61bda25d723d7df18fa03f513a405df",
+        "stdout_bytes": 109,
+        "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "07ee7f8068a8c74791b19827c19e237bc802a07818c88a33cd57d4b4bb3048a4",
+        "stdout_bytes": 319,
+        "stdout_sha256": "f44443c26c750ab5a4cad4f1d4904c511d405ea5b86240e263021939742b5d58",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "5cd4545d2838d835ef6fc3f57864dc0241bc1ab4b23799db736c59284b4ae9ef",
+        "stdout_bytes": 319,
+        "stdout_sha256": "f44443c26c750ab5a4cad4f1d4904c511d405ea5b86240e263021939742b5d58",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "47651e14048ab74c1db6c76b962726aef0e610da1458fff58c274f68ea185279",
+        "stdout_bytes": 377,
+        "stdout_sha256": "7da3c42c8c475174928e86d39ec9d299c023eac5667d67368e0dde6736a538ec",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "4314fc3ad9a707514b6ef508cf394987250010ee9b3c10e840b5eeff89add7b6",
+        "stdout_bytes": 319,
+        "stdout_sha256": "f44443c26c750ab5a4cad4f1d4904c511d405ea5b86240e263021939742b5d58",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "3fe3300298e512aa2b7bde1658363fd5963078f087713225fe14d7f64f60fa7a",
+        "stdout_bytes": 109,
+        "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "9bce19aca3eb923bf2e2704daf1134cfbdbb0ad5c15f0e3f42537cb233958047",
+        "stdout_bytes": 319,
+        "stdout_sha256": "f44443c26c750ab5a4cad4f1d4904c511d405ea5b86240e263021939742b5d58",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "6a5dd28c6817fa4068a6b83b0571daeccc8b8deada176f5cbcdcee44c465d6c5",
+        "stdout_bytes": 109,
+        "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "1955bb8092ff8de739e8e64642d69e506b6d8cd27a3eaddd2a5af7b1a82f8908",
+        "stdout_bytes": 319,
+        "stdout_sha256": "f44443c26c750ab5a4cad4f1d4904c511d405ea5b86240e263021939742b5d58",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--sha-paged-stream",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "1955bb8092ff8de739e8e64642d69e506b6d8cd27a3eaddd2a5af7b1a82f8908",
+        "stdout_bytes": 319,
+        "stdout_sha256": "f44443c26c750ab5a4cad4f1d4904c511d405ea5b86240e263021939742b5d58",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "a064e0aa3191657e6e3b442fcd90bd88d3df3b38242d4d692a4661404e4652a4",
+        "stdout_bytes": 399,
+        "stdout_sha256": "0410fc667bd8977fe57cbb8cb7ecf31c32035393f9769dfd06e7cf721eea0bac",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "4b25465b813823be7fee5e05ab72cc6fa58008037acb585dbb6dfe59eb935dc7",
+        "stdout_bytes": 319,
+        "stdout_sha256": "f44443c26c750ab5a4cad4f1d4904c511d405ea5b86240e263021939742b5d58",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "e0ad5e4c76079d1cae827161f5fbc04b81bd0054ebdfdd68d30c1ea98cdc4d1c",
+        "stdout_bytes": 109,
+        "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "d8987496830ec786bbea644bb644d3ac41083a06e321469e9adebb8ffec592b4",
+        "stdout_bytes": 109,
+        "stdout_sha256": "450dfec6fab7b9aa752b00b403c5a946de916eca3b2c9a575b6c486569840075",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "a16c3ea27b35eba61199897bdde4877619893cf213fc2be4e82cb32c6e4df46e",
+        "stdout_bytes": 377,
+        "stdout_sha256": "7da3c42c8c475174928e86d39ec9d299c023eac5667d67368e0dde6736a538ec",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "ce7cdad52cedf73147cdd23743fd604a5af00ddaee6134ccaa7a09cd6ad26afc",
+        "stdout_bytes": 411,
+        "stdout_sha256": "efe8cd80d0b787fbd2545bc431c3956ae1853af6c7c50217deb1197a38011cfe",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "53d52cbd6d2cca4f6ed2760ee14f81b6b4ee0589fa990fc21dc597fa63206ef6",
+        "stdout_bytes": 319,
+        "stdout_sha256": "f44443c26c750ab5a4cad4f1d4904c511d405ea5b86240e263021939742b5d58",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "68fded7851e0047b99417febf0fa4bb60ae2a309c9a346a150de8e59465eaa2a",
+        "stdout_bytes": 248,
+        "stdout_sha256": "fe6d12e43f45e495efb5ecdbbc91fc57c069132ff5144dac9adba129488303dd",
+        "stderr_sha256": "492cdaac6dffd234386ee5b855c199282856abc7088a817395bf410de1e7ea2a"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--sha-paged-stream",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "68fded7851e0047b99417febf0fa4bb60ae2a309c9a346a150de8e59465eaa2a",
+        "stdout_bytes": 248,
+        "stdout_sha256": "fe6d12e43f45e495efb5ecdbbc91fc57c069132ff5144dac9adba129488303dd",
+        "stderr_sha256": "492cdaac6dffd234386ee5b855c199282856abc7088a817395bf410de1e7ea2a"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "855bc5b44cfec243386b9ea594924abbda67bbb423a29c6f151666a1d3d279e4",
+        "stdout_bytes": 248,
+        "stdout_sha256": "fe6d12e43f45e495efb5ecdbbc91fc57c069132ff5144dac9adba129488303dd",
+        "stderr_sha256": "0a3e192a035c6617de8c2c2068f7afe37b438dcececa35f3563ef0fd508b3418"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "ea3090e2a1b62e21c1d44a0cb259429607828272e5b2a276a52822a8d43dc28e",
+        "stdout_bytes": 109,
+        "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+        "stderr_sha256": "492cdaac6dffd234386ee5b855c199282856abc7088a817395bf410de1e7ea2a"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "9a90ba2efabee9802f2a99556cfea33ec87eff1bb53735c4dc6c081ad445d8fd",
+        "stdout_bytes": 329,
+        "stdout_sha256": "8c2cc6e6d0fbbb31d40d303fd7e69abd103de821d08a7e7a9b3e92e856adc8e9",
+        "stderr_sha256": "0a3e192a035c6617de8c2c2068f7afe37b438dcececa35f3563ef0fd508b3418"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "8576d71dd2b9891da3850a46b937c1b63ac90163c6d86c81d1d0e4abf9dcdb0d",
+        "stdout_bytes": 109,
+        "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+        "stderr_sha256": "0a3e192a035c6617de8c2c2068f7afe37b438dcececa35f3563ef0fd508b3418"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "e4a927f3ee0965429738676db7d60d88ce35923b68ea4a6dc351f370f34733c3",
+        "stdout_bytes": 248,
+        "stdout_sha256": "fe6d12e43f45e495efb5ecdbbc91fc57c069132ff5144dac9adba129488303dd",
+        "stderr_sha256": "492cdaac6dffd234386ee5b855c199282856abc7088a817395bf410de1e7ea2a"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "046a3ad6d04bf6aad09e0be7277d89c09f54803739eb2f6e3bd36fb1620802cf",
+        "stdout_bytes": 109,
+        "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+        "stderr_sha256": "0a3e192a035c6617de8c2c2068f7afe37b438dcececa35f3563ef0fd508b3418"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "979f1d6025da8fbcf1e4ece3dda199b85568692da556508e074474509a74b88e",
+        "stdout_bytes": 109,
+        "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+        "stderr_sha256": "0a3e192a035c6617de8c2c2068f7afe37b438dcececa35f3563ef0fd508b3418"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "43967f553cc146df589f258790fe507360af22010dcfc244dcd253d05392931d",
+        "stdout_bytes": 433,
+        "stdout_sha256": "05864268da2b5537fd96196d32eb4ee95e6f3a43d6605c600076f0fb626e8637",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--sha-paged-stream",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "43967f553cc146df589f258790fe507360af22010dcfc244dcd253d05392931d",
+        "stdout_bytes": 433,
+        "stdout_sha256": "05864268da2b5537fd96196d32eb4ee95e6f3a43d6605c600076f0fb626e8637",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "a797de4f8c9608ff08bca9c71c4053b0f91375c8a2779f2d98af9215b8630b49",
+        "stdout_bytes": 109,
+        "stdout_sha256": "450dfec6fab7b9aa752b00b403c5a946de916eca3b2c9a575b6c486569840075",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "9ae09c067108a1868533c136e7031489d701fbef313e62f27b187781e0ce0293",
+        "stdout_bytes": 368,
+        "stdout_sha256": "0ef85611ccc95ae752a70ebbbd849b9995fad2af42fdcb5a1f02802a9203f78d",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "7cb40b82ba743945cb8f01ffdf618a2d000bb9a694cda9a8e9899e4ddac052a4",
+        "stdout_bytes": 368,
+        "stdout_sha256": "0ef85611ccc95ae752a70ebbbd849b9995fad2af42fdcb5a1f02802a9203f78d",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "3cffe3e2b03effc95bcb41549f4a8eed232a0849169ae5853a5947336f552708",
+        "stdout_bytes": 368,
+        "stdout_sha256": "0ef85611ccc95ae752a70ebbbd849b9995fad2af42fdcb5a1f02802a9203f78d",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "4ab24fd8c98a6495418ce66a0871ee69df4b7299d6cc56534aed45d8d5a2ff8a",
+        "stdout_bytes": 458,
+        "stdout_sha256": "a7b2bb8327f6ca8b783723e3757bc9bf0474f7ca5cb8aaad6686fb61584a84ad",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "bf0a9f34ac206950d3b49e41655c562a2b4d299856e33697ee9a132e6f8d34bb",
+        "stdout_bytes": 109,
+        "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "08dbbe17000a7c265e7487c0a2ceea57a3c7bbdc675398c3f8ec3e63622fea2b",
+        "stdout_bytes": 368,
+        "stdout_sha256": "0ef85611ccc95ae752a70ebbbd849b9995fad2af42fdcb5a1f02802a9203f78d",
+        "stderr_sha256": "e7021e7209f81159cf4e9a3911b82418906ee9981d055584fbd3bfa0a33db1b7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "b3e930e17d30b5ab8286cc19462f60761e2a24376ab65d25a766f6165df84c06",
+        "stdout_bytes": 323,
+        "stdout_sha256": "2235c4567e0625ad1bbd01595db5806f15ed16d85b725f13a52c46900c93c22e",
+        "stderr_sha256": "149341bf309c27b325e8ca1ba33bd6d56a6b0401dabdefbde4354dffd5600402"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--sha-paged-stream",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "b3e930e17d30b5ab8286cc19462f60761e2a24376ab65d25a766f6165df84c06",
+        "stdout_bytes": 323,
+        "stdout_sha256": "2235c4567e0625ad1bbd01595db5806f15ed16d85b725f13a52c46900c93c22e",
+        "stderr_sha256": "149341bf309c27b325e8ca1ba33bd6d56a6b0401dabdefbde4354dffd5600402"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "9778852321a3ade4500fff3cd8ac392be0137e6078f2cc1dbf5e194610dc9a7e",
+        "stdout_bytes": 330,
+        "stdout_sha256": "0d9e06396776439df77d04f40291bf98d637eca666e98037ac1da6a8412c1421",
+        "stderr_sha256": "149341bf309c27b325e8ca1ba33bd6d56a6b0401dabdefbde4354dffd5600402"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "0516d0bd02e58fc12d44ccfb0bb107fc2b3f05ad904f362ecafb9be3c6c3d7dd",
+        "stdout_bytes": 329,
+        "stdout_sha256": "f1b6126754e4c2e6117f9cffcae83d340abd3c3f10bfdc35c279c553bea3c471",
+        "stderr_sha256": "149341bf309c27b325e8ca1ba33bd6d56a6b0401dabdefbde4354dffd5600402"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "5bdd8a8d0669c6cefa731b9bb8f03230632a92bfcf0d3fab1593544c174d9bb5",
+        "stdout_bytes": 328,
+        "stdout_sha256": "4147eba409234ab7fdbc6dc3c4bca0d3c92a1c37b59e3ea4f0eed02576f77d8b",
+        "stderr_sha256": "149341bf309c27b325e8ca1ba33bd6d56a6b0401dabdefbde4354dffd5600402"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "ffa0c805bb25e683f9e59383e9a820514af6c7f0faff20eb7fafc8296c6b882a",
+        "stdout_bytes": 328,
+        "stdout_sha256": "ba30b7538c46667b628c880b5c92548c4abe48feaeff1a93a0b0f0233d38a7ad",
+        "stderr_sha256": "149341bf309c27b325e8ca1ba33bd6d56a6b0401dabdefbde4354dffd5600402"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "82770cfe66469076c23bd02e6970f3a3152b2f01d226a1da59eda0f2ebc88ccf",
+        "stdout_bytes": 328,
+        "stdout_sha256": "7f7842862c7f6f4c4d29aab99efdbafb721e53b967d154f005e28e1fd6c73754",
+        "stderr_sha256": "149341bf309c27b325e8ca1ba33bd6d56a6b0401dabdefbde4354dffd5600402"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "52adaf029c90113e2fa79ed66cd1143faba3b16578f2c15f68d035f1a0346440",
+        "stdout_bytes": 1909,
+        "stdout_sha256": "ffb8a22ed4608dd592936e802229f7ce8779a0aed6600977ded61de104fbcaeb",
+        "stderr_sha256": "149341bf309c27b325e8ca1ba33bd6d56a6b0401dabdefbde4354dffd5600402"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "218729dacfe7e691bb383c004f60f4a8a06ba6d6f6afa2c9e8c53a4e5a582ff0",
+        "stdout_bytes": 110,
+        "stdout_sha256": "697891372fd7a995c7d6b5dacd5562fa906a9be72148556d1929eb397eaada30",
+        "stderr_sha256": "149341bf309c27b325e8ca1ba33bd6d56a6b0401dabdefbde4354dffd5600402"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "3febd1fafaf04c2411de94e8c18637b749ac2cc42db67edff801e3966c196b7a",
+        "stdout_bytes": 145,
+        "stdout_sha256": "0c912bf3174b8858f631b159b7df79b0f6687ef81b1a6b1560a2cd17e00fd824",
+        "stderr_sha256": "b65743b62f1061b705eee8f4e592b5fbfb4779fae3285764b048ef67b0ae6ec7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--sha-paged-stream",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "3febd1fafaf04c2411de94e8c18637b749ac2cc42db67edff801e3966c196b7a",
+        "stdout_bytes": 145,
+        "stdout_sha256": "0c912bf3174b8858f631b159b7df79b0f6687ef81b1a6b1560a2cd17e00fd824",
+        "stderr_sha256": "b65743b62f1061b705eee8f4e592b5fbfb4779fae3285764b048ef67b0ae6ec7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "9888e009ef1e1ae28c47b98f6e973ff92f6a9b67044ce75adc6c7fb2387c7294",
+        "stdout_bytes": 145,
+        "stdout_sha256": "0c912bf3174b8858f631b159b7df79b0f6687ef81b1a6b1560a2cd17e00fd824",
+        "stderr_sha256": "afa47735ce70377287241023405c9b6e45ee52cd4018706cf56e93828dae57fc"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "d1cd03f56da3a2e8f2ed424bd7cab5253587ec3f507371b0b42f6183b09110a4",
+        "stdout_bytes": 145,
+        "stdout_sha256": "0c912bf3174b8858f631b159b7df79b0f6687ef81b1a6b1560a2cd17e00fd824",
+        "stderr_sha256": "b65743b62f1061b705eee8f4e592b5fbfb4779fae3285764b048ef67b0ae6ec7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "b357372ffba855975c6d62f396e42785f8e14e72e0db30b6705fdf3d8c6aa495",
+        "stdout_bytes": 110,
+        "stdout_sha256": "54a5ccfcec2d76ca94fe67f46ebb3b1906713b3369a7b3b718630e5daedf0bbf",
+        "stderr_sha256": "02b3086525f4f9c412c401a10a395d0c28f2d809c5a8edad6e5ffe6ed2d34ef0"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "a108d27937139005cca80b6fb32d3deb124b328346c68e947cec6d5d032eebb2",
+        "stdout_bytes": 240,
+        "stdout_sha256": "68762eaa5088befc3565bcda405aacaa66e6fee76f5d711188cceb4f174cb066",
+        "stderr_sha256": "817fd31b54583f9824da12e70c452203bdbe59e041d7b7bb3d3ab36e84f49afd"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "e957b53784af76bf9de65ca6d48d059cee0e9153e6e430078d435c50328f00f7",
+        "stdout_bytes": 145,
+        "stdout_sha256": "0c912bf3174b8858f631b159b7df79b0f6687ef81b1a6b1560a2cd17e00fd824",
+        "stderr_sha256": "b65743b62f1061b705eee8f4e592b5fbfb4779fae3285764b048ef67b0ae6ec7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "66431bbf9999c865adb9798082d8cbe1e22844a78841558f3035b1c79a8d89d3",
+        "stdout_bytes": 109,
+        "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+        "stderr_sha256": "b65743b62f1061b705eee8f4e592b5fbfb4779fae3285764b048ef67b0ae6ec7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "7eda3b9f3f57f86bba3b247217cad00a7a0481fdf326e3e2ee7502facaa05154",
+        "stdout_bytes": 110,
+        "stdout_sha256": "258ad5ac9a5eb0e4ee1c13b56f5aa1577278c16f9ba4043947e2b94991a33c0c",
+        "stderr_sha256": "817fd31b54583f9824da12e70c452203bdbe59e041d7b7bb3d3ab36e84f49afd"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "385bc708f74f53df928f44208e4fa538b0197710670373bd98508a59278d486b",
+        "stdout_bytes": 109,
+        "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+        "stderr_sha256": "dffff3a0ba8332f2c44dd1140706fa87fecf685180905c6701859c05cab66cd7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--sha-paged-stream",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "385bc708f74f53df928f44208e4fa538b0197710670373bd98508a59278d486b",
+        "stdout_bytes": 109,
+        "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+        "stderr_sha256": "dffff3a0ba8332f2c44dd1140706fa87fecf685180905c6701859c05cab66cd7"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "d3e3f416a3c2699fc412fb7560c9297c290e4b2971750c3d2140d5e9272ca3ea",
+        "stdout_bytes": 245,
+        "stdout_sha256": "a26dc848dad03b4220a90adea6a9f7592e3d33eb1545a6e811fddc269aa42742",
+        "stderr_sha256": "e33268ff9af691c84e5fe78b2d896f6a415e910fc56e0b805c9bc4642b0cf58d"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "7dc1f5376f3e63148c26be7637bf758e1feb175bd1f6e08edbf556156c217129",
+        "stdout_bytes": 109,
+        "stdout_sha256": "af7ec26f80978b11ffba2e1e711589ffadbe0fd047b7577019686444da40c640",
+        "stderr_sha256": "e33268ff9af691c84e5fe78b2d896f6a415e910fc56e0b805c9bc4642b0cf58d"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "67f6c940d4112f899cafc08b39b61375e40b14b6c2ada0d30763d34b291d0d7c",
+        "stdout_bytes": 245,
+        "stdout_sha256": "a26dc848dad03b4220a90adea6a9f7592e3d33eb1545a6e811fddc269aa42742",
+        "stderr_sha256": "b7df14bf3ceb363307b01d38dd999c84aca3de9ac105c2a433d0c1495c23e442"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "be45340a70b13d8006dd06eb329e06eebb118b3ec5a00cc398d39a17877b992d",
+        "stdout_bytes": 317,
+        "stdout_sha256": "4256a8b3ed440cca7621ac6e8a77ea77a3eff91f37f7ddffb48c1b5d25dc1703",
+        "stderr_sha256": "774663aab391c0283e6866c8d1358b537d52297c613f2be7881f2c6de37a20dc"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "36f7765e26d53044a995d9d199e90b8ed0ae7aae393bcbbf55bb18a6db0b9549",
+        "stdout_bytes": 245,
+        "stdout_sha256": "a26dc848dad03b4220a90adea6a9f7592e3d33eb1545a6e811fddc269aa42742",
+        "stderr_sha256": "b7df14bf3ceb363307b01d38dd999c84aca3de9ac105c2a433d0c1495c23e442"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "0c57c29c123668a06b71613ed0e03e7f9fa8bb5043cea92bef6d58a8a00b0e13",
+        "stdout_bytes": 109,
+        "stdout_sha256": "450dfec6fab7b9aa752b00b403c5a946de916eca3b2c9a575b6c486569840075",
+        "stderr_sha256": "3844bfca142ddd0f07d20e9d48531d7076731d3499c5e37dbbaee4c96bbc33e2"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "430303c9f76cf2c07992d1a0d2a5d84b6fe293cd274fe97996163b7a40413c5f",
+        "stdout_bytes": 245,
+        "stdout_sha256": "a26dc848dad03b4220a90adea6a9f7592e3d33eb1545a6e811fddc269aa42742",
+        "stderr_sha256": "3844bfca142ddd0f07d20e9d48531d7076731d3499c5e37dbbaee4c96bbc33e2"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "f475101372b06a72a07524299ea3b0077be895e340bd9103ade53b88e009ad73",
+        "stdout_bytes": 360,
+        "stdout_sha256": "3f0bcf80c8024d584ad157ec81a40126e4660b416f5d19661f6b2a4f4322b0c3",
+        "stderr_sha256": "5ec526355976ac6b2fbc89fdb952e849477d3a3b9ba2398efb132a1b3de21fe5"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--sha-paged-stream",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "f475101372b06a72a07524299ea3b0077be895e340bd9103ade53b88e009ad73",
+        "stdout_bytes": 360,
+        "stdout_sha256": "3f0bcf80c8024d584ad157ec81a40126e4660b416f5d19661f6b2a4f4322b0c3",
+        "stderr_sha256": "5ec526355976ac6b2fbc89fdb952e849477d3a3b9ba2398efb132a1b3de21fe5"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "bd668d2594e277f4f388002e733fbe5a3d1d042f2e625356bf561fde5fdef19e",
+        "stdout_bytes": 109,
+        "stdout_sha256": "9883a021b9342c0abda42cd94bc7a521b89535634d5e3a7a583840fe8376a57c",
+        "stderr_sha256": "5877869c1edfc6aa184de52be6e92e85384bd589fb94dfdb016290b635a5fd95"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "63fa8ae9962037658c8a6415393ecae1d3edab88d4c819c98b55f0406ced398e",
+        "stdout_bytes": 363,
+        "stdout_sha256": "53dbdac250fdf3aad5478001616de0d0519c42257090d28842bd63614b7115be",
+        "stderr_sha256": "aa39fd4d6fa613a5d10f5ccafffc72ceb9cf3a9261bd81498cabec69a21b9643"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "e1bac9a7397b221ff350d971d654f91d93f3969169cfc610295433aef5fa83cf",
+        "stdout_bytes": 109,
+        "stdout_sha256": "9883a021b9342c0abda42cd94bc7a521b89535634d5e3a7a583840fe8376a57c",
+        "stderr_sha256": "496a8c2b0bba0b02a031819a56319bd2df48d456f9cb427b54aa74153e120406"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "c3a77cb7e3a455db44f12f627999460fe92d3838c56ee634f31cadeadb3ae8af",
+        "stdout_bytes": 617,
+        "stdout_sha256": "62ef1143edd6810993538db86d081596e6f55edb542c455a69616c5a96d7ee62",
+        "stderr_sha256": "aa39fd4d6fa613a5d10f5ccafffc72ceb9cf3a9261bd81498cabec69a21b9643"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "c387bab2963636bd4821f61e2ad30297b997399fafd08ee3a60e96c168207ebf",
+        "stdout_bytes": 356,
+        "stdout_sha256": "9b34a9c1bf32a89e5ce975e66a8fa7c8c5df638a029b412bd44e2cf7513c6472",
+        "stderr_sha256": "ce40be1e876dd9ee427b82ef5b18748b492075cf5cea83bd087666b9194340fa"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "acb14bb3a80b3347a4b460c39fcce24ff1deaf7f6b0af93b87c23e07f90ad6ed",
+        "stdout_bytes": 1373,
+        "stdout_sha256": "19f9e16b837c578c9a9c765bfff6d9bd928e11f76c4a7cd2382a13b217eb97a6",
+        "stderr_sha256": "3bd176b4d78dbda230792c0c3c35d229be39b4d066e53bd5ef3588d73a56493c"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "4e54d0cd1c9fc17cbc8864512126289dba600a689e83944e049b72617810f6d9",
+        "stdout_bytes": 286,
+        "stdout_sha256": "2308ff1e716f88b656da4066ef51bc28820bc144a3adbb7ef6e79fcb6e94ef7b",
+        "stderr_sha256": "7e7afb59ae0dc5bfbf226dd57b8072e09c77c7391f66d8bfa53095bc8cd2ac7d"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "921c724c7d943f9f4634860edab2bf26a57dc36ba2a09677265b7f1eb28777f0",
+        "stdout_bytes": 165,
+        "stdout_sha256": "fdfe9f8311e3942a26577fc6dff977b58f4b00dd5f53303d8671fe920a80a92f",
+        "stderr_sha256": "792c31c944995a4f414eaba6744c0f0e91883c7b5e7999cc78f1aac77eb397e4"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--sha-paged-stream",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "921c724c7d943f9f4634860edab2bf26a57dc36ba2a09677265b7f1eb28777f0",
+        "stdout_bytes": 165,
+        "stdout_sha256": "fdfe9f8311e3942a26577fc6dff977b58f4b00dd5f53303d8671fe920a80a92f",
+        "stderr_sha256": "792c31c944995a4f414eaba6744c0f0e91883c7b5e7999cc78f1aac77eb397e4"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "d10d25d9c08edba8583333187fe4deff15009d1a39804ad941235e8e12d27173",
+        "stdout_bytes": 122,
+        "stdout_sha256": "5e1cb75bbe68dc3aed88ddcaee4c1c691048f2dc78ad105210245f328b3d3bb7",
+        "stderr_sha256": "3f5c56cfdb7b646146ac39e5c241d18f99cef1b7955672f10661d1192af6b780"
+      },
+      {
+        "group": "impact",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "dc6433aaa8d7ce22c02d27b512f1d50c3ee4b5b35a4e494e22293e7d2af46430",
+        "stdout_bytes": 20815,
+        "stdout_sha256": "2035e4723686ea96550ecbf45131220adb5c59484fb11d472ce752f8681d630a",
+        "stderr_sha256": "792c31c944995a4f414eaba6744c0f0e91883c7b5e7999cc78f1aac77eb397e4"
+      },
+      {
+        "group": "frontier",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "3523e4f86743c78ab870eca9e06c002a152f5bd5c743f6d792c8ccf7289b391b",
+        "stdout_bytes": 331,
+        "stdout_sha256": "d4562e9488b1fd3aae07c265b4ea697209e2d773c0446e49b84e5f17429b72a1",
+        "stderr_sha256": "844dcfe0bc6ebccb85ea1da8b0508b1e65509897f1edf2ca950840a043c8b04a"
+      },
+      {
+        "group": "frontier",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "6217671088939a76be01b632001e185f7f4c12908b2060614fa08e148ae6e4d7",
+        "stdout_bytes": 109,
+        "stdout_sha256": "e910991f846f20908a7f5a88ae96816a8d7c0eaad58e414900e2deb0909f0228",
+        "stderr_sha256": "46b0944d58bb62664e52a866e4b6dedb445ec26b66f06296be6feec93c6548d3"
+      },
+      {
+        "group": "frontier",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "4bfb3d10f5f156138713edd9bb2362649c5c5723194a4c591c9e2c0155e62a17",
+        "stdout_bytes": 109,
+        "stdout_sha256": "e910991f846f20908a7f5a88ae96816a8d7c0eaad58e414900e2deb0909f0228",
+        "stderr_sha256": "671bf63cee019feb5cc5d23e56de890f27a598d711bb1e72d7981536afad2da9"
+      },
+      {
+        "group": "frontier",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "1a2e4323c1e61e3b4fdeaf50c1586051ac7dd8539f27a5fb0ead2ec0a30fb4f7",
+        "stdout_bytes": 331,
+        "stdout_sha256": "d4562e9488b1fd3aae07c265b4ea697209e2d773c0446e49b84e5f17429b72a1",
+        "stderr_sha256": "46b0944d58bb62664e52a866e4b6dedb445ec26b66f06296be6feec93c6548d3"
+      },
+      {
+        "group": "frontier",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "3f5392ced9449e5f2341dc6334f097ffafa97bc693f584d9e327c88565e75ef9",
+        "stdout_bytes": 464,
+        "stdout_sha256": "b9b780e83b5a1d286bff29255a1dc44d044811fd8f007dafe477faa5122e4db4",
+        "stderr_sha256": "3e0454d5586625d12bd6b51bbc44d1c96528bccb465ba27230e783bfb5a040b6"
+      },
+      {
+        "group": "frontier",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "1ceb39e6ab3a175329f44fd2f66d94a66def9720c59044bb825a6de0dd922a37",
+        "stdout_bytes": 109,
+        "stdout_sha256": "e910991f846f20908a7f5a88ae96816a8d7c0eaad58e414900e2deb0909f0228",
+        "stderr_sha256": "46b0944d58bb62664e52a866e4b6dedb445ec26b66f06296be6feec93c6548d3"
+      },
+      {
+        "group": "frontier",
+        "profile": "sql-search-profile",
+        "mode": "--sha-paged-stream",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "1ceb39e6ab3a175329f44fd2f66d94a66def9720c59044bb825a6de0dd922a37",
+        "stdout_bytes": 109,
+        "stdout_sha256": "e910991f846f20908a7f5a88ae96816a8d7c0eaad58e414900e2deb0909f0228",
+        "stderr_sha256": "46b0944d58bb62664e52a866e4b6dedb445ec26b66f06296be6feec93c6548d3"
+      },
+      {
+        "group": "frontier",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "4580676886e16d22cc4e9e9900eeaeaf3494e58fc4838c8feac97ef9471c9891",
+        "stdout_bytes": 522,
+        "stdout_sha256": "4ee7a9acb62ab2f5ce9e2b517a986558a15bf853f68ba616f11f055ca1e74079",
+        "stderr_sha256": "3d38d660c6093b4be85b1f49b6a035874ff5d2bfd10020191cd0e40def0a5edb"
+      },
+      {
+        "group": "frontier",
+        "profile": "sql-search-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "d1d194fabb964c91824ed4fe85746398cc3b0f9bc498cab9ea3719d16045920b",
+        "stdout_bytes": 681,
+        "stdout_sha256": "8b8672c7439872c67509bb5f1509c394bfa6138bf7ddaa4de5582dea4e21311f",
+        "stderr_sha256": "844dcfe0bc6ebccb85ea1da8b0508b1e65509897f1edf2ca950840a043c8b04a"
+      },
+      {
+        "group": "large",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "29745907e773265a6d2b45dd5fbf85c514a073f690ba7a5d184a8dc5aa335ede",
+        "stdout_bytes": 98433,
+        "stdout_sha256": "d7ef85aa3a53773703626bbf55e58c1a3f898995a69614de8770928b0d7f7a88",
+        "stderr_sha256": "af749597474c1eba6fed91c068f68a4177b14097a988017150ae1f3d97750c0a"
+      },
+      {
+        "group": "synthetic-window",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": true,
+        "status": 0,
+        "query_sha256": "bc5339bdcd1852d38e1315e1ee2827a367fb319dff6d58de2fb384dda62c8845",
+        "stdout_bytes": 463,
+        "stdout_sha256": "a7cd00fe8317322075a9c6f6c1623760abfd718eff5449d16f68519eda70f477",
+        "stderr_sha256": "0a3b24547690dfbf2f1836462114ab1dd90901bc9aae805df4e6e754968d7332"
+      },
+      {
+        "group": "synthetic-window",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "821293fe60d7d6e9b5a00644b0d71f7331ae82891ce69cfb867b73f206e77968",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "376ce792eaa0dab01ce2424569f94bc52a08b13f5bd960dc0132c7ca68b35593"
+      },
+      {
+        "group": "synthetic-window",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "ab0b601c498b4512b743cea4ba229c40a069afc15b6b3537dd4ae5f7f375cba9",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "d931b26208a815e5b135eeb328d9cf99bbbf823b88f8072a1557ee453bbe3deb"
+      },
+      {
+        "group": "synthetic-window",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "2c4533f865dfa9b6caa4f23d4daabf539e8c127611c6482d872e478b9f7b64e5",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "fb370eb7a94e1e8c031e3100ddc4c07b5a4f3f0eb458967c984a561835a5d1fa"
+      },
+      {
+        "group": "synthetic-window",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "86c0ec8dd39e3b6694acefe589e66a8210bfc8887f3a478a7ca4fadad50b9583",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "992309ea02e8f974fb1b45c30f2abdb0e2c90e70cafb29acf3bce6dc9a18bdc9"
+      },
+      {
+        "group": "synthetic-window",
+        "profile": "sql-read-profile",
+        "mode": "--summary-aggregate",
+        "accepted": false,
+        "status": 1,
+        "query_sha256": "e72eacd5025095c0f114c2aeaab0cdd2ef5a011b32f432396ac620e1e91af302",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "0ecdcd4c1b4fb48c38520c280f78099f72af34b10205f29813cb12697d9cb694"
+      }
+    ]
+  },
+  "native": {
+    "suites": [
+      {
+        "log": "profile-native-actual.log",
+        "result": "PASS batch actual membership (101 accept, 4 refuse)",
+        "accept": 101,
+        "refuse": 4
+      },
+      {
+        "log": "profile-native-synthetic.log",
+        "result": "PASS batch synthetic root windows (23 accept, 49 refuse)",
+        "accept": 23,
+        "refuse": 49
+      },
+      {
+        "log": "profile-native-large.log",
+        "result": "PASS authenticated dense membership (1 accept)",
+        "accept": 1,
+        "refuse": 0
+      },
+      {
+        "log": "profile-gates.log",
+        "result": "PASS native SQL profile gates (14 accept, 14 refuse)",
+        "accept": 14,
+        "refuse": 14
+      },
+      {
+        "log": "profile-builder-native.log",
+        "result": "PASS native SQL profile generator (2 accept, 7 refuse)",
+        "accept": 2,
+        "refuse": 7
+      },
+      {
+        "log": "profile-native-describe-sql-profiles-full.log",
+        "result": "PASS native parser parity (47 accept, 67 refuse)",
+        "accept": 47,
+        "refuse": 67
+      },
+      {
+        "log": "profile-native-describe-sql-read-profile.log",
+        "result": "PASS native parser parity (47 accept, 67 refuse)",
+        "accept": 47,
+        "refuse": 67
+      },
+      {
+        "log": "profile-native-describe-sql-search-profile.log",
+        "result": "PASS native parser parity (47 accept, 67 refuse)",
+        "accept": 47,
+        "refuse": 67
+      }
+    ],
+    "accept": 282,
+    "refuse": 275,
+    "total": 557
+  },
+  "native_size_guard_cases": 2,
+  "native_regressions": {
+    "suites": [
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-join-count-final None 0 PASS proof JOIN COUNT (28 accept, 24 refuse; exact wide count)",
+        "accept": 28,
+        "refuse": 24
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-set-final None 0 PASS proof set algebra (21 accept, 17 refuse; wide synthetic and late worker faults included)",
+        "accept": 21,
+        "refuse": 17
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-join-categories-final None 0 PASS proof INNER JOIN (26 accept, 23 refuse; 400M logical pairs)",
+        "accept": 26,
+        "refuse": 23
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-causal-qualified None 0 PASS causal radix join (24 accept, 17 refuse)",
+        "accept": 24,
+        "refuse": 17
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-lineage None 0 PASS lineage synthetic (24 accept, 16 refuse)",
+        "accept": 24,
+        "refuse": 16
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-reach-final None 0 PASS recursive synthetic (21 accept, 23 refuse)",
+        "accept": 21,
+        "refuse": 23
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-array None 0 PASS membership synthetic (30 accept, 34 refuse)",
+        "accept": 30,
+        "refuse": 34
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-descendants None 0 PASS descendants synthetic (25 accept, 22 refuse)",
+        "accept": 25,
+        "refuse": 22
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-labels None 0 PASS typed path synthetic (29 accept, 21 refuse)",
+        "accept": 29,
+        "refuse": 21
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-set-final mixed 0 PASS proof set actual cross-subject shared causal event (8 accept)",
+        "accept": 8,
+        "refuse": 0
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-join-count-final mixed 0 PASS actual mixed proof join count (6 accept)",
+        "accept": 6,
+        "refuse": 0
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-join-categories-final mixed 0 PASS actual mixed proof join (6 accept)",
+        "accept": 6,
+        "refuse": 0
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-causal-qualified mixed 0 PASS actual mixed causal join (9 accept)",
+        "accept": 9,
+        "refuse": 0
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-causal-qualified many 0 PASS actual 16 rule causal join (6 accept)",
+        "accept": 6,
+        "refuse": 0
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-lineage lineage 0 PASS real lineage (24 accept)",
+        "accept": 24,
+        "refuse": 0
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-path None 0 PASS deterministic path synthetic (34 accept, 23 refuse)",
+        "accept": 34,
+        "refuse": 23
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-array array 0 PASS real membership (45 accept)",
+        "accept": 45,
+        "refuse": 0
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-reach-final reach 0 PASS real recursive reachability (36 accept)",
+        "accept": 36,
+        "refuse": 0
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-descendants desc 0 PASS real descendants (42 accept)",
+        "accept": 42,
+        "refuse": 0
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-path path 0 PASS real deterministic paths (51 accept)",
+        "accept": 51,
+        "refuse": 0
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-impact None 0 PASS synthetic dual impact (28 accept, 14 refuse)",
+        "accept": 28,
+        "refuse": 14
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-labels labels 0 PASS real typed paths (76 accept)",
+        "accept": 76,
+        "refuse": 0
+      },
+      {
+        "log": "profile-regressions.log",
+        "result": "test-proof-impact impact 0 PASS real dual impact (75 accept)",
+        "accept": 75,
+        "refuse": 0
+      },
+      {
+        "log": "profile-prior.log",
+        "result": "test-proof-cut states 0 PASS actual proof cut (30 accept)",
+        "accept": 30,
+        "refuse": 0
+      },
+      {
+        "log": "profile-prior.log",
+        "result": "test-proof-dependency-final impact 0 PASS actual dependency rank (44 accept)",
+        "accept": 44,
+        "refuse": 0
+      },
+      {
+        "log": "profile-prior.log",
+        "result": "test-proof-dependency-final states 0 PASS actual dependency rank (44 accept)",
+        "accept": 44,
+        "refuse": 0
+      },
+      {
+        "log": "profile-prior.log",
+        "result": "test-proof-cut impact 0 PASS actual proof cut (45 accept)",
+        "accept": 45,
+        "refuse": 0
+      },
+      {
+        "log": "profile-prior.log",
+        "result": "test-proof-collective impact 0 PASS actual collective withholding (51 accept)",
+        "accept": 51,
+        "refuse": 0
+      },
+      {
+        "log": "profile-prior.log",
+        "result": "test-proof-collective states 0 PASS actual collective withholding (27 accept)",
+        "accept": 27,
+        "refuse": 0
+      },
+      {
+        "log": "profile-prior.log",
+        "result": "test-proof-cut None 0 PASS proof cut synthetic (36 accept, 28 refuse)",
+        "accept": 36,
+        "refuse": 28
+      },
+      {
+        "log": "profile-prior.log",
+        "result": "test-proof-withholding-final impact 0 PASS actual withholding (27 accept)",
+        "accept": 27,
+        "refuse": 0
+      },
+      {
+        "log": "profile-prior.log",
+        "result": "test-proof-withholding-final states 0 PASS actual state changes (10 accept)",
+        "accept": 10,
+        "refuse": 0
+      },
+      {
+        "log": "profile-prior.log",
+        "result": "test-proof-withholding-final None 0 PASS synthetic withholding (31 accept, 29 refuse)",
+        "accept": 31,
+        "refuse": 29
+      },
+      {
+        "log": "profile-prior.log",
+        "result": "test-proof-collective None 0 PASS collective synthetic (26 accept, 31 refuse)",
+        "accept": 26,
+        "refuse": 31
+      },
+      {
+        "log": "profile-prior.log",
+        "result": "test-proof-dependency-final None 0 PASS dependency synthetic (38 accept, 22 refuse)",
+        "accept": 38,
+        "refuse": 22
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-reduce states 0 PASS actual cut reduce (42 accept)",
+        "accept": 42,
+        "refuse": 0
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-minimum minimum 0 PASS actual minimum cut (66 accept)",
+        "accept": 66,
+        "refuse": 0
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-reduce impact 0 PASS actual cut reduce (42 accept)",
+        "accept": 42,
+        "refuse": 0
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-minimum impact 0 PASS actual minimum cut (15 accept)",
+        "accept": 15,
+        "refuse": 0
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-minimum states 0 PASS actual minimum cut (18 accept)",
+        "accept": 18,
+        "refuse": 0
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-guided guided 0 PASS actual guided cut (81 accept)",
+        "accept": 81,
+        "refuse": 0
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-guided impact 0 PASS actual guided cut (15 accept)",
+        "accept": 15,
+        "refuse": 0
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-guided states 0 PASS actual guided cut (18 accept)",
+        "accept": 18,
+        "refuse": 0
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-reduce None 0 PASS cut reduce synthetic (39 accept, 25 refuse)",
+        "accept": 39,
+        "refuse": 25
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-minimum None 0 PASS minimum cut synthetic (32 accept, 25 refuse)",
+        "accept": 32,
+        "refuse": 25
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-directed-final impact 0 PASS actual directed cut (15 accept)",
+        "accept": 15,
+        "refuse": 0
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-directed-final states 0 PASS actual directed cut (18 accept)",
+        "accept": 18,
+        "refuse": 0
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-directed-final directed 0 PASS actual directed cut (144 accept)",
+        "accept": 144,
+        "refuse": 0
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-weighted weighted 0 PASS actual weighted cut (108 accept)",
+        "accept": 108,
+        "refuse": 0
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-weighted impact 0 PASS actual weighted cut (15 accept)",
+        "accept": 15,
+        "refuse": 0
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-weighted states 0 PASS actual weighted cut (18 accept)",
+        "accept": 18,
+        "refuse": 0
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-guided None 0 PASS guided cut synthetic (34 accept, 28 refuse)",
+        "accept": 34,
+        "refuse": 28
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-frontier frontier 0 PASS actual frontier cut (138 accept)",
+        "accept": 138,
+        "refuse": 0
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-frontier impact 0 PASS actual frontier cut (15 accept)",
+        "accept": 15,
+        "refuse": 0
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-frontier states 0 PASS actual frontier cut (18 accept)",
+        "accept": 18,
+        "refuse": 0
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-directed-final None 0 PASS directed cut synthetic (36 accept, 28 refuse)",
+        "accept": 36,
+        "refuse": 28
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-weighted None 0 PASS weighted cut synthetic (33 accept, 30 refuse)",
+        "accept": 33,
+        "refuse": 30
+      },
+      {
+        "log": "profile-preceding.log",
+        "result": "test-proof-frontier None 0 PASS frontier cut synthetic (33 accept, 30 refuse)",
+        "accept": 33,
+        "refuse": 30
+      },
+      {
+        "log": "profile-avg.log",
+        "result": "PASS extrema AVG HAVING ORDER (37 accept, 18 refuse; synthetic boundary included)",
+        "accept": 37,
+        "refuse": 18
+      }
+    ],
+    "accept": 2113,
+    "refuse": 528,
+    "total": 2641
+  },
+  "independent_read_runtime": {
+    "scopes": [
+      {
+        "head": "c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643",
+        "scopes": [
+          {
+            "generation": 7,
+            "subjects": [
+              "اختبار-نتيجة",
+              "اختبار-دليل",
+              "دليل-ثان",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              63,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 8,
+            "subjects": [
+              "اختبار-نتيجة",
+              "اختبار-دليل",
+              "دليل-ثان",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              66,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 180,
+        "refuse": 20
+      },
+      {
+        "head": "c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48",
+        "scopes": [
+          {
+            "generation": 6,
+            "subjects": [
+              "اختبار-نتيجة",
+              "اختبار-دليل",
+              "دليل-ثان",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              15,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 7,
+            "subjects": [
+              "اختبار-نتيجة",
+              "اختبار-دليل",
+              "دليل-ثان",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              63,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 180,
+        "refuse": 20
+      },
+      {
+        "head": "64d91ee0e4c2306278d2a0a580ad1d466b2b5796c9836aec3781dd324c112501",
+        "scopes": [
+          {
+            "generation": 5,
+            "subjects": [
+              "اختبار-نتيجة",
+              "دليل-ثان",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              8,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 6,
+            "subjects": [
+              "اختبار-نتيجة",
+              "دليل-ثان",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              15,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 162,
+        "refuse": 18
+      },
+      {
+        "head": "d935faf6ff8248ebb7b513c65533c880571616275b887ea01c7c6fe7f820aaa8",
+        "scopes": [
+          {
+            "generation": 3,
+            "subjects": [
+              "نتيجة-سببية",
+              "أساس-سببي",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 4,
+            "subjects": [
+              "نتيجة-سببية",
+              "أساس-سببي",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              49,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 90,
+        "refuse": 10
+      },
+      {
+        "head": "056b0ea6aa604f8b8fc01f1d46f73ee628aae716e2de2aa48c5a58ba8648c628",
+        "scopes": [
+          {
+            "generation": 4,
+            "subjects": [
+              "اختبار-نتيجة",
+              "اختبار-دليل",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              5,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 5,
+            "subjects": [
+              "اختبار-نتيجة",
+              "اختبار-دليل",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              8,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 180,
+        "refuse": 20
+      },
+      {
+        "head": "27e0d4960bab7f7856ea92eb267e3e7f6162a88f4b015e06c3ce49f04cfb12e2",
+        "scopes": [
+          {
+            "generation": 2,
+            "subjects": [
+              "عربيّ",
+              "other",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 3,
+            "subjects": [
+              "عربيّ",
+              "other",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              2,
+              4,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 144,
+        "refuse": 16
+      },
+      {
+        "head": "002043fa341a32c321a3111c6c95e85b4b1bbe6e5d5e526d03f3698cb0c7dd97",
+        "scopes": [
+          {
+            "generation": 79,
+            "subjects": [
+              "other",
+              "عربيّ",
+              "unknown"
+            ],
+            "vertices": [
+              5056,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 80,
+            "subjects": [
+              "other",
+              "عربيّ",
+              "unknown"
+            ],
+            "vertices": [
+              5056,
+              64,
+              0
+            ]
+          }
+        ],
+        "compare": 18,
+        "refuse": 0
+      },
+      {
+        "head": "c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6",
+        "scopes": [
+          {
+            "generation": 9,
+            "subjects": [
+              "حجب-معلق",
+              "حجب-باطل",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              2,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 10,
+            "subjects": [
+              "حجب-معلق",
+              "حجب-باطل",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 180,
+        "refuse": 20
+      },
+      {
+        "head": "0545143117a2b78d5ddb585c9a5c4d083f722a098ff04189868d28a0964893e0",
+        "scopes": [
+          {
+            "generation": 10,
+            "subjects": [
+              "قطع-مثال",
+              "قطع-أ",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 11,
+            "subjects": [
+              "قطع-مثال",
+              "قطع-أ",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              7,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 90,
+        "refuse": 10
+      },
+      {
+        "head": "7b474dd759846a59297ec97f835892792f2db9bfb5b841d4ebf82526127dcada",
+        "scopes": [
+          {
+            "generation": 11,
+            "subjects": [
+              "قطع-طبقات",
+              "قطع-مثال",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              0,
+              7,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 12,
+            "subjects": [
+              "قطع-طبقات",
+              "قطع-مثال",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              11,
+              7,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 144,
+        "refuse": 16
+      },
+      {
+        "head": "6a5f6905832901dbaf1b5fee60c263072db256301fc2e3cafe4a4ced8348c635",
+        "scopes": [
+          {
+            "generation": 12,
+            "subjects": [
+              "قطع-متباين",
+              "قطع-طبقات",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              0,
+              11,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 13,
+            "subjects": [
+              "قطع-متباين",
+              "قطع-طبقات",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              8,
+              11,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 144,
+        "refuse": 16
+      },
+      {
+        "head": "0e637ba7751699cad10d2b65820805c91ff35da5451da8a08a2728a27658e2c3",
+        "scopes": [
+          {
+            "generation": 13,
+            "subjects": [
+              "قطع-مسارات",
+              "قطع-متباين",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              0,
+              8,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 14,
+            "subjects": [
+              "قطع-مسارات",
+              "قطع-متباين",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              18,
+              8,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 144,
+        "refuse": 16
+      },
+      {
+        "head": "ff1b1596de9de52ae29cd01fdbc7380f92d934742d6905c45bd91000324d1bfd",
+        "scopes": [
+          {
+            "generation": 14,
+            "subjects": [
+              "قطع-إخوة",
+              "قطع-مسارات",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              0,
+              18,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 15,
+            "subjects": [
+              "قطع-إخوة",
+              "قطع-مسارات",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              15,
+              18,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 144,
+        "refuse": 16
+      },
+      {
+        "head": "7e7124d83f81bfb851d71f194426a7ecefb17c573b1ea3558fc5247d366a829d",
+        "scopes": [
+          {
+            "generation": 15,
+            "subjects": [
+              "قطع-جبهة",
+              "قطع-إخوة",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              0,
+              15,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 16,
+            "subjects": [
+              "قطع-جبهة",
+              "قطع-إخوة",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              21,
+              15,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 144,
+        "refuse": 16
+      }
+    ],
+    "accepted_comparisons": 1944,
+    "refusals": 214,
+    "total": 2158
+  },
+  "signed_qemu": {
+    "proof-profile-read-signed": {
+      "guest_done": true,
+      "log_sha256": "71ef23799289277f5515a01907ec4ad89c838512503fe76956c05adbe8006273",
+      "markers": [
+        "SIGNED_BATCH_FULL_PG_HTTP_PARITY",
+        "SIGNED_BATCH_DENSE_MEMBERSHIP_PARITY",
+        "SIGNED_BATCH_BOUND_TEMPLATE_PARITY",
+        "SIGNED_BATCH_SUBJECT_AND_SEED_TAMPER_REFUSED",
+        "SIGNED_BATCH_GLOBAL_ABSENCE_DENIED",
+        "BATCH_SECOND_ACTUAL_ENGINE_ENTERED",
+        "SIGNED_BATCH_INFLIGHT_REVOCATION_NO_PARTIAL",
+        "GUEST_DONE"
+      ]
+    },
+    "proof-profile-search-signed": {
+      "guest_done": true,
+      "log_sha256": "928443397406708f2d9ebe8a73652c9c76933ce380f44302b6e5e73983951b68",
+      "markers": [
+        "SIGNED_FRONTIER_64BIT_PARITY",
+        "SIGNED_FRONTIER_NULL_AND_BOUNDED_PARITY",
+        "SIGNED_PROOF_FRONTIER_ZERO_SUCCESS",
+        "SIGNED_PROOF_FRONTIER_PERMUTATION_AND_DUPLICATE_REFUSAL",
+        "SIGNED_FRONTIER_COST_TAMPER_REFUSED",
+        "SIGNED_FRONTIER_GUIDE_BUDGET_TAMPER_REFUSED",
+        "SIGNED_PROOF_FRONTIER_BUDGET_TAMPER_REFUSED",
+        "SIGNED_PROOF_FRONTIER_TARGET_TAMPER_REFUSED",
+        "SIGNED_PROOF_FRONTIER_TEMPLATE_AND_BOUND_PARITY",
+        "SIGNED_PROOF_FRONTIER_TRANSPORT_REVOCATION",
+        "REACH_ACTUAL_ENGINE_ENTERED",
+        "SIGNED_PROOF_FRONTIER_MIXED_PARITY_AND_RIGHT_INFLIGHT_DENIAL",
+        "GUEST_DONE"
+      ]
+    },
+    "proof-profile-cross-gate-signed": {
+      "guest_done": true,
+      "log_sha256": "ff7d4a68c8661568aa8095116140990ceca970b58097e23cf6319432c7f2d4a8",
+      "markers": [
+        "SIGNED_BATCH_FULL_PG_HTTP_PARITY",
+        "SIGNED_BATCH_DENSE_MEMBERSHIP_PARITY",
+        "SIGNED_BATCH_BOUND_TEMPLATE_PARITY",
+        "SIGNED_BATCH_SUBJECT_AND_SEED_TAMPER_REFUSED",
+        "SIGNED_BATCH_GLOBAL_ABSENCE_DENIED",
+        "SIGNED_PROFILE_CROSS_GATE_BOTH_REFUSED",
+        "SIGNED_PROFILE_AUTH_BEFORE_GATE",
+        "BATCH_SECOND_ACTUAL_ENGINE_ENTERED",
+        "SIGNED_BATCH_INFLIGHT_REVOCATION_NO_PARTIAL",
+        "GUEST_DONE"
+      ]
+    }
+  },
+  "alternating_native_profile_performance": [
+    {
+      "case": "actual_shared",
+      "profile": "sql-read-profile",
+      "fixture_head": "c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643",
+      "request_bytes": 333,
+      "stdout_bytes": 606,
+      "stdout_sha256": "b9289c722d2afbf46dfe7339653be44548204e5d3184fc870d930da36eb9cb2e",
+      "stderr_sha256": "ce40be1e876dd9ee427b82ef5b18748b492075cf5cea83bd087666b9194340fa",
+      "samples_ms": {
+        "sql-compact-final": [
+          187.969371,
+          177.576377,
+          320.121478,
+          192.519121,
+          199.014569,
+          223.314936,
+          180.824235
+        ],
+        "sql-read-profile": [
+          233.337016,
+          232.807428,
+          238.230046,
+          190.162467,
+          182.273635,
+          199.631819,
+          240.801793
+        ]
+      },
+      "median_ms": {
+        "sql-compact-final": 192.519121,
+        "sql-read-profile": 232.807428
+      },
+      "relative_wall_change": 0.20926911981901264,
+      "cpu_samples_ms": {
+        "sql-compact-final": [
+          186.29700000000003,
+          174.84500000000025,
+          294.231,
+          190.89100000000008,
+          191.9340000000002,
+          222.2439999999997,
+          180.3140000000003
+        ],
+        "sql-read-profile": [
+          228.18200000000002,
+          230.34599999999978,
+          237.6210000000001,
+          187.904,
+          176.20399999999972,
+          195.43499999999995,
+          239.7170000000001
+        ]
+      },
+      "cpu_median_ms": {
+        "sql-compact-final": 190.89100000000008,
+        "sql-read-profile": 228.18200000000002
+      },
+      "relative_cpu_change": 0.1953523214818924
+    },
+    {
+      "case": "actual_5120_projection",
+      "profile": "sql-read-profile",
+      "fixture_head": "002043fa341a32c321a3111c6c95e85b4b1bbe6e5d5e526d03f3698cb0c7dd97",
+      "request_bytes": 24776,
+      "stdout_bytes": 98433,
+      "stdout_sha256": "d7ef85aa3a53773703626bbf55e58c1a3f898995a69614de8770928b0d7f7a88",
+      "stderr_sha256": "af749597474c1eba6fed91c068f68a4177b14097a988017150ae1f3d97750c0a",
+      "samples_ms": {
+        "sql-compact-final": [
+          559.557585,
+          555.141608,
+          540.307871,
+          547.659054,
+          601.532516,
+          470.941218,
+          582.796181
+        ],
+        "sql-read-profile": [
+          641.04983,
+          557.447537,
+          563.90774,
+          569.291484,
+          585.071233,
+          586.412004,
+          544.881416
+        ]
+      },
+      "median_ms": {
+        "sql-compact-final": 555.141608,
+        "sql-read-profile": 569.291484
+      },
+      "relative_wall_change": 0.025488768624238878,
+      "cpu_samples_ms": {
+        "sql-compact-final": [
+          553.6860000000006,
+          548.692,
+          532.7049999999999,
+          546.9800000000014,
+          594.2199999999993,
+          470.6730000000025,
+          576.369999999999
+        ],
+        "sql-read-profile": [
+          633.6169999999993,
+          552.8630000000003,
+          560.6809999999996,
+          563.9709999999995,
+          581.2780000000002,
+          584.2069999999985,
+          537.1309999999994
+        ]
+      },
+      "cpu_median_ms": {
+        "sql-compact-final": 548.692,
+        "sql-read-profile": 563.9709999999995
+      },
+      "relative_cpu_change": 0.027846223382151702
+    },
+    {
+      "case": "actual_aggregate",
+      "profile": "sql-read-profile",
+      "fixture_head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+      "request_bytes": 133,
+      "stdout_bytes": 201,
+      "stdout_sha256": "39e52f47f9af476bee908ae11d52e8e3224e863cd473425621e1d6634d32bc66",
+      "stderr_sha256": "45f1b3ca117b9e51f0d1d4583fea01c4181d94330ec9d3340af9409886fc5699",
+      "samples_ms": {
+        "sql-compact-final": [
+          61.550673,
+          41.445612,
+          54.200237,
+          44.744669,
+          37.369236,
+          61.619516,
+          41.649072,
+          48.868961,
+          46.63178
+        ],
+        "sql-read-profile": [
+          39.035521,
+          42.843853,
+          49.768846,
+          54.923094,
+          46.189717,
+          37.652523,
+          46.972134,
+          37.354852,
+          38.253518
+        ]
+      },
+      "median_ms": {
+        "sql-compact-final": 46.63178,
+        "sql-read-profile": 42.843853
+      },
+      "relative_wall_change": -0.08123058995388976,
+      "cpu_samples_ms": {
+        "sql-compact-final": [
+          61.21099999999751,
+          41.12300000000141,
+          51.78600000000188,
+          44.132000000001426,
+          36.82300000000032,
+          61.25300000000061,
+          41.48200000000179,
+          45.67100000000028,
+          49.16900000000169
+        ],
+        "sql-read-profile": [
+          38.369000000002416,
+          42.69199999999728,
+          49.10699999999997,
+          50.99199999999837,
+          45.87799999999879,
+          37.52599999999802,
+          46.47899999999936,
+          36.969999999999345,
+          37.1919999999991
+        ]
+      },
+      "cpu_median_ms": {
+        "sql-compact-final": 45.67100000000028,
+        "sql-read-profile": 42.69199999999728
+      },
+      "relative_cpu_change": -0.06522738718230348
+    },
+    {
+      "case": "actual_frontier",
+      "profile": "sql-search-profile",
+      "fixture_head": "7e7124d83f81bfb851d71f194426a7ecefb17c573b1ea3558fc5247d366a829d",
+      "request_bytes": 431,
+      "stdout_bytes": 730,
+      "stdout_sha256": "34ec09554b9b8a1c239df28ae2a6a51b49d06e2c49ded14f664f5984449099cf",
+      "stderr_sha256": "46b0944d58bb62664e52a866e4b6dedb445ec26b66f06296be6feec93c6548d3",
+      "samples_ms": {
+        "sql-compact-final": [
+          49.54983,
+          48.99235,
+          47.532087,
+          58.985084,
+          56.230646,
+          53.765077,
+          49.54671
+        ],
+        "sql-search-profile": [
+          68.636549,
+          50.906852,
+          67.714475,
+          71.444499,
+          70.561594,
+          51.39164,
+          71.366044
+        ]
+      },
+      "median_ms": {
+        "sql-compact-final": 49.54983,
+        "sql-search-profile": 68.636549
+      },
+      "relative_wall_change": 0.3852025122992351,
+      "cpu_samples_ms": {
+        "sql-compact-final": [
+          49.26900000000023,
+          47.724999999998545,
+          47.08400000000074,
+          58.1979999999985,
+          54.92100000000028,
+          53.48500000000058,
+          48.754000000000815
+        ],
+        "sql-search-profile": [
+          68.28600000000188,
+          50.26299999999901,
+          67.42100000000028,
+          71.21100000000115,
+          67.25900000000001,
+          50.975000000000364,
+          71.15999999999804
+        ]
+      },
+      "cpu_median_ms": {
+        "sql-compact-final": 49.26900000000023,
+        "sql-search-profile": 67.42100000000028
+      },
+      "relative_cpu_change": 0.36842639387850284
+    },
+    {
+      "case": "describe_frontier",
+      "profile": "sql-search-profile",
+      "fixture_head": "7e7124d83f81bfb851d71f194426a7ecefb17c573b1ea3558fc5247d366a829d",
+      "request_bytes": 431,
+      "stdout_bytes": 331,
+      "stdout_sha256": "d4562e9488b1fd3aae07c265b4ea697209e2d773c0446e49b84e5f17429b72a1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "samples_ms": {
+        "sql-compact-final": [
+          0.455803,
+          0.430562,
+          0.436046,
+          0.460399,
+          0.469087,
+          0.422506,
+          0.385765,
+          1.077126,
+          1.594966,
+          1.531241,
+          1.159664,
+          0.56367,
+          0.879134,
+          0.532409,
+          0.519383,
+          0.717822,
+          0.598468,
+          0.467564,
+          0.677065,
+          0.555764,
+          3.365834,
+          0.498551,
+          1.066749,
+          0.409181,
+          0.484801,
+          0.520851,
+          1.783422,
+          2.447621,
+          0.722239,
+          0.475394,
+          1.803552
+        ],
+        "sql-search-profile": [
+          0.473581,
+          0.528851,
+          0.493296,
+          0.424928,
+          0.401729,
+          0.818591,
+          0.400831,
+          0.530617,
+          0.935737,
+          1.147649,
+          0.962471,
+          0.860962,
+          0.808182,
+          0.484597,
+          0.535122,
+          0.585416,
+          0.555208,
+          1.71235,
+          1.43723,
+          0.414466,
+          1.421845,
+          1.841373,
+          2.589394,
+          1.063288,
+          0.466925,
+          0.458749,
+          0.462215,
+          0.498833,
+          0.47889,
+          1.13542,
+          0.406234
+        ]
+      },
+      "median_ms": {
+        "sql-compact-final": 0.555764,
+        "sql-search-profile": 0.535122
+      },
+      "relative_wall_change": -0.037141664447499334,
+      "cpu_samples_ms": {
+        "sql-compact-final": [
+          0.28800000000228465,
+          0.27999999999883585,
+          0.3209999999999127,
+          0.33100000000013097,
+          0.30799999999908323,
+          0.26300000000082946,
+          0.26499999999759893,
+          0.7240000000001601,
+          0.6740000000008877,
+          0.6539999999986321,
+          0.3360000000011496,
+          0.43000000000029104,
+          0.5579999999990832,
+          0.3349999999991269,
+          0.31300000000010186,
+          0.34100000000216824,
+          0.330999999998312,
+          0.3249999999989086,
+          0.24399999999877764,
+          0.41599999999925785,
+          0.7920000000012806,
+          0.31899999999950523,
+          0.2600000000002183,
+          0.2639999999992142,
+          0.3359999999993306,
+          0.38100000000122236,
+          0.35199999999895226,
+          0.29399999999986903,
+          0.5759999999991123,
+          0.3389999999999418,
+          0.261000000000422
+        ],
+        "sql-search-profile": [
+          0.34900000000016007,
+          0.3919999999998254,
+          0.3569999999999709,
+          0.27700000000004366,
+          0.2650000000012369,
+          0.6450000000004366,
+          0.29100000000107684,
+          0.3709999999991851,
+          0.4459999999999127,
+          0.782999999999447,
+          0.5070000000014261,
+          0.4849999999987631,
+          0.5370000000002619,
+          0.353000000000975,
+          0.342000000000553,
+          0.32299999999850115,
+          0.3670000000001892,
+          0.3290000000015425,
+          0.28100000000267755,
+          0.2779999999984284,
+          0.6199999999989814,
+          0.39400000000023283,
+          0.2510000000020227,
+          0.2539999999989959,
+          0.28000000000065484,
+          0.30900000000110595,
+          0.3140000000003056,
+          0.3500000000003638,
+          0.30899999999928696,
+          0.9910000000018044,
+          0.2669999999980064
+        ]
+      },
+      "cpu_median_ms": {
+        "sql-compact-final": 0.33100000000013097,
+        "sql-search-profile": 0.34900000000016007
+      },
+      "relative_cpu_change": 0.05438066465263436
+    },
+    {
+      "case": "describe_bound_batch",
+      "profile": "sql-read-profile",
+      "fixture_head": "c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643",
+      "request_bytes": 274,
+      "stdout_bytes": 286,
+      "stdout_sha256": "2308ff1e716f88b656da4066ef51bc28820bc144a3adbb7ef6e79fcb6e94ef7b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "samples_ms": {
+        "sql-compact-final": [
+          0.436922,
+          0.444898,
+          0.485831,
+          0.359706,
+          0.385121,
+          0.579458,
+          0.45532,
+          0.360546,
+          0.528978,
+          0.354922,
+          0.449244,
+          0.506925,
+          0.762149,
+          0.425657,
+          0.371207,
+          0.531493,
+          0.484001,
+          0.411194,
+          0.440351,
+          0.41262,
+          0.338737,
+          0.436616,
+          0.359213,
+          0.36687,
+          0.372758,
+          0.391851,
+          0.501165,
+          0.416702,
+          0.476533,
+          0.371713,
+          0.396202
+        ],
+        "sql-read-profile": [
+          0.58381,
+          0.385015,
+          0.547226,
+          0.997036,
+          0.639059,
+          1.906205,
+          0.423666,
+          0.55537,
+          0.437645,
+          1.66418,
+          0.37693,
+          0.419014,
+          0.389587,
+          0.528043,
+          0.504313,
+          0.35448,
+          0.409764,
+          0.411775,
+          0.408439,
+          0.377545,
+          0.35721,
+          0.37096,
+          0.40523,
+          0.377503,
+          0.409412,
+          0.387385,
+          0.42334,
+          0.325668,
+          0.45712,
+          0.862663,
+          0.476451
+        ]
+      },
+      "median_ms": {
+        "sql-compact-final": 0.425657,
+        "sql-read-profile": 0.419014
+      },
+      "relative_wall_change": -0.015606462480353911,
+      "cpu_samples_ms": {
+        "sql-compact-final": [
+          0.26999999999861757,
+          0.26499999999759893,
+          0.29100000000107684,
+          0.22199999999975262,
+          0.2510000000002037,
+          0.34900000000016007,
+          0.3430000000007567,
+          0.2330000000019936,
+          0.24899999999979627,
+          0.2250000000003638,
+          0.31199999999989814,
+          0.363999999999578,
+          0.2360000000007858,
+          0.2510000000002037,
+          0.2319999999981519,
+          0.3010000000012951,
+          0.34399999999914144,
+          0.2690000000020518,
+          0.29799999999886495,
+          0.19000000000050932,
+          0.21999999999752617,
+          0.3179999999993015,
+          0.24200000000018917,
+          0.24400000000059663,
+          0.2650000000012369,
+          0.2900000000008731,
+          0.38699999999880674,
+          0.32300000000032014,
+          0.36899999999877764,
+          0.27599999999983993,
+          0.3140000000003056
+        ],
+        "sql-read-profile": [
+          0.33800000000155705,
+          0.24400000000059663,
+          0.24099999999998545,
+          0.261000000000422,
+          0.489000000001397,
+          0.26199999999880674,
+          0.2739999999994325,
+          0.4139999999988504,
+          0.261000000000422,
+          0.22399999999834108,
+          0.24699999999938882,
+          0.2780000000002474,
+          0.25900000000001455,
+          0.3150000000005093,
+          0.36200000000098953,
+          0.23599999999896681,
+          0.28800000000046566,
+          0.27999999999883585,
+          0.24699999999938882,
+          0.25500000000101863,
+          0.23200000000178989,
+          0.24200000000018917,
+          0.272000000000844,
+          0.19099999999889405,
+          0.271999999999025,
+          0.25,
+          0.30500000000029104,
+          0.22699999999895226,
+          0.33100000000194996,
+          0.6669999999994616,
+          0.3070000000006985
+        ]
+      },
+      "cpu_median_ms": {
+        "sql-compact-final": 0.26999999999861757,
+        "sql-read-profile": 0.26199999999880674
+      },
+      "relative_cpu_change": -0.029629629629080667
+    }
+  ],
+  "randomized_three_binary_recheck": [
+    {
+      "case": "actual_shared",
+      "wall_ms": {
+        "sql-compact-final": [
+          198.159225,
+          188.344557,
+          170.981601,
+          191.499449,
+          196.084751,
+          187.260014,
+          193.146448,
+          202.943614,
+          176.687199
+        ],
+        "sql-profiles-full": [
+          209.988411,
+          178.429939,
+          183.715696,
+          205.986116,
+          178.368537,
+          192.888087,
+          188.997032,
+          190.006766,
+          210.242906
+        ],
+        "sql-read-profile": [
+          173.715106,
+          185.408853,
+          204.452499,
+          200.941837,
+          180.29628,
+          191.457259,
+          176.424563,
+          194.011919,
+          203.021633
+        ]
+      },
+      "cpu_ms": {
+        "sql-compact-final": [
+          197.83499999999992,
+          186.15300000000002,
+          170.35099999999989,
+          190.38699999999994,
+          192.70299999999997,
+          187.05099999999993,
+          192.75,
+          197.40599999999995,
+          176.0609999999997
+        ],
+        "sql-profiles-full": [
+          203.639,
+          177.985,
+          183.36099999999988,
+          205.20700000000033,
+          177.4980000000005,
+          192.4749999999999,
+          185.99099999999999,
+          189.39099999999962,
+          209.16700000000037
+        ],
+        "sql-read-profile": [
+          172.07200000000003,
+          180.08300000000008,
+          196.56500000000005,
+          194.72500000000014,
+          179.66699999999946,
+          190.23099999999977,
+          175.49400000000014,
+          184.01800000000003,
+          201.78900000000067
+        ]
+      },
+      "median_ms": {
+        "sql-compact-final": 191.499449,
+        "sql-profiles-full": 190.006766,
+        "sql-read-profile": 191.457259
+      },
+      "cpu_median_ms": {
+        "sql-compact-final": 190.38699999999994,
+        "sql-profiles-full": 189.39099999999962,
+        "sql-read-profile": 184.01800000000003
+      }
+    },
+    {
+      "case": "actual_5120_projection",
+      "wall_ms": {
+        "sql-compact-final": [
+          499.226036,
+          474.950183,
+          587.068376,
+          485.534298,
+          556.729566,
+          581.578717,
+          505.326129,
+          615.266612,
+          621.143269
+        ],
+        "sql-profiles-full": [
+          501.847222,
+          456.175408,
+          496.352408,
+          587.415398,
+          614.823835,
+          572.900602,
+          548.745384,
+          649.690523,
+          624.482236
+        ],
+        "sql-read-profile": [
+          474.280799,
+          476.404567,
+          480.507445,
+          511.800113,
+          621.927538,
+          709.489709,
+          615.959045,
+          597.054331,
+          586.11346
+        ]
+      },
+      "cpu_ms": {
+        "sql-compact-final": [
+          496.1229999999996,
+          474.0080000000007,
+          583.6360000000004,
+          482.28000000000065,
+          550.2139999999981,
+          576.534999999998,
+          500.9359999999997,
+          605.9249999999993,
+          614.6130000000012
+        ],
+        "sql-profiles-full": [
+          499.2510000000002,
+          454.9479999999994,
+          491.8829999999998,
+          577.3870000000006,
+          612.277,
+          570.4789999999994,
+          547.9490000000023,
+          633.0060000000012,
+          618.6359999999986
+        ],
+        "sql-read-profile": [
+          473.96500000000015,
+          475.7410000000009,
+          477.2769999999982,
+          511.29199999999946,
+          619.9970000000012,
+          708.5640000000021,
+          607.0959999999977,
+          595.1860000000015,
+          576.8679999999986
+        ]
+      },
+      "median_ms": {
+        "sql-compact-final": 556.729566,
+        "sql-profiles-full": 572.900602,
+        "sql-read-profile": 586.11346
+      },
+      "cpu_median_ms": {
+        "sql-compact-final": 550.2139999999981,
+        "sql-profiles-full": 570.4789999999994,
+        "sql-read-profile": 576.8679999999986
+      }
+    },
+    {
+      "case": "actual_frontier",
+      "wall_ms": {
+        "sql-compact-final": [
+          48.500392,
+          74.73743,
+          55.572076,
+          44.534583,
+          80.747507,
+          61.512035,
+          59.620934,
+          55.84751,
+          73.824916
+        ],
+        "sql-profiles-full": [
+          51.313696,
+          72.324215,
+          78.170506,
+          75.689099,
+          66.665113,
+          50.187904,
+          74.405121,
+          66.447968,
+          69.87619
+        ],
+        "sql-search-profile": [
+          52.555369,
+          65.479561,
+          49.308333,
+          67.934213,
+          49.824777,
+          64.977154,
+          57.1239,
+          63.775658,
+          57.154541
+        ]
+      },
+      "cpu_ms": {
+        "sql-compact-final": [
+          48.21100000000297,
+          73.69700000000012,
+          53.58599999999933,
+          44.16699999999764,
+          77.43999999999869,
+          60.322000000000116,
+          57.97600000000239,
+          54.164999999997235,
+          68.23299999999654
+        ],
+        "sql-profiles-full": [
+          51.2129999999961,
+          68.97400000000198,
+          77.52699999999822,
+          74.39199999999619,
+          66.2410000000018,
+          49.435999999997875,
+          74.10799999999654,
+          66.27000000000044,
+          69.53500000000349
+        ],
+        "sql-search-profile": [
+          52.54899999999907,
+          65.28899999999703,
+          49.01600000000326,
+          64.79400000000533,
+          48.286000000003696,
+          60.440999999998894,
+          57.30199999999968,
+          60.25900000000547,
+          55.880999999997584
+        ]
+      },
+      "median_ms": {
+        "sql-compact-final": 59.620934,
+        "sql-profiles-full": 69.87619,
+        "sql-search-profile": 57.154541
+      },
+      "cpu_median_ms": {
+        "sql-compact-final": 57.97600000000239,
+        "sql-profiles-full": 68.97400000000198,
+        "sql-search-profile": 57.30199999999968
+      }
+    }
+  ],
+  "ephemeral_next_phase_feasibility_probe": {
+    "description": "sealed executable memfd + Linux execveat AT_EMPTY_PATH, actual selected read-profile --describe; no query routing, no digest or authorization claim; prototype not a committed runtime feature",
+    "stdout": "{\"columns\":[\"count\"],\"head\":\"eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0\",\"rows\":[]}\n",
+    "stderr": "",
+    "binary_sha256": "302143dfaf90497199c171bda62d2d30a961e95ee7ee474906828da25cc8ac06"
+  },
+  "limitations": [
+    "canonical source generator supports repository native top-level grammar, not a universal Burhan parser; compile canonical reference and generated profiles to catch unresolved functions",
+    "profile-specific guard follows complete existing auth and parser; full describe and token/policy verification available on both profiles",
+    "native generated code is deterministic; no generated source or binaries committed",
+    "direct invocation with smaller code is architectural headroom, no universal full-query speedup; report includes timing variations",
+    "actual automatic routing and binding module identities to the executable package remain next work; no production service change"
+  ]
+}
