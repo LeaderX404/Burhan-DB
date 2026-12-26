@@ -1,0 +1,127 @@
+{
+  "scope": "unsigned local pinned read-only transaction control, Simple and Extended PostgreSQL protocol, no writer/network deployment; no bypass in signed mode",
+  "base_commit": "22073cda78fe33e597f8d2516ca53b5423299422",
+  "server": {
+    "source_sha256": "ecdb1021fde3e45b040fd0306101291aafdc630edff148c8e7e707631bdcd8fb",
+    "elf_sha256": "193f92e87437bb68268f7fbc2b23008d3fc194d148812a1f7dc3162314ee3ee0",
+    "code_bytes": 80288
+  },
+  "wire_tests": {
+    "extended_source_sha256": "7b826cfbba4f5cbd1e3a1db97c442e6d75b2fe8a4e8dd6e5aa7503c1d149d155",
+    "extended_elf_sha256": "af3ddcf4fc537f0d67206d4ff1b2396c2197b96733d82557eeea637adb187243",
+    "prior_source_sha256": "c9f6619985d6e701e92cd40e910d94f1776d77d1d8e327d814252c59f47b0259",
+    "prior_elf_sha256": "b8400cfb33859d1bb82bb7f1bdc77e010e650a86e56852ffd9be51e3528388cb",
+    "resumed_rows_extended": 22,
+    "resumed_rows_simple": 22,
+    "asserts": [
+      "Parse Bind Describe do not change transaction state",
+      "ParameterDescription zero and NoData",
+      "Execute command tag and Sync I/T/E",
+      "22 rows resumed across Sync",
+      "commit releases portals retains statement",
+      "read write denied 25006",
+      "data Parse rejected 25P02 in E",
+      "prepared commit and fresh rollback both recover from E",
+      "invalid result format refused"
+    ],
+    "prior_native_suites": [
+      "PASS pinned read-only transactions, 22 resumed rows, failed transaction, rollback and session isolation",
+      "PASS extended transaction Parse/Bind/Describe/Execute, NoData, 22 resumed rows, abort and prepared recovery",
+      "PASS comment-only ping and strict non-empty rejection",
+      "PASS PostgreSQL extended native bind, injection, Sync recovery",
+      "PASS statement metadata, explicit OIDs and cached portal equivalence",
+      "PASS binary text int4 int8 bool, mixed result formats, safe recovery",
+      "PASS independent named portals, cached values, mixed formats, lifecycle",
+      "PASS 44 interleaved rows, exact boundary, empty, close and Sync suspension",
+      "PASS eight named statements, reuse, duplicate and capacity rejection",
+      "PASS named statement and live portal session isolation",
+      "PASS PostgreSQL wire malformed frames and recovery"
+    ]
+  },
+  "native_classifier": {
+    "source_sha256": "c49addeb69d07a378c621cf150d50d7d2b6047c4ca77af455f1766b05acef4e4",
+    "elf_sha256": "dc6ead2e69a39bb31de5d3ef01e0578dbeb38a0bebff9d5bbb37cda8848b5ee3",
+    "cases": 53,
+    "result": "PASS native read-only transaction classifier (53 cases)"
+  },
+  "guest_unsigned": {
+    "sha256": "5e323e3f6b0573d1b7b857102fcdc27c0292b9ffa2a7dac143324a3a67646095",
+    "markers": [
+      "NATIVE_TX_PASS",
+      "NATIVE_EXTENDED_TX_PASS",
+      "REAL_PSQL_TX_PASS",
+      "REAL_PGBENCH_READONLY_TX_PASS=simple",
+      "REAL_PGBENCH_READONLY_TX_PASS=extended",
+      "REAL_PGBENCH_READONLY_TX_PASS=prepared",
+      "EXISTING_NATIVE_WIRE_PASS",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ],
+    "fixture_head_sha256": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+    "real_psql_17_12": true,
+    "pgbench_version": "17.12",
+    "pgbench": {
+      "simple": {
+        "transactions": 5,
+        "failed": 0,
+        "latency_average_ms": 672.433,
+        "tps_without_connection": 1.487136
+      },
+      "extended": {
+        "transactions": 5,
+        "failed": 0,
+        "latency_average_ms": 702.292,
+        "tps_without_connection": 1.423908
+      },
+      "prepared": {
+        "transactions": 5,
+        "failed": 0,
+        "latency_average_ms": 807.025,
+        "tps_without_connection": 1.23912
+      }
+    },
+    "local_serial_functional_load_not_TPC_or_speed_comparison": true
+  },
+  "signed_qemu_regression": {
+    "read": {
+      "sha256": "6a6ff24f416ee7eb545387cd292d7ceafa2c044a54fc31eeabc369a356c29b8a",
+      "markers": [
+        "PINNED_PACKAGE_ACTIVATED",
+        "SIGNED_BATCH_FULL_PG_HTTP_PARITY",
+        "SIGNED_TRANSACTION_CONTROL_NO_BYPASS",
+        "SIGNED_EXTENDED_TRANSACTION_CONTROL_NO_BYPASS",
+        "SIGNED_BATCH_DENSE_MEMBERSHIP_PARITY",
+        "SIGNED_BATCH_BOUND_TEMPLATE_PARITY",
+        "SIGNED_BATCH_SUBJECT_AND_SEED_TAMPER_REFUSED",
+        "SIGNED_BATCH_GLOBAL_ABSENCE_DENIED",
+        "BATCH_SECOND_ACTUAL_ENGINE_ENTERED",
+        "SIGNED_BATCH_INFLIGHT_REVOCATION_NO_PARTIAL",
+        "GUEST_DONE"
+      ]
+    },
+    "search": {
+      "sha256": "75877dbf5e5a59dc461f35ab91ef915ec08edc9df8e66af6f7d627836a3d029c",
+      "markers": [
+        "PINNED_PACKAGE_ACTIVATED",
+        "SIGNED_FRONTIER_64BIT_PARITY",
+        "SIGNED_FRONTIER_NULL_AND_BOUNDED_PARITY",
+        "SIGNED_PROOF_FRONTIER_ZERO_SUCCESS",
+        "SIGNED_PROOF_FRONTIER_PERMUTATION_AND_DUPLICATE_REFUSAL",
+        "SIGNED_FRONTIER_COST_TAMPER_REFUSED",
+        "SIGNED_FRONTIER_GUIDE_BUDGET_TAMPER_REFUSED",
+        "SIGNED_PROOF_FRONTIER_BUDGET_TAMPER_REFUSED",
+        "SIGNED_PROOF_FRONTIER_TARGET_TAMPER_REFUSED",
+        "SIGNED_PROOF_FRONTIER_TEMPLATE_AND_BOUND_PARITY",
+        "SIGNED_PROOF_FRONTIER_TRANSPORT_REVOCATION",
+        "REACH_ACTUAL_ENGINE_ENTERED",
+        "SIGNED_PROOF_FRONTIER_MIXED_PARITY_AND_RIGHT_INFLIGHT_DENIAL",
+        "GUEST_DONE"
+      ]
+    }
+  },
+  "limitations": [
+    "Unsigned Unix socket, strict read-only controls, no write transactions or arbitrary isolation, head change, savepoint, chain, or remote TCP.",
+    "No new signed control authority: real signed strict control query and exact signed extended template/bound control requests refused; valid signed data query after denial succeeds.",
+    "No independent host or production qualification."
+  ]
+}
