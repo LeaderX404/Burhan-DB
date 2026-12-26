@@ -1,0 +1,978 @@
+{
+  "scope": "Native Burhan SQL stdout serialization only; local same-fixture before/after, not TPC or external database benchmark.",
+  "base_commit": "e029ec3665c807b2d610de522944fca6a9814c25",
+  "fixture": {
+    "head": "002043fa341a32c321a3111c6c95e85b4b1bbe6e5d5e526d03f3698cb0c7dd97",
+    "subject": "other",
+    "generation": 80,
+    "rows": 5056
+  },
+  "source_sha256": "2771bcb0e88b720d981901b0266dcce582baabf799087300d21864bc1f0fd149",
+  "binaries": {
+    "baseline": "efc8d22890c09b54dfda52965a3312a58f8fa10abeabfc2c2829af54b86a8e1a",
+    "new": "c78db3bb3145d90b1c35fd4f359ec4d6fad452067454c88420d9121a9eef44f7",
+    "counter_baseline": "f52ce51bff5de36c0616ea61799a158ba9a5540d2924b5bf7b1d47f8e117e367",
+    "counter_new": "a7b4b0070f98fa1e6bf4b956c88fc5a1f68a9271f77fad3ec72aa2c2594a1485",
+    "read": "a975bd658250cd8d87b7b92d26b7cb274c2d4181bf6d1401e667d90acb8edb63",
+    "search": "56a0d446be5ce6597970c5b8190e45a71c778337f419873525bbb22ede3345e4",
+    "router": "68338ba15968c5412fc9c2044097c7fc22c2726ee3fbdfff3bd66d85d4b9c51b",
+    "window_test": "667a1f91c767f7f96d84058c0d904d132eabc7cedae62efc868d4ea4cfc68ec6"
+  },
+  "code_bytes": {
+    "full": 260446,
+    "read": 204277,
+    "search": 190113,
+    "router": 106005
+  },
+  "measurement_method": {
+    "timing": "11 alternating pairs, same source head/inputs/host/transport; process startup, proof computation, and serialization included; uninstrumented builds.",
+    "write_counts": "Separate native Burhan builds increment a counter immediately before each write syscall with fd=1. Output and remaining diagnostics match baseline exactly; no instrumented elapsed values used.",
+    "stdout_window_bytes": 65536
+  },
+  "queries": {
+    "narrow": {
+      "rows": 5056,
+      "output_bytes": 100146,
+      "stdout_sha256": "1b91046512e9591a8009f9d489f6981f96d7adb138aabcbd73f5417bf20fd2c6",
+      "stderr_sha256": "43d0464517f49f0a7a907d83679831a147297174889c3f2323471c1cb0f6c3c5",
+      "iterations": 11,
+      "ms": {
+        "old": [
+          503.522699,
+          456.612742,
+          524.200766,
+          496.527541,
+          529.501703,
+          435.856973,
+          520.325409,
+          495.291831,
+          510.463142,
+          481.002991,
+          545.923572
+        ],
+        "new": [
+          405.855844,
+          425.070958,
+          522.530521,
+          454.910328,
+          450.804061,
+          424.375542,
+          416.701385,
+          444.280643,
+          461.428076,
+          439.022709,
+          507.000593
+        ]
+      },
+      "median_ms": {
+        "old": 503.522699,
+        "new": 444.280643
+      },
+      "stdout_write_syscalls": {
+        "old": 50594,
+        "new": 2
+      }
+    },
+    "wide": {
+      "rows": 5056,
+      "output_bytes": 944628,
+      "stdout_sha256": "eee32cde443c50134b0061c05aed8624520021a0c662bb6dfb9248a7959807c9",
+      "stderr_sha256": "43d0464517f49f0a7a907d83679831a147297174889c3f2323471c1cb0f6c3c5",
+      "iterations": 11,
+      "ms": {
+        "old": [
+          688.194814,
+          678.401265,
+          620.232832,
+          564.728961,
+          568.687508,
+          570.434059,
+          533.044626,
+          546.955024,
+          557.464904,
+          635.109273,
+          640.254562
+        ],
+        "new": [
+          571.548021,
+          537.236149,
+          456.11245,
+          526.099992,
+          529.553698,
+          550.595124,
+          473.104083,
+          422.234755,
+          555.249182,
+          523.338159,
+          471.413194
+        ]
+      },
+      "median_ms": {
+        "old": 570.434059,
+        "new": 526.099992
+      },
+      "stdout_write_syscalls": {
+        "old": 161870,
+        "new": 15
+      }
+    },
+    "aggregate": {
+      "rows": 1,
+      "output_bytes": 112,
+      "stdout_sha256": "4439c18b7497f2e800e36d7c69e99c88581ed372ac4e30d6b5482142c3403f1b",
+      "stderr_sha256": "43d0464517f49f0a7a907d83679831a147297174889c3f2323471c1cb0f6c3c5",
+      "iterations": 11,
+      "ms": {
+        "old": [
+          359.055639,
+          371.335753,
+          395.331859,
+          362.554864,
+          371.792284,
+          368.520047,
+          369.885154,
+          355.708449,
+          340.225508,
+          383.123633,
+          352.192074
+        ],
+        "new": [
+          351.103786,
+          375.136114,
+          357.349494,
+          371.613604,
+          332.533287,
+          362.123906,
+          357.741806,
+          352.395886,
+          403.71216,
+          412.761392,
+          345.71841
+        ]
+      },
+      "median_ms": {
+        "old": 368.520047,
+        "new": 357.741806
+      },
+      "stdout_write_syscalls": {
+        "old": 26,
+        "new": 1
+      }
+    }
+  },
+  "native_window": {
+    "source_sha256": "190a484d2b2e279e083eefe4783ec8708d2a45bcbf9ea8e03f5e1513a09943af",
+    "exact_bytes": 131080,
+    "marker": "PASS output window 131080 exact bytes across buffered/direct/final boundaries"
+  },
+  "differential_syntax": {
+    "cases": 6943,
+    "accepted": 3774,
+    "refused": 3169,
+    "seed": 174,
+    "groups": {
+      "SQL-WAL8.burhan": {
+        "accepted": 6,
+        "refused": 5
+      },
+      "SQL-أثر-حقول-WAL8.burhan": {
+        "accepted": 110,
+        "refused": 7
+      },
+      "SQL-أدوار-مسار-شاهد-WAL8.burhan": {
+        "accepted": 119,
+        "refused": 7
+      },
+      "SQL-إبطال-مباشر.burhan": {
+        "accepted": 5,
+        "refused": 0
+      },
+      "SQL-إسقاط-فريد-WAL8.burhan": {
+        "accepted": 20,
+        "refused": 13
+      },
+      "SQL-اختزال-قطع-WAL8.burhan": {
+        "accepted": 137,
+        "refused": 11
+      },
+      "SQL-تجميع-WAL8.burhan": {
+        "accepted": 6,
+        "refused": 6
+      },
+      "SQL-ترتيب-اعتماد-WAL8.burhan": {
+        "accepted": 140,
+        "refused": 8
+      },
+      "SQL-تفويض-WAL8.burhan": {
+        "accepted": 3,
+        "refused": 0
+      },
+      "SQL-تكافؤ-المحلل.burhan": {
+        "accepted": 23,
+        "refused": 35
+      },
+      "SQL-توابع-عودية-WAL8.burhan": {
+        "accepted": 80,
+        "refused": 8
+      },
+      "SQL-جبهة-قطع-WAL8.burhan": {
+        "accepted": 217,
+        "refused": 16
+      },
+      "SQL-حجب-جماعي-WAL8.burhan": {
+        "accepted": 115,
+        "refused": 19
+      },
+      "SQL-حدود-التجميع.burhan": {
+        "accepted": 39,
+        "refused": 15
+      },
+      "SQL-دفعة-حجب-WAL8.burhan": {
+        "accepted": 158,
+        "refused": 16
+      },
+      "SQL-ربط-WAL8.burhan": {
+        "accepted": 37,
+        "refused": 17
+      },
+      "SQL-ربط-سببي-WAL8.burhan": {
+        "accepted": 43,
+        "refused": 12
+      },
+      "SQL-ربط-عضوية-WAL8.burhan": {
+        "accepted": 96,
+        "refused": 12
+      },
+      "SQL-ربط-نسخ-WAL8.burhan": {
+        "accepted": 55,
+        "refused": 8
+      },
+      "SQL-صفوف-WAL8.burhan": {
+        "accepted": 5,
+        "refused": 6
+      },
+      "SQL-عد-ربط-WAL8.burhan": {
+        "accepted": 45,
+        "refused": 12
+      },
+      "SQL-علاقات-مؤهلة.burhan": {
+        "accepted": 64,
+        "refused": 60
+      },
+      "SQL-قطع-أدنى-WAL8.burhan": {
+        "accepted": 144,
+        "refused": 11
+      },
+      "SQL-قطع-برهاني-WAL8.burhan": {
+        "accepted": 124,
+        "refused": 14
+      },
+      "SQL-قطع-متفرع-WAL8.burhan": {
+        "accepted": 226,
+        "refused": 14
+      },
+      "SQL-قطع-موجه-WAL8.burhan": {
+        "accepted": 161,
+        "refused": 13
+      },
+      "SQL-قطع-موزون-WAL8.burhan": {
+        "accepted": 187,
+        "refused": 16
+      },
+      "SQL-مجموعات-WAL8.burhan": {
+        "accepted": 32,
+        "refused": 13
+      },
+      "SQL-محاكاة-حجب-WAL8.burhan": {
+        "accepted": 94,
+        "refused": 5
+      },
+      "SQL-مسار-شاهد-WAL8.burhan": {
+        "accepted": 98,
+        "refused": 9
+      },
+      "SQL-وحدات-مستقلة.burhan": {
+        "accepted": 13,
+        "refused": 0
+      },
+      "SQL-وصول-عودي-WAL8.burhan": {
+        "accepted": 70,
+        "refused": 9
+      },
+      "focused-template": {
+        "accepted": 16,
+        "refused": 0
+      },
+      "wrong-param-type": {
+        "accepted": 0,
+        "refused": 162
+      },
+      "missing-type": {
+        "accepted": 0,
+        "refused": 16
+      },
+      "extra-type": {
+        "accepted": 0,
+        "refused": 16
+      },
+      "parameter-index": {
+        "accepted": 0,
+        "refused": 16
+      },
+      "case-mutation": {
+        "accepted": 514,
+        "refused": 136
+      },
+      "whitespace-terminator": {
+        "accepted": 518,
+        "refused": 132
+      },
+      "second-statement": {
+        "accepted": 0,
+        "refused": 650
+      },
+      "word-boundary-mutation": {
+        "accepted": 0,
+        "refused": 650
+      },
+      "missing-comma": {
+        "accepted": 54,
+        "refused": 510
+      },
+      "missing-parenthesis": {
+        "accepted": 0,
+        "refused": 484
+      }
+    },
+    "corpus_sha256": "ff85f697c4a65911cdd8311747fab8eb75996b899a639711e2f02f3ee8ad3543",
+    "outcomes_sha256": "38731461d4e0dbaf9870b396aa6b56a35fa0ee38e7b6671cf416e6de0c75a7b9",
+    "note": "exact process status, stdout, stderr comparison of --describe on both native binaries; no execution/data access. Mutations may be valid under original grammar. Runtime bind enforcement tested separately."
+  },
+  "differential_runtime": {
+    "cases": 206,
+    "accepted": 142,
+    "refused": 64,
+    "report_sha256": "bca99f9c6718fd0f4b630f954585f55b4c96cc26e6af91be327775469e82b06e"
+  },
+  "unit_parity": [
+    {
+      "unit": "sql-buffered-output-v1",
+      "rows": 5056,
+      "stdout_bytes": 100146,
+      "sha256": "1b91046512e9591a8009f9d489f6981f96d7adb138aabcbd73f5417bf20fd2c6",
+      "query_sha256": "8fe25fa81f305d52863d5ea4d5d57dc010fa83226efc791a67fdd8fb063f4bcd"
+    },
+    {
+      "unit": "burhan-sql",
+      "rows": 5056,
+      "stdout_bytes": 100146,
+      "sha256": "1b91046512e9591a8009f9d489f6981f96d7adb138aabcbd73f5417bf20fd2c6",
+      "query_sha256": "8fe25fa81f305d52863d5ea4d5d57dc010fa83226efc791a67fdd8fb063f4bcd"
+    },
+    {
+      "unit": "burhan-sql-read",
+      "rows": 5056,
+      "stdout_bytes": 100146,
+      "sha256": "1b91046512e9591a8009f9d489f6981f96d7adb138aabcbd73f5417bf20fd2c6",
+      "query_sha256": "8fe25fa81f305d52863d5ea4d5d57dc010fa83226efc791a67fdd8fb063f4bcd"
+    },
+    {
+      "unit": "sql-buffered-output-v1",
+      "rows": 5056,
+      "stdout_bytes": 944628,
+      "sha256": "eee32cde443c50134b0061c05aed8624520021a0c662bb6dfb9248a7959807c9",
+      "query_sha256": "8773e03a44ef9ea5ee63a7aee20e27843aca6526c43b620662f02b3121b1de73"
+    },
+    {
+      "unit": "burhan-sql",
+      "rows": 5056,
+      "stdout_bytes": 944628,
+      "sha256": "eee32cde443c50134b0061c05aed8624520021a0c662bb6dfb9248a7959807c9",
+      "query_sha256": "8773e03a44ef9ea5ee63a7aee20e27843aca6526c43b620662f02b3121b1de73"
+    },
+    {
+      "unit": "burhan-sql-read",
+      "rows": 5056,
+      "stdout_bytes": 944628,
+      "sha256": "eee32cde443c50134b0061c05aed8624520021a0c662bb6dfb9248a7959807c9",
+      "query_sha256": "8773e03a44ef9ea5ee63a7aee20e27843aca6526c43b620662f02b3121b1de73"
+    },
+    {
+      "unit": "sql-buffered-output-v1",
+      "rows": 1,
+      "stdout_bytes": 120,
+      "sha256": "c3124c88ec2256d18a32885cd6da1f1ed5a69bb45ae0f3a30983213958952f08",
+      "query_sha256": "89bf0c97f92b00913b9e82ae213abc4f4b90f330df77e775a4f7bf5956a79605"
+    },
+    {
+      "unit": "burhan-sql",
+      "rows": 1,
+      "stdout_bytes": 120,
+      "sha256": "c3124c88ec2256d18a32885cd6da1f1ed5a69bb45ae0f3a30983213958952f08",
+      "query_sha256": "89bf0c97f92b00913b9e82ae213abc4f4b90f330df77e775a4f7bf5956a79605"
+    },
+    {
+      "unit": "burhan-sql-read",
+      "rows": 1,
+      "stdout_bytes": 120,
+      "sha256": "c3124c88ec2256d18a32885cd6da1f1ed5a69bb45ae0f3a30983213958952f08",
+      "query_sha256": "89bf0c97f92b00913b9e82ae213abc4f4b90f330df77e775a4f7bf5956a79605"
+    },
+    {
+      "unit": "sql-buffered-output-v1",
+      "rows": 3,
+      "stdout_bytes": 24969,
+      "sha256": "d369e2c62aedc9eac42a9df9e4aa3c6b3fa567a415ff8ccc72d70d2352abd452",
+      "query_sha256": "8aad74e0c0d617265843d22b04a074b12464b24f2af88c221527b7903a96c7f8"
+    },
+    {
+      "unit": "burhan-sql",
+      "rows": 3,
+      "stdout_bytes": 24969,
+      "sha256": "d369e2c62aedc9eac42a9df9e4aa3c6b3fa567a415ff8ccc72d70d2352abd452",
+      "query_sha256": "8aad74e0c0d617265843d22b04a074b12464b24f2af88c221527b7903a96c7f8"
+    },
+    {
+      "unit": "burhan-sql-read",
+      "rows": 3,
+      "stdout_bytes": 24969,
+      "sha256": "d369e2c62aedc9eac42a9df9e4aa3c6b3fa567a415ff8ccc72d70d2352abd452",
+      "query_sha256": "8aad74e0c0d617265843d22b04a074b12464b24f2af88c221527b7903a96c7f8"
+    },
+    {
+      "unit": "sql-buffered-output-v1",
+      "rows": 1,
+      "stdout_bytes": 488,
+      "sha256": "edd365c82c2a54505bb7dd1f79eb828c3c85f14ca58dc46841667172d4e3d222",
+      "query_sha256": "af4cb09ab435826aeb93a05175a0eb79f9fdd47ada017cdfda6d6b5b51e9f3b5"
+    },
+    {
+      "unit": "burhan-sql",
+      "rows": 1,
+      "stdout_bytes": 488,
+      "sha256": "edd365c82c2a54505bb7dd1f79eb828c3c85f14ca58dc46841667172d4e3d222",
+      "query_sha256": "af4cb09ab435826aeb93a05175a0eb79f9fdd47ada017cdfda6d6b5b51e9f3b5"
+    },
+    {
+      "unit": "burhan-sql-search",
+      "rows": 1,
+      "stdout_bytes": 488,
+      "sha256": "edd365c82c2a54505bb7dd1f79eb828c3c85f14ca58dc46841667172d4e3d222",
+      "query_sha256": "af4cb09ab435826aeb93a05175a0eb79f9fdd47ada017cdfda6d6b5b51e9f3b5"
+    }
+  ],
+  "corruption_refusals": [
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "other",
+      "mode": "--sha-paged-stream",
+      "suffix": "",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "other",
+      "mode": "--sha-paged-stream",
+      "suffix": "",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "other",
+      "mode": "--sha-paged-stream",
+      "suffix": " LIMIT 0",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "other",
+      "mode": "--sha-paged-stream",
+      "suffix": " LIMIT 0",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "other",
+      "mode": "--sha-paged-stream",
+      "suffix": " LIMIT 1 OFFSET 1",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "other",
+      "mode": "--sha-paged-stream",
+      "suffix": " LIMIT 1 OFFSET 1",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "other",
+      "mode": "--summary-aggregate",
+      "suffix": "",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "other",
+      "mode": "--summary-aggregate",
+      "suffix": "",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "other",
+      "mode": "--summary-aggregate",
+      "suffix": " LIMIT 0",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "other",
+      "mode": "--summary-aggregate",
+      "suffix": " LIMIT 0",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "other",
+      "mode": "--summary-aggregate",
+      "suffix": " LIMIT 1 OFFSET 1",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "other",
+      "mode": "--summary-aggregate",
+      "suffix": " LIMIT 1 OFFSET 1",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "other",
+      "mode": "--compact-aggregate",
+      "suffix": "",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "other",
+      "mode": "--compact-aggregate",
+      "suffix": "",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "other",
+      "mode": "--compact-aggregate",
+      "suffix": " LIMIT 0",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "other",
+      "mode": "--compact-aggregate",
+      "suffix": " LIMIT 0",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "other",
+      "mode": "--compact-aggregate",
+      "suffix": " LIMIT 1 OFFSET 1",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "other",
+      "mode": "--compact-aggregate",
+      "suffix": " LIMIT 1 OFFSET 1",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "عربيّ",
+      "mode": "--sha-paged-stream",
+      "suffix": "",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "عربيّ",
+      "mode": "--sha-paged-stream",
+      "suffix": "",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "عربيّ",
+      "mode": "--sha-paged-stream",
+      "suffix": " LIMIT 0",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "عربيّ",
+      "mode": "--sha-paged-stream",
+      "suffix": " LIMIT 0",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "عربيّ",
+      "mode": "--sha-paged-stream",
+      "suffix": " LIMIT 1 OFFSET 1",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "عربيّ",
+      "mode": "--sha-paged-stream",
+      "suffix": " LIMIT 1 OFFSET 1",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "عربيّ",
+      "mode": "--summary-aggregate",
+      "suffix": "",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "عربيّ",
+      "mode": "--summary-aggregate",
+      "suffix": "",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "عربيّ",
+      "mode": "--summary-aggregate",
+      "suffix": " LIMIT 0",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "عربيّ",
+      "mode": "--summary-aggregate",
+      "suffix": " LIMIT 0",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "عربيّ",
+      "mode": "--summary-aggregate",
+      "suffix": " LIMIT 1 OFFSET 1",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "عربيّ",
+      "mode": "--summary-aggregate",
+      "suffix": " LIMIT 1 OFFSET 1",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "عربيّ",
+      "mode": "--compact-aggregate",
+      "suffix": "",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "عربيّ",
+      "mode": "--compact-aggregate",
+      "suffix": "",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "عربيّ",
+      "mode": "--compact-aggregate",
+      "suffix": " LIMIT 0",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "عربيّ",
+      "mode": "--compact-aggregate",
+      "suffix": " LIMIT 0",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "عربيّ",
+      "mode": "--compact-aggregate",
+      "suffix": " LIMIT 1 OFFSET 1",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "bf/276f5c71708b53837dfa050d53a28001171f31082c22d7ea976ced0cb8dd08",
+      "subject": "عربيّ",
+      "mode": "--compact-aggregate",
+      "suffix": " LIMIT 1 OFFSET 1",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "d3/885893b3fcdd7b509666fbc656f0ee901c3c28e3c48656bb2c6e8606ae493f",
+      "subject": "عربيّ",
+      "mode": "--sha-paged-stream",
+      "suffix": "",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "d3/885893b3fcdd7b509666fbc656f0ee901c3c28e3c48656bb2c6e8606ae493f",
+      "subject": "عربيّ",
+      "mode": "--sha-paged-stream",
+      "suffix": "",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "d3/885893b3fcdd7b509666fbc656f0ee901c3c28e3c48656bb2c6e8606ae493f",
+      "subject": "عربيّ",
+      "mode": "--sha-paged-stream",
+      "suffix": " LIMIT 0",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "d3/885893b3fcdd7b509666fbc656f0ee901c3c28e3c48656bb2c6e8606ae493f",
+      "subject": "عربيّ",
+      "mode": "--sha-paged-stream",
+      "suffix": " LIMIT 0",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "d3/885893b3fcdd7b509666fbc656f0ee901c3c28e3c48656bb2c6e8606ae493f",
+      "subject": "عربيّ",
+      "mode": "--sha-paged-stream",
+      "suffix": " LIMIT 1 OFFSET 1",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "d3/885893b3fcdd7b509666fbc656f0ee901c3c28e3c48656bb2c6e8606ae493f",
+      "subject": "عربيّ",
+      "mode": "--sha-paged-stream",
+      "suffix": " LIMIT 1 OFFSET 1",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "d3/885893b3fcdd7b509666fbc656f0ee901c3c28e3c48656bb2c6e8606ae493f",
+      "subject": "عربيّ",
+      "mode": "--summary-aggregate",
+      "suffix": "",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "d3/885893b3fcdd7b509666fbc656f0ee901c3c28e3c48656bb2c6e8606ae493f",
+      "subject": "عربيّ",
+      "mode": "--summary-aggregate",
+      "suffix": "",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "d3/885893b3fcdd7b509666fbc656f0ee901c3c28e3c48656bb2c6e8606ae493f",
+      "subject": "عربيّ",
+      "mode": "--summary-aggregate",
+      "suffix": " LIMIT 0",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "d3/885893b3fcdd7b509666fbc656f0ee901c3c28e3c48656bb2c6e8606ae493f",
+      "subject": "عربيّ",
+      "mode": "--summary-aggregate",
+      "suffix": " LIMIT 0",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "d3/885893b3fcdd7b509666fbc656f0ee901c3c28e3c48656bb2c6e8606ae493f",
+      "subject": "عربيّ",
+      "mode": "--summary-aggregate",
+      "suffix": " LIMIT 1 OFFSET 1",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "d3/885893b3fcdd7b509666fbc656f0ee901c3c28e3c48656bb2c6e8606ae493f",
+      "subject": "عربيّ",
+      "mode": "--summary-aggregate",
+      "suffix": " LIMIT 1 OFFSET 1",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "d3/885893b3fcdd7b509666fbc656f0ee901c3c28e3c48656bb2c6e8606ae493f",
+      "subject": "عربيّ",
+      "mode": "--compact-aggregate",
+      "suffix": "",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "d3/885893b3fcdd7b509666fbc656f0ee901c3c28e3c48656bb2c6e8606ae493f",
+      "subject": "عربيّ",
+      "mode": "--compact-aggregate",
+      "suffix": "",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "d3/885893b3fcdd7b509666fbc656f0ee901c3c28e3c48656bb2c6e8606ae493f",
+      "subject": "عربيّ",
+      "mode": "--compact-aggregate",
+      "suffix": " LIMIT 0",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "d3/885893b3fcdd7b509666fbc656f0ee901c3c28e3c48656bb2c6e8606ae493f",
+      "subject": "عربيّ",
+      "mode": "--compact-aggregate",
+      "suffix": " LIMIT 0",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "d3/885893b3fcdd7b509666fbc656f0ee901c3c28e3c48656bb2c6e8606ae493f",
+      "subject": "عربيّ",
+      "mode": "--compact-aggregate",
+      "suffix": " LIMIT 1 OFFSET 1",
+      "exe": "sql-buffered-output-v1",
+      "status": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "object": "d3/885893b3fcdd7b509666fbc656f0ee901c3c28e3c48656bb2c6e8606ae493f",
+      "subject": "عربيّ",
+      "mode": "--compact-aggregate",
+      "suffix": " LIMIT 1 OFFSET 1",
+      "exe": "burhan-sql",
+      "status": 1,
+      "stdout_bytes": 0
+    }
+  ],
+  "signed_qualification": {
+    "sql-buffered-signed-revocation": {
+      "guest_log_sha256": "c67a9583b4f93f79953363fbb5174faea6df8705fd5e274a30cd3079a3dd667c",
+      "markers": [
+        "REAL_SIGNED_GROUPED_DISTINCT_EXACT_BYTES_PASS",
+        "DISTINCT_CAPABILITY_REVOKED_NO_ROWS",
+        "DISTINCT_RECOVERY_PARITY",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "sql-buffered-usql-signed": {
+      "guest_log_sha256": "2188be09262a580335945cf2aad1e52cf0a990babeaa682571f4ff21bec0e8d4",
+      "markers": [
+        "SIGNED_BOUND_USQL_PASS",
+        "SIGNED_USQL_TEMPLATE_AND_BOUND_REFUSED_NO_ROWS",
+        "REAL_SIGNED_TYPED_PSQL_PASS",
+        "PATTERN_CAPABILITY_REVOKED_NO_ROWS",
+        "PATTERN_RECOVERY_PARITY",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    }
+  },
+  "production_qualified": false,
+  "official_tpc": false
+}
