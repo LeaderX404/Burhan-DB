@@ -1,0 +1,75 @@
+{
+  "scope": "Exact psql 17.12 unfiltered relation-list query over local virtual catalog; no arbitrary pg_catalog SQL, relation detail, TCP or production",
+  "base_commit": "eb048941b867bd731a38909e019f9b62a3e5e54b",
+  "source_sha256": "9c99167b0f9259a4c2652bd871ed7ceaae7aa4d1edde7d73a1f7ae212e3ae2da",
+  "elf_sha256": "b06b230dc09f4963a64b8f059be078efb4424bf1306f60d4cdbd94eee69972b0",
+  "native_test": {
+    "source_sha256": "aaf8f6cb9467f5a0bb0068a1351403943fc31910912fa18a9379125178f4cac2",
+    "elf_sha256": "08635ea7f4fe5ae0b72b88deb8d978b4bac6726429e6089aeaf3fa67f75d2d12",
+    "rows": 60,
+    "altered_queries_refused": 5,
+    "extended_prepared_discovery": true
+  },
+  "baseline": {
+    "guest_log_sha256": "16394955f6d56bfd36311e09b8418f598c25d49d731268f484bb129688ce2327",
+    "markers": [
+      "DESCRIBE_LIST_RC=1",
+      "DESCRIBE_ONE_RC=1",
+      "ERROR:  Query refused by Burhan SQL",
+      "CATALOG_CONTROL_15_PASS",
+      "CATALOG_CONTROL_17_PASS",
+      "PINNED_CONTROL_22_PASS",
+      "GUEST_DONE"
+    ]
+  },
+  "native_and_actual_psql": {
+    "guest_log_sha256": "1c216691da8fb978a94c1590058643b11085b36af9093dbbcb01d8cb242dbb87",
+    "markers": [
+      "PASS discovery template (4 x 15 rows, prepared discovery, 5 altered queries refused, recovery)",
+      "PASS catalog bound parameter, typed binary ordinal, interleaved portals, unknown empty, injection refused",
+      "REAL_PSQL_DISCOVERY_15_PASS",
+      "DESCRIBE_ONE_RC=1",
+      "CATALOG_CONTROL_15_PASS",
+      "CATALOG_CONTROL_17_PASS",
+      "PINNED_CONTROL_22_PASS",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ]
+  },
+  "signed_specific_revocation": {
+    "guest_log_sha256": "66ce909b742d4068e5de4e468661034c4ddb697734bc5d37602db33a1eda90b5",
+    "markers": [
+      "REAL_SIGNED_DISCOVERY_EXACT_BYTES_PASS",
+      "DISCOVERY_REVOCATION_RC=2",
+      "DISCOVERY_CAPABILITY_REVOKED_NO_ROWS",
+      "DISCOVERY_RECOVERY_PARITY",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ]
+  },
+  "catalog_control": {
+    "relations": 15,
+    "proof_events_columns": 17,
+    "pinned_count": 22
+  },
+  "remaining": [
+    "Detailed relation lookup psql slash-d public.proof_events begins with different pg_class/pg_namespace regex query; explicitly still refused.",
+    "No general pg_catalog, no generic ORM compatibility.",
+    "Virtual catalog owner label only.",
+    "Signed capability must match exact SQL bytes; no metadata bypass."
+  ],
+  "signed_legacy_metadata_regression": {
+    "guest_log_sha256": "030ae674eaa0410bdc7a98403875b01f9d575990f970b4eb5cd45efddd4cfac1",
+    "markers": [
+      "REAL_SIGNED_CATALOG_PASS",
+      "REAL_SIGNED_SHOW_PASS",
+      "REAL_SIGNED_DATABASE_NAME_PASS",
+      "REAL_SIGNED_DECIMAL_PASS",
+      "SIGNED_CATALOG_NATIVE_BINARY_PARITY",
+      "SIGNED_CATALOG_INFLIGHT_REVOCATION_NO_RESUME",
+      "SIGNED_TYPED_RECOVERY_PARITY",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ]
+  }
+}
