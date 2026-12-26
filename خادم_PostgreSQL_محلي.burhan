@@ -2202,9 +2202,94 @@
     أرجع ف == ن و ليس اقتباس
 نهاية
 
+
+# نمط محدود: اسم ASCII أو بادئة تتبعها .* فقط؛ لا محرك regex.
+دالة استخرج_نمط_كشف_PG(أ، ن)
+    إن ن > 2048
+        أرجع 0
+    نهاية
+    اجعل ف = 0
+    طالما ف + 3 <= ن
+        إن مطابق(أ + ف، "'^("، 3)
+            توقف
+        نهاية
+        اجعل ف = ف + 1
+    نهاية
+    إن ف + 3 > ن
+        أرجع 0
+    نهاية
+    اجعل ف = ف + 3
+    اجعل طول = 0
+    طالما ف < ن
+        اجعل ح = بايت(أ + ف)
+        إن ليس ((ح >= 97 و ح <= 122) أو (ح >= 65 و ح <= 90) أو (ح >= 48 و ح <= 57) أو ح == 95)
+            توقف
+        نهاية
+        إن طول >= 63
+            أرجع 0
+        نهاية
+        ضع_بايت(803083600 + طول، ح)
+        اجعل طول = طول + 1
+        اجعل ف = ف + 1
+    نهاية
+    اجعل بادئة = 0
+    إن ف + 2 <= ن و مطابق(أ + ف، ".*"، 2)
+        اجعل بادئة = 1
+        ضع_بايت(803083600 + طول، 46)
+        ضع_بايت(803083601 + طول، 42)
+        اجعل ف = ف + 2
+    نهاية
+    إن (ليس طول و ليس بادئة) أو ف + 3 > ن أو ليس مطابق(أ + ف، ")$'"، 3)
+        أرجع 0
+    نهاية
+    ضع_بايت(803083600 + طول + 2 * بادئة، 0)
+    ضع(803082568، طول)
+    ضع(803082572، بادئة)
+    أرجع 1
+نهاية
+
+دالة قالب_نمط_كشف_PG(أ، ن، بادئة، ذيل)
+    انسخ(803084000، بادئة، حجم(بادئة))
+    انسخ(803084000 + حجم(بادئة)، 803083600، حجم(803083600))
+    انسخ(803084000 + حجم(بادئة) + حجم(803083600)، ذيل، حجم(ذيل) + 1)
+    أرجع طابق_قالب_كشف_PG(أ، ن، 803084000)
+نهاية
+
+دالة حدد_كشف_PG(نمط)
+    اجعل رقم = 1
+    طالما رقم <= 15
+        اجعل صالح = نمط == 1
+        إن نمط == 2
+            اجعل اسمها = اسم_علاقة_كتالوج_PG(رقم)
+            اجعل طول = كلمة(803082568)
+            اجعل صالح = حجم(اسمها) >= طول و (كلمة(803082572) أو حجم(اسمها) == طول) و مطابق(اسمها، 803083600، طول)
+        نهاية
+        ضع(803082500 + 4 * رقم، صالح)
+        اجعل رقم = رقم + 1
+    نهاية
+نهاية
+
 دالة كشف_قائمة_PG(أ، ن)
-    اجعل قالب = "SELECT n.nspname as |Schema|, c.relname as |Name|, CASE c.relkind WHEN 'r' THEN 'table' WHEN 'v' THEN 'view' WHEN 'm' THEN 'materialized view' WHEN 'i' THEN 'index' WHEN 'S' THEN 'sequence' WHEN 't' THEN 'TOAST table' WHEN 'f' THEN 'foreign table' WHEN 'p' THEN 'partitioned table' WHEN 'I' THEN 'partitioned index' END as |Type|, pg_catalog.pg_get_userbyid(c.relowner) as |Owner| FROM pg_catalog.pg_class c LEFT JOIN pg_catalog.pg_namespace n ON n.oid = c.relnamespace LEFT JOIN pg_catalog.pg_am am ON am.oid = c.relam WHERE c.relkind IN ('r','p','v','m','S','f','') AND n.nspname <> 'pg_catalog' AND n.nspname !~ '^pg_toast' AND n.nspname <> 'information_schema' AND pg_catalog.pg_table_is_visible(c.oid) ORDER BY 1,2;"
-    أرجع طابق_قالب_كشف_PG(أ، ن، قالب)
+    إن ليس بادئة_كشف_PG(أ، ن، "n.nspname")
+        أرجع 0
+    نهاية
+    إن طابق_قالب_كشف_PG(أ، ن، "SELECT n.nspname as |Schema|, c.relname as |Name|, CASE c.relkind WHEN 'r' THEN 'table' WHEN 'v' THEN 'view' WHEN 'm' THEN 'materialized view' WHEN 'i' THEN 'index' WHEN 'S' THEN 'sequence' WHEN 't' THEN 'TOAST table' WHEN 'f' THEN 'foreign table' WHEN 'p' THEN 'partitioned table' WHEN 'I' THEN 'partitioned index' END as |Type|, pg_catalog.pg_get_userbyid(c.relowner) as |Owner| FROM pg_catalog.pg_class c LEFT JOIN pg_catalog.pg_namespace n ON n.oid = c.relnamespace LEFT JOIN pg_catalog.pg_am am ON am.oid = c.relam WHERE c.relkind IN ('r','p','v','m','S','f','') AND n.nspname <> 'pg_catalog' AND n.nspname !~ '^pg_toast' AND n.nspname <> 'information_schema' AND pg_catalog.pg_table_is_visible(c.oid) ORDER BY 1,2;") أو طابق_قالب_كشف_PG(أ، ن، "SELECT n.nspname as |Schema|, c.relname as |Name|, CASE c.relkind WHEN 'r' THEN 'table' WHEN 'v' THEN 'view' WHEN 'm' THEN 'materialized view' WHEN 'i' THEN 'index' WHEN 'S' THEN 'sequence' WHEN 't' THEN 'TOAST table' WHEN 'f' THEN 'foreign table' WHEN 'p' THEN 'partitioned table' WHEN 'I' THEN 'partitioned index' END as |Type|, pg_catalog.pg_get_userbyid(c.relowner) as |Owner| FROM pg_catalog.pg_class c LEFT JOIN pg_catalog.pg_namespace n ON n.oid = c.relnamespace WHERE c.relkind IN ('v','') AND n.nspname <> 'pg_catalog' AND n.nspname !~ '^pg_toast' AND n.nspname <> 'information_schema' AND pg_catalog.pg_table_is_visible(c.oid) ORDER BY 1,2;")
+        حدد_كشف_PG(1)
+        أرجع 1
+    نهاية
+    إن طابق_قالب_كشف_PG(أ، ن، "SELECT n.nspname as |Schema|, c.relname as |Name|, CASE c.relkind WHEN 'r' THEN 'table' WHEN 'v' THEN 'view' WHEN 'm' THEN 'materialized view' WHEN 'i' THEN 'index' WHEN 'S' THEN 'sequence' WHEN 't' THEN 'TOAST table' WHEN 'f' THEN 'foreign table' WHEN 'p' THEN 'partitioned table' WHEN 'I' THEN 'partitioned index' END as |Type|, pg_catalog.pg_get_userbyid(c.relowner) as |Owner| FROM pg_catalog.pg_class c LEFT JOIN pg_catalog.pg_namespace n ON n.oid = c.relnamespace LEFT JOIN pg_catalog.pg_am am ON am.oid = c.relam WHERE c.relkind IN ('r','p','') AND n.nspname <> 'pg_catalog' AND n.nspname !~ '^pg_toast' AND n.nspname <> 'information_schema' AND pg_catalog.pg_table_is_visible(c.oid) ORDER BY 1,2;")
+        حدد_كشف_PG(0)
+        أرجع 1
+    نهاية
+    إن استخرج_نمط_كشف_PG(أ، ن)
+        اجعل بادئة = "SELECT n.nspname as |Schema|, c.relname as |Name|, CASE c.relkind WHEN 'r' THEN 'table' WHEN 'v' THEN 'view' WHEN 'm' THEN 'materialized view' WHEN 'i' THEN 'index' WHEN 'S' THEN 'sequence' WHEN 't' THEN 'TOAST table' WHEN 'f' THEN 'foreign table' WHEN 'p' THEN 'partitioned table' WHEN 'I' THEN 'partitioned index' END as |Type|, pg_catalog.pg_get_userbyid(c.relowner) as |Owner| FROM pg_catalog.pg_class c LEFT JOIN pg_catalog.pg_namespace n ON n.oid = c.relnamespace WHERE c.relkind IN ('v','s','') AND c.relname OPERATOR(pg_catalog.~) '^("
+        اجعل ذيل = ")$' COLLATE pg_catalog.default AND n.nspname OPERATOR(pg_catalog.~) '^(public)$' COLLATE pg_catalog.default ORDER BY 1,2;"
+        إن قالب_نمط_كشف_PG(أ، ن، بادئة، ذيل)
+            حدد_كشف_PG(2)
+            أرجع 1
+        نهاية
+    نهاية
+    أرجع 0
 نهاية
 
 # مرشح أولي رخيص؛ لا يوسع القالب النهائي ولا يبني قوالب OID لطلب بيانات.
@@ -2225,21 +2310,15 @@
 
 # أسماء حرفية من السجل فقط؛ لا تنفيذ للتعبير النمطي.
 دالة كشف_معرف_PG(أ، ن)
-    إن ليس بادئة_كشف_PG(أ، ن، "c.oid")
+    إن ليس بادئة_كشف_PG(أ، ن، "c.oid") أو ليس استخرج_نمط_كشف_PG(أ، ن)
         أرجع 0
     نهاية
     اجعل بادئة = "SELECT c.oid, n.nspname, c.relname FROM pg_catalog.pg_class c LEFT JOIN pg_catalog.pg_namespace n ON n.oid = c.relnamespace WHERE c.relname OPERATOR(pg_catalog.~) '^("
     اجعل ذيل = ")$' COLLATE pg_catalog.default AND n.nspname OPERATOR(pg_catalog.~) '^(public)$' COLLATE pg_catalog.default ORDER BY 2, 3;"
-    اجعل رقم = 1
-    طالما رقم <= 15
-        اجعل اسمها = اسم_علاقة_كتالوج_PG(رقم)
-        انسخ(803083000، بادئة، حجم(بادئة))
-        انسخ(803083000 + حجم(بادئة)، اسمها، حجم(اسمها))
-        انسخ(803083000 + حجم(بادئة) + حجم(اسمها)، ذيل، حجم(ذيل) + 1)
-        إن طابق_قالب_كشف_PG(أ، ن، 803083000)
-            أرجع رقم
-        نهاية
-        اجعل رقم = رقم + 1
+    اجعل محلي = ")$' COLLATE pg_catalog.default AND pg_catalog.pg_table_is_visible(c.oid) ORDER BY 2, 3;"
+    إن قالب_نمط_كشف_PG(أ، ن، بادئة، ذيل) أو قالب_نمط_كشف_PG(أ، ن، بادئة، محلي)
+        حدد_كشف_PG(2)
+        أرجع 1
     نهاية
     أرجع 0
 نهاية
@@ -2284,9 +2363,7 @@
     إن كشف_قائمة_PG(أ، ن)
         أرجع 4
     نهاية
-    اجعل علاقة = كشف_معرف_PG(أ، ن)
-    إن علاقة
-        ضع(803082500، علاقة)
+    إن كشف_معرف_PG(أ، ن)
         أرجع 5
     نهاية
     اجعل علاقة = كشف_وصف_علاقة_PG(أ، ن)
@@ -2541,18 +2618,29 @@
         كبرى(رأس + 1، أ - رأس - 1)
         اجعل صفوف = 1
     وإلا إن أمر == 5
-        اجعل رأس = أ
-        ضع_بايت(أ، 68)
-        ضع_بايت(أ + 5، 0)
-        ضع_بايت(أ + 6، 3)
-        عشري(16000 + كلمة(803082500)، 803082700)
-        اجعل أ = قيمة_كتالوج_PG(أ + 7، 803082700)
-        اجعل أ = قيمة_كتالوج_PG(أ، "public")
-        اجعل أ = قيمة_كتالوج_PG(أ، اسم_علاقة_كتالوج_PG(كلمة(803082500)))
-        كبرى(رأس + 1، أ - رأس - 1)
-        اجعل صفوف = 1
+        اجعل رقم = 1
+        طالما رقم <= 15
+            إن كلمة(803082500 + 4 * رقم)
+                اجعل رأس = أ
+                ضع_بايت(أ، 68)
+                ضع_بايت(أ + 5، 0)
+                ضع_بايت(أ + 6، 3)
+                عشري(16000 + رقم، 803082700)
+                اجعل أ = قيمة_كتالوج_PG(أ + 7، 803082700)
+                اجعل أ = قيمة_كتالوج_PG(أ، "public")
+                اجعل أ = قيمة_كتالوج_PG(أ، اسم_علاقة_كتالوج_PG(رقم))
+                كبرى(رأس + 1، أ - رأس - 1)
+                اجعل صفوف = صفوف + 1
+            نهاية
+            اجعل رقم = رقم + 1
+        نهاية
     وإلا إن أمر != 3 و أمر != 7
-        طالما صفوف < 15
+        اجعل رقم = 1
+        طالما رقم <= 15
+            إن أمر == 4 و ليس كلمة(803082500 + 4 * رقم)
+                اجعل رقم = رقم + 1
+                تابع
+            نهاية
             اجعل رأس = أ
             ضع_بايت(أ، 68)
             ضع_بايت(أ + 5، 0)
@@ -2561,7 +2649,7 @@
             إن أمر == 4
                 اجعل أ = قيمة_كتالوج_PG(أ، "public")
             نهاية
-            اجعل أ = قيمة_كتالوج_PG(أ، اسم_علاقة_كتالوج_PG(صفوف + 1))
+            اجعل أ = قيمة_كتالوج_PG(أ، اسم_علاقة_كتالوج_PG(رقم))
             إن أمر == 4
                 اجعل أ = قيمة_كتالوج_PG(أ، "view")
                 اجعل أ = قيمة_كتالوج_PG(أ، "burhan")
@@ -2570,6 +2658,7 @@
             نهاية
             كبرى(رأس + 1، أ - رأس - 1)
             اجعل صفوف = صفوف + 1
+            اجعل رقم = رقم + 1
         نهاية
     وإلا
         اجعل سجل = أعمدة_كتالوج_PG(كلمة(803082500))

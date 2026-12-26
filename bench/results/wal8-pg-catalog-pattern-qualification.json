@@ -1,0 +1,149 @@
+{
+  "scope": "Bounded literal or terminal-prefix discovery against fixed 15 virtual relations; psql 17.12. No general regex / pg_catalog or production claim.",
+  "base_commit": "43df86beb9f7f76bddcd3e1d5a15272fe009cfc4",
+  "source_sha256": "11b64252eee79d10651ee5e59a9ad8cdf494d9b5bc1b8d7c44c3187b7ec0c135",
+  "elf_sha256": "e35408275bf4f06bda7ba0e9d1976d6de5abf2fda6963f1ad13a607bbc975fea",
+  "native_code_bytes": 124731,
+  "native_test": {
+    "source_sha256": "374ec873981e0a79c71b23543af5755de74744d32821eee21d4197c441089e24",
+    "elf_sha256": "9754f66ca5ad6ea483da631911f881f58f7bf261c7d654b30338104e55a79ab8",
+    "matching_rows": 32,
+    "empty_results": 4,
+    "altered_queries_refused": 6
+  },
+  "baseline": {
+    "guest_log_sha256": "3f30d696d2beee8ec1dde47bca03000c10552f75262778353a3c9a893a50e40f",
+    "markers": [
+      "PATTERN_BASELINE_DONE",
+      "GUEST_DONE"
+    ]
+  },
+  "actual_psql_cases": [
+    {
+      "command": "d proof_events",
+      "before_returncode": 1,
+      "after_returncode": 0,
+      "prior_sql_refusal": true,
+      "after_sql_refusal": false,
+      "not_found_message": false,
+      "view_titles": 1,
+      "seven_rows": false,
+      "fifteen_rows": false
+    },
+    {
+      "command": "d public.missing_relation",
+      "before_returncode": 1,
+      "after_returncode": 1,
+      "prior_sql_refusal": true,
+      "after_sql_refusal": false,
+      "not_found_message": true,
+      "view_titles": 0,
+      "seven_rows": false,
+      "fifteen_rows": false
+    },
+    {
+      "command": "d missing_relation",
+      "before_returncode": 1,
+      "after_returncode": 1,
+      "prior_sql_refusal": true,
+      "after_sql_refusal": false,
+      "not_found_message": true,
+      "view_titles": 0,
+      "seven_rows": false,
+      "fifteen_rows": false
+    },
+    {
+      "command": "d public.proof_cut*",
+      "before_returncode": 1,
+      "after_returncode": 0,
+      "prior_sql_refusal": true,
+      "after_sql_refusal": false,
+      "not_found_message": false,
+      "view_titles": 7,
+      "seven_rows": false,
+      "fifteen_rows": false
+    },
+    {
+      "command": "dv",
+      "before_returncode": 1,
+      "after_returncode": 0,
+      "prior_sql_refusal": true,
+      "after_sql_refusal": false,
+      "not_found_message": false,
+      "view_titles": 0,
+      "seven_rows": false,
+      "fifteen_rows": true
+    },
+    {
+      "command": "dv public.proof_cut*",
+      "before_returncode": 1,
+      "after_returncode": 0,
+      "prior_sql_refusal": true,
+      "after_sql_refusal": false,
+      "not_found_message": false,
+      "view_titles": 0,
+      "seven_rows": true,
+      "fifteen_rows": false
+    },
+    {
+      "command": "dt",
+      "before_returncode": 1,
+      "after_returncode": 0,
+      "prior_sql_refusal": true,
+      "after_sql_refusal": false,
+      "not_found_message": true,
+      "view_titles": 0,
+      "seven_rows": false,
+      "fifteen_rows": false
+    },
+    {
+      "command": "dv public.missing*",
+      "before_returncode": 1,
+      "after_returncode": 0,
+      "prior_sql_refusal": true,
+      "after_sql_refusal": false,
+      "not_found_message": true,
+      "view_titles": 0,
+      "seven_rows": false,
+      "fifteen_rows": false
+    },
+    {
+      "command": "d public.proof_events",
+      "before_returncode": 0,
+      "after_returncode": 0,
+      "prior_sql_refusal": false,
+      "after_sql_refusal": false,
+      "not_found_message": false,
+      "view_titles": 1,
+      "seven_rows": false,
+      "fifteen_rows": false
+    }
+  ],
+  "native_and_regression": {
+    "guest_log_sha256": "c9574ec7fba50f6d46aaa93e7839abb32f04855745824070a286c24986d5e658",
+    "markers": [
+      "PASS catalog patterns (32 matching rows, 4 empty results, 6 refusals, recovery)",
+      "PASS relation detail (19 exact rows, 6 altered templates refused, recovery)",
+      "PASS discovery template (4 x 15 rows, prepared discovery, 5 altered queries refused, recovery)",
+      "NATIVE_PATTERN_AND_REGRESSION_PASS",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ]
+  },
+  "signed_exact_pattern_and_revocation": {
+    "guest_log_sha256": "4c8e9eb9397105c90ea736caf4b42bc801bb717fabef782d7726c34b776c9067",
+    "markers": [
+      "REAL_SIGNED_PATTERN_EXACT_BYTES_PASS",
+      "PATTERN_REVOCATION_RC=2",
+      "PATTERN_CAPABILITY_REVOKED_NO_ROWS",
+      "PATTERN_RECOVERY_PARITY",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ]
+  },
+  "limits": [
+    "Only fixed registry public or unqualified supported templates; 63 ASCII name/prefix bytes plus terminal .* only.",
+    "Not arbitrary regular expressions, physical catalog, verbose psql, general ORM, or public TCP.",
+    "Signed exact capability remains mandatory. Local QEMU only."
+  ]
+}
