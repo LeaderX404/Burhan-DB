@@ -1,0 +1,315 @@
+{
+  "scope": "One read-only grouped distinct on identical relational projection; proof guarantees differ; local QEMU TCG 1 vCPU 1536 MiB, Unix sockets, no NIC, PostgreSQL 17.12, pgbench 17.12 simple protocol.",
+  "base_commit": "aff55447f2748e91b6ca3d1f25890b5586b11a09",
+  "fixture": {
+    "head": "002043fa341a32c321a3111c6c95e85b4b1bbe6e5d5e526d03f3698cb0c7dd97",
+    "subject": "other",
+    "generation": 80,
+    "events": 5056,
+    "tsv_sha256": "2917f1c704908ed598e00e098e2e57d1738267068a29d14ca5220426be82a339",
+    "export_json_sha256": "1b91046512e9591a8009f9d489f6981f96d7adb138aabcbd73f5417bf20fd2c6",
+    "matched_all_rows": true,
+    "group_result": [
+      "+|1"
+    ],
+    "count": 5056
+  },
+  "query": "SELECT sign, COUNT(DISTINCT kind) FROM public.proof_events WHERE subject='other' AND generation=80 GROUP BY sign ORDER BY sign;",
+  "binaries": {
+    "postgres": "d017c9d01498f3dcb99a9d8c277cdd727764237ccaf2e1cdb5ee7dca51a2c67f",
+    "pgbench": "51373c6ad39e3e4be3485e7941f4496665d46f34c1ae630b1b9a4cb30b222a50",
+    "legacy_gateway": "cf4f92dda653add13651da48af51c3932c72feb5cfa744c55424f3e6e893c3f1",
+    "fast_gateway": "cc6870956fc66ac526e5033326aeb27234be3b56a7fd8190c102e0044c41efb6",
+    "sql": "c78db3bb3145d90b1c35fd4f359ec4d6fad452067454c88420d9121a9eef44f7",
+    "native_verifier": "a830bdaff96ab296aaf320b15474791f24105b7cc298509b1584a44291756d5d",
+    "argv_test": "cba6809d471d3c5df558566e501489a9b3e134c8c8b56f3310b06955eb0c77b2",
+    "timer": "239f2263d2d1075c0ef36cafecb320dde9dd2d1a7ac5b0026960a352793c0965"
+  },
+  "source_sha256": "7128304d3d164c7671e5bd969bd93ab7b70e4320cf1cb603d9d255b28dfd9f3d",
+  "legacy_attempt": {
+    "guest_log_sha256": "ea0592b6fabfe5243de6f8ab1124e4ff97ba850ea95b381420549f1bcb83c287",
+    "result": "refused Query refused by Burhan SQL; guest power-down at 131.19s including boot and setup; configured worker deadline 120s, no transaction latency inferred",
+    "completed": false
+  },
+  "host_direct_single_diagnostic_ms": {
+    "default": 11658.410548,
+    "sha_paged": 389.680977,
+    "summary": 246.989616,
+    "not_comparable_to_guest": true
+  },
+  "direct_summary_guest": {
+    "latency_ms": [
+      2769.653,
+      2767.216,
+      2703.002,
+      2894.923,
+      2772.803
+    ],
+    "median_ms": 2769.653,
+    "verified_pages": 79,
+    "verified_leaf_bytes": 1520399,
+    "mode": "fresh process per launch, not persistent"
+  },
+  "persistent_rounds": {
+    "pg-1": {
+      "latency_us": [
+        49503,
+        26780,
+        28984,
+        23864,
+        23867
+      ],
+      "initial_connection_ms": 25.339,
+      "tps_excluding_connect": 31.708988
+    },
+    "pg-2": {
+      "latency_us": [
+        33735,
+        24067,
+        31683,
+        28219,
+        24116
+      ],
+      "initial_connection_ms": 26.168,
+      "tps_excluding_connect": 35.083288
+    },
+    "pg-3": {
+      "latency_us": [
+        40553,
+        27504,
+        25493,
+        28310,
+        28135
+      ],
+      "initial_connection_ms": 22.503,
+      "tps_excluding_connect": 33.185988
+    },
+    "burhan-1": {
+      "latency_us": [
+        2670477,
+        2474391,
+        2442195,
+        2442152,
+        2450244
+      ],
+      "initial_connection_ms": 1.828,
+      "tps_excluding_connect": 0.400615
+    },
+    "burhan-2": {
+      "latency_us": [
+        2921388,
+        3059909,
+        2822863,
+        2821454,
+        2765158
+      ],
+      "initial_connection_ms": 3.298,
+      "tps_excluding_connect": 0.347419
+    },
+    "burhan-3": {
+      "latency_us": [
+        3181688,
+        2729552,
+        2780685,
+        2802365,
+        2731654
+      ],
+      "initial_connection_ms": 1.267,
+      "tps_excluding_connect": 0.351433
+    },
+    "signed-1": {
+      "latency_us": [
+        3159796,
+        3298362,
+        3318159,
+        3246351,
+        3330831
+      ],
+      "initial_connection_ms": 137.388,
+      "tps_excluding_connect": 0.305726
+    },
+    "signed-2": {
+      "latency_us": [
+        3490281,
+        3374599,
+        3540164,
+        3896766,
+        3480084
+      ],
+      "initial_connection_ms": 151.551,
+      "tps_excluding_connect": 0.281157
+    },
+    "signed-3": {
+      "latency_us": [
+        3194917,
+        3311486,
+        3326525,
+        3185886,
+        3208496
+      ],
+      "initial_connection_ms": 148.86,
+      "tps_excluding_connect": 0.308104
+    },
+    "pg-reference": {
+      "latency_us": [
+        36156,
+        26621,
+        25131,
+        26784,
+        24412,
+        24014,
+        26926,
+        23659,
+        27278,
+        21799,
+        28446,
+        26115,
+        28829,
+        25528,
+        23538,
+        24797,
+        24866,
+        23316,
+        24606,
+        24169,
+        25594,
+        24934,
+        22667,
+        23988,
+        25803,
+        23370,
+        25111,
+        22429,
+        24426,
+        25479,
+        23554,
+        25361,
+        24592,
+        26033,
+        23172,
+        22818,
+        24718,
+        34828,
+        27944,
+        31120,
+        28885,
+        26170,
+        27110,
+        22475,
+        26021,
+        26764,
+        23904,
+        22508,
+        25471,
+        28872
+      ],
+      "initial_connection_ms": 26.737,
+      "tps_excluding_connect": 38.855564
+    }
+  },
+  "persistent_summary": {
+    "pg": {
+      "transactions": 15,
+      "failed": 0,
+      "median_ms": 28.135,
+      "min_ms": 23.864,
+      "max_ms": 49.503,
+      "average_ms": 29.6542,
+      "connection_median_ms": 25.339
+    },
+    "burhan": {
+      "transactions": 15,
+      "failed": 0,
+      "median_ms": 2765.158,
+      "min_ms": 2442.152,
+      "max_ms": 3181.688,
+      "average_ms": 2739.745,
+      "connection_median_ms": 1.828
+    },
+    "signed": {
+      "transactions": 15,
+      "failed": 0,
+      "median_ms": 3318.159,
+      "min_ms": 3159.796,
+      "max_ms": 3896.766,
+      "average_ms": 3357.5135333333333,
+      "connection_median_ms": 148.86
+    }
+  },
+  "ratios": {
+    "unsigned_over_postgres_median": 98.28178425448728,
+    "signed_over_postgres_median": 117.93705349209169,
+    "signed_over_unsigned_median": 1.1999889337245828
+  },
+  "postgres_reference_only": {
+    "n": 50,
+    "median_ms": 25.121000000000002,
+    "p95_nearest_rank_ms": 31.12
+  },
+  "main_guest_log_sha256": "879ab8e521b5d1955fc34a8e656b8f12573be2253bd0a7251180a21cd1023449",
+  "native_verifier": {
+    "source_sha256": "435f1d0af7e25dec4f4faf2c83ede481bd85318efc2a100bb5cb4b1e7c9f5973",
+    "row_and_group_count_parity": true,
+    "changed_export_refused": true,
+    "wrong_count_refused": true
+  },
+  "argv_test": {
+    "source_sha256": "dd5dac00190260b84b7fdc668df7cea9bd64d71f851295b295a518d603eaed32",
+    "marker": "PASS legacy/fast/legacy worker argv including pinned source and terminator"
+  },
+  "regressions": {
+    "pg-rel-fast-catalog-regression": {
+      "sha256": "d62a80da1aeff2362630110b4144a6b0fbf3ddeb9444d44a884f9e93f8675db2",
+      "markers": [
+        "NATIVE_PATTERN_AND_REGRESSION_PASS",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-rel-fast-signed-schema-regression": {
+      "sha256": "999618401e1d6bae4eef2e66e6bf32282242be6461a0d4d6e9dd86e58fb0c8d0",
+      "markers": [
+        "SIGNED_BOUND_USQL_PASS",
+        "SIGNED_USQL_TEMPLATE_AND_BOUND_REFUSED_NO_ROWS",
+        "PATTERN_CAPABILITY_REVOKED_NO_ROWS",
+        "PATTERN_RECOVERY_PARITY",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-rel-fast-signed-portal-regression": {
+      "sha256": "f87b0303b6661435e2ef752aee5bacf1ad4c6174a2522e998bb8dff73d23e738",
+      "markers": [
+        "REAL_SIGNED_DECIMAL_PASS",
+        "SIGNED_CANCEL_OPTIN_REVOCATION_NO_RESUME",
+        "SIGNED_TYPED_RECOVERY_PARITY",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-rel-fast-search-regression": {
+      "sha256": "30fc7c02a89a677eaeb6d5010ae9c30031e3315e0d77c08ece0992ac5e66b268",
+      "markers": [
+        "REAL_PSQL_TYPED_64_BIT_BOOL_PASS",
+        "REAL_PGX_TYPED_64_BIT_PASS",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-rel-fast-pgbench-final": {
+      "sha256": "87850db0298ae16a0957e31c4a4a7ece00ab6b020114ed463fbd0fe86425add0",
+      "markers": [
+        "PGBENCH_MODE=simple",
+        "PGBENCH_MODE=extended",
+        "PGBENCH_MODE=prepared",
+        "NEGATIVE_RC=2",
+        "SERVER_RC=0",
+        "SOCKET_AND_QUERY_STAGES_CLEAN",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    }
+  },
+  "production_qualified": false,
+  "official_tpc": false
+}

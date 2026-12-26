@@ -683,14 +683,21 @@
 نهاية
 
 دالة لكل_مؤقت_SQL(وسائط، مرحلة، طلب)
+    # نمط WAL8 السريع الصريح يُحيل إلى المحلل نفسه، الذي يختار
+    # الملخص المبرهن فقط للاستعلام المؤهل ويعود لمسار الصفحات السريعة عند الحاجة.
+    اجعل إزاحة = 0
+    إن كلمة(788530932)
+        ضع(788536008، "--summary-aggregate")
+        اجعل إزاحة = 8
+    نهاية
     اجعل ف = 0
     طالما ف < 7
-        ضع(788536008 + 8 * ف، كلمة(وسائط + 16 + 4 * ف))
+        ضع(788536008 + إزاحة + 8 * ف، كلمة(وسائط + 16 + 4 * ف))
         اجعل ف = ف + 1
     نهاية
-    ضع(788536064، مرحلة)
-    ضع(788536072، طلب)
-    ضع(788536080، 0)
+    ضع(788536064 + إزاحة، مرحلة)
+    ضع(788536072 + إزاحة، طلب)
+    ضع(788536080 + إزاحة، 0)
 نهاية
 
 # تنظيف نسخ الاستعلام في دليل أنشأناه نحن؛ لا نتبع روابط ولا نمس المصدر.
@@ -4419,7 +4426,7 @@
 
 دالة مدخل(وسائط)
     إن كلمة(وسائط) != 12 و كلمة(وسائط) != 16 و كلمة(وسائط) != 20 و كلمة(وسائط) != 22
-        فشل("خادم /دليل-خاص /SQL /index /source /objects /tree /radix head /bucket /converter عدد-اتصالات|مستمر [pg-authorized /issuer.der fingerprint audience | pg-authorized-policy /issuer.der fingerprint audience /policy /policy.sig epoch digest | pg-authorized-policy-durable /issuer.der fingerprint audience /policy /policy.sig epoch digest /checkpoint-tool /checkpoint-dir]")
+        فشل("خادم /دليل-خاص /SQL /index /source /objects /tree /radix head /bucket /converter عدد-اتصالات|مستمر|مستمر-سريع [pg-authorized /issuer.der fingerprint audience | pg-authorized-policy /issuer.der fingerprint audience /policy /policy.sig epoch digest | pg-authorized-policy-durable /issuer.der fingerprint audience /policy /policy.sig epoch digest /checkpoint-tool /checkpoint-dir]")
     نهاية
     ضع(788532032، كلمة(وسائط) >= 16)
     ضع(788532048، كلمة(وسائط) >= 20)
@@ -4485,8 +4492,9 @@
     نهاية
     اجعل عدد = كلمة(وسائط + 48)
     اجعل حد = 0
-    إن اسم(عدد، "مستمر")
+    إن اسم(عدد، "مستمر") أو اسم(عدد، "مستمر-سريع")
         ضع(788530936، 1)
+        ضع(788530932، اسم(عدد، "مستمر-سريع"))
     وإلا
         اجعل ف = 0
         طالما بايت(عدد + ف) != 0
