@@ -1,0 +1,92 @@
+{
+  "scope": "Local Unix socket AVG(event_id), OID 1700, fixed display scale 16, native integer base-10000 codec. Not general numeric or production certification.",
+  "base_commit": "6ddcb22c36c7baa197d712fcbea597f2507828db",
+  "server": {
+    "source_sha256": "de67a09e8c5b553ca71bc3561ac1e0d8b6577c7366e806c1e029740917d17053",
+    "elf_sha256": "395020da0c2d04bbeed05ad10d76030c180f7396bfce65d608dd6825699a5f2b"
+  },
+  "native_codec": {
+    "source_sha256": "9294b3719120ad1098d622064a909748858a647f31b364323b4d00403eb48e52",
+    "elf_sha256": "e7d759c71d142eb6c0bd8631b36b74dbc5da408162b8407440eb0ef0084d8588",
+    "cases": 19
+  },
+  "native_wire": {
+    "source_sha256": "68f660693b1b90e16965c33a4db694c0491a15ed198ec0c290a6ccd438c41c73",
+    "elf_sha256": "1d023bde3c8f9f623072e4edbed47bf1e317ec58502cd489a167655781f4d04f"
+  },
+  "guests": {
+    "pg-decimal-real-drivers": {
+      "sha256": "d4788cfdb7303293f94e4813069dcb8a5528e25ce84695eb78ff596c1a485cc0",
+      "markers": [
+        "REAL_PSQL_DECIMAL_PASS",
+        "REAL_PSQL_DECIMAL_NULL_PASS",
+        "REAL_PGX_DECIMAL_PASS",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-decimal-signed-regression": {
+      "sha256": "bccb0a60321f364891e5f24bb8052ddbab2fe21e41dc12f47ef849cc956bede6",
+      "markers": [
+        "REAL_SIGNED_DECIMAL_PASS",
+        "SIGNED_TYPED_NATIVE_BINARY_PARITY",
+        "SIGNED_TYPED_INFLIGHT_REVOCATION_NO_RESUME",
+        "SIGNED_TYPED_RECOVERY_PARITY",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-decimal-signed-wire-final": {
+      "sha256": "32afa4589dcafba1d611477768a4dc57981d32975650a9a6cc928abdcc38b7c4",
+      "markers": [
+        "SIGNED_DECIMAL_NATIVE_BINARY_PARITY",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-decimal-unsigned-wire-final": {
+      "sha256": "743ae736d063e037691da50375bdd2d879a406918324bf8dabad90b2998aed94",
+      "markers": [
+        "UNSIGNED_DECIMAL_NATIVE_BINARY_PARITY",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-decimal-unsigned-regression": {
+      "sha256": "a3b5188fa180c8b5e21c6743de5585e268acb6ae2124934f3fb8970b523b54f4",
+      "markers": [
+        "REAL_PSQL_TX_PASS",
+        "EXISTING_NATIVE_WIRE_PASS",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE",
+        "REAL_PGBENCH_READONLY_TX_PASS=simple",
+        "REAL_PGBENCH_READONLY_TX_PASS=extended",
+        "REAL_PGBENCH_READONLY_TX_PASS=prepared"
+      ]
+    }
+  },
+  "pgbench": {
+    "simple": {
+      "transactions": 5,
+      "failed": 0,
+      "mean_latency_ms": 702.696,
+      "tps_without_connection": 1.42309
+    },
+    "extended": {
+      "transactions": 5,
+      "failed": 0,
+      "mean_latency_ms": 708.548,
+      "tps_without_connection": 1.411337
+    },
+    "prepared": {
+      "transactions": 5,
+      "failed": 0,
+      "mean_latency_ms": 703.648,
+      "tps_without_connection": 1.421165
+    }
+  },
+  "verified_value": "11.5000000000000000",
+  "count": 22,
+  "empty_average": null,
+  "legacy_regression": true
+}
