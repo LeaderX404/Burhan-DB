@@ -1,0 +1,128 @@
+{
+  "scope": "usql 0.21.4 with pgx transport, local Unix socket, virtual schema discovery; no physical PostgreSQL catalog.",
+  "base_commit": "c46bc3f513c3e28702bff0711bbd844f698e25ea",
+  "source_sha256": "5cc5a2289484826d7b74b3837a639adb71d9a4964501c97b930d0a67b04a362e",
+  "elf_sha256": "cf4f92dda653add13651da48af51c3932c72feb5cfa744c55424f3e6e893c3f1",
+  "elf_bytes": 139346,
+  "native_test": {
+    "source_sha256": "6f8af5b30a86640b2e804408c26087a62aa425e1ca3cec8cd680a9b3e0f14974",
+    "elf_sha256": "1f5714e52a91c8534595632db44dbed726335b3ad3fbedaaeb7ec7575542f8a2",
+    "matching_rows": 10,
+    "empty_results": 6,
+    "altered_queries_refused": 6
+  },
+  "baseline": {
+    "guest_log_sha256": "803dac3826888d5c19f40fda02e025adeacacd7cbd21df388a5ba887651bec41",
+    "schema_commands_refused": 3,
+    "relation_commands_refused": 4
+  },
+  "actual_usql_cases": [
+    {
+      "command": "dn",
+      "before_returncode": 1,
+      "after_returncode": 0,
+      "rows": 1
+    },
+    {
+      "command": "dn public",
+      "before_returncode": 1,
+      "after_returncode": 0,
+      "rows": 1
+    },
+    {
+      "command": "dn missing",
+      "before_returncode": 1,
+      "after_returncode": 0,
+      "rows": 0
+    },
+    {
+      "command": "dn pub*",
+      "before_returncode": null,
+      "after_returncode": 0,
+      "rows": 0
+    },
+    {
+      "command": "dn pub%",
+      "before_returncode": null,
+      "after_returncode": 0,
+      "rows": 1
+    },
+    {
+      "command": "dn PUB%",
+      "before_returncode": null,
+      "after_returncode": 0,
+      "rows": 0
+    },
+    {
+      "command": "dn p_blic",
+      "before_returncode": null,
+      "after_returncode": 0,
+      "rows": 1
+    },
+    {
+      "command": "dnS",
+      "before_returncode": null,
+      "after_returncode": 0,
+      "rows": 1
+    },
+    {
+      "command": "dn public*",
+      "before_returncode": null,
+      "after_returncode": 0,
+      "rows": 0
+    },
+    {
+      "command": "dn p%lic",
+      "before_returncode": null,
+      "after_returncode": 0,
+      "rows": 1
+    },
+    {
+      "command": "dnS public",
+      "before_returncode": null,
+      "after_returncode": 0,
+      "rows": 1
+    },
+    {
+      "command": "dnS missing",
+      "before_returncode": null,
+      "after_returncode": 0,
+      "rows": 0
+    }
+  ],
+  "native_and_regression": {
+    "guest_log_sha256": "ab7fd9abba3d9112147aecfdbbfb00b9b8795cbbf2fcf750129be2278fedcc1c",
+    "markers": [
+      "PASS usql schemas (10 matching rows, 6 empty, 6 refusals, three/four typed parameters, recovery)",
+      "PASS standard schemas (8 matching rows, 5 empty, 7 refusals, typed bound portals, recovery)",
+      "PASS schema discovery (5 rows, 10 empty, 9 refusals, recovery)",
+      "PASS catalog patterns (32 matching rows, 4 empty results, 6 refusals, recovery)",
+      "PASS relation detail (19 exact rows, 6 altered templates refused, recovery)",
+      "PASS discovery template (4 x 15 rows, prepared discovery, 5 altered queries refused, recovery)",
+      "NATIVE_PATTERN_AND_REGRESSION_PASS",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ]
+  },
+  "signed_real_usql": {
+    "guest_log_sha256": "7690c6cf494e1cebe0446ad6c1ebf2033b92576936a52e99e857de2cf490c05f",
+    "markers": [
+      "SIGNED_BOUND_USQL_RC=0",
+      "public|burhan_signed_typed",
+      "SIGNED_BOUND_USQL_PASS",
+      "SIGNED_USQL_TEMPLATE_AND_BOUND_REFUSED_NO_ROWS",
+      "REAL_SIGNED_PATTERN_EXACT_BYTES_PASS",
+      "PATTERN_REVOCATION_RC=2",
+      "PATTERN_CAPABILITY_REVOKED_NO_ROWS",
+      "PATTERN_RECOVERY_PARITY",
+      "PINNED_HEAD_UNCHANGED",
+      "GUEST_DONE"
+    ],
+    "tampered_template_or_bound_refused": 2
+  },
+  "limits": [
+    "Single virtual public schema, catalog is session target.",
+    "Bounded printable ASCII LIKE pattern with percent and underscore, no quote/escape syntax.",
+    "No physical PostgreSQL table sizes or relation statistics, no general SQL/public TCP/production."
+  ]
+}
