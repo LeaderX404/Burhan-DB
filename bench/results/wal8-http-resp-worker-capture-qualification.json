@@ -1,0 +1,110 @@
+{
+  "scope": "HTTP and RESP2 local worker stdout file budget enforced before write. SQL and raw proof 65536 bytes, G bound 64 bytes. No changes to auth/response/batch limits. No production qualification.",
+  "base_commit": "309dfb7bb95172ac8c5282ce65732abd03f65cbe",
+  "sources_sha256": {
+    "خادم_HTTP_محلي.burhan": "81239459c1f123abfd55a78fa3485d23886b7b4cab15cd1ebace9192395af5c2",
+    "tests/التقاط-رد-HTTP-RESP2-P4.burhan": "c400fd65e6ea9647baf9d3fcd6323ae3dc171de1447d87d055ecfce53664584e",
+    "tests/التقاط-رد-SQL-PostgreSQL-P4.burhan": "dbb797cffcf711e4db8360e3b4d6b6b7ea19ba134235185171be759b53f63bbe",
+    "tests/عامل-التقاط-رد-SQL-PostgreSQL-P4.burhan": "73a9014f807b020663d635dd502d0c3967508c7d680be820ed90ae6bcc1c8001",
+    "tests/عامل-تجاوز-رد-HTTP-RESP2-P4.burhan": "3b70155fc839b6d42d4928f5acfd4560f28eea0b82ea430edf7cb6944cb07126",
+    "tests/ذرية-التقاط-RESP2-P4.burhan": "79bcdb65462ffbadbcd154776656ee3ae9e3944a217b5155f13c39c931dca5d6"
+  },
+  "binaries": {
+    "http-capture-v1": {
+      "sha256": "701d86f9c58634403664447dad192f614f8b4dfc9d249563d52d747c4f42ddb3",
+      "bytes": 62248
+    },
+    "http-capture-native": {
+      "sha256": "238c542fa7f315933d93113b4eb33d9030461b75c44a3b9194aa211380acb9cb",
+      "bytes": 65393
+    },
+    "http-capture-control-worker": {
+      "sha256": "1c610db09dba18119111ecb0d5ef919ab882f2c5d07609d406e1cb7dda2cb5bf",
+      "bytes": 6066
+    },
+    "http-capture-overflow-worker-v3": {
+      "sha256": "4188aff6584647d73492eccb4b629cd5f8159b81713ce0d2af4eac0b8408f587",
+      "bytes": 6862
+    },
+    "http-capture-resp-atomic": {
+      "sha256": "64d4390c214eec17a0049a519972e57501b44d42f2e5e96b2056f5a3ce2d7061",
+      "bytes": 17144
+    },
+    "http-capture-pg-regression": {
+      "sha256": "c1bfda607cbe4bd4354543f8b8efb41f54abd5d740254e63f2ab5bab82afced0",
+      "bytes": 172801
+    }
+  },
+  "native_capture": {
+    "passed": 13,
+    "same_shared_tests_postgresql": 13,
+    "caps": [
+      64,
+      65536
+    ],
+    "fd_stable": true,
+    "no_direct_child": true
+  },
+  "parent_cut": [
+    {
+      "attempt": 1,
+      "supervisor_state": "Z",
+      "worker_state": "Z",
+      "elapsed_ms": 0.71
+    },
+    {
+      "attempt": 2,
+      "supervisor_state": "Z",
+      "worker_state": "Z",
+      "elapsed_ms": 1.27
+    },
+    {
+      "attempt": 3,
+      "supervisor_state": "Z",
+      "worker_state": "Z",
+      "elapsed_ms": 1.3
+    },
+    {
+      "attempt": 4,
+      "supervisor_state": "Z",
+      "worker_state": "Z",
+      "elapsed_ms": 1.21
+    },
+    {
+      "attempt": 5,
+      "supervisor_state": "Z",
+      "worker_state": "Z",
+      "elapsed_ms": 1.18
+    }
+  ],
+  "unsigned_overflow_cases": {
+    "http_sql": 1,
+    "http_bound": 2,
+    "http_proof": 2,
+    "resp_bound": 3,
+    "resp_proof": 3,
+    "worker_finished_marker": false,
+    "native_same_session_atomic_refusals": 2
+  },
+  "signed_overflow_cases": {
+    "http_sql": 1,
+    "http_bound": 1,
+    "http_proof": 2,
+    "resp_bound": 1,
+    "resp_proof": 1,
+    "invalid_http_capability_before_worker": true,
+    "invalid_resp_capability_before_worker": true,
+    "worker_finished_marker": false
+  },
+  "guest_logs": {
+    "http-capture-overflow-live-v4": "HTTP_CASE sql-valid 200\nHTTP_CASE sql-over 500\nHTTP_CASE sql-recover 200\nHTTP_CASE proof-zero 200\nHTTP_CASE bound-over 500\nHTTP_CASE proof-over 500\nHTTP_CASE batch-bound-over 500\nHTTP_CASE batch-proof-over 500\nHTTP_CASE proof-recover 200\nLISTENER_FD_BEFORE 4 AFTER 4\nOVERFLOW_MARKERS SQL=1 BOUND=2 PROOF=2\nSTAGES_CLEAN\nRESP_CASE valid 0\nRESP_CASE bound-over 1\nRESP_CASE proof-over 1\nRESP_CASE mget-bound-over 1\nRESP_CASE mget-proof-over 1\nRESP_CASE recover 0\nRESP_CASE mget-valid 0\nPASS two atomic MGET refusals, same session recovery and exact two-item batchNATIVE_ATOMIC_RESP_PASS\nLISTENER_FD_BEFORE 4 AFTER 4\nOVERFLOW_MARKERS SQL=0 BOUND=3 PROOF=3\nSTAGES_CLEAN\nOVERFLOW_GUEST_DONE\n[   16.433868] reboot: Power down\n",
+    "http-capture-signed-overflow-v3": "0000000000000007\nc0c67156dfec820e0226bccb1563ed855bf22cb3d350aef6659bdfa40a0bacd2\nSIGNED_HTTP_CASE sql-over-before-auth 403\nSIGNED_HTTP_CASE sql-good 200\nSIGNED_HTTP_CASE sql-over 500\nSIGNED_HTTP_CASE sql-recover 200\nSIGNED_HTTP_CASE proof-good 200\nSIGNED_HTTP_CASE bound-over 500\nSIGNED_HTTP_CASE proof-over 500\nSIGNED_HTTP_CASE batch-over 500\nSIGNED_HTTP_CASE proof-recover 200\n0000000000000007\nc0c67156dfec820e0226bccb1563ed855bf22cb3d350aef6659bdfa40a0bacd2\nDURABLE_POLICY_UNCHANGED\nSIGNED_LISTENER_FD_BEFORE 4 AFTER 4\nOVERFLOW_MARKERS SQL=1 BOUND=1 PROOF=2\nSTAGES_CLEAN\n0000000000000007\nc0c67156dfec820e0226bccb1563ed855bf22cb3d350aef6659bdfa40a0bacd2\nSIGNED_RESP_CASE wrong-cap 1\nSIGNED_RESP_CASE valid 0\nSIGNED_RESP_CASE bound-over 1\nSIGNED_RESP_CASE batch-over 1\nSIGNED_RESP_CASE recovery 0\n0000000000000007\nc0c67156dfec820e0226bccb1563ed855bf22cb3d350aef6659bdfa40a0bacd2\nDURABLE_POLICY_UNCHANGED\nSIGNED_LISTENER_FD_BEFORE 4 AFTER 4\nOVERFLOW_MARKERS SQL=0 BOUND=1 PROOF=1\nSTAGES_CLEAN\nSIGNED_OVERFLOW_GUEST_DONE\n[   19.713036] reboot: Power down\n",
+    "http-capture-signed-regression": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)\n0000000000000007\n665a37c4388ee48565e748f471b02f08af1705877573e4a4854924404b23076d\nHTTP_CASE=sql-initial HTTP_CODE=200\nHTTP_CASE=proof-initial HTTP_CODE=200\nHTTP_CASE=batch-initial HTTP_CODE=200\nPASS signed HTTP replay, missing, duplicate, wrong body/route/hex and recovery\nNATIVE_HTTP_POLICY_RC=0\nHTTP_CASE=revoked-proof HTTP_CODE=403\nHTTP_CASE=rollback-before-any-allow HTTP_CODE=403\nHTTP_CASE=unaffected-sql HTTP_CODE=200\nHTTP_CASE=revoked-proof-again HTTP_CODE=403\nHTTP_CASE=unaffected-batch HTTP_CODE=200\nHTTP_CASE=conflict HTTP_CODE=403\nHTTP_CASE=malformed-higher HTTP_CODE=403\nHTTP_CASE=higher-recovery HTTP_CODE=200\nHTTP_CASE=missing-sig HTTP_CODE=403\nHTTP_CASE=wrong-sig HTTP_CODE=403\nHTTP_CASE=recovered-proof HTTP_CODE=200\nSERVER_RC=0\nREADY\nverified_pages\n1\nverified_leaf_bytes\n6678\nverified_pages\n1\nverified_leaf_bytes\n3540\nverified_pages\n0\nverified_leaf_bytes\n162\nverified_pages\n1\nverified_leaf_bytes\n3540\nverified_pages\n1\nverified_leaf_bytes\n3540\nنطاق قدرة SQL لا يطابق الطلب المثبت.\nطول قدرة SQL غير معياري.\nverified_pages\n1\nverified_leaf_bytes\n3540\nقدرة ملغاة بسياسة الإبطال الموقعة.\nرجوع حقبة سياسة الإبطال.\nverified_pages\n1\nverified_leaf_bytes\n6678\nقدرة ملغاة بسياسة الإبطال الموقعة.\nverified_pages\n0\nverified_leaf_bytes\n162\nverified_pages\n1\nverified_leaf_bytes\n3540\nتضارب سياسة موقعة في الحقبة المثبتة.\nقائمة إبطال غير مرتبة وفريدة.\nverified_pages\n1\nverified_leaf_bytes\n6678\nتعذر فحص ملف المخزن.\nرفض التحقق التشفيري للتفويض.\nverified_pages\n1\nverified_leaf_bytes\n3540\nSOCKET_AND_STAGES_CLEAN\n0000000000000009\nd327a4e859040bc7cef2cde8aacf99d0a49f01f362706be2275d24706c2faf6b\nHTTP_CASE=first-pinned-malformed HTTP_CODE=403\nSERVER_RC=0\nREADY\nقائمة إبطال غير مرتبة وفريدة.\nSOCKET_AND_STAGES_CLEAN\n0000000000000009\nb086806e569d78b238d697d56a1fcc81b66e2d52f7575c7dcc40d67ca8f66901\nHTTP_CASE=restart-rollback HTTP_CODE=403\nSERVER_RC=0\nREADY\nرجوع حقبة سياسة الإبطال.\nSOCKET_AND_STAGES_CLEAN\n0000000000000007\n665a37c4388ee48565e748f471b02f08af1705877573e4a4854924404b23076d\nHTTP_POLICY_UPDATED_IN_WORKER=sql\nHTTP_CASE=cold-sql HTTP_CODE=403\nHTTP_UPDATE_RC=0\nSERVER_RC=0\nREADY\nverified_pages\n1\nverified_leaf_bytes\n6678\nقدرة ملغاة بسياسة الإبطال الموقعة.\nSOCKET_AND_STAGES_CLEAN\n0000000000000008\n1fc7b492f73069b183b326c326f60edfa56ce6ef7edbaf5883813a1e850d3dbd\nHTTP_CASE=cold-restart-sql HTTP_CODE=403\nSERVER_RC=0\nREADY\nرجوع حقبة سياسة الإبطال.\nSOCKET_AND_STAGES_CLEAN\n0000000000000007\n665a37c4388ee48565e748f471b02f08af1705877573e4a4854924404b23076d\nHTTP_POLICY_UPDATED_IN_WORKER=proof\nHTTP_CASE=cold-proof HTTP_CODE=403\nHTTP_UPDATE_RC=0\nSERVER_RC=0\nREADY\nverified_pages\n1\nverified_leaf_bytes\n3540\nقدرة ملغاة بسياسة الإبطال الموقعة.\nSOCKET_AND_STAGES_CLEAN\n0000000000000008\n9855c20e57aa93a95d10b14725ff0a18b3567300df206a2fdbec0b289f2ae246\nHTTP_CASE=cold-restart-proof HTTP_CODE=403\nSERVER_RC=0\nREADY\nرجوع حقبة سياسة الإبطال.\nSOCKET_AND_STAGES_CLEAN\n0000000000000007\n665a37c4388ee48565e748f471b02f08af1705877573e4a4854924404b23076d\nHTTP_POLICY_UPDATED_IN_WORKER=batch\nHTTP_CASE=cold-batch HTTP_CODE=403\nHTTP_UPDATE_RC=0\nSERVER_RC=0\nREADY\nverified_pages\n0\nverified_leaf_bytes\n162\nverified_pages\n1\nverified_leaf_bytes\n3540\nقدرة ملغاة بسياسة الإبطال الموقعة.\nSOCKET_AND_STAGES_CLEAN\n0000000000000008\nf247af47ea9bd8589f39605916c083b6fdeef67b83f1c5631bedaaaa25fbca39\nHTTP_CASE=cold-restart-batch HTTP_CODE=403\nSERVER_RC=0\nREADY\nرجوع حقبة سياسة الإبطال.\nSOCKET_AND_STAGES_CLEAN\n0000000000000007\n665a37c4388ee48565e748f471b02f08af1705877573e4a4854924404b23076d\nPASS RESP revocation during session, whole reply denied, auth cleared, rollback, unrelated capability, later recovery\nNATIVE_RESP_POLICY_RC=0\nSERVER_RC=0\nREADY\nverified_pages\n1\nverified_leaf_bytes\n3540\nقدرة ملغاة بسياسة الإبطال الموقعة.\nرجوع حقبة سياسة الإبطال.\nverified_pages\n0\nverified_leaf_bytes\n162\nverified_pages\n1\nverified_leaf_bytes\n3540\nverified_pages\n0\nverified_leaf_bytes\n162\nقدرة ملغاة بسياسة الإبطال الموقعة.\nتضارب سياسة موقعة في الحقبة المثبتة.\nقائمة إبطال غير مرتبة وفريدة.\nقدرة ملغاة بسياسة الإبطال الموقعة.\nverified_pages\n1\nverified_leaf_bytes\n3540\nتعذر فحص ملف المخزن.\nSOCKET_AND_STAGES_CLEAN\n0000000000000009\nd62e006b5ff5aa4c246dfb95ee9dc57ff4c495d40f29f584827aeb816a6ec469\nRESP_STALE_CONFIG_RC=1\nSERVER_RC=0\nREADY\nرجوع حقبة سياسة الإبطال.\nSOCKET_AND_STAGES_CLEAN\n0000000000000007\n665a37c4388ee48565e748f471b02f08af1705877573e4a4854924404b23076d\nredis-cli 8.0.2\nREAL_GET_RC=0\nREAL_MGET_RC=0\nPASS signed RESP exact replay, case/key/route/order mismatch, AUTH clearing and new session\nOLD_NATIVE_RESP_POLICY_RC=0\nREAL_REVOKED_GET_RC=1\nSERVER_RC=0\nREADY\nverified_pages\n1\nverified_leaf_bytes\n3540\nverified_pages\n0\nverified_leaf_bytes\n162\nverified_pages\n1\nverified_leaf_bytes\n3540\nverified_pages\n0\nverified_leaf_bytes\n162\nverified_pages\n1\nverified_leaf_bytes\n3540\nverified_pages\n1\nverified_leaf_bytes\n3540\nنطاق قدرة SQL لا يطابق الطلب المثبت.\nنطاق قدرة SQL لا يطابق الطلب المثبت.\nطول قدرة SQL غير معياري.\nverified_pages\n0\nverified_leaf_bytes\n162\nverified_pages\n1\nverified_leaf_bytes\n3540\nverified_pages\n0\nverified_leaf_bytes\n162\nنطاق قدرة SQL لا يطابق الطلب المثبت.\nverified_pages\n1\nverified_leaf_bytes\n3540\nقدرة ملغاة بسياسة الإبطال الموقعة.\nSOCKET_AND_STAGES_CLEAN\n0000000000000007\n665a37c4388ee48565e748f471b02f08af1705877573e4a4854924404b23076d\nRESP_POLICY_UPDATED_IN_WORKER=get\nPASS in-flight RESP policy update refused with no bulk or array\nRESP_COLD_RC=0\nRESP_UPDATE_RC=0\nSERVER_RC=0\nREADY\nverified_pages\n1\nverified_leaf_bytes\n3540\nقدرة ملغاة بسياسة الإبطال الموقعة.\nSOCKET_AND_STAGES_CLEAN\n0000000000000008\ndab4013f75de1005c9ca1596faffebff2916b90c6cffe2284dae06ea52f0ac11\nRESP_COLD_RESTART_RC=1\nSERVER_RC=0\nREADY\nرجوع حقبة سياسة الإبطال.\nSOCKET_AND_STAGES_CLEAN\n0000000000000007\n665a37c4388ee48565e748f471b02f08af1705877573e4a4854924404b23076d\nRESP_POLICY_UPDATED_IN_WORKER=mget\nPASS in-flight RESP policy update refused with no bulk or array\nRESP_COLD_RC=0\nRESP_UPDATE_RC=0\nSERVER_RC=0\nREADY\nverified_pages\n0\nverified_leaf_bytes\n162\nverified_pages\n1\nverified_leaf_bytes\n3540\nverified_pages\n0\nverified_leaf_bytes\n162\nقدرة ملغاة بسياسة الإبطال الموقعة.\nSOCKET_AND_STAGES_CLEAN\n0000000000000008\n825da285a7e2eca275fb94ca561b6999553e4842ccb068a2fec5554c51c457ad\nRESP_COLD_RESTART_RC=1\nSERVER_RC=0\nREADY\nرجوع حقبة سياسة الإبطال.\nSOCKET_AND_STAGES_CLEAN\neb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0  /fixture/source/head.bws\nGUEST_DONE\n[   90.968149] reboot: Power down\n",
+    "http-capture-continuous-resp": "PASS legacy RESP2 closes after 32 commands\nLEGACY_RESP_LIMIT_PASS\nREAL_REDIS_CONTINUOUS_600_PASS\nPASS RESP2 continuous 600 commands and actual proof on one socket\nNATIVE_RESP_CONTINUOUS_SHORT_PASS\nPASS RESP incomplete frame deadline seconds=30\nFRAME_TIMEOUT_PASS\nPINNED_HEAD_UNCHANGED\nGUEST_DONE\n[   40.704954] reboot: Power down\n"
+  },
+  "limitations": [
+    "stdout response files only, not arbitrary files or explicit validator output files",
+    "local QEMU guests; genuine fixture and explicitly synthetic oversized worker",
+    "fixed existing response and batch budgets, no performance claim or production qualification"
+  ]
+}
