@@ -1,0 +1,6942 @@
+{
+  "scope": "native Burhan root classification/verification/output only, local authenticated WAL8 and labeled synthetic fixture; no production or external DB claim",
+  "base_commit": "acfc1b92a5d176da1a518ef3a936f5c98e264781",
+  "binary_sha256": {
+    "sql-proof-batch-membership-final": "e8b16e72223db87d5565dc87e8be2cc4c3469bd5a63ceac7465796be880c0840",
+    "sql-proof-root-windows": "9254826f321a0a9874b5dcaafeaaa6e65630de0262ee909a38115bd77a063029",
+    "server-pg-withholding-batch": "3c49a0ba89ffce9d930fc1ecabe297e42194e7bdf5f27b55f4491a28f1dd6e40",
+    "test-proof-root-windows": "0a273bbc043ebdcd7abc0fff63cee594d5cab9ebb975ff633c2ff67c2e385590",
+    "worker-proof-root-windows": "7a252f0efc35852cce970f490359359d55b2bf04ff9e89114c8a79af0a480382",
+    "root-win-base-timed": "6bc427a1fe1ce73a63cde079f6bb0a9dd0ab8a9cc2c55c0af3369c042583fb6d",
+    "root-win-new-timed": "0ff8abafc2790415ac14724c71a8d84af0302e626607e9dcc84340549fba6858"
+  },
+  "actual_g80": {
+    "head": "002043fa341a32c321a3111c6c95e85b4b1bbe6e5d5e526d03f3698cb0c7dd97",
+    "subjects": [
+      "other",
+      "عربيّ",
+      "unknown"
+    ],
+    "vertices": [
+      5056,
+      64,
+      0
+    ],
+    "root_count": 5120,
+    "old_root_lookup_comparisons_by_subject_reconstructed": [
+      57550,
+      328,
+      0
+    ],
+    "new_root_lookup_comparisons_by_subject": [
+      5056,
+      64,
+      0
+    ],
+    "old_root_lookup_comparisons": 57878,
+    "new_root_lookup_comparisons": 5120,
+    "old_root_classification_and_completeness_read_requests": 25600,
+    "new_root_classification_and_completeness_read_requests": 15,
+    "old_membership_write_requests": 5120,
+    "new_membership_write_requests": 3,
+    "old_root_result_write_requests": 5120,
+    "new_root_result_write_requests": 3,
+    "scope": "counts of specified high-level requests; excludes graph indexing, edge reads, supersession initialization, retry syscalls, proof verification, serialization"
+  },
+  "native": {
+    "suites": [
+      {
+        "log": "root-win-native-actual.log",
+        "result": "PASS batch actual membership (101 accept, 4 refuse)",
+        "accept": 101,
+        "refuse": 4
+      },
+      {
+        "log": "root-win-native-synthetic.log",
+        "result": "PASS batch synthetic root windows (23 accept, 49 refuse)",
+        "accept": 23,
+        "refuse": 49
+      },
+      {
+        "log": "root-win-native-large.log",
+        "result": "PASS authenticated dense membership (1 accept)",
+        "accept": 1,
+        "refuse": 0
+      }
+    ],
+    "accept": 125,
+    "refuse": 53,
+    "total": 178
+  },
+  "native_regressions": {
+    "suites": [
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-join-count-final None 0 PASS proof JOIN COUNT (28 accept, 24 refuse; exact wide count)",
+        "accept": 28,
+        "refuse": 24
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-set-final None 0 PASS proof set algebra (21 accept, 17 refuse; wide synthetic and late worker faults included)",
+        "accept": 21,
+        "refuse": 17
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-join-categories-final None 0 PASS proof INNER JOIN (26 accept, 23 refuse; 400M logical pairs)",
+        "accept": 26,
+        "refuse": 23
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-causal-qualified None 0 PASS causal radix join (24 accept, 17 refuse)",
+        "accept": 24,
+        "refuse": 17
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-lineage None 0 PASS lineage synthetic (24 accept, 16 refuse)",
+        "accept": 24,
+        "refuse": 16
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-reach-final None 0 PASS recursive synthetic (21 accept, 23 refuse)",
+        "accept": 21,
+        "refuse": 23
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-array None 0 PASS membership synthetic (30 accept, 34 refuse)",
+        "accept": 30,
+        "refuse": 34
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-descendants None 0 PASS descendants synthetic (25 accept, 22 refuse)",
+        "accept": 25,
+        "refuse": 22
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-labels None 0 PASS typed path synthetic (29 accept, 21 refuse)",
+        "accept": 29,
+        "refuse": 21
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-set-final mixed 0 PASS proof set actual cross-subject shared causal event (8 accept)",
+        "accept": 8,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-join-count-final mixed 0 PASS actual mixed proof join count (6 accept)",
+        "accept": 6,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-join-categories-final mixed 0 PASS actual mixed proof join (6 accept)",
+        "accept": 6,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-causal-qualified mixed 0 PASS actual mixed causal join (9 accept)",
+        "accept": 9,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-causal-qualified many 0 PASS actual 16 rule causal join (6 accept)",
+        "accept": 6,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-lineage lineage 0 PASS real lineage (24 accept)",
+        "accept": 24,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-path None 0 PASS deterministic path synthetic (34 accept, 23 refuse)",
+        "accept": 34,
+        "refuse": 23
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-array array 0 PASS real membership (45 accept)",
+        "accept": 45,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-reach-final reach 0 PASS real recursive reachability (36 accept)",
+        "accept": 36,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-descendants desc 0 PASS real descendants (42 accept)",
+        "accept": 42,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-path path 0 PASS real deterministic paths (51 accept)",
+        "accept": 51,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-impact None 0 PASS synthetic dual impact (28 accept, 14 refuse)",
+        "accept": 28,
+        "refuse": 14
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-labels labels 0 PASS real typed paths (76 accept)",
+        "accept": 76,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-regressions.log",
+        "result": "test-proof-impact impact 0 PASS real dual impact (75 accept)",
+        "accept": 75,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-prior.log",
+        "result": "test-proof-cut states 0 PASS actual proof cut (30 accept)",
+        "accept": 30,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-prior.log",
+        "result": "test-proof-dependency-final impact 0 PASS actual dependency rank (44 accept)",
+        "accept": 44,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-prior.log",
+        "result": "test-proof-cut impact 0 PASS actual proof cut (45 accept)",
+        "accept": 45,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-prior.log",
+        "result": "test-proof-dependency-final states 0 PASS actual dependency rank (44 accept)",
+        "accept": 44,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-prior.log",
+        "result": "test-proof-collective impact 0 PASS actual collective withholding (51 accept)",
+        "accept": 51,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-prior.log",
+        "result": "test-proof-collective states 0 PASS actual collective withholding (27 accept)",
+        "accept": 27,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-prior.log",
+        "result": "test-proof-cut None 0 PASS proof cut synthetic (36 accept, 28 refuse)",
+        "accept": 36,
+        "refuse": 28
+      },
+      {
+        "log": "root-win-prior.log",
+        "result": "test-proof-withholding-final impact 0 PASS actual withholding (27 accept)",
+        "accept": 27,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-prior.log",
+        "result": "test-proof-withholding-final states 0 PASS actual state changes (10 accept)",
+        "accept": 10,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-prior.log",
+        "result": "test-proof-withholding-final None 0 PASS synthetic withholding (31 accept, 29 refuse)",
+        "accept": 31,
+        "refuse": 29
+      },
+      {
+        "log": "root-win-prior.log",
+        "result": "test-proof-dependency-final None 0 PASS dependency synthetic (38 accept, 22 refuse)",
+        "accept": 38,
+        "refuse": 22
+      },
+      {
+        "log": "root-win-prior.log",
+        "result": "test-proof-collective None 0 PASS collective synthetic (26 accept, 31 refuse)",
+        "accept": 26,
+        "refuse": 31
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-reduce states 0 PASS actual cut reduce (42 accept)",
+        "accept": 42,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-minimum minimum 0 PASS actual minimum cut (66 accept)",
+        "accept": 66,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-minimum impact 0 PASS actual minimum cut (15 accept)",
+        "accept": 15,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-reduce impact 0 PASS actual cut reduce (42 accept)",
+        "accept": 42,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-minimum states 0 PASS actual minimum cut (18 accept)",
+        "accept": 18,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-guided guided 0 PASS actual guided cut (81 accept)",
+        "accept": 81,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-guided impact 0 PASS actual guided cut (15 accept)",
+        "accept": 15,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-guided states 0 PASS actual guided cut (18 accept)",
+        "accept": 18,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-minimum None 0 PASS minimum cut synthetic (32 accept, 25 refuse)",
+        "accept": 32,
+        "refuse": 25
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-reduce None 0 PASS cut reduce synthetic (39 accept, 25 refuse)",
+        "accept": 39,
+        "refuse": 25
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-directed-final impact 0 PASS actual directed cut (15 accept)",
+        "accept": 15,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-directed-final states 0 PASS actual directed cut (18 accept)",
+        "accept": 18,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-directed-final directed 0 PASS actual directed cut (144 accept)",
+        "accept": 144,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-weighted weighted 0 PASS actual weighted cut (108 accept)",
+        "accept": 108,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-guided None 0 PASS guided cut synthetic (34 accept, 28 refuse)",
+        "accept": 34,
+        "refuse": 28
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-weighted states 0 PASS actual weighted cut (18 accept)",
+        "accept": 18,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-weighted impact 0 PASS actual weighted cut (15 accept)",
+        "accept": 15,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-frontier frontier 0 PASS actual frontier cut (138 accept)",
+        "accept": 138,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-frontier impact 0 PASS actual frontier cut (15 accept)",
+        "accept": 15,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-frontier states 0 PASS actual frontier cut (18 accept)",
+        "accept": 18,
+        "refuse": 0
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-weighted None 0 PASS weighted cut synthetic (33 accept, 30 refuse)",
+        "accept": 33,
+        "refuse": 30
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-directed-final None 0 PASS directed cut synthetic (36 accept, 28 refuse)",
+        "accept": 36,
+        "refuse": 28
+      },
+      {
+        "log": "root-win-preceding.log",
+        "result": "test-proof-frontier None 0 PASS frontier cut synthetic (33 accept, 30 refuse)",
+        "accept": 33,
+        "refuse": 30
+      },
+      {
+        "log": "root-win-avg.log",
+        "result": "PASS extrema AVG HAVING ORDER (37 accept, 18 refuse; synthetic boundary included)",
+        "accept": 37,
+        "refuse": 18
+      }
+    ],
+    "accept": 2113,
+    "refuse": 528,
+    "total": 2641
+  },
+  "differential": {
+    "scopes": [
+      {
+        "head": "c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643",
+        "scopes": [
+          {
+            "generation": 7,
+            "subjects": [
+              "اختبار-نتيجة",
+              "اختبار-دليل",
+              "دليل-ثان",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              63,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 8,
+            "subjects": [
+              "اختبار-نتيجة",
+              "اختبار-دليل",
+              "دليل-ثان",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              66,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 180,
+        "refuse": 20
+      },
+      {
+        "head": "c204b5932c21b1edd173c076fc082e24d775437d21857bbb70d75192c76d0d48",
+        "scopes": [
+          {
+            "generation": 6,
+            "subjects": [
+              "اختبار-نتيجة",
+              "اختبار-دليل",
+              "دليل-ثان",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              15,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 7,
+            "subjects": [
+              "اختبار-نتيجة",
+              "اختبار-دليل",
+              "دليل-ثان",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              63,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 180,
+        "refuse": 20
+      },
+      {
+        "head": "64d91ee0e4c2306278d2a0a580ad1d466b2b5796c9836aec3781dd324c112501",
+        "scopes": [
+          {
+            "generation": 5,
+            "subjects": [
+              "اختبار-نتيجة",
+              "دليل-ثان",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              8,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 6,
+            "subjects": [
+              "اختبار-نتيجة",
+              "دليل-ثان",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              15,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 162,
+        "refuse": 18
+      },
+      {
+        "head": "d935faf6ff8248ebb7b513c65533c880571616275b887ea01c7c6fe7f820aaa8",
+        "scopes": [
+          {
+            "generation": 3,
+            "subjects": [
+              "نتيجة-سببية",
+              "أساس-سببي",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 4,
+            "subjects": [
+              "نتيجة-سببية",
+              "أساس-سببي",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              49,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 90,
+        "refuse": 10
+      },
+      {
+        "head": "056b0ea6aa604f8b8fc01f1d46f73ee628aae716e2de2aa48c5a58ba8648c628",
+        "scopes": [
+          {
+            "generation": 4,
+            "subjects": [
+              "اختبار-نتيجة",
+              "اختبار-دليل",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              5,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 5,
+            "subjects": [
+              "اختبار-نتيجة",
+              "اختبار-دليل",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              8,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 180,
+        "refuse": 20
+      },
+      {
+        "head": "27e0d4960bab7f7856ea92eb267e3e7f6162a88f4b015e06c3ce49f04cfb12e2",
+        "scopes": [
+          {
+            "generation": 2,
+            "subjects": [
+              "عربيّ",
+              "other",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 3,
+            "subjects": [
+              "عربيّ",
+              "other",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              2,
+              4,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 144,
+        "refuse": 16
+      },
+      {
+        "head": "002043fa341a32c321a3111c6c95e85b4b1bbe6e5d5e526d03f3698cb0c7dd97",
+        "scopes": [
+          {
+            "generation": 79,
+            "subjects": [
+              "other",
+              "عربيّ",
+              "unknown"
+            ],
+            "vertices": [
+              5056,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 80,
+            "subjects": [
+              "other",
+              "عربيّ",
+              "unknown"
+            ],
+            "vertices": [
+              5056,
+              64,
+              0
+            ]
+          }
+        ],
+        "compare": 18,
+        "refuse": 0
+      },
+      {
+        "head": "c72e3e8d2564f17805f7a64d9874f18b734ce7383184914ca01b5fb97501ccf6",
+        "scopes": [
+          {
+            "generation": 9,
+            "subjects": [
+              "حجب-معلق",
+              "حجب-باطل",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              2,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 10,
+            "subjects": [
+              "حجب-معلق",
+              "حجب-باطل",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 180,
+        "refuse": 20
+      },
+      {
+        "head": "0545143117a2b78d5ddb585c9a5c4d083f722a098ff04189868d28a0964893e0",
+        "scopes": [
+          {
+            "generation": 10,
+            "subjects": [
+              "قطع-مثال",
+              "قطع-أ",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 11,
+            "subjects": [
+              "قطع-مثال",
+              "قطع-أ",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              7,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 90,
+        "refuse": 10
+      },
+      {
+        "head": "7b474dd759846a59297ec97f835892792f2db9bfb5b841d4ebf82526127dcada",
+        "scopes": [
+          {
+            "generation": 11,
+            "subjects": [
+              "قطع-طبقات",
+              "قطع-مثال",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              0,
+              7,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 12,
+            "subjects": [
+              "قطع-طبقات",
+              "قطع-مثال",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              11,
+              7,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 144,
+        "refuse": 16
+      },
+      {
+        "head": "6a5f6905832901dbaf1b5fee60c263072db256301fc2e3cafe4a4ced8348c635",
+        "scopes": [
+          {
+            "generation": 12,
+            "subjects": [
+              "قطع-متباين",
+              "قطع-طبقات",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              0,
+              11,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 13,
+            "subjects": [
+              "قطع-متباين",
+              "قطع-طبقات",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              8,
+              11,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 144,
+        "refuse": 16
+      },
+      {
+        "head": "0e637ba7751699cad10d2b65820805c91ff35da5451da8a08a2728a27658e2c3",
+        "scopes": [
+          {
+            "generation": 13,
+            "subjects": [
+              "قطع-مسارات",
+              "قطع-متباين",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              0,
+              8,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 14,
+            "subjects": [
+              "قطع-مسارات",
+              "قطع-متباين",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              18,
+              8,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 144,
+        "refuse": 16
+      },
+      {
+        "head": "ff1b1596de9de52ae29cd01fdbc7380f92d934742d6905c45bd91000324d1bfd",
+        "scopes": [
+          {
+            "generation": 14,
+            "subjects": [
+              "قطع-إخوة",
+              "قطع-مسارات",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              0,
+              18,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 15,
+            "subjects": [
+              "قطع-إخوة",
+              "قطع-مسارات",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              15,
+              18,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 144,
+        "refuse": 16
+      },
+      {
+        "head": "7e7124d83f81bfb851d71f194426a7ecefb17c573b1ea3558fc5247d366a829d",
+        "scopes": [
+          {
+            "generation": 15,
+            "subjects": [
+              "قطع-جبهة",
+              "قطع-إخوة",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              0,
+              15,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "generation": 16,
+            "subjects": [
+              "قطع-جبهة",
+              "قطع-إخوة",
+              "unknown",
+              "غير'موجود",
+              "غير\"موجود",
+              "غير\\موجود"
+            ],
+            "vertices": [
+              21,
+              15,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "compare": 144,
+        "refuse": 16
+      }
+    ],
+    "accepted_comparisons": 1944,
+    "refusals": 214,
+    "extra_independent_seed_and_root_cases": 56,
+    "extra_synthetic_root_window_cases": 18,
+    "total": 2232,
+    "shapes": [
+      {
+        "head": "c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643",
+        "subjects": [
+          "اختبار-نتيجة",
+          "اختبار-دليل",
+          "دليل-ثان",
+          "unknown"
+        ],
+        "vertices": [
+          66,
+          1,
+          1,
+          0
+        ],
+        "cases": [
+          {
+            "seeds": 1,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                1,
+                6,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                4,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 1,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                1,
+                6,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                4,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 2,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                1,
+                11,
+                2,
+                2
+              ],
+              [
+                2,
+                2,
+                0,
+                0
+              ],
+              [
+                2,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                4,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 2,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                1,
+                11,
+                2,
+                2
+              ],
+              [
+                2,
+                2,
+                0,
+                0
+              ],
+              [
+                2,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                4,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 7,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                1,
+                34,
+                6,
+                7
+              ],
+              [
+                2,
+                3,
+                0,
+                0
+              ],
+              [
+                2,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                4,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 7,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                1,
+                34,
+                6,
+                7
+              ],
+              [
+                2,
+                3,
+                0,
+                0
+              ],
+              [
+                2,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                4,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 8,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                1,
+                42,
+                7,
+                8
+              ],
+              [
+                2,
+                4,
+                1,
+                1
+              ],
+              [
+                2,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                3,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 8,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                1,
+                42,
+                7,
+                8
+              ],
+              [
+                2,
+                4,
+                1,
+                1
+              ],
+              [
+                2,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                3,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 9,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                1,
+                52,
+                8,
+                9
+              ],
+              [
+                2,
+                4,
+                1,
+                1
+              ],
+              [
+                2,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                3,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 9,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                1,
+                52,
+                8,
+                9
+              ],
+              [
+                2,
+                4,
+                1,
+                1
+              ],
+              [
+                2,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                3,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 15,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                3,
+                61,
+                13,
+                15
+              ],
+              [
+                2,
+                4,
+                0,
+                0
+              ],
+              [
+                2,
+                4,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                4,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 15,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                3,
+                61,
+                13,
+                15
+              ],
+              [
+                2,
+                4,
+                0,
+                0
+              ],
+              [
+                2,
+                4,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                4,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 16,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                3,
+                60,
+                12,
+                16
+              ],
+              [
+                2,
+                5,
+                1,
+                1
+              ],
+              [
+                2,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                3,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 16,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                3,
+                60,
+                12,
+                16
+              ],
+              [
+                2,
+                5,
+                1,
+                1
+              ],
+              [
+                2,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                3,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 17,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                3,
+                62,
+                13,
+                17
+              ],
+              [
+                2,
+                5,
+                0,
+                0
+              ],
+              [
+                2,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                3,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 17,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                3,
+                62,
+                13,
+                17
+              ],
+              [
+                2,
+                5,
+                0,
+                0
+              ],
+              [
+                2,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                3,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 32,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                3,
+                64,
+                14,
+                32
+              ],
+              [
+                2,
+                6,
+                0,
+                0
+              ],
+              [
+                2,
+                5,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                4,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 32,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                3,
+                64,
+                14,
+                32
+              ],
+              [
+                2,
+                6,
+                0,
+                0
+              ],
+              [
+                2,
+                5,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                4,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 64,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                3,
+                66,
+                3,
+                64
+              ],
+              [
+                2,
+                7,
+                1,
+                1
+              ],
+              [
+                2,
+                6,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                3,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 64,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                3,
+                66,
+                3,
+                64
+              ],
+              [
+                2,
+                7,
+                1,
+                1
+              ],
+              [
+                2,
+                6,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                3,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 66,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                3,
+                66,
+                1,
+                66
+              ],
+              [
+                2,
+                7,
+                1,
+                1
+              ],
+              [
+                2,
+                6,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                3,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 66,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                3,
+                66,
+                1,
+                66
+              ],
+              [
+                2,
+                7,
+                1,
+                1
+              ],
+              [
+                2,
+                6,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                43,
+                1,
+                1,
+                3,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "head": "002043fa341a32c321a3111c6c95e85b4b1bbe6e5d5e526d03f3698cb0c7dd97",
+        "subjects": [
+          "other",
+          "عربيّ",
+          "unknown"
+        ],
+        "vertices": [
+          5056,
+          64,
+          0
+        ],
+        "cases": [
+          {
+            "seeds": 1,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                1,
+                12,
+                1,
+                1
+              ],
+              [
+                1,
+                7,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 1,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                1,
+                12,
+                1,
+                1
+              ],
+              [
+                1,
+                7,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 2,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                1,
+                23,
+                2,
+                2
+              ],
+              [
+                1,
+                14,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 2,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                1,
+                23,
+                2,
+                2
+              ],
+              [
+                1,
+                14,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 7,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                1,
+                81,
+                7,
+                7
+              ],
+              [
+                1,
+                49,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 7,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                1,
+                81,
+                7,
+                7
+              ],
+              [
+                1,
+                49,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 8,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                1,
+                83,
+                8,
+                8
+              ],
+              [
+                1,
+                56,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 8,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                1,
+                83,
+                8,
+                8
+              ],
+              [
+                1,
+                56,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 9,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                1,
+                107,
+                9,
+                9
+              ],
+              [
+                1,
+                63,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 9,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                1,
+                107,
+                9,
+                9
+              ],
+              [
+                1,
+                63,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 63,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                1,
+                718,
+                61,
+                62
+              ],
+              [
+                3,
+                96,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 63,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                1,
+                718,
+                61,
+                62
+              ],
+              [
+                3,
+                96,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 64,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                1,
+                727,
+                64,
+                64
+              ],
+              [
+                3,
+                64,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 64,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                1,
+                727,
+                64,
+                64
+              ],
+              [
+                3,
+                64,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 65,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                1,
+                755,
+                63,
+                63
+              ],
+              [
+                3,
+                108,
+                2,
+                2
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 65,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                1,
+                755,
+                63,
+                63
+              ],
+              [
+                3,
+                108,
+                2,
+                2
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 388,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                1,
+                4458,
+                359,
+                386
+              ],
+              [
+                3,
+                396,
+                2,
+                2
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 388,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                1,
+                4458,
+                359,
+                386
+              ],
+              [
+                3,
+                396,
+                2,
+                2
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 389,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                3,
+                5056,
+                345,
+                381
+              ],
+              [
+                3,
+                432,
+                7,
+                8
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 389,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                3,
+                5056,
+                345,
+                381
+              ],
+              [
+                3,
+                432,
+                7,
+                8
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 511,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                3,
+                5056,
+                458,
+                503
+              ],
+              [
+                3,
+                565,
+                5,
+                8
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 511,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                3,
+                5056,
+                458,
+                503
+              ],
+              [
+                3,
+                565,
+                5,
+                8
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 640,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                3,
+                5056,
+                567,
+                628
+              ],
+              [
+                2,
+                579,
+                10,
+                12
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 640,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                3,
+                5056,
+                567,
+                628
+              ],
+              [
+                2,
+                579,
+                10,
+                12
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 641,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                3,
+                5056,
+                559,
+                635
+              ],
+              [
+                2,
+                597,
+                6,
+                6
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 641,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                3,
+                5056,
+                559,
+                635
+              ],
+              [
+                2,
+                597,
+                6,
+                6
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                3,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 4095,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                3,
+                5056,
+                807,
+                4047
+              ],
+              [
+                2,
+                722,
+                13,
+                48
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                2,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 4095,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                3,
+                5056,
+                807,
+                4047
+              ],
+              [
+                2,
+                722,
+                13,
+                48
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                2,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 4096,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                3,
+                5056,
+                792,
+                4042
+              ],
+              [
+                2,
+                718,
+                9,
+                54
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                2,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 4096,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                3,
+                5056,
+                792,
+                4042
+              ],
+              [
+                2,
+                718,
+                9,
+                54
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                2,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 4097,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                3,
+                5056,
+                789,
+                4049
+              ],
+              [
+                2,
+                722,
+                14,
+                48
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                2,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 4097,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                3,
+                5056,
+                789,
+                4049
+              ],
+              [
+                2,
+                722,
+                14,
+                48
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                2,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 5120,
+            "projection": "subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds",
+            "seed_diagnostics": [
+              [
+                3,
+                5056,
+                2,
+                5056
+              ],
+              [
+                2,
+                734,
+                1,
+                64
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                2,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "seeds": 5120,
+            "projection": "COUNT(*)",
+            "seed_diagnostics": [
+              [
+                3,
+                5056,
+                2,
+                5056
+              ],
+              [
+                2,
+                734,
+                1,
+                64
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "root_diagnostics": [
+              [
+                5056,
+                2,
+                2,
+                2,
+                2
+              ],
+              [
+                64,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "synthetic_cross_window": [
+      {
+        "sql": "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ('window-valid','first') AND generation=1 AND seed IN (3,8193,16383)",
+        "accepted": true,
+        "rows": [
+          [
+            "window-valid",
+            "متناقض",
+            "متناقض",
+            [
+              1,
+              8191,
+              16385
+            ],
+            [
+              24575
+            ],
+            [
+              24573
+            ],
+            [
+              2147483647
+            ],
+            [
+              8193
+            ],
+            [
+              16383
+            ],
+            [
+              3,
+              8193,
+              16383
+            ],
+            []
+          ],
+          [
+            "first",
+            "صحيح",
+            "صحيح",
+            [
+              1
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [
+              3,
+              8193,
+              16383
+            ]
+          ]
+        ],
+        "root_windows": {
+          "root_lookup_comparisons": [
+            144,
+            1
+          ],
+          "root_membership_window_loads": [
+            7,
+            1
+          ],
+          "root_membership_window_flushes": [
+            7,
+            1
+          ],
+          "root_result_writes": [
+            6,
+            1
+          ],
+          "root_verify_windows": [
+            4,
+            1
+          ]
+        },
+        "sha256": "01cc94bbdce59918a3357ddb0851956b6822e57225de4740977cb08bd69ffd7a"
+      },
+      {
+        "sql": "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ('first','window-valid') AND generation=1 AND seed IN (16383,8193,3)",
+        "accepted": true,
+        "rows": [
+          [
+            "first",
+            "صحيح",
+            "صحيح",
+            [
+              1
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [
+              3,
+              8193,
+              16383
+            ]
+          ],
+          [
+            "window-valid",
+            "متناقض",
+            "متناقض",
+            [
+              1,
+              8191,
+              16385
+            ],
+            [
+              24575
+            ],
+            [
+              24573
+            ],
+            [
+              2147483647
+            ],
+            [
+              8193
+            ],
+            [
+              16383
+            ],
+            [
+              3,
+              8193,
+              16383
+            ],
+            []
+          ]
+        ],
+        "root_windows": {
+          "root_lookup_comparisons": [
+            1,
+            144
+          ],
+          "root_membership_window_loads": [
+            1,
+            7
+          ],
+          "root_membership_window_flushes": [
+            1,
+            7
+          ],
+          "root_result_writes": [
+            1,
+            6
+          ],
+          "root_verify_windows": [
+            1,
+            4
+          ]
+        },
+        "sha256": "59fa8b4ea59b3fe6b0e7795531bb51c46ca2e0f185b877d651037e3efc817af9"
+      },
+      {
+        "sql": "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ('first','window-missing') AND generation=1 AND seed IN (1)",
+        "accepted": false,
+        "first_subject_verified": true,
+        "stdout_bytes": 0,
+        "stderr": [
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "1",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "root_lookup_comparisons",
+          "1",
+          "root_membership_window_loads",
+          "1",
+          "root_membership_window_flushes",
+          "1",
+          "root_result_writes",
+          "1",
+          "root_verify_windows",
+          "1",
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "14",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "جذر ظاهر غير مستبدل مفقود من قوائم الحجب.",
+          "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+        ]
+      },
+      {
+        "sql": "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('first','window-missing') AND generation=1 AND seed IN (1) LIMIT 0",
+        "accepted": false,
+        "first_subject_verified": true,
+        "stdout_bytes": 0,
+        "stderr": [
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "1",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "root_lookup_comparisons",
+          "1",
+          "root_membership_window_loads",
+          "1",
+          "root_membership_window_flushes",
+          "1",
+          "root_result_writes",
+          "1",
+          "root_verify_windows",
+          "1",
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "14",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "جذر ظاهر غير مستبدل مفقود من قوائم الحجب.",
+          "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+        ]
+      },
+      {
+        "sql": "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ('first','window-duplicate') AND generation=1 AND seed IN (1)",
+        "accepted": false,
+        "first_subject_verified": true,
+        "stdout_bytes": 0,
+        "stderr": [
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "1",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "root_lookup_comparisons",
+          "1",
+          "root_membership_window_loads",
+          "1",
+          "root_membership_window_flushes",
+          "1",
+          "root_result_writes",
+          "1",
+          "root_verify_windows",
+          "1",
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "14",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "جذور الحجب ليست موجبة وفريدة وتصاعدية.",
+          "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+        ]
+      },
+      {
+        "sql": "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('first','window-duplicate') AND generation=1 AND seed IN (1) LIMIT 0",
+        "accepted": false,
+        "first_subject_verified": true,
+        "stdout_bytes": 0,
+        "stderr": [
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "1",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "root_lookup_comparisons",
+          "1",
+          "root_membership_window_loads",
+          "1",
+          "root_membership_window_flushes",
+          "1",
+          "root_result_writes",
+          "1",
+          "root_verify_windows",
+          "1",
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "14",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "جذور الحجب ليست موجبة وفريدة وتصاعدية.",
+          "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+        ]
+      },
+      {
+        "sql": "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ('first','window-replaced') AND generation=1 AND seed IN (1)",
+        "accepted": false,
+        "first_subject_verified": true,
+        "stdout_bytes": 0,
+        "stderr": [
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "1",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "root_lookup_comparisons",
+          "1",
+          "root_membership_window_loads",
+          "1",
+          "root_membership_window_flushes",
+          "1",
+          "root_result_writes",
+          "1",
+          "root_verify_windows",
+          "1",
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "14",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "جذر حجب مكرر أو مستبدل.",
+          "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+        ]
+      },
+      {
+        "sql": "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('first','window-replaced') AND generation=1 AND seed IN (1) LIMIT 0",
+        "accepted": false,
+        "first_subject_verified": true,
+        "stdout_bytes": 0,
+        "stderr": [
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "1",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "root_lookup_comparisons",
+          "1",
+          "root_membership_window_loads",
+          "1",
+          "root_membership_window_flushes",
+          "1",
+          "root_result_writes",
+          "1",
+          "root_verify_windows",
+          "1",
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "14",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "جذر حجب مكرر أو مستبدل.",
+          "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+        ]
+      },
+      {
+        "sql": "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ('first','window-absent') AND generation=1 AND seed IN (1)",
+        "accepted": false,
+        "first_subject_verified": true,
+        "stdout_bytes": 0,
+        "stderr": [
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "1",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "root_lookup_comparisons",
+          "1",
+          "root_membership_window_loads",
+          "1",
+          "root_membership_window_flushes",
+          "1",
+          "root_result_writes",
+          "1",
+          "root_verify_windows",
+          "1",
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "14",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "جذر الحجب خارج الإغلاق.",
+          "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+        ]
+      },
+      {
+        "sql": "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('first','window-absent') AND generation=1 AND seed IN (1) LIMIT 0",
+        "accepted": false,
+        "first_subject_verified": true,
+        "stdout_bytes": 0,
+        "stderr": [
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "1",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "root_lookup_comparisons",
+          "1",
+          "root_membership_window_loads",
+          "1",
+          "root_membership_window_flushes",
+          "1",
+          "root_result_writes",
+          "1",
+          "root_verify_windows",
+          "1",
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "14",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "جذر الحجب خارج الإغلاق.",
+          "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+        ]
+      },
+      {
+        "sql": "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ('first','window-foreign') AND generation=1 AND seed IN (1)",
+        "accepted": false,
+        "first_subject_verified": true,
+        "stdout_bytes": 0,
+        "stderr": [
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "1",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "root_lookup_comparisons",
+          "1",
+          "root_membership_window_loads",
+          "1",
+          "root_membership_window_flushes",
+          "1",
+          "root_result_writes",
+          "1",
+          "root_verify_windows",
+          "1",
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "14",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "جذر الحجب ليس شاهدا للموضوع.",
+          "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+        ]
+      },
+      {
+        "sql": "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('first','window-foreign') AND generation=1 AND seed IN (1) LIMIT 0",
+        "accepted": false,
+        "first_subject_verified": true,
+        "stdout_bytes": 0,
+        "stderr": [
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "1",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "root_lookup_comparisons",
+          "1",
+          "root_membership_window_loads",
+          "1",
+          "root_membership_window_flushes",
+          "1",
+          "root_result_writes",
+          "1",
+          "root_verify_windows",
+          "1",
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "14",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "جذر الحجب ليس شاهدا للموضوع.",
+          "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+        ]
+      },
+      {
+        "sql": "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ('first','window-refute-wrong') AND generation=1 AND seed IN (1)",
+        "accepted": false,
+        "first_subject_verified": true,
+        "stdout_bytes": 0,
+        "stderr": [
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "1",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "root_lookup_comparisons",
+          "1",
+          "root_membership_window_loads",
+          "1",
+          "root_membership_window_flushes",
+          "1",
+          "root_result_writes",
+          "1",
+          "root_verify_windows",
+          "1",
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "14",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "فئة جذر الحجب لا تطابق حالة شاهده.",
+          "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+        ]
+      },
+      {
+        "sql": "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('first','window-refute-wrong') AND generation=1 AND seed IN (1) LIMIT 0",
+        "accepted": false,
+        "first_subject_verified": true,
+        "stdout_bytes": 0,
+        "stderr": [
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "1",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "root_lookup_comparisons",
+          "1",
+          "root_membership_window_loads",
+          "1",
+          "root_membership_window_flushes",
+          "1",
+          "root_result_writes",
+          "1",
+          "root_verify_windows",
+          "1",
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "14",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "فئة جذر الحجب لا تطابق حالة شاهده.",
+          "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+        ]
+      },
+      {
+        "sql": "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ('first','window-wrong-state') AND generation=1 AND seed IN (1)",
+        "accepted": false,
+        "first_subject_verified": true,
+        "stdout_bytes": 0,
+        "stderr": [
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "1",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "root_lookup_comparisons",
+          "1",
+          "root_membership_window_loads",
+          "1",
+          "root_membership_window_flushes",
+          "1",
+          "root_result_writes",
+          "1",
+          "root_verify_windows",
+          "1",
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "14",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "حالة البرهان الأصلية لا تطابق قوائم جذوره.",
+          "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+        ]
+      },
+      {
+        "sql": "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('first','window-wrong-state') AND generation=1 AND seed IN (1) LIMIT 0",
+        "accepted": false,
+        "first_subject_verified": true,
+        "stdout_bytes": 0,
+        "stderr": [
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "1",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "root_lookup_comparisons",
+          "1",
+          "root_membership_window_loads",
+          "1",
+          "root_membership_window_flushes",
+          "1",
+          "root_result_writes",
+          "1",
+          "root_verify_windows",
+          "1",
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "14",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "حالة البرهان الأصلية لا تطابق قوائم جذوره.",
+          "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+        ]
+      },
+      {
+        "sql": "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ('first','window-pending-missing') AND generation=1 AND seed IN (1)",
+        "accepted": false,
+        "first_subject_verified": true,
+        "stdout_bytes": 0,
+        "stderr": [
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "1",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "root_lookup_comparisons",
+          "1",
+          "root_membership_window_loads",
+          "1",
+          "root_membership_window_flushes",
+          "1",
+          "root_result_writes",
+          "1",
+          "root_verify_windows",
+          "1",
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "14",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "جذر ظاهر غير مستبدل مفقود من قوائم الحجب.",
+          "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+        ]
+      },
+      {
+        "sql": "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('first','window-pending-missing') AND generation=1 AND seed IN (1) LIMIT 0",
+        "accepted": false,
+        "first_subject_verified": true,
+        "stdout_bytes": 0,
+        "stderr": [
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "1",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "root_lookup_comparisons",
+          "1",
+          "root_membership_window_loads",
+          "1",
+          "root_membership_window_flushes",
+          "1",
+          "root_result_writes",
+          "1",
+          "root_verify_windows",
+          "1",
+          "batch_membership_strategy",
+          "1",
+          "batch_membership_comparisons",
+          "14",
+          "batch_membership_label_writes",
+          "1",
+          "withholding_seeds",
+          "1",
+          "withholding_seeds_present",
+          "1",
+          "withholding_union_visited",
+          "1",
+          "جذر ظاهر غير مستبدل مفقود من قوائم الحجب.",
+          "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+        ]
+      }
+    ]
+  },
+  "actual_corruption": [
+    {
+      "corruption": "0c/567b81d425ca84c0554d2e909dde8d130602bc7c333cf005e2b52f948765ff",
+      "case": "unrelated_good",
+      "returncode": 0,
+      "stdout_bytes": 357,
+      "first_verified": false,
+      "stderr": [
+        "verified_pages",
+        "1",
+        "verified_leaf_bytes",
+        "8078",
+        "batch_membership_strategy",
+        "1",
+        "batch_membership_comparisons",
+        "1",
+        "batch_membership_label_writes",
+        "1",
+        "withholding_seeds",
+        "1",
+        "withholding_seeds_present",
+        "1",
+        "withholding_union_visited",
+        "1",
+        "root_lookup_comparisons",
+        "1",
+        "root_membership_window_loads",
+        "1",
+        "root_membership_window_flushes",
+        "1",
+        "root_result_writes",
+        "1",
+        "root_verify_windows",
+        "1",
+        "withholding_batch_verified",
+        "1"
+      ]
+    },
+    {
+      "corruption": "0c/567b81d425ca84c0554d2e909dde8d130602bc7c333cf005e2b52f948765ff",
+      "case": "late",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "first_verified": true,
+      "stderr": [
+        "verified_pages",
+        "1",
+        "verified_leaf_bytes",
+        "8078",
+        "batch_membership_strategy",
+        "1",
+        "batch_membership_comparisons",
+        "1",
+        "batch_membership_label_writes",
+        "1",
+        "withholding_seeds",
+        "1",
+        "withholding_seeds_present",
+        "1",
+        "withholding_union_visited",
+        "1",
+        "root_lookup_comparisons",
+        "1",
+        "root_membership_window_loads",
+        "1",
+        "root_membership_window_flushes",
+        "1",
+        "root_result_writes",
+        "1",
+        "root_verify_windows",
+        "1",
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL.",
+        "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+      ]
+    },
+    {
+      "corruption": "0c/567b81d425ca84c0554d2e909dde8d130602bc7c333cf005e2b52f948765ff",
+      "case": "late_limit",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "first_verified": true,
+      "stderr": [
+        "verified_pages",
+        "1",
+        "verified_leaf_bytes",
+        "8078",
+        "batch_membership_strategy",
+        "1",
+        "batch_membership_comparisons",
+        "1",
+        "batch_membership_label_writes",
+        "1",
+        "withholding_seeds",
+        "1",
+        "withholding_seeds_present",
+        "1",
+        "withholding_union_visited",
+        "1",
+        "root_lookup_comparisons",
+        "1",
+        "root_membership_window_loads",
+        "1",
+        "root_membership_window_flushes",
+        "1",
+        "root_result_writes",
+        "1",
+        "root_verify_windows",
+        "1",
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL.",
+        "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+      ]
+    },
+    {
+      "corruption": "0c/567b81d425ca84c0554d2e909dde8d130602bc7c333cf005e2b52f948765ff",
+      "case": "late_hidden",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "first_verified": true,
+      "stderr": [
+        "verified_pages",
+        "1",
+        "verified_leaf_bytes",
+        "8078",
+        "batch_membership_strategy",
+        "1",
+        "batch_membership_comparisons",
+        "1",
+        "batch_membership_label_writes",
+        "1",
+        "withholding_seeds",
+        "1",
+        "withholding_seeds_present",
+        "1",
+        "withholding_union_visited",
+        "1",
+        "root_lookup_comparisons",
+        "1",
+        "root_membership_window_loads",
+        "1",
+        "root_membership_window_flushes",
+        "1",
+        "root_result_writes",
+        "1",
+        "root_verify_windows",
+        "1",
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL.",
+        "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+      ]
+    },
+    {
+      "corruption": "0c/567b81d425ca84c0554d2e909dde8d130602bc7c333cf005e2b52f948765ff",
+      "case": "late_count",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "first_verified": true,
+      "stderr": [
+        "verified_pages",
+        "1",
+        "verified_leaf_bytes",
+        "8078",
+        "batch_membership_strategy",
+        "1",
+        "batch_membership_comparisons",
+        "1",
+        "batch_membership_label_writes",
+        "1",
+        "withholding_seeds",
+        "1",
+        "withholding_seeds_present",
+        "1",
+        "withholding_union_visited",
+        "1",
+        "root_lookup_comparisons",
+        "1",
+        "root_membership_window_loads",
+        "1",
+        "root_membership_window_flushes",
+        "1",
+        "root_result_writes",
+        "1",
+        "root_verify_windows",
+        "1",
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL.",
+        "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+      ]
+    },
+    {
+      "corruption": "0c/567b81d425ca84c0554d2e909dde8d130602bc7c333cf005e2b52f948765ff",
+      "case": "reverse",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "first_verified": false,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL.",
+        "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+      ]
+    },
+    {
+      "corruption": "0c/567b81d425ca84c0554d2e909dde8d130602bc7c333cf005e2b52f948765ff",
+      "case": "preexisting",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "first_verified": false,
+      "stderr": [
+        "تعذر إنشاء مرحلة دفعة الحجب الحصرية."
+      ]
+    },
+    {
+      "corruption": "0c/567b81d425ca84c0554d2e909dde8d130602bc7c333cf005e2b52f948765ff",
+      "case": "restored",
+      "returncode": 0,
+      "stdout_bytes": 109,
+      "first_verified": false,
+      "stderr": [
+        "verified_pages",
+        "1",
+        "verified_leaf_bytes",
+        "8078",
+        "batch_membership_strategy",
+        "1",
+        "batch_membership_comparisons",
+        "1",
+        "batch_membership_label_writes",
+        "1",
+        "withholding_seeds",
+        "1",
+        "withholding_seeds_present",
+        "1",
+        "withholding_union_visited",
+        "1",
+        "root_lookup_comparisons",
+        "1",
+        "root_membership_window_loads",
+        "1",
+        "root_membership_window_flushes",
+        "1",
+        "root_result_writes",
+        "1",
+        "root_verify_windows",
+        "1",
+        "verified_pages",
+        "2",
+        "verified_leaf_bytes",
+        "12685",
+        "batch_membership_strategy",
+        "1",
+        "batch_membership_comparisons",
+        "6",
+        "batch_membership_label_writes",
+        "1",
+        "withholding_seeds",
+        "1",
+        "withholding_seeds_present",
+        "1",
+        "withholding_union_visited",
+        "52",
+        "root_lookup_comparisons",
+        "43",
+        "root_membership_window_loads",
+        "1",
+        "root_membership_window_flushes",
+        "1",
+        "root_result_writes",
+        "4",
+        "root_verify_windows",
+        "1",
+        "withholding_batch_verified",
+        "2"
+      ]
+    },
+    {
+      "corruption": "65/df875565e0b0c2d4859eb8cbb5b37bc850a21fb6b878dbf104639070457844",
+      "case": "unrelated_good",
+      "returncode": 0,
+      "stdout_bytes": 357,
+      "first_verified": false,
+      "stderr": [
+        "verified_pages",
+        "1",
+        "verified_leaf_bytes",
+        "8078",
+        "batch_membership_strategy",
+        "1",
+        "batch_membership_comparisons",
+        "1",
+        "batch_membership_label_writes",
+        "1",
+        "withholding_seeds",
+        "1",
+        "withholding_seeds_present",
+        "1",
+        "withholding_union_visited",
+        "1",
+        "root_lookup_comparisons",
+        "1",
+        "root_membership_window_loads",
+        "1",
+        "root_membership_window_flushes",
+        "1",
+        "root_result_writes",
+        "1",
+        "root_verify_windows",
+        "1",
+        "withholding_batch_verified",
+        "1"
+      ]
+    },
+    {
+      "corruption": "65/df875565e0b0c2d4859eb8cbb5b37bc850a21fb6b878dbf104639070457844",
+      "case": "late",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "first_verified": true,
+      "stderr": [
+        "verified_pages",
+        "1",
+        "verified_leaf_bytes",
+        "8078",
+        "batch_membership_strategy",
+        "1",
+        "batch_membership_comparisons",
+        "1",
+        "batch_membership_label_writes",
+        "1",
+        "withholding_seeds",
+        "1",
+        "withholding_seeds_present",
+        "1",
+        "withholding_union_visited",
+        "1",
+        "root_lookup_comparisons",
+        "1",
+        "root_membership_window_loads",
+        "1",
+        "root_membership_window_flushes",
+        "1",
+        "root_result_writes",
+        "1",
+        "root_verify_windows",
+        "1",
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL.",
+        "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+      ]
+    },
+    {
+      "corruption": "65/df875565e0b0c2d4859eb8cbb5b37bc850a21fb6b878dbf104639070457844",
+      "case": "late_limit",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "first_verified": true,
+      "stderr": [
+        "verified_pages",
+        "1",
+        "verified_leaf_bytes",
+        "8078",
+        "batch_membership_strategy",
+        "1",
+        "batch_membership_comparisons",
+        "1",
+        "batch_membership_label_writes",
+        "1",
+        "withholding_seeds",
+        "1",
+        "withholding_seeds_present",
+        "1",
+        "withholding_union_visited",
+        "1",
+        "root_lookup_comparisons",
+        "1",
+        "root_membership_window_loads",
+        "1",
+        "root_membership_window_flushes",
+        "1",
+        "root_result_writes",
+        "1",
+        "root_verify_windows",
+        "1",
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL.",
+        "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+      ]
+    },
+    {
+      "corruption": "65/df875565e0b0c2d4859eb8cbb5b37bc850a21fb6b878dbf104639070457844",
+      "case": "late_hidden",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "first_verified": true,
+      "stderr": [
+        "verified_pages",
+        "1",
+        "verified_leaf_bytes",
+        "8078",
+        "batch_membership_strategy",
+        "1",
+        "batch_membership_comparisons",
+        "1",
+        "batch_membership_label_writes",
+        "1",
+        "withholding_seeds",
+        "1",
+        "withholding_seeds_present",
+        "1",
+        "withholding_union_visited",
+        "1",
+        "root_lookup_comparisons",
+        "1",
+        "root_membership_window_loads",
+        "1",
+        "root_membership_window_flushes",
+        "1",
+        "root_result_writes",
+        "1",
+        "root_verify_windows",
+        "1",
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL.",
+        "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+      ]
+    },
+    {
+      "corruption": "65/df875565e0b0c2d4859eb8cbb5b37bc850a21fb6b878dbf104639070457844",
+      "case": "late_count",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "first_verified": true,
+      "stderr": [
+        "verified_pages",
+        "1",
+        "verified_leaf_bytes",
+        "8078",
+        "batch_membership_strategy",
+        "1",
+        "batch_membership_comparisons",
+        "1",
+        "batch_membership_label_writes",
+        "1",
+        "withholding_seeds",
+        "1",
+        "withholding_seeds_present",
+        "1",
+        "withholding_union_visited",
+        "1",
+        "root_lookup_comparisons",
+        "1",
+        "root_membership_window_loads",
+        "1",
+        "root_membership_window_flushes",
+        "1",
+        "root_result_writes",
+        "1",
+        "root_verify_windows",
+        "1",
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL.",
+        "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+      ]
+    },
+    {
+      "corruption": "65/df875565e0b0c2d4859eb8cbb5b37bc850a21fb6b878dbf104639070457844",
+      "case": "reverse",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "first_verified": false,
+      "stderr": [
+        "بايتات الكائن لا تطابق عنوان الورقة.",
+        "لم ينجح الاستعلام المبرهن؛ لا نتيجة SQL.",
+        "لم ينجح موضوع من الدفعة؛ لا نتيجة جزئية."
+      ]
+    },
+    {
+      "corruption": "65/df875565e0b0c2d4859eb8cbb5b37bc850a21fb6b878dbf104639070457844",
+      "case": "preexisting",
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "first_verified": false,
+      "stderr": [
+        "تعذر إنشاء مرحلة دفعة الحجب الحصرية."
+      ]
+    },
+    {
+      "corruption": "65/df875565e0b0c2d4859eb8cbb5b37bc850a21fb6b878dbf104639070457844",
+      "case": "restored",
+      "returncode": 0,
+      "stdout_bytes": 109,
+      "first_verified": false,
+      "stderr": [
+        "verified_pages",
+        "1",
+        "verified_leaf_bytes",
+        "8078",
+        "batch_membership_strategy",
+        "1",
+        "batch_membership_comparisons",
+        "1",
+        "batch_membership_label_writes",
+        "1",
+        "withholding_seeds",
+        "1",
+        "withholding_seeds_present",
+        "1",
+        "withholding_union_visited",
+        "1",
+        "root_lookup_comparisons",
+        "1",
+        "root_membership_window_loads",
+        "1",
+        "root_membership_window_flushes",
+        "1",
+        "root_result_writes",
+        "1",
+        "root_verify_windows",
+        "1",
+        "verified_pages",
+        "2",
+        "verified_leaf_bytes",
+        "12685",
+        "batch_membership_strategy",
+        "1",
+        "batch_membership_comparisons",
+        "6",
+        "batch_membership_label_writes",
+        "1",
+        "withholding_seeds",
+        "1",
+        "withholding_seeds_present",
+        "1",
+        "withholding_union_visited",
+        "52",
+        "root_lookup_comparisons",
+        "43",
+        "root_membership_window_loads",
+        "1",
+        "root_membership_window_flushes",
+        "1",
+        "root_result_writes",
+        "4",
+        "root_verify_windows",
+        "1",
+        "withholding_batch_verified",
+        "2"
+      ]
+    }
+  ],
+  "describe": [
+    {
+      "sql": "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ($1,'a''b',$2) AND generation=$3 AND seed IN ($4,$5)",
+      "signature": "ttiii",
+      "accepted": true
+    },
+    {
+      "sql": "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('a',$1) AND generation=$2 AND seed IN (7,$3) LIMIT $4",
+      "signature": "tiii",
+      "accepted": true
+    },
+    {
+      "sql": "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ($1,$1) AND generation=$2 AND seed IN ($3)",
+      "signature": "tii",
+      "accepted": true
+    },
+    {
+      "sql": "SELECT subject,original_state,projected_state,retained_support,retained_refute,retained_pending,affected_support,affected_refute,affected_pending,present_seeds,absent_seeds FROM proof_withholding_batch WHERE subject IN ($1) AND generation=$2 AND seed IN ($3)",
+      "signature": "tii",
+      "accepted": true
+    },
+    {
+      "sql": "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ($1,'a',$2) AND generation=$3 AND seed IN ($4,$5)",
+      "signature": "itiii",
+      "accepted": false
+    },
+    {
+      "sql": "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ($1) AND generation=$2 AND seed IN ($3)",
+      "signature": "tti",
+      "accepted": false
+    },
+    {
+      "sql": "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ($1) AND generation=$2 AND seed IN ($3)",
+      "signature": "tit",
+      "accepted": false
+    },
+    {
+      "sql": "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ($1,$3) AND generation=$4 AND seed IN ($5)",
+      "signature": "tttii",
+      "accepted": false
+    },
+    {
+      "sql": "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ('a','a') AND generation=$1 AND seed IN ($2)",
+      "signature": "ii",
+      "accepted": false
+    },
+    {
+      "sql": "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ($1) AND generation=$2 AND seed IN ($3) ORDER BY subject",
+      "signature": "tii",
+      "accepted": false
+    },
+    {
+      "sql": "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject = $1 AND generation=$2 AND seed IN ($3)",
+      "signature": "tii",
+      "accepted": false
+    },
+    {
+      "sql": "SELECT COUNT(*) FROM proof_withholding_batch WHERE subject IN ($1) AND generation=$2 AND seed = $3",
+      "signature": "tii",
+      "accepted": false
+    }
+  ],
+  "signed_qemu": {
+    "proof-root-windows-signed-dense": {
+      "guest_done": true,
+      "log_sha256": "c0f757ef960dc298c4fd16c4bfb767703164f0ee2ce56ffd346228068c8625e5",
+      "markers": [
+        "SIGNED_BATCH_FULL_PG_HTTP_PARITY",
+        "SIGNED_BATCH_DENSE_MEMBERSHIP_PARITY",
+        "SIGNED_BATCH_BOUND_TEMPLATE_PARITY",
+        "SIGNED_BATCH_SUBJECT_AND_SEED_TAMPER_REFUSED",
+        "SIGNED_BATCH_GLOBAL_ABSENCE_DENIED",
+        "BATCH_SECOND_ACTUAL_ENGINE_ENTERED",
+        "SIGNED_BATCH_INFLIGHT_REVOCATION_NO_PARTIAL",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-root-windows-regression": {
+      "guest_done": true,
+      "log_sha256": "9e43a76c44981a1070e5865bdf02b5bfe52edc506fdbd0723cf1b95cc593b7f8",
+      "markers": [
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "GUEST_DONE"
+      ]
+    },
+    "http-resp-root-windows-regression": {
+      "guest_done": true,
+      "log_sha256": "69f13abd2019128b1f24b4e8eaef19aa4a25ac82ccab7790a086d06ba41d9221",
+      "markers": [
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "SOCKET_AND_STAGES_CLEAN",
+        "GUEST_DONE"
+      ]
+    }
+  },
+  "alternating_lab_bench": [
+    {
+      "case": "actual_sparse_shared",
+      "fixture_head": "c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643",
+      "request_bytes": 333,
+      "response_bytes": 606,
+      "response_sha256": "b9289c722d2afbf46dfe7339653be44548204e5d3184fc870d930da36eb9cb2e",
+      "samples_ms": {
+        "sql-proof-batch-membership-final": [
+          409.40909,
+          372.727924,
+          403.727814,
+          620.875936,
+          596.248715,
+          635.755593,
+          477.19562
+        ],
+        "sql-proof-root-windows": [
+          359.383065,
+          361.378286,
+          413.509594,
+          409.371934,
+          394.664785,
+          412.3633,
+          494.617291
+        ]
+      },
+      "median_ms": {
+        "sql-proof-batch-membership-final": 477.19562,
+        "sql-proof-root-windows": 409.371934
+      },
+      "relative_change": -0.14212973287558672,
+      "root_windows": {
+        "root_lookup_comparisons": [
+          43,
+          1,
+          1,
+          0
+        ],
+        "root_membership_window_loads": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "root_membership_window_flushes": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "root_result_writes": [
+          3,
+          1,
+          1,
+          0
+        ],
+        "root_verify_windows": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "verified_leaf_bytes": [
+          12685,
+          8083,
+          8078,
+          5
+        ]
+      }
+    },
+    {
+      "case": "actual_5120_dense_count",
+      "fixture_head": "002043fa341a32c321a3111c6c95e85b4b1bbe6e5d5e526d03f3698cb0c7dd97",
+      "request_bytes": 24619,
+      "response_bytes": 109,
+      "response_sha256": "01db1cfc0013ebc9af1a2f26e8e44fc1b611336c2b382e6513e9e9e3c912ca70",
+      "samples_ms": {
+        "sql-proof-batch-membership-final": [
+          1146.775182,
+          793.33392,
+          940.669326,
+          1392.390178,
+          1372.462282
+        ],
+        "sql-proof-root-windows": [
+          1194.805609,
+          1010.910932,
+          763.497467,
+          1133.242195,
+          1151.257658
+        ]
+      },
+      "median_ms": {
+        "sql-proof-batch-membership-final": 1146.775182,
+        "sql-proof-root-windows": 1133.242195
+      },
+      "relative_change": -0.01180090676221146,
+      "root_windows": {
+        "root_lookup_comparisons": [
+          5056,
+          64,
+          0
+        ],
+        "root_membership_window_loads": [
+          2,
+          1,
+          0
+        ],
+        "root_membership_window_flushes": [
+          2,
+          1,
+          0
+        ],
+        "root_result_writes": [
+          2,
+          1,
+          0
+        ],
+        "root_verify_windows": [
+          2,
+          1,
+          0
+        ],
+        "verified_leaf_bytes": [
+          1520399,
+          19937,
+          8
+        ]
+      }
+    },
+    {
+      "case": "actual_5120_dense_projection",
+      "fixture_head": "002043fa341a32c321a3111c6c95e85b4b1bbe6e5d5e526d03f3698cb0c7dd97",
+      "request_bytes": 24776,
+      "response_bytes": 98433,
+      "response_sha256": "d7ef85aa3a53773703626bbf55e58c1a3f898995a69614de8770928b0d7f7a88",
+      "samples_ms": {
+        "sql-proof-batch-membership-final": [
+          1456.229028,
+          1345.625385,
+          1046.284524,
+          1004.576644,
+          1055.141015
+        ],
+        "sql-proof-root-windows": [
+          1231.826301,
+          1201.638231,
+          1071.182248,
+          1042.231926,
+          1393.371566
+        ]
+      },
+      "median_ms": {
+        "sql-proof-batch-membership-final": 1055.141015,
+        "sql-proof-root-windows": 1201.638231
+      },
+      "relative_change": 0.13884136235572275,
+      "root_windows": {
+        "root_lookup_comparisons": [
+          5056,
+          64,
+          0
+        ],
+        "root_membership_window_loads": [
+          2,
+          1,
+          0
+        ],
+        "root_membership_window_flushes": [
+          2,
+          1,
+          0
+        ],
+        "root_result_writes": [
+          2,
+          1,
+          0
+        ],
+        "root_verify_windows": [
+          2,
+          1,
+          0
+        ],
+        "verified_leaf_bytes": [
+          1520399,
+          19937,
+          8
+        ]
+      }
+    },
+    {
+      "case": "synthetic_65536_count",
+      "fixture_head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+      "request_bytes": 136,
+      "response_bytes": 109,
+      "response_sha256": "f443fd3458d364d7d4b1227509afdf5c7f1a1930aee0d33c4766dd2351e484b9",
+      "samples_ms": {
+        "sql-proof-batch-membership-final": [
+          5498.838161,
+          5717.578867,
+          5748.882073
+        ],
+        "sql-proof-root-windows": [
+          3924.362294,
+          4552.028118,
+          5223.855954
+        ]
+      },
+      "median_ms": {
+        "sql-proof-batch-membership-final": 5717.578867,
+        "sql-proof-root-windows": 4552.028118
+      },
+      "relative_change": -0.2038538997209428,
+      "root_windows": {
+        "root_lookup_comparisons": [
+          65536,
+          1,
+          1
+        ],
+        "root_membership_window_loads": [
+          16,
+          1,
+          1
+        ],
+        "root_membership_window_flushes": [
+          16,
+          1,
+          1
+        ],
+        "root_result_writes": [
+          17,
+          1,
+          1
+        ],
+        "root_verify_windows": [
+          16,
+          1,
+          1
+        ],
+        "verified_leaf_bytes": []
+      }
+    },
+    {
+      "case": "synthetic_65536_projection",
+      "fixture_head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+      "request_bytes": 49171,
+      "response_bytes": 529246,
+      "response_sha256": "2c932e99b5e88c63631fc9341cf629ba9d345e10d2d1f996d5b0bdd0520c3d61",
+      "samples_ms": {
+        "sql-proof-batch-membership-final": [
+          4985.265536,
+          5657.534191,
+          5206.612076
+        ],
+        "sql-proof-root-windows": [
+          3431.646279,
+          4891.873095,
+          4413.088681
+        ]
+      },
+      "median_ms": {
+        "sql-proof-batch-membership-final": 5206.612076,
+        "sql-proof-root-windows": 4413.088681
+      },
+      "relative_change": -0.15240685947350774,
+      "root_windows": {
+        "root_lookup_comparisons": [
+          65536,
+          1,
+          1
+        ],
+        "root_membership_window_loads": [
+          16,
+          1,
+          1
+        ],
+        "root_membership_window_flushes": [
+          16,
+          1,
+          1
+        ],
+        "root_result_writes": [
+          17,
+          1,
+          1
+        ],
+        "root_verify_windows": [
+          16,
+          1,
+          1
+        ],
+        "verified_leaf_bytes": []
+      }
+    },
+    {
+      "case": "synthetic_12289_sparse_mixed",
+      "fixture_head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+      "request_bytes": 287,
+      "response_bytes": 478,
+      "response_sha256": "01cc94bbdce59918a3357ddb0851956b6822e57225de4740977cb08bd69ffd7a",
+      "samples_ms": {
+        "sql-proof-batch-membership-final": [
+          656.816248,
+          586.228313,
+          550.360992
+        ],
+        "sql-proof-root-windows": [
+          627.048894,
+          531.137655,
+          551.37866
+        ]
+      },
+      "median_ms": {
+        "sql-proof-batch-membership-final": 586.228313,
+        "sql-proof-root-windows": 551.37866
+      },
+      "relative_change": -0.05944723621699244,
+      "root_windows": {
+        "root_lookup_comparisons": [
+          144,
+          1
+        ],
+        "root_membership_window_loads": [
+          7,
+          1
+        ],
+        "root_membership_window_flushes": [
+          7,
+          1
+        ],
+        "root_result_writes": [
+          6,
+          1
+        ],
+        "root_verify_windows": [
+          4,
+          1
+        ],
+        "verified_leaf_bytes": []
+      }
+    }
+  ],
+  "quieter_followup_alternating_bench": [
+    {
+      "case": "actual_sparse_shared",
+      "fixture_head": "c2488f66443435a6a27a0e13cfc806a2fbba3700625f3dfdd736c749bd250643",
+      "request_bytes": 333,
+      "response_bytes": 606,
+      "response_sha256": "b9289c722d2afbf46dfe7339653be44548204e5d3184fc870d930da36eb9cb2e",
+      "samples_ms": {
+        "sql-proof-batch-membership-final": [
+          193.077536,
+          188.056522,
+          196.106727,
+          199.845775,
+          187.425201
+        ],
+        "sql-proof-root-windows": [
+          202.164582,
+          295.090193,
+          199.833957,
+          211.259982,
+          175.150319
+        ]
+      },
+      "median_ms": {
+        "sql-proof-batch-membership-final": 193.077536,
+        "sql-proof-root-windows": 202.164582
+      },
+      "relative_wall_change": 0.04706423226780765,
+      "cpu_samples_ms": {
+        "sql-proof-batch-membership-final": [
+          190.49100000000004,
+          185.16200000000026,
+          195.34100000000012,
+          198.98799999999983,
+          184.96000000000026
+        ],
+        "sql-proof-root-windows": [
+          187.639,
+          293.99199999999973,
+          199.22199999999998,
+          203.00499999999988,
+          173.95800000000008
+        ]
+      },
+      "cpu_median_ms": {
+        "sql-proof-batch-membership-final": 190.49100000000004,
+        "sql-proof-root-windows": 199.22199999999998
+      },
+      "relative_cpu_change": 0.04583418639200776,
+      "root_windows": {
+        "root_lookup_comparisons": [
+          43,
+          1,
+          1,
+          0
+        ],
+        "root_membership_window_loads": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "root_membership_window_flushes": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "root_result_writes": [
+          3,
+          1,
+          1,
+          0
+        ],
+        "root_verify_windows": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "verified_leaf_bytes": [
+          12685,
+          8083,
+          8078,
+          5
+        ]
+      }
+    },
+    {
+      "case": "actual_5120_count",
+      "fixture_head": "002043fa341a32c321a3111c6c95e85b4b1bbe6e5d5e526d03f3698cb0c7dd97",
+      "request_bytes": 24619,
+      "response_bytes": 109,
+      "response_sha256": "01db1cfc0013ebc9af1a2f26e8e44fc1b611336c2b382e6513e9e9e3c912ca70",
+      "samples_ms": {
+        "sql-proof-batch-membership-final": [
+          496.043276,
+          497.705629,
+          483.063549,
+          486.435816,
+          494.284018,
+          492.075848,
+          536.057533
+        ],
+        "sql-proof-root-windows": [
+          492.206456,
+          463.497,
+          483.55379,
+          486.029159,
+          479.389531,
+          469.940922,
+          499.808142
+        ]
+      },
+      "median_ms": {
+        "sql-proof-batch-membership-final": 494.284018,
+        "sql-proof-root-windows": 483.55379
+      },
+      "relative_wall_change": -0.021708628256720264,
+      "cpu_samples_ms": {
+        "sql-proof-batch-membership-final": [
+          495.69900000000007,
+          496.83100000000013,
+          482.6860000000006,
+          486.0819999999994,
+          493.7439999999997,
+          488.1080000000002,
+          535.4819999999982
+        ],
+        "sql-proof-root-windows": [
+          491.28899999999976,
+          462.89699999999993,
+          472.4319999999989,
+          485.2520000000013,
+          470.27199999999993,
+          469.34200000000146,
+          494.7350000000006
+        ]
+      },
+      "cpu_median_ms": {
+        "sql-proof-batch-membership-final": 493.7439999999997,
+        "sql-proof-root-windows": 472.4319999999989
+      },
+      "relative_cpu_change": -0.04316406882919255,
+      "root_windows": {
+        "root_lookup_comparisons": [
+          5056,
+          64,
+          0
+        ],
+        "root_membership_window_loads": [
+          2,
+          1,
+          0
+        ],
+        "root_membership_window_flushes": [
+          2,
+          1,
+          0
+        ],
+        "root_result_writes": [
+          2,
+          1,
+          0
+        ],
+        "root_verify_windows": [
+          2,
+          1,
+          0
+        ],
+        "verified_leaf_bytes": [
+          1520399,
+          19937,
+          8
+        ]
+      }
+    },
+    {
+      "case": "actual_5120_projection",
+      "fixture_head": "002043fa341a32c321a3111c6c95e85b4b1bbe6e5d5e526d03f3698cb0c7dd97",
+      "request_bytes": 24776,
+      "response_bytes": 98433,
+      "response_sha256": "d7ef85aa3a53773703626bbf55e58c1a3f898995a69614de8770928b0d7f7a88",
+      "samples_ms": {
+        "sql-proof-batch-membership-final": [
+          485.188369,
+          503.968114,
+          494.337099,
+          498.922029,
+          499.799364,
+          495.149624,
+          560.857126
+        ],
+        "sql-proof-root-windows": [
+          531.629578,
+          469.155294,
+          475.65506,
+          533.211168,
+          494.480958,
+          536.962074,
+          519.878311
+        ]
+      },
+      "median_ms": {
+        "sql-proof-batch-membership-final": 498.922029,
+        "sql-proof-root-windows": 519.878311
+      },
+      "relative_wall_change": 0.04200312029116682,
+      "cpu_samples_ms": {
+        "sql-proof-batch-membership-final": [
+          484.5370000000039,
+          500.52599999999984,
+          492.996000000001,
+          498.71999999999935,
+          499.3160000000007,
+          493.76500000000306,
+          558.0370000000003
+        ],
+        "sql-proof-root-windows": [
+          530.6479999999974,
+          466.2600000000002,
+          473.22799999999916,
+          530.5960000000014,
+          493.3809999999994,
+          536.2189999999991,
+          516.7199999999975
+        ]
+      },
+      "cpu_median_ms": {
+        "sql-proof-batch-membership-final": 498.71999999999935,
+        "sql-proof-root-windows": 516.7199999999975
+      },
+      "relative_cpu_change": 0.0360923965351263,
+      "root_windows": {
+        "root_lookup_comparisons": [
+          5056,
+          64,
+          0
+        ],
+        "root_membership_window_loads": [
+          2,
+          1,
+          0
+        ],
+        "root_membership_window_flushes": [
+          2,
+          1,
+          0
+        ],
+        "root_result_writes": [
+          2,
+          1,
+          0
+        ],
+        "root_verify_windows": [
+          2,
+          1,
+          0
+        ],
+        "verified_leaf_bytes": [
+          1520399,
+          19937,
+          8
+        ]
+      }
+    },
+    {
+      "case": "synthetic_65536_count",
+      "fixture_head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+      "request_bytes": 136,
+      "response_bytes": 109,
+      "response_sha256": "f443fd3458d364d7d4b1227509afdf5c7f1a1930aee0d33c4766dd2351e484b9",
+      "samples_ms": {
+        "sql-proof-batch-membership-final": [
+          3796.546128,
+          3809.786148,
+          4054.428115
+        ],
+        "sql-proof-root-windows": [
+          3087.781264,
+          3189.366578,
+          3333.029637
+        ]
+      },
+      "median_ms": {
+        "sql-proof-batch-membership-final": 3809.786148,
+        "sql-proof-root-windows": 3189.366578
+      },
+      "relative_wall_change": -0.1628489227212131,
+      "cpu_samples_ms": {
+        "sql-proof-batch-membership-final": [
+          3786.8790000000045,
+          3797.120999999999,
+          4037.613999999994
+        ],
+        "sql-proof-root-windows": [
+          3076.832000000002,
+          3178.823999999997,
+          3313.0960000000123
+        ]
+      },
+      "cpu_median_ms": {
+        "sql-proof-batch-membership-final": 3797.120999999999,
+        "sql-proof-root-windows": 3178.823999999997
+      },
+      "relative_cpu_change": -0.16283310434405496,
+      "root_windows": {
+        "root_lookup_comparisons": [
+          65536,
+          1,
+          1
+        ],
+        "root_membership_window_loads": [
+          16,
+          1,
+          1
+        ],
+        "root_membership_window_flushes": [
+          16,
+          1,
+          1
+        ],
+        "root_result_writes": [
+          17,
+          1,
+          1
+        ],
+        "root_verify_windows": [
+          16,
+          1,
+          1
+        ],
+        "verified_leaf_bytes": []
+      }
+    },
+    {
+      "case": "synthetic_12289_sparse_mixed",
+      "fixture_head": "eb3d1b83f4a99707439681a101ddd765934f077b292bd9cdfe97020660e04aa0",
+      "request_bytes": 287,
+      "response_bytes": 478,
+      "response_sha256": "01cc94bbdce59918a3357ddb0851956b6822e57225de4740977cb08bd69ffd7a",
+      "samples_ms": {
+        "sql-proof-batch-membership-final": [
+          541.824409,
+          522.874657,
+          529.107631,
+          510.540102,
+          592.802572
+        ],
+        "sql-proof-root-windows": [
+          518.824603,
+          529.406917,
+          542.853944,
+          504.500513,
+          572.33159
+        ]
+      },
+      "median_ms": {
+        "sql-proof-batch-membership-final": 529.107631,
+        "sql-proof-root-windows": 529.406917
+      },
+      "relative_wall_change": 0.0005656429476066371,
+      "cpu_samples_ms": {
+        "sql-proof-batch-membership-final": [
+          538.6370000000024,
+          522.4950000000026,
+          528.7219999999943,
+          510.2059999999983,
+          592.3950000000041
+        ],
+        "sql-proof-root-windows": [
+          518.4800000000032,
+          528.8549999999959,
+          536.5910000000076,
+          504.14399999999296,
+          568.5809999999983
+        ]
+      },
+      "cpu_median_ms": {
+        "sql-proof-batch-membership-final": 528.7219999999943,
+        "sql-proof-root-windows": 528.8549999999959
+      },
+      "relative_cpu_change": 0.00025154996387821704,
+      "root_windows": {
+        "root_lookup_comparisons": [
+          144,
+          1
+        ],
+        "root_membership_window_loads": [
+          7,
+          1
+        ],
+        "root_membership_window_flushes": [
+          7,
+          1
+        ],
+        "root_result_writes": [
+          6,
+          1
+        ],
+        "root_verify_windows": [
+          4,
+          1
+        ],
+        "verified_leaf_bytes": []
+      }
+    }
+  ],
+  "instrumented_root_verification_and_projection": [
+    {
+      "case": "actual_5120_full",
+      "samples": {
+        "root-win-base-timed": [
+          {
+            "total_ms": 459.048071,
+            "root_verification_us": [
+              14374,
+              254,
+              28
+            ],
+            "root_projection_us": [
+              0,
+              0,
+              0,
+              4369,
+              0,
+              0,
+              0,
+              0,
+              0,
+              44,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "total_ms": 477.28712,
+            "root_verification_us": [
+              14685,
+              188,
+              34
+            ],
+            "root_projection_us": [
+              0,
+              0,
+              0,
+              4679,
+              0,
+              0,
+              1,
+              0,
+              1,
+              60,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "total_ms": 477.313316,
+            "root_verification_us": [
+              13131,
+              217,
+              44
+            ],
+            "root_projection_us": [
+              0,
+              0,
+              0,
+              3811,
+              0,
+              0,
+              0,
+              0,
+              0,
+              45,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "total_ms": 513.299534,
+            "root_verification_us": [
+              13722,
+              258,
+              20
+            ],
+            "root_projection_us": [
+              0,
+              0,
+              0,
+              3955,
+              0,
+              0,
+              1,
+              0,
+              0,
+              68,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "total_ms": 480.802332,
+            "root_verification_us": [
+              13673,
+              153,
+              21
+            ],
+            "root_projection_us": [
+              0,
+              0,
+              0,
+              3924,
+              0,
+              0,
+              0,
+              0,
+              0,
+              44,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "total_ms": 477.356599,
+            "root_verification_us": [
+              13845,
+              170,
+              18
+            ],
+            "root_projection_us": [
+              0,
+              0,
+              0,
+              3815,
+              0,
+              0,
+              0,
+              31,
+              0,
+              44,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "total_ms": 476.979127,
+            "root_verification_us": [
+              12955,
+              164,
+              23
+            ],
+            "root_projection_us": [
+              0,
+              0,
+              0,
+              3692,
+              0,
+              0,
+              0,
+              0,
+              0,
+              44,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "root-win-new-timed": [
+          {
+            "total_ms": 470.840727,
+            "root_verification_us": [
+              1698,
+              65,
+              24
+            ],
+            "root_projection_us": [
+              0,
+              0,
+              0,
+              351,
+              0,
+              0,
+              0,
+              0,
+              0,
+              9,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "total_ms": 495.380815,
+            "root_verification_us": [
+              1792,
+              61,
+              44
+            ],
+            "root_projection_us": [
+              0,
+              0,
+              0,
+              309,
+              0,
+              0,
+              0,
+              0,
+              0,
+              7,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "total_ms": 476.786186,
+            "root_verification_us": [
+              1556,
+              73,
+              20
+            ],
+            "root_projection_us": [
+              0,
+              0,
+              0,
+              250,
+              0,
+              0,
+              0,
+              0,
+              0,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "total_ms": 477.252899,
+            "root_verification_us": [
+              1611,
+              74,
+              23
+            ],
+            "root_projection_us": [
+              0,
+              0,
+              0,
+              305,
+              0,
+              0,
+              0,
+              0,
+              0,
+              7,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "total_ms": 447.817073,
+            "root_verification_us": [
+              1768,
+              51,
+              23
+            ],
+            "root_projection_us": [
+              0,
+              0,
+              0,
+              257,
+              0,
+              0,
+              0,
+              0,
+              0,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "total_ms": 446.926236,
+            "root_verification_us": [
+              1438,
+              48,
+              70
+            ],
+            "root_projection_us": [
+              0,
+              0,
+              0,
+              310,
+              0,
+              0,
+              0,
+              0,
+              0,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "total_ms": 447.878358,
+            "root_verification_us": [
+              1169,
+              55,
+              25
+            ],
+            "root_projection_us": [
+              0,
+              0,
+              0,
+              237,
+              0,
+              0,
+              0,
+              0,
+              0,
+              7,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "response_sha256": "d7ef85aa3a53773703626bbf55e58c1a3f898995a69614de8770928b0d7f7a88",
+      "response_bytes": 98433,
+      "root-win-base-timed": {
+        "verification_us": 14000,
+        "projection_us": 3968,
+        "total_ms": 477.313316
+      },
+      "root-win-new-timed": {
+        "verification_us": 1708,
+        "projection_us": 312,
+        "total_ms": 470.840727
+      }
+    },
+    {
+      "case": "synthetic_65536_full",
+      "samples": {
+        "root-win-base-timed": [
+          {
+            "total_ms": 3954.561297,
+            "root_verification_us": [
+              805491,
+              42,
+              70
+            ],
+            "root_projection_us": [
+              51760,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "total_ms": 4114.329814,
+            "root_verification_us": [
+              755066,
+              29,
+              33
+            ],
+            "root_projection_us": [
+              51470,
+              0,
+              1,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "total_ms": 3880.291659,
+            "root_verification_us": [
+              746889,
+              70,
+              49
+            ],
+            "root_projection_us": [
+              48789,
+              0,
+              0,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "root-win-new-timed": [
+          {
+            "total_ms": 3126.17668,
+            "root_verification_us": [
+              21139,
+              45,
+              106
+            ],
+            "root_projection_us": [
+              4279,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              15,
+              0,
+              0,
+              0,
+              0,
+              0,
+              19,
+              0,
+              0
+            ]
+          },
+          {
+            "total_ms": 3034.29427,
+            "root_verification_us": [
+              18201,
+              56,
+              38
+            ],
+            "root_projection_us": [
+              4767,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              7,
+              1,
+              0,
+              0,
+              0,
+              0,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "total_ms": 3170.871751,
+            "root_verification_us": [
+              24521,
+              39,
+              98
+            ],
+            "root_projection_us": [
+              4783,
+              1,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              10,
+              0,
+              0,
+              0,
+              0,
+              0,
+              4,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "response_sha256": "d6358629b3e83285672d08b5c5efe416235b7bc884158008a924abdaea654410",
+      "response_bytes": 382612,
+      "root-win-base-timed": {
+        "verification_us": 755128,
+        "projection_us": 51479,
+        "total_ms": 3954.561297
+      },
+      "root-win-new-timed": {
+        "verification_us": 21290,
+        "projection_us": 4782,
+        "total_ms": 3126.17668
+      }
+    }
+  ],
+  "native_packer_boundary": {
+    "packer_sha256": "33107ad29304bb091ce5a1e304ad5300cdc34a61898655edb9494276d7f2a6f4",
+    "actual_code_bytes": 261682,
+    "attempts": [
+      {
+        "code_bytes": 262143,
+        "returncode": 0,
+        "output_bytes": 266239,
+        "diagnostic": ""
+      },
+      {
+        "code_bytes": 262144,
+        "returncode": 0,
+        "output_bytes": 266240,
+        "diagnostic": ""
+      },
+      {
+        "code_bytes": 262145,
+        "returncode": 1,
+        "output_bytes": 0,
+        "diagnostic": "طول شفرة النواة غير صالح.\n"
+      }
+    ],
+    "note": "dummy NOP byte arrays packed only, never executed; established build tool only, not engine data capacity"
+  },
+  "methodology": [
+    "full-query first benchmark ran during other qualification work; quieter followup began after stage bench, all earlier regressions complete",
+    "instrumented timing isolates root verification including initial supersession map, category classification, root list membership, channel sealing, and root serialization of six lists; identical clock calls in temporary binaries; new timed build omits only five root metric stderr emissions to remain below native packer size limit; new production binary retains them",
+    "old binary comparison counts reconstructed from sorted actual vertex/root lists; new measured diagnostics",
+    "root arrays and memberships are sealed/verified before release; no sharing of labels or content across different subjects",
+    "quieter full actual count improved modestly, full projection and small workload slightly regressed; synthetic large count and isolated root verification improve; no universal speedup claim",
+    "packer boundary dummy NOP hex tested without execution; 262144-byte code ceiling is build-tool limit, not data capacity; actual engine has 462 bytes headroom"
+  ]
+}
