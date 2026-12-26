@@ -1,0 +1,79 @@
+{
+  "scope": "Local unsigned PostgreSQL session metadata, not data or proof, no signed bypass or general catalog.",
+  "base_commit": "1e854ea2b6f445cc21467c638cc23df287878220",
+  "server": {
+    "source_sha256": "b8ab57243e02c4849f8a399d7e35a75e0e34cceeb7327235cb063d61bfd2ca1a",
+    "elf_sha256": "56853f9122568a97d42c32a948858882faae976d517dfcd354765ec9861677d6"
+  },
+  "native_client": {
+    "source_sha256": "995ad408a1112b374e56e59d43bef98aac555195847125a512df14eb5df403c3",
+    "elf_sha256": "08c0bad9012f6a42e30df52daf4fa54295cdf639cd6b71c8b2d2dda7eb0d37b4"
+  },
+  "guests": {
+    "pg-session-info-real-drivers": {
+      "sha256": "c564f72a68664d6ee9840072605faea5a5575b780fe59836f05b8b6eec463c5a",
+      "markers": [
+        "NATIVE_SESSION_INFO_PASS",
+        "REAL_PSQL_SESSION_METADATA_PASS",
+        "LIBPQ_READONLY_TARGET_PASS",
+        "LIBPQ_READWRITE_TARGET_REFUSED",
+        "REAL_PGX_READONLY_TARGET_PASS",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-session-info-signed-regression": {
+      "sha256": "468fde7a54ab22016e5413c96881756bf67ddf85cfacb32cf9559c4ae72c85c8",
+      "markers": [
+        "SIGNED_METADATA_NO_BYPASS",
+        "REAL_SIGNED_DECIMAL_PASS",
+        "SIGNED_TYPED_NATIVE_BINARY_PARITY",
+        "SIGNED_TYPED_INFLIGHT_REVOCATION_NO_RESUME",
+        "SIGNED_TYPED_RECOVERY_PARITY",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE"
+      ]
+    },
+    "pg-session-info-unsigned-regression": {
+      "sha256": "3fc2eef4a4f9b640de4c669a707ea234b895cf3b86cae120a910e8af8cfe48b9",
+      "markers": [
+        "NATIVE_TYPED_PASS",
+        "LEGACY_EXTENDED_TX_PASS",
+        "REAL_PSQL_TX_PASS",
+        "EXISTING_NATIVE_WIRE_PASS",
+        "PINNED_HEAD_UNCHANGED",
+        "GUEST_DONE",
+        "REAL_PGBENCH_READONLY_TX_PASS=simple",
+        "REAL_PGBENCH_READONLY_TX_PASS=extended",
+        "REAL_PGBENCH_READONLY_TX_PASS=prepared"
+      ]
+    }
+  },
+  "pgbench": {
+    "simple": {
+      "transactions": 5,
+      "failed": 0,
+      "mean_latency_ms": 702.099,
+      "tps_without_connection": 1.424301
+    },
+    "extended": {
+      "transactions": 5,
+      "failed": 0,
+      "mean_latency_ms": 715.475,
+      "tps_without_connection": 1.397673
+    },
+    "prepared": {
+      "transactions": 5,
+      "failed": 0,
+      "mean_latency_ms": 719.851,
+      "tps_without_connection": 1.389177
+    }
+  },
+  "libpq": {
+    "read_only_target": "accepted and count 22",
+    "read_write_target": "refused as session is read-only"
+  },
+  "pgx": {
+    "read_only_target": "accepted and SHOW transaction_read_only on"
+  }
+}
