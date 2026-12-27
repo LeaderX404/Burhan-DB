@@ -1,0 +1,58 @@
+{
+  "base_commit": "60ab5fdb2396bfb6d02958bc47d86e790de3ebe1",
+  "source_sha256": {
+    "عقدة_عضوية_مبرهنة_أصلي.برهان": "ab0e2584d0e4096028ddd2a4a33bd08defbcdc025856e0b83062b4b6278b131c",
+    "tests/اختبار_منطق_عضوية_مبرهن.برهان": "fef041d8670d5d993f7db01844eb25d05c8779e1c96b727d2184e40a35563899",
+    "tests/إلزام-كتابة-WAL8-موقع.برهان": "17bd73c1aba3591d21577721b9d82c33666a23a6fb50b19393a7747e27b67920"
+  },
+  "binary_sha256": {
+    "required-proposal-node-v2": "adad8bb8e5240df666b79f15eeadabccf9f71cc89a7ed475d6797aabc2b651cd",
+    "required-proposal-logic": "a1124f93ca562d45fc6c6258f577d4fe77e16606fd85d530bca42501c58c6cae",
+    "required-proposal-native-test": "16f5f104046d0bdc06fc382f1f2937363f6719ff0577e27253f21e6995f38de9",
+    "write-admission-read": "fb915935f4744dc14d1bb13b156fac9fb5f870d17047c092e622739a67172031",
+    "checkpoint": "784c9a6b71d3d5d62dd59054dafeea31cbe765b120419433591ed307b8f642d8"
+  },
+  "native_integration": {
+    "nodes_prepared": [
+      11,
+      23,
+      37
+    ],
+    "quorum": [
+      11,
+      23
+    ],
+    "same_physical_host": true,
+    "refused": 18,
+    "config_field_substitutions_refused": 10,
+    "unsigned_rejected": true,
+    "removed_marker_rejected": true,
+    "changed_marker_rejected": true,
+    "head_and_state_unchanged_on_refusal": true,
+    "stdout_zero_on_refusal": true,
+    "revocation_and_rollback_rejected": true,
+    "fresh_committed": true,
+    "head_before_quorum": "dca08547715e9cc4bb85582934c589067a1bc4f15d63cec8aab0fe7c9f876038",
+    "head_after_quorum": "159c48f06c26ba8922751dba742852df529c0d4c42d183e08d6c83de4c27e0f3",
+    "final_generation": 196,
+    "final_events": 3846,
+    "commit_before": 1,
+    "commit_after": 2,
+    "receipt_bytes": 262,
+    "receipt_sha256": "05b68d86af8ba590857c7c29b596c9b2038b1a0c503cdce65114d07910d1d28a"
+  },
+  "additional_qualification": {
+    "old_binary_with_removed_marker_refused": true,
+    "malformed_marker_refusals": 3,
+    "recovered_after_restore": true,
+    "read_configuration_matrix": [
+      "marked-read",
+      "marked-sealed",
+      "old-read",
+      "old-sealed"
+    ],
+    "all_full_trust_equal": true,
+    "optional_signed_previous_integration_passed": true,
+    "existing_legacy_receipts_matched": true
+  }
+}
