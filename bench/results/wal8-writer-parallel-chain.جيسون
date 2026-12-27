@@ -1,0 +1,143 @@
+{
+  "scope": "local paired writer, shared lab host, four sequential 64-observation transactions, parallel then serial, no cache flush",
+  "original_head": "e4e33b63a990211f2a9e4f3f0115f28a71e98067c10d030ac9e3b74c434df28d",
+  "parallel": {
+    "transactions": [
+      {
+        "transaction": 0,
+        "generation_before": 16384,
+        "observations": 64,
+        "prepare_us": 3011528,
+        "durable_apply_us": 4452509,
+        "head": "44c3780fe0e13320ec49cb9caa8f3dbf60be7f7d44a4f969ca3141d592b5ddda"
+      },
+      {
+        "transaction": 1,
+        "generation_before": 16385,
+        "observations": 64,
+        "prepare_us": 4072395,
+        "durable_apply_us": 2821962,
+        "head": "9abe2e7bb5d67f60d67b2a42d9026b30c8e983aac9b36999a24db7cbba887355"
+      },
+      {
+        "transaction": 2,
+        "generation_before": 16386,
+        "observations": 64,
+        "prepare_us": 3140523,
+        "durable_apply_us": 3323421,
+        "head": "9a7dfce39c7fbc90b755ee24a19e4e809ab7e379651cf421b3f4ce71ad4c6bf3"
+      },
+      {
+        "transaction": 3,
+        "generation_before": 16387,
+        "observations": 64,
+        "prepare_us": 5905438,
+        "durable_apply_us": 5549163,
+        "head": "8063515690ec807fbb101d4a65a8eb1ac0e3cbc73bbd3423d811dacbd45b16ca"
+      }
+    ],
+    "health": {
+      "status": "verified",
+      "scope": "pinned-wal8",
+      "head": "8063515690ec807fbb101d4a65a8eb1ac0e3cbc73bbd3423d811dacbd45b16ca",
+      "segments": 260,
+      "generation": 16388,
+      "events": 1048832,
+      "verified_segment_bytes": 84636374,
+      "verified_object_reads": 40812,
+      "verified_object_read_bytes": 160623868,
+      "authenticated_space_leaves": [
+        3940,
+        4096,
+        16388,
+        16388,
+        0,
+        0
+      ]
+    }
+  },
+  "serial": {
+    "transactions": [
+      {
+        "transaction": 0,
+        "generation_before": 16384,
+        "observations": 64,
+        "prepare_us": 5838102,
+        "durable_apply_us": 5355896,
+        "head": "44c3780fe0e13320ec49cb9caa8f3dbf60be7f7d44a4f969ca3141d592b5ddda"
+      },
+      {
+        "transaction": 1,
+        "generation_before": 16385,
+        "observations": 64,
+        "prepare_us": 6060643,
+        "durable_apply_us": 5307261,
+        "head": "9abe2e7bb5d67f60d67b2a42d9026b30c8e983aac9b36999a24db7cbba887355"
+      },
+      {
+        "transaction": 2,
+        "generation_before": 16386,
+        "observations": 64,
+        "prepare_us": 5855754,
+        "durable_apply_us": 6353760,
+        "head": "9a7dfce39c7fbc90b755ee24a19e4e809ab7e379651cf421b3f4ce71ad4c6bf3"
+      },
+      {
+        "transaction": 3,
+        "generation_before": 16387,
+        "observations": 64,
+        "prepare_us": 5886860,
+        "durable_apply_us": 5518918,
+        "head": "8063515690ec807fbb101d4a65a8eb1ac0e3cbc73bbd3423d811dacbd45b16ca"
+      }
+    ],
+    "health": {
+      "status": "verified",
+      "scope": "pinned-wal8",
+      "head": "8063515690ec807fbb101d4a65a8eb1ac0e3cbc73bbd3423d811dacbd45b16ca",
+      "segments": 260,
+      "generation": 16388,
+      "events": 1048832,
+      "verified_segment_bytes": 84636374,
+      "verified_object_reads": 40812,
+      "verified_object_read_bytes": 160623868,
+      "authenticated_space_leaves": [
+        3940,
+        4096,
+        16388,
+        16388,
+        0,
+        0
+      ]
+    }
+  },
+  "negative_gates": [
+    {
+      "case": "same_adler_different_sha_segment_0",
+      "exit": 1,
+      "success_output_bytes": 0,
+      "stage_created": false,
+      "head_changed": false
+    },
+    {
+      "case": "absent_segment_253",
+      "exit": 1,
+      "success_output_bytes": 0,
+      "stage_created": false,
+      "head_changed": false
+    },
+    {
+      "case": "truncated_segment_253",
+      "exit": 1,
+      "success_output_bytes": 0,
+      "stage_created": false,
+      "head_changed": false
+    }
+  ],
+  "body_compatibility": {
+    "byte_equal": true,
+    "external_expected_hash_verified": true,
+    "body_sha256": "8ffe13874193b2a369b521b47f25b641475d0769ab7c584f804564cd02c8cb75",
+    "result_head": "44c3780fe0e13320ec49cb9caa8f3dbf60be7f7d44a4f969ca3141d592b5ddda"
+  }
+}
