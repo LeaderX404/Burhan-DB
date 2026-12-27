@@ -1,0 +1,62 @@
+{
+  "base_commit": "cc0f3d30ca71683316e399967b9a90766e8fc498",
+  "source_sha256": {
+    "عقدة_عضوية_مبرهنة_أصلي.برهان": "4c6b7e3658cbb8356893633593f6425f2eadbe6950c1c4bfcf97b5a30f8baec8",
+    "tests/بوابة-اقتراح-تبديل-سياسة.برهان": "42b8ade07b3fbab21790cf6f4951ac6cce4a5ab80414e82514785f8632b0bdfb",
+    "tests/اقتراح-كتابة-WAL8-موقع.برهان": "3047f911cf7838add3e4ef774722c7c2046a3ad1f84656930785951638024dd3"
+  },
+  "binary_sha256": {
+    "signed-proposal-node-v2": "3a705ef3e96ded1d6c08e03bf83783fb8c514e6a9b57f63de6f7026f8a5421bb",
+    "signed-proposal-logic": "7ba6fb9f3cfa1d1d779552735b77acd912fea3208d7214122c3b50eb682f774b",
+    "signed-proposal-proof": "20dd55523d065184aadd38a55c431dcdd057810447d8190e659232eff5d34664",
+    "signed-proposal-txlogic": "22f97dc339030d41a2b2f12ad6da5ec855c54db8704b787821f93c6bb8abd679",
+    "signed-proposal-extractor": "184e21e83e602a34987aeb1fb29120cc4376f693d0e6992136ddd9d9c42b5b42",
+    "signed-proposal-swap-gate-v2": "8fc2fdd9c98826170be294062eaa2fb7dd13d4f17be2c5726cf30c433910075a",
+    "signed-proposal-native-test-v3": "d19079c9d3af40a7d2b5771c34274249e3103561819281d3961232b6ed0fdbe0",
+    "write-admission-read": "fb915935f4744dc14d1bb13b156fac9fb5f870d17047c092e622739a67172031",
+    "checkpoint": "784c9a6b71d3d5d62dd59054dafeea31cbe765b120419433591ed307b8f642d8"
+  },
+  "fixture": {
+    "nodes_prepared": [
+      11,
+      23,
+      37
+    ],
+    "nodes_quorum": [
+      11,
+      23
+    ],
+    "same_physical_host": true,
+    "initial_events": 3845,
+    "initial_generation": 195,
+    "initial_head": "dca08547715e9cc4bb85582934c589067a1bc4f15d63cec8aab0fe7c9f876038",
+    "body": "cb0b11aad3beca02c41bcc8159de73f9bbc8fcc61864ab96d866e6bb4f03b3f7",
+    "candidate_head": "159c48f06c26ba8922751dba742852df529c0d4c42d183e08d6c83de4c27e0f3",
+    "final_generation": 196,
+    "final_events": 3846
+  },
+  "native_integration": {
+    "refused": 6,
+    "raft_state_unchanged_on_refusal": true,
+    "head_unchanged_on_refusal": true,
+    "zero_stdout_on_refusal": true,
+    "second_gate_revoked": true,
+    "rollback_refused": true,
+    "request_path_swap": true,
+    "same_sealed_bytes": true,
+    "proposal_index": 2,
+    "commit_before_quorum": 1,
+    "head_before_quorum_unchanged": true,
+    "receipt_before_quorum": "UNCONFIRMED",
+    "commit_after_quorum": 2,
+    "matching_head_and_receipt": true,
+    "receipt_bytes": 262,
+    "receipt_sha256": "05b68d86af8ba590857c7c29b596c9b2038b1a0c503cdce65114d07910d1d28a"
+  },
+  "independent_harness": {
+    "wrong_root_after_commit_refused": true,
+    "direct_revoked_capability_refused": true,
+    "late_revocation_anchor_epoch": 8,
+    "fresh_proposal_recovered": true
+  }
+}
