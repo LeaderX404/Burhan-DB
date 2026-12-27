@@ -1,0 +1,61 @@
+{
+  "format": "BURHAN-DB-AUTHOR-ATTRIBUTION-QUALIFICATION/1",
+  "date_utc": "2026-12-27",
+  "scope": "local synthetic WAL8 written by preview8; not production or writer-enforced source identity",
+  "seed_sha256": "16d627c60867ff7ec81e03c5dedc99fb6000cf25a22d0ee1bfc8cb3b3978dcae",
+  "preview8_manifest_sha256": "d706c945204374d84dc24a153cf5728d33c0df5db9500f3d5636b9d8adc25f50",
+  "logic_sha256": "0fe86d664177c964eaf93d9cafb9df4fc6392405e4403ccfc35c1ffe23091824",
+  "operator_sha256": "c51a40d48818a80d3ed428a6ffe90d06584d29f02e1ccb4b80ca4eee36042813",
+  "both_rebuild_byte_identical": true,
+  "full_fixture": {
+    "head": "1875715be586ff8149a69e4eec44bbdf6e93abcefc88e3777bd73a44e6229f75",
+    "generation": 1,
+    "events": 4,
+    "proof_nodes": 3,
+    "source_signatures": 2,
+    "outcomes": [
+      "support with both signatures, original contradiction unchanged",
+      "held with one or no signature",
+      "repeat exact result and unchanged head"
+    ],
+    "final_operator_output_byte_identical": true
+  },
+  "next_head": {
+    "head": "7d90654cfe882022dd35cd2a76856d7a10bb4855264048fec2ef93ad3b4d779b",
+    "generation": 2,
+    "events": 6,
+    "outcomes": [
+      "old head rejected",
+      "old signature rejected",
+      "unattested spoofed label and unpinned source held",
+      "all pinned sources signed but unpinned source still held"
+    ]
+  },
+  "derived_fixture": {
+    "head": "e534e97233a9be11e760e2276b1334b9159a6348fce1149638d9b8106644b733",
+    "generation": 1,
+    "events": 5,
+    "source_signatures": 5,
+    "weakest_propagated_rank": 100,
+    "outcome": "refute at rank 500 despite stronger derived and revised sources",
+    "missing_weak_source_signature": "held"
+  },
+  "mixed_existing_wal8": {
+    "head": "159c48f06c26ba8922751dba742852df529c0d4c42d183e08d6c83de4c27e0f3",
+    "accepted_generation": 13,
+    "accepted_nodes": 242,
+    "statement_bytes": 71253,
+    "prepare_seconds": 0.92,
+    "verify_seconds": 1.418,
+    "verified_pages": 4,
+    "verified_leaf_bytes": 635732,
+    "rejected_generation": 195,
+    "rejected_nodes": 3845,
+    "rejection_seconds": 11.368,
+    "rejection": "seed step limit, no stdout"
+  },
+  "actual_refusal_count": 20,
+  "valid_signatures_on_wrong_transcripts_rejected": 6,
+  "logic_refusal_count": 4,
+  "all_refusals_no_stdout": true
+}
