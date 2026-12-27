@@ -1,0 +1,46 @@
+{
+  "base_commit": "445720120bb602978fc7221dda7cb6339d452577",
+  "domain": "BURHAN-WAL8-WRITE-PROPOSAL/1",
+  "scope": "admission only; no WAL mutation, no quorum receipt",
+  "source_sha256": {
+    "استعلام_SQL_أصلي.برهان": "8b12542cd31837c2f0f7680167818f2fada6ddcb81b791e53ff98e932239aa20",
+    "tests/قبول-كتابة-WAL8-موقع.برهان": "f40340708489d76581fb3fa93c9471bcc9945360fa60d87f65baccdcf5106575"
+  },
+  "binary_sha256": {
+    "write-admission-read": "fb915935f4744dc14d1bb13b156fac9fb5f870d17047c092e622739a67172031",
+    "write-admission-search": "2f6a2393ea3c485855b6b4252a9c518bb28b0ac9440bdf38999a0a5b8f509b96",
+    "write-admission-router": "15cf8bae2bf7115299471b3c000b5aec550d2355647901a5747419dccccd17a5",
+    "write-admission-test-v3": "40b7d6559961d328ca3a721947c398ede397e352f36f5c6f05ec197cc79b3e86",
+    "checkpoint": "784c9a6b71d3d5d62dd59054dafeea31cbe765b120419433591ed307b8f642d8"
+  },
+  "binary_bytes": {
+    "write-admission-read": 246935,
+    "write-admission-search": 198980,
+    "write-admission-router": 114768,
+    "write-admission-test-v3": 14397,
+    "checkpoint": 20147
+  },
+  "test_profiles": [
+    "read",
+    "search",
+    "router"
+  ],
+  "accepted_per_profile": 3,
+  "refused_per_profile": 13,
+  "total_accepted": 9,
+  "total_refused": 39,
+  "stdout_bytes_each": 0,
+  "durable_revocation": {
+    "initial_epoch": 7,
+    "new_epoch": 8,
+    "rollback_refused": true,
+    "same_epoch_conflict_refused": true,
+    "fresh_admission_accepted": true
+  },
+  "regression": {
+    "head": "dca08547715e9cc4bb85582934c589067a1bc4f15d63cec8aab0fe7c9f876038",
+    "read_sha256": "f52e560d0ae7cd5431f908477b70a4e811face116592972fdfb3630abc8cd608",
+    "search_sha256": "2eb17c848f14d6df3ff9a0f62f6b0282fe44469f530a848134d28c64ea8c63f7",
+    "matching_base": true
+  }
+}
