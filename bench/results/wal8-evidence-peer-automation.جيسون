@@ -1,0 +1,34 @@
+{
+  "phase": "P5",
+  "scope": "durable local evidence selection and automatic v2 signed SSH peer round",
+  "native_test": {
+    "missing_pointer_refused": true,
+    "corrupt_pointer_refused": true,
+    "raft_and_head_unchanged_on_rejection": true,
+    "exact_manual_and_automatic_manifest_bytes": 1579,
+    "empty_heartbeat_uses_no_evidence": true,
+    "prior_signed_wire_refusals": 12,
+    "prior_wire_quorum_receipts_match": true
+  },
+  "ssh_lab": {
+    "physical_hosts": 1,
+    "isolated_qemu_guests": 1,
+    "loopback_only_forwarding": true,
+    "pinned_ssh_host_key": true,
+    "distinct_membership_and_transport_keys": true,
+    "forced_v2_receive_command": true,
+    "bad_evidence_reference_denied_before_network": true,
+    "automatic_signed_append_and_commit_heartbeat": true,
+    "matching_leader_and_guest_receipts": true,
+    "guest_stopped_after_test": true,
+    "initial_setup_attempts_failed": true
+  },
+  "evidence_bytes": 1030,
+  "evidence_sha256": "9eb284d5df6e9ab081639bae7628d2f2fe3247366924fdde0208fe44f9958d4a",
+  "applied_head_sha256": "159c48f06c26ba8922751dba742852df529c0d4c42d183e08d6c83de4c27e0f3",
+  "receipt_bytes": 262,
+  "receipt_sha256": "05b68d86af8ba590857c7c29b596c9b2038b1a0c503cdce65114d07910d1d28a",
+  "supervised_cycle_integration": false,
+  "historical_commit_certificate": false,
+  "production_qualification": false
+}
