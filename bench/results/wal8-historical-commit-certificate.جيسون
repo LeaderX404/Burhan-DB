@@ -1,0 +1,32 @@
+{
+  "phase": "P5",
+  "scope": "local applied commit statements and independent quorum signature verification",
+  "environment": "three private local node stores, authentic independent Ed25519 member keys",
+  "actual_applied_statement": {
+    "position": 2,
+    "term": 1,
+    "phase": 0,
+    "matching_nodes": [11, 23],
+    "uncommitted_node_refused": 37,
+    "bytes": 1027,
+    "sha256": "c815616f21064f3b361c7fde7c077a5e1a83f3aca949dfb671dda2d3c372a397",
+    "quorum_signatures_verified": 2,
+    "signature_11_sha256": "f20b80da646b38ee014ab4a9988079e9bd150947a463c10e3c553b4c223d0bc6",
+    "signature_23_sha256": "cd6255d6fa7a3c68cb1a8d78ebc5fae365422d7c6ba88f8c24caeedd43a6ee52"
+  },
+  "native_stamp_refusals": 6,
+  "native_certificate_refusals": 18,
+  "raft_state_and_head_unchanged_by_stamp": true,
+  "synthetic_joint_threshold": {
+    "common_majority_accepted": true,
+    "distinct_old_new_majorities_accepted": true,
+    "old_only_rejected": true,
+    "new_only_rejected": true,
+    "final_majority_accepted": true,
+    "retired_member_rejected": true
+  },
+  "catchup_integration": false,
+  "historical_capability_validity_claim": false,
+  "mandatory_v2_membership_policy": false,
+  "production_qualification": false
+}
