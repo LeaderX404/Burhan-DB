@@ -52,7 +52,7 @@
 نجح اختبار برهان أصلي مستقل: ثلاثة تقارير مقبولة، تطابق تاريخي حرفي بين اللقطة القديمة والحديثة، وتسع حالات رفض بلا خرج: حكم مبدل، جذور محذوفة، مصدر مبدل، نسخة مبدلة، تقرير صحيح لنسخة أخرى، موضوع مختلف، دفتر مختلف، رقم نسخة غير قياسي، ولقطة ناقصة. أُعيد إنتاج تقرير المثال كاملًا مرتين، وطابق الخرج بايتًا ببايت.
 
 ```text
-/absolute/path/to/seed1 اختبار_تقرير_قرار.برهان -o /tmp/bdb-audit-fixtures
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-audit-fixtures-build بناء-اختبار tests/اختبار_تقرير_قرار.برهان /tmp/bdb-audit-fixtures
 /tmp/bdb-test-core < tests/تدقيق-قرار.برهان > /tmp/bdb-audit-test.hex
 /tmp/bdb-test-packer /tmp/bdb-audit-test.hex /tmp/bdb-audit-test
 /tmp/bdb-audit-test /tmp/bdb-decision-evidence /tmp/bdb-audit /tmp/bdb-audit-fixtures /tmp/bdb-audit-lab-new

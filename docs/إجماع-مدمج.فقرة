@@ -35,7 +35,7 @@ mkdir -m 700 /tmp/bdb-raft-a /tmp/bdb-raft-b /tmp/bdb-raft-c
 ## التحقق وحدود التشغيل
 
 ```text
-/absolute/path/to/seed1 اختبار_إجماع.برهان -o /tmp/bdb-raft-model-test
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-raft-model-test-build بناء-اختبار tests/اختبار_إجماع.برهان /tmp/bdb-raft-model-test
 /tmp/bdb-raft-model-test
 /tmp/bdb-test-core < tests/إجماع-متين.برهان > /tmp/bdb-raft-native-test.hex
 /tmp/bdb-test-packer /tmp/bdb-raft-native-test.hex /tmp/bdb-raft-native-test
