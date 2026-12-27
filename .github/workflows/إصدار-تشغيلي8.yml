@@ -323,7 +323,7 @@ jobs:
           cp "$a/extracted/burhan-db/manifest.sha256" "$a/burhan-db-0.1.0-preview.8-manifest.sha256"
           cp "$a/extracted/burhan-db/إصدار.جيسون" "$a/burhan-db-0.1.0-preview.8-metadata.json"
           (cd "$a" && sha256sum "$archive" burhan-db-0.1.0-preview.8-manifest.sha256 burhan-db-0.1.0-preview.8-metadata.json > SHA256SUMS)
-      - name: Publish the tested GitHub prerelease without replacement
+      - name: Create an empty GitHub draft; owner uploads and publishes manually
         if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
@@ -343,10 +343,6 @@ jobs:
             test "$rc" -eq 2
           fi
           gh release create "$tag" \
-            "$a/burhan-db-0.1.0-preview.8-linux-x86_64.tar.gz" \
-            "$a/burhan-db-0.1.0-preview.8-manifest.sha256" \
-            "$a/burhan-db-0.1.0-preview.8-metadata.json" \
-            "$a/SHA256SUMS" \
-            --repo "$GITHUB_REPOSITORY" --target b968cff818575173d0a93fb201218465905ec897 --prerelease \
+            --repo "$GITHUB_REPOSITORY" --target b968cff818575173d0a93fb201218465905ec897 --draft --prerelease \
             --title 'Burhan-DB 0.1.0-preview.8 — Optimized verified WAL8 queries, signed gateways and compact identity' \
             --notes-file release-notices/تشغيل-preview8.فقرة
