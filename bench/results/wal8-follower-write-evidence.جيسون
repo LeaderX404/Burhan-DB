@@ -1,0 +1,27 @@
+{
+  "phase": "P5",
+  "scope": "optional local follower verification for fresh uncommitted WAL8 append",
+  "environment": "three private node stores, independent local policies and anchors, one host",
+  "native_cases": {
+    "refusals": 10,
+    "late_revocation_additional_refusal": 1,
+    "fresh_replacement_after_late_revocation": true,
+    "state_and_head_unchanged_without_ack_on_refusal": true,
+    "identical_evidence_durably_stored_before_ack": true,
+    "actual_raft_quorum": true,
+    "unconfirmed_receipt_before_quorum": true
+  },
+  "normal_fixture_evidence_bytes": 1030,
+  "normal_fixture_evidence_sha256": "d599f56e2548035718f7ac4e85df420a547c0aa1b2d8bc2c00ed244711d90b52",
+  "late_revocation_original_evidence_sha256": "ed0962c6b2abf1a8a478f67469acb33271a3b91fbec59f463258b06f05fac5a7",
+  "fresh_replacement_evidence_bytes": 1031,
+  "fresh_replacement_evidence_sha256": "92a898058027f2c29abfdc303d827ea3fc8e605bad367e4267a4da2a2e0847e6",
+  "applied_generation": 196,
+  "applied_events": 3846,
+  "applied_head_sha256": "159c48f06c26ba8922751dba742852df529c0d4c42d183e08d6c83de4c27e0f3",
+  "receipt_bytes": 262,
+  "receipt_sha256": "05b68d86af8ba590857c7c29b596c9b2038b1a0c503cdce65114d07910d1d28a",
+  "network_integration": false,
+  "historical_commit_certificate": false,
+  "production_qualification": false
+}
