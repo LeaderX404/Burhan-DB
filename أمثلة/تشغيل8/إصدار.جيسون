@@ -1,0 +1,30 @@
+{
+  "release": "0.1.0-preview.8",
+  "target": "linux-x86_64",
+  "engine_source": "6d3762ca0aac92ba7b790ab3b0db83a9de53ed95",
+  "language_source": "cdadecf1bc124ecdddf6f28470899af624535706",
+  "seed_sha256": "16d627c60867ff7ec81e03c5dedc99fb6000cf25a22d0ee1bfc8cb3b3978dcae",
+  "data_format": {
+    "init": "new private WAL3 followed by isolated WAL6/WAL7/WAL8 derivation",
+    "read": "BURHAN-WAL/8-LAB-HEAD",
+    "write": "local WAL8 staged candidate and expected head commit",
+    "restore": "read-only WAL8; no voting or write authority",
+    "identity_index": "BWIM1/BWIP2 and hierarchical BWIM2/BWIS1/BWIP3; externally pinned migration, union, audit and relief; 64-bit streaming query and insert; direct canonical empty-root bulk construction with general fallback; optional durable staged and direct compact construction, partitioned larger inputs, bounded packed read cache",
+    "live_upgrade": false,
+    "offline_copy_qualification": "preview.7 to preview.8, separately WAL8 and Patricia; no live upgrade or downgrade claim",
+    "summary_aggregate": "verified source offsets, adaptive exact encoded-source validation cache, bounded word LF scan, exact fixed-node suffix; unchanged WAL8 bytes and proof checks"
+  },
+  "interfaces": {
+    "transport": "private AF_UNIX only, same service UID",
+    "protocols": [
+      "PostgreSQL restricted read",
+      "HTTP restricted read",
+      "RESP2 restricted read"
+    ],
+    "authorization": "external Ed25519 issuer, exact request capabilities, durable pinned policy anchor",
+    "public_network": false
+  },
+  "demo": "new disposable private lab only; random test issuer and audience; 15-minute capabilities",
+  "runtime": "Linux x86-64; sha256sum for manifest verification; OpenSSL for signed paths",
+  "status": "operational-development-preview"
+}
