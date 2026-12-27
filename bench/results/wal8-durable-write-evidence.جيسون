@@ -1,0 +1,29 @@
+{
+  "phase": "P5",
+  "scope": "local optional durable leader admission evidence",
+  "environment": "three private WAL8 node stores on one local host",
+  "native_tests": {
+    "signed_policy_refusals": 18,
+    "export_fault_refusals": 3,
+    "existing_content_collision_refusals": 1,
+    "exact_existing_content_reuse": true,
+    "raft_state_and_head_unchanged_on_refusal": true,
+    "evidence_byte_match_before_and_after_quorum": true,
+    "unconfirmed_before_quorum": true,
+    "old_signed_mode_compatible": true
+  },
+  "fixture": {
+    "evidence_bytes": 1096,
+    "reference_evidence_sha256": "ebbf41013d174033e7c0ba4e9f2fdad1e9ce56b02d13d0dca333e0f06addbe01",
+    "leader_body_sha256": "cb0b11aad3beca02c41bcc8159de73f9bbc8fcc61864ab96d866e6bb4f03b3f7",
+    "applied_head_sha256": "159c48f06c26ba8922751dba742852df529c0d4c42d183e08d6c83de4c27e0f3",
+    "committed_generation": 196,
+    "committed_events": 3846,
+    "receipt_bytes": 262,
+    "receipt_sha256": "05b68d86af8ba590857c7c29b596c9b2038b1a0c503cdce65114d07910d1d28a"
+  },
+  "capture_limit_bytes": 4261000,
+  "follower_transfer_or_validation": false,
+  "historical_admission_proof": false,
+  "production_qualification": false
+}
