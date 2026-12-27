@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          ref: ${{ github.sha }}
+          ref: a4127dd045036296032971319c77154eaf72a89a
           persist-credentials: false
       - name: Checkout pinned Burhan seed and compiler
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
@@ -317,6 +317,6 @@ jobs:
             "$a/burhan-db-0.1.0-preview.7-manifest.sha256" \
             "$a/burhan-db-0.1.0-preview.7-metadata.json" \
             "$a/SHA256SUMS" \
-            --repo "$GITHUB_REPOSITORY" --target ${{ github.sha }} --prerelease \
+            --repo "$GITHUB_REPOSITORY" --target a4127dd045036296032971319c77154eaf72a89a --prerelease \
             --title 'Burhan-DB 0.1.0-preview.7 — Local WAL8, signed Unix gateways and compact identity' \
             --notes-file release-notices/تشغيل-preview7.فقرة
