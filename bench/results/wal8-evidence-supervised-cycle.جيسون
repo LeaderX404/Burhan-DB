@@ -1,0 +1,33 @@
+{
+  "phase": "P5",
+  "scope": "explicit supervisor modes for V2 evidence wire",
+  "environment": "one physical host, one isolated QEMU Linux follower, pinned SSH host key and forced V2 command",
+  "supervisor": {
+    "mode": "جدولة-دليل",
+    "ticks": 18,
+    "interval_ms": 800,
+    "worker_timeout_seconds": 20,
+    "successful_exchanges": 2,
+    "failed_exchanges": 0,
+    "overlapping_same_peer_slots": 0,
+    "no_client_receipt_footer": true,
+    "clean_stage_directory": true
+  },
+  "bad_reference_round": {
+    "explicit_v2_header": true,
+    "exchange_failed": true,
+    "receipt_unconfirmed": true
+  },
+  "native_scheduler_log_test": true,
+  "invalid_config_cases_per_version": 4,
+  "unchanged_v1_header_on_unavailable_peer": true,
+  "applied_generation": 196,
+  "applied_events": 3846,
+  "applied_head_sha256": "159c48f06c26ba8922751dba742852df529c0d4c42d183e08d6c83de4c27e0f3",
+  "receipt_bytes": 262,
+  "receipt_sha256": "05b68d86af8ba590857c7c29b596c9b2038b1a0c503cdce65114d07910d1d28a",
+  "guest_stopped_after_test": true,
+  "historical_commit_certificate": false,
+  "mandatory_v2_membership_policy": false,
+  "production_qualification": false
+}
