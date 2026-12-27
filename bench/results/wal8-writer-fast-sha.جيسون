@@ -1,0 +1,128 @@
+{
+  "format": "BURHAN-WAL8-WRITER-SHA-FAST-QUALIFICATION/1",
+  "date_utc": "2026-12-27",
+  "scope": "shared local lab; sequential baseline then candidate on independent copies of 1,048,576 synthetic observations; n=4 durable transactions of 64 observations each; no network or quorum; not a production benchmark",
+  "origin_head": "e4e33b63a990211f2a9e4f3f0115f28a71e98067c10d030ac9e3b74c434df28d",
+  "candidate_index_sha256": "b2a23e4a526e4837f0f866f24f93ae601f9310086a56821e4c415e3cde21e12a",
+  "baseline": {
+    "samples": [
+      {
+        "transaction": 0,
+        "generation_before": 16384,
+        "observations": 64,
+        "prepare_us": 6479684,
+        "durable_apply_us": 6370502,
+        "head": "44c3780fe0e13320ec49cb9caa8f3dbf60be7f7d44a4f969ca3141d592b5ddda"
+      },
+      {
+        "transaction": 1,
+        "generation_before": 16385,
+        "observations": 64,
+        "prepare_us": 6563435,
+        "durable_apply_us": 6478153,
+        "head": "9abe2e7bb5d67f60d67b2a42d9026b30c8e983aac9b36999a24db7cbba887355"
+      },
+      {
+        "transaction": 2,
+        "generation_before": 16386,
+        "observations": 64,
+        "prepare_us": 6540350,
+        "durable_apply_us": 6708992,
+        "head": "9a7dfce39c7fbc90b755ee24a19e4e809ab7e379651cf421b3f4ce71ad4c6bf3"
+      },
+      {
+        "transaction": 3,
+        "generation_before": 16387,
+        "observations": 64,
+        "prepare_us": 6640874,
+        "durable_apply_us": 6445616,
+        "head": "8063515690ec807fbb101d4a65a8eb1ac0e3cbc73bbd3423d811dacbd45b16ca"
+      }
+    ],
+    "health": {
+      "status": "verified",
+      "head": "8063515690ec807fbb101d4a65a8eb1ac0e3cbc73bbd3423d811dacbd45b16ca",
+      "segments": 260,
+      "generation": 16388,
+      "events": 1048832,
+      "verified_segment_bytes": 84636374,
+      "verified_object_reads": 40812,
+      "verified_object_read_bytes": 160623868,
+      "authenticated_space_leaves": [
+        3940,
+        4096,
+        16388,
+        16388,
+        0,
+        0
+      ]
+    },
+    "prepare_us": 26224343,
+    "apply_us": 26003263,
+    "total_us": 52227606,
+    "observations_per_second": 4.901622333598825
+  },
+  "candidate": {
+    "samples": [
+      {
+        "transaction": 0,
+        "generation_before": 16384,
+        "observations": 64,
+        "prepare_us": 4307028,
+        "durable_apply_us": 4026236,
+        "head": "44c3780fe0e13320ec49cb9caa8f3dbf60be7f7d44a4f969ca3141d592b5ddda"
+      },
+      {
+        "transaction": 1,
+        "generation_before": 16385,
+        "observations": 64,
+        "prepare_us": 4032055,
+        "durable_apply_us": 3985358,
+        "head": "9abe2e7bb5d67f60d67b2a42d9026b30c8e983aac9b36999a24db7cbba887355"
+      },
+      {
+        "transaction": 2,
+        "generation_before": 16386,
+        "observations": 64,
+        "prepare_us": 4646865,
+        "durable_apply_us": 4023271,
+        "head": "9a7dfce39c7fbc90b755ee24a19e4e809ab7e379651cf421b3f4ce71ad4c6bf3"
+      },
+      {
+        "transaction": 3,
+        "generation_before": 16387,
+        "observations": 64,
+        "prepare_us": 4693736,
+        "durable_apply_us": 4404204,
+        "head": "8063515690ec807fbb101d4a65a8eb1ac0e3cbc73bbd3423d811dacbd45b16ca"
+      }
+    ],
+    "health": {
+      "status": "verified",
+      "head": "8063515690ec807fbb101d4a65a8eb1ac0e3cbc73bbd3423d811dacbd45b16ca",
+      "segments": 260,
+      "generation": 16388,
+      "events": 1048832,
+      "verified_segment_bytes": 84636374,
+      "verified_object_reads": 40812,
+      "verified_object_read_bytes": 160623868,
+      "authenticated_space_leaves": [
+        3940,
+        4096,
+        16388,
+        16388,
+        0,
+        0
+      ]
+    },
+    "prepare_us": 17679684,
+    "apply_us": 16439069,
+    "total_us": 34118753,
+    "observations_per_second": 7.503205055589224
+  },
+  "reduction_total_percent": 34.67295246119456,
+  "sha_boundary_vectors_passed": 17,
+  "body_derive_and_verify_exact": "cb0b11aad3beca02c41bcc8159de73f9bbc8fcc61864ab96d866e6bb4f03b3f7",
+  "corrupt_segment_rejected_without_stdout_or_stage": true,
+  "adler_same_sha_changed_rejected_without_stdout_or_stage": true
+}
