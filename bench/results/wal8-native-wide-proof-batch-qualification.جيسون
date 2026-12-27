@@ -1,0 +1,98 @@
+{
+  "base_commit": "af5b6fe8574d9459541229dabe9eafaab785b9d9",
+  "source_sha256": {
+    "خادم_HTTP_محلي.برهان": "9a6df6d890175de558c7ddb607768000711258e7f54996da37451dd85aa82072",
+    "تحقق_برهان_HTTP_محلي.برهان": "f97b3052ece91a0d8c5acf213eb9de1fe76d1eda30e9e451bf1005a0385c4961",
+    "tests/تحقق-دفعة-أصلية-P4.برهان": "af4c9c85e7a815c0b3a2031871662f5e76ac10604efd95faeac210d53f0edbb3",
+    "tests/دفعة-برهان-RESP2-موقعة-P4.برهان": "09d39bda4a2c5cc34ada421b4c6587692d5f14f95f8880b3c79626c0577ae743"
+  },
+  "binary_sha256": {
+    "native-wide-batch-gateway-v1": "d95b050b6c9a2d3249d2fb0536dd618c24cf6429405351220ed58dfee3019d9c",
+    "native-wide-batch-gateway-v3": "a567522d8490f6378e5d5ed67787b9350bca7b6424bcec12c35e85dbc3c75af3",
+    "native-wide-batch-validator-v1": "44ce55fd402a63448e14c51c32b2deabae6ce77c3513717fe778e082f6d35d60",
+    "native-wide-batch-assembler-test-v4": "cb4c9493ec56a4ba725f64b2500256fc89e8c20b917efff8d71497051b7dea4c",
+    "native-wide-batch-signed-client": "46a688a3638eae697872acad751d4956583c252b4fa0c14373e485cb9c238c57",
+    "proof-mixed-stream-render-v4": "6b1d7f76874634432b332f406ecc2784613a7d933b2de1f358e93b10293cdfb9",
+    "proof-adaptive-index-v1": "e75ccba2e774f6f50d152dd7e745de183c729d09662d7b953b65bcbc90e080a8"
+  },
+  "limits": {
+    "raw_item_max": 16777216,
+    "sealed_item_max": 16777216,
+    "total_max": 16777216,
+    "general_fallback": 1048576,
+    "deadline_seconds": 120
+  },
+  "fixture": {
+    "events": 3845,
+    "generations": 195,
+    "http_bytes": 2338545,
+    "http_sha256": "2004b7d2b8c36cea4d6dee8149784207ec4faa6e9cd7d484872d9dc91c5d89ed",
+    "resp_wire_bytes": 2338683,
+    "resp_wire_sha256": "adf9b50290f25f2b5c70fd978b5cec7ea31cd6f337da6dd5df8d5a83b6303944"
+  },
+  "direct_tests": {
+    "exact": 2,
+    "quota_or_declared_size_refused": 4,
+    "format_or_binding_refused": 6,
+    "disk_mutations_after_capture": 4,
+    "sealed_write_refused": true,
+    "legacy_request_plan_shape_unchanged": true
+  },
+  "integration_logs": {
+    "unsigned_initial_v1": "WIDE_RESPONSE=native-batch REQUEST=/root/batch-request CODE=200 TTFB=71.145388 TOTAL=71.185582 BYTES=2338545\n2004b7d2b8c36cea4d6dee8149784207ec4faa6e9cd7d484872d9dc91c5d89ed  /tmp/reply\nFD_BEFORE=4 FD_AFTER=4\nREFERENCE_CALLS=1\nNATIVE_WIDE_BATCH_HTTP_DONE\n[   80.782671] reboot: Power down\n",
+    "unsigned_final_v3": "WIDE_RESPONSE=native-batch REQUEST=/root/batch-request CODE=200 TTFB=60.560588 TOTAL=60.590147 BYTES=2338545\n2004b7d2b8c36cea4d6dee8149784207ec4faa6e9cd7d484872d9dc91c5d89ed  /tmp/reply\nFD_BEFORE=4 FD_AFTER=4\nREFERENCE_CALLS=1\nNATIVE_WIDE_BATCH_HTTP_DONE\n[   68.149951] reboot: Power down\n",
+    "signed_http_v3": "0000000000000007\n0419781ecf13e5b6fdb8e3f6c4590433c97e8c641f6ab0aff72c50da45ba6c0e\nSIGNED_RESPONSE=/root/batch CODE=403 TOTAL=0.096258\nSIGNED_RESPONSE=/root/batch CODE=200 TOTAL=73.370394\nSIGNED_PROOF_EXACT BYTES=2338545\n2004b7d2b8c36cea4d6dee8149784207ec4faa6e9cd7d484872d9dc91c5d89ed  /tmp/reply\nREVOKED_STREAM_RC=18 HTTP_CODE=200 BYTES=131072\n0000000000000008\neb138fba17e39c767006250eb22b688dbd848890443ef2916bd905121f68ca1b\nANCHOR_ADVANCED_DURING_STREAM\nSIGNED_RESPONSE=/root/small-request CODE=200 TOTAL=2.796511\n0000000000000008\neb138fba17e39c767006250eb22b688dbd848890443ef2916bd905121f68ca1b\nSIGNED_RESPONSE=/root/batch CODE=403 TOTAL=0.155230\nFD_BEFORE=4 FD_AFTER=4\nNATIVE_WIDE_BATCH_HTTP_SIGNED_DONE\n[  157.461030] reboot: Power down\n",
+    "signed_resp_v3": "0000000000000007\n78ad9216d4b0269c65553ea387764bd28c6694d25addc4742bf77a08ee94abfa\nPASS signed full sealed RESP2 MGET\nPASS revoked RESP2 prefix bytes=65536\nPASS denied old capability and recovered fresh signed session\n\n0000000000000008\nc0b8030f50712306b2cde8aabc348a1f2148d12ea1ebe5c00299e6cbfe2934be\nFD_BEFORE=4 FD_AFTER=4\nNATIVE_WIDE_BATCH_RESP_SIGNED_DONE\n[  154.758902] reboot: Power down\n",
+    "unsigned_quotas_v3": "WIDE_RESPONSE=legacy REQUEST=/root/batch-request CODE=500 TTFB=60.942306 TOTAL=60.952275 BYTES=26\nWIDE_RESPONSE=legacy REQUEST=/root/small-batch-request CODE=200 TTFB=2.615458 TOTAL=2.617296 BYTES=6731\nb4eb36c6e140403cb72771e30f175b7dfaa457300fc669c0e26ac40b728ac9cb  /tmp/reply\nFD_BEFORE=4 FD_AFTER=4\nWIDE_RESPONSE=raw-short REQUEST=/root/batch-request CODE=500 TTFB=64.486633 TOTAL=64.489027 BYTES=26\nFD_BEFORE=4 FD_AFTER=4\nWIDE_RESPONSE=item-short REQUEST=/root/batch-request CODE=500 TTFB=61.793018 TOTAL=61.797394 BYTES=26\nFD_BEFORE=4 FD_AFTER=4\nWIDE_RESPONSE=total-short REQUEST=/root/batch-request CODE=500 TTFB=65.414603 TOTAL=65.419542 BYTES=26\nWIDE_RESPONSE=total-short REQUEST=/root/small-batch-request CODE=200 TTFB=2.242370 TOTAL=2.248412 BYTES=6731\nb4eb36c6e140403cb72771e30f175b7dfaa457300fc669c0e26ac40b728ac9cb  /tmp/reply\nFD_BEFORE=4 FD_AFTER=4\nWIDE_RESPONSE=exact REQUEST=/root/batch-request CODE=200 TTFB=65.882567 TOTAL=65.904697 BYTES=2338545\n2004b7d2b8c36cea4d6dee8149784207ec4faa6e9cd7d484872d9dc91c5d89ed  /tmp/reply\nFD_BEFORE=4 FD_AFTER=4\nWIDE_RESPONSE=late-corrupt REQUEST=/root/batch-request CODE=500 TTFB=66.223130 TOTAL=66.229553 BYTES=26\nWIDE_RESPONSE=late-corrupt REQUEST=/root/small-batch-request CODE=200 TTFB=2.344371 TOTAL=2.344935 BYTES=6731\nb4eb36c6e140403cb72771e30f175b7dfaa457300fc669c0e26ac40b728ac9cb  /tmp/reply\nFD_BEFORE=4 FD_AFTER=4\nWIDE_RESPONSE=stale-validator REQUEST=/root/batch-request CODE=400 TTFB=0.032523 TOTAL=0.038291 BYTES=33\nFD_BEFORE=4 FD_AFTER=4\nREFERENCE_CALLS=5\nNATIVE_WIDE_BATCH_QUOTAS_DONE\n[  419.270233] reboot: Power down\n"
+  },
+  "signed_http": {
+    "exact_bytes": 2338545,
+    "seconds": 73.370394,
+    "revoked_prefix_bytes": 131072,
+    "curl_exit": 18,
+    "epoch": 8,
+    "listener_fds": [
+      4,
+      4
+    ],
+    "wrong_scope_http": 403,
+    "after_revocation_http": 403,
+    "new_small_http": 200
+  },
+  "startup_refusals": {
+    "count": 11,
+    "cases": "each minimum/maximum, noncanonical numeric text, overflow, duplicate native or mixed legacy/native modes",
+    "listener_directory_created": false
+  },
+  "signed_resp": {
+    "exact_wire_bytes": 2338683,
+    "revoked_prefix_bytes": 65536,
+    "epoch": 8,
+    "listener_fds": [
+      4,
+      4
+    ],
+    "old_capability_denied": true,
+    "fresh_signed_session_recovered": true
+  },
+  "unsigned_quotas": {
+    "legacy_large_http": 500,
+    "legacy_small_http": 200,
+    "raw_short_http": 500,
+    "item_short_http": 500,
+    "total_short_http": 500,
+    "exact_http": 200,
+    "exact_bytes": 2338545,
+    "exact_seconds": 65.904697,
+    "late_corrupt_http": 500,
+    "stale_validator_http": 400,
+    "fresh_small_after_rejection_http": 200,
+    "fresh_small_bytes": 6731,
+    "listener_fds": [
+      4,
+      4
+    ],
+    "head_unchanged": true,
+    "general_reference_calls": 5
+  }
+}
