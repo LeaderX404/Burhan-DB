@@ -1,0 +1,94 @@
+name: Burhan-DB operational preview 3
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'release-notices/تشغيل-preview3.فقرة'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: burhan-db-operational-preview3
+  cancel-in-progress: false
+jobs:
+  qualified-release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Checkout pinned Burhan seed and compiler
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: LeaderX404/Burhan
+          ref: cdadecf1bc124ecdddf6f28470899af624535706
+          path: .burhan-language
+          persist-credentials: false
+      - name: Build and verify the native operational distribution
+        run: |
+          set -euo pipefail
+          umask 077
+          root="$GITHUB_WORKSPACE"
+          lang="$root/.burhan-language"
+          seed="$lang/لينكس/إكس86_64/بذرة1"
+          echo '16d627c60867ff7ec81e03c5dedc99fb6000cf25a22d0ee1bfc8cb3b3978dcae  '"$seed" | sha256sum -c -
+          chmod +x "$seed"
+          b="$RUNNER_TEMP/burhan-release-build"
+          a="$RUNNER_TEMP/burhan-release-artifacts"
+          mkdir -m700 "$b" "$a"
+          "$seed" ولد_نواة_الاختبار.برهان -o "$b/core-generator"
+          "$b/core-generator" "$lang" "$b/core.برهان"
+          "$seed" "$b/core.برهان" -o "$b/core"
+          "$seed" غلف_المشغل.برهان -o "$b/packer"
+          "$b/core" < tools/بناء_حزمة_تشغيل.برهان > "$b/builder.hex"
+          "$b/packer" "$b/builder.hex" "$b/builder"
+          "$b/core" < tools/أرشيف_تشغيل.برهان > "$b/archive.hex"
+          "$b/packer" "$b/archive.hex" "$b/archive"
+          "$b/core" < tests/تشغيل-حزمة.برهان > "$b/smoke.hex"
+          "$b/packer" "$b/smoke.hex" "$b/smoke"
+          "$b/builder" "$root" "$seed" "$b/core" "$b/packer" "$a/bundle-a" > "$a/pin-a"
+          "$b/builder" "$root" "$seed" "$b/core" "$b/packer" "$a/bundle-b" > "$a/pin-b"
+          cmp "$a/pin-a" "$a/pin-b"
+          cmp "$a/bundle-a/manifest.sha256" "$a/bundle-b/manifest.sha256"
+          pin="$(cat "$a/pin-a")"
+          archive="burhan-db-0.1.0-preview.3-linux-x86_64.tar.gz"
+          "$b/archive" "$a/bundle-a" "$pin" "$a/$archive" > "$a/archive.sha"
+          "$b/archive" "$a/bundle-b" "$pin" "$a/repro.tar.gz" > "$a/repro.sha"
+          cmp "$a/$archive" "$a/repro.tar.gz"
+          test "$pin" = "4e10a8fcf226c4b5e1729cdb9bc9e912e2b405fcb4f0b750208cd881a32a0675"
+          test "$(cat "$a/archive.sha")" = "ca8283cf7cbc9f397e17845ef522333df6863c3d903b1b75f463145a68b856bb"
+          mkdir -m700 "$a/extracted"
+          tar --no-same-owner --no-same-permissions -xzf "$a/$archive" -C "$a/extracted"
+          (cd "$a/extracted/burhan-db" && sha256sum -c manifest.sha256)
+          "$b/smoke" "$a/extracted/burhan-db" "$pin" "$a/smoke-lab"
+          cp "$a/extracted/burhan-db/manifest.sha256" "$a/burhan-db-0.1.0-preview.3-manifest.sha256"
+          cp "$a/extracted/burhan-db/إصدار.جيسون" "$a/burhan-db-0.1.0-preview.3-metadata.json"
+          (cd "$a" && sha256sum "$archive" burhan-db-0.1.0-preview.3-manifest.sha256 burhan-db-0.1.0-preview.3-metadata.json > SHA256SUMS)
+      - name: Publish the tested GitHub prerelease without replacement
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=v0.1.0-preview.3
+          a="$RUNNER_TEMP/burhan-release-artifacts"
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release already exists; refusing replacement."
+            exit 1
+          fi
+          if git ls-remote --exit-code --tags origin "refs/tags/$tag" >/dev/null; then
+            echo "Tag already exists; refusing replacement."
+            exit 1
+          else
+            rc=$?
+            test "$rc" -eq 2
+          fi
+          gh release create "$tag" \
+            "$a/burhan-db-0.1.0-preview.3-linux-x86_64.tar.gz" \
+            "$a/burhan-db-0.1.0-preview.3-manifest.sha256" \
+            "$a/burhan-db-0.1.0-preview.3-metadata.json" \
+            "$a/SHA256SUMS" \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease \
+            --title 'Burhan-DB 0.1.0-preview.3 — Local WAL8 operational preview' \
+            --notes-file release-notices/تشغيل-preview3.فقرة
