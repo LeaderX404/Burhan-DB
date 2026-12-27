@@ -1,0 +1,72 @@
+{
+  "scope": "single host, four separate QEMU Linux guests and ext4 images; installed preview2 pinned bundle; synthetic fixture; no production",
+  "package_pin": "2d2cd2064fd1cf2ac1e7f479ba5b87279c9b428ab31b233949c5a37a7b46e0dc",
+  "original": [
+    11,
+    23,
+    37
+  ],
+  "alternate": [
+    11,
+    23,
+    59
+  ],
+  "lost_identity": 37,
+  "replacement_identity": 59,
+  "original_head": "159c48f06c26ba8922751dba742852df529c0d4c42d183e08d6c83de4c27e0f3",
+  "receipt_sha256": "05b68d86af8ba590857c7c29b596c9b2038b1a0c503cdce65114d07910d1d28a",
+  "seconds_from_loss": {
+    "certified_history": 53.932,
+    "joint_final": 212.785,
+    "new_quorum_barrier": 246.998
+  },
+  "frames": 1184,
+  "dropped": 97,
+  "new_term": 2,
+  "new_barrier_index": 5,
+  "log_sha256": {
+    "network.log": "b5aba75af8754bc493eb136d9a7dcc01d29a488f03700474c3c207413870f101",
+    "guest-11.log": "5a25b4895ba3cee654e927f9f2d14598a625e020248e8280d8f18b63e66a5080",
+    "guest-23.log": "c32466a646775c77594156876135b861fe41b23a758b3ea5714baeeebe5f9bd2",
+    "guest-37.log": "89a05627eb259a995eb440d21c14c9c85b517535ab36d0fafe55c6cae0a4bad9",
+    "guest-59.log": "66e4eee74b02532ef8ce0705abc567dc2f3d439dc27328cd2ccf8866ce795520"
+  },
+  "native_evidence": "PASS_NATIVE_EVIDENCE_REPLACEMENT_QUORUM",
+  "negative_evidence_cases": [
+    {
+      "name": "clean-exit37",
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "name": "no-early-reject",
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "name": "no-final",
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "name": "no-loss",
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "name": "no-new-barrier",
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "name": "reused59",
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    {
+      "name": "wrong-receipt",
+      "exit": 1,
+      "stdout_bytes": 0
+    }
+  ]
+}
