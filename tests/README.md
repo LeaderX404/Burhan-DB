@@ -296,3 +296,5 @@ tests/رأس-عينة-تجميع-واسع.برهان بالنواة والمغل
 ```text
 /tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-resilience-build بناء-اختبار tests/فحص_صمود_المعاملات.برهان /tmp/bdb-resilience-gate
 ```
+
+تأهيل تهيئة اقتراح WAL8/3 قبل التوقيع: [عقد المدخل والمخرجات واختبار الأرشيف](../docs/تهيئة-اقتراح-WAL8.فقرة).
