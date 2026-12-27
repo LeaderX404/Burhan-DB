@@ -1,0 +1,38 @@
+{
+  "phase": "P5",
+  "scope": "explicit signed WAL8 v2 framed binary evidence transfer",
+  "environment": "three private local node stores, real independent Ed25519 membership keys and revocation anchors",
+  "native_test": {
+    "refusals": 12,
+    "stdout_on_refusal": false,
+    "raft_and_head_unchanged_on_refusal": true,
+    "exact_detached_evidence": true,
+    "matching_quorum_receipt": true
+  },
+  "normal": {
+    "evidence_bytes": 1030,
+    "manifest_bytes": 1579,
+    "frame_bytes": 2689,
+    "native_evidence_sha256": "042b2d92e35d93c899d324a2c5b37ddec6e1a0298debfc3e596ac6648b44abd0",
+    "native_frame_sha256": "f31a57dcbc6bf77c240aeec6bab06aac6691ef23929ed0688252c8bb2f16c924"
+  },
+  "large": {
+    "policy_entries": 64500,
+    "evidence_bytes": 4193534,
+    "manifest_bytes": 1582,
+    "frame_bytes": 4195196,
+    "evidence_sha256": "bb4b233282e4d18c91fe8f7fde96e7d929a73ca3c41e4ddbc0a60ff669059baa",
+    "frame_sha256": "bb6f457d565db04ccbeb1ff1f1f00eab3eeda5312908bf44e53f74f5890e7ac2"
+  },
+  "frame_limit_bytes": 4457688,
+  "applied_generation": 196,
+  "applied_events": 3846,
+  "receipt_bytes": 262,
+  "receipt_sha256": "05b68d86af8ba590857c7c29b596c9b2038b1a0c503cdce65114d07910d1d28a",
+  "local_service_stdin": true,
+  "legacy_signed_v1_round_trip": true,
+  "v2_rejects_v1": true,
+  "automatic_ssh_peer_integration": false,
+  "historical_commit_certificate": false,
+  "production_qualification": false
+}
