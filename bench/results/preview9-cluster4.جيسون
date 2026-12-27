@@ -1,0 +1,47 @@
+{
+  "scope": "development preview, Linux x86_64 isolated QEMU guests, no production, no independent physical hosts",
+  "engine_source": "05a41144c4cf4641ad4f9f362a7804a62ba44f12",
+  "local": {
+    "version": "0.1.0-preview.9",
+    "members": 38,
+    "manifest": "7e3dd7b17caa77090a1508a05ed2fdc6a9aa3e6e2ab417d4380c250372a9e9da",
+    "archive": "1d4f5aa36c7241339a7a6907be04dc26bce3805ee5d1f21afb5e8d48dced137e",
+    "reproducible_members_and_archives": true,
+    "guest_log_sha256": "6cda95833f1d8bb4ef0b64f8b1ff6444d8b3d0578488810754a4b0def930b615",
+    "guest_powerdown_s": 165.058549,
+    "signed_wide_result_sha256": "d613cbec017a60c1348ca744360ee6ba4b88b0ca455a06bbb9d2f66eb717f8e4",
+    "signed_wide_statement_sha256": "d8a6590333967ca0bf44acf5724c7dec7c8bc8b1e1312088d716f06cdc1452a0",
+    "wide_nodes": 3845,
+    "wide_roots": 3842,
+    "verified_pages": 61,
+    "verified_leaf_bytes": 1221528,
+    "guest_retries": [
+      "realpath absent (documented and added)",
+      "fixture UID nonprivate (normalized test fixture only)"
+    ],
+    "archive_rejections": [
+      "extra member",
+      "wrong external pin",
+      "existing archive"
+    ]
+  },
+  "cluster": {
+    "version": "0.1.0-preview.4",
+    "members": 33,
+    "manifest": "a221e8048915a7f605a53995a3816b43d78b1a322439fa7c382c2585f141ff49",
+    "archive": "13b058cec1c5975f04d5e6048b776c13eb5bb8c7a330713818ee318ccb76f58f",
+    "reproducible_members_and_archives": true,
+    "guest_log_sha256": "f6dfc0662f78202b86c258efbd7ba03c9295e8ba52201a37c58708d5844bbbc7",
+    "guest_powerdown_s": 23.68617,
+    "direct_submit": "accepted but UNCONFIRMED before quorum",
+    "wrong_pin_rejected": true
+  },
+  "native_evidence": "PASS_NATIVE_EVIDENCE_PREVIEW9_AND_CLUSTER4",
+  "negative_evidence": [
+    "missing wide attribution",
+    "missing closed WAL8 upgrade",
+    "missing direct submission",
+    "injected failed guest",
+    "missing final powerdown"
+  ]
+}
