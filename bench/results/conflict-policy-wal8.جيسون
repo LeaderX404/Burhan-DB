@@ -1,0 +1,53 @@
+{
+  "format": "BURHAN-DB-CONFLICT-POLICY-QUALIFICATION/1",
+  "date_utc": "2026-12-27",
+  "qualification": "local synthetic WAL8 fixture with complete verification, not production and not TPC",
+  "seed_sha256": "16d627c60867ff7ec81e03c5dedc99fb6000cf25a22d0ee1bfc8cb3b3978dcae",
+  "preview8_manifest_sha256": "d706c945204374d84dc24a153cf5728d33c0df5db9500f3d5636b9d8adc25f50",
+  "policy_binary_sha256": "53e78568dfa4f9946b6431b6c1c69782da6fb97321122dcca534c1f93bbf28ed",
+  "policy_rebuild_byte_identical": true,
+  "operator_binary_sha256": "69ff2fd919b2e42869296d2502db813a115c4534bba0dd8cc6e3fd45af572ed9",
+  "wide_wal8": {
+    "generator": "tests/عينة-نافذة-ملخص-متعددة-WAL8.برهان varied",
+    "head_sha256": "82c7a61fc086873893db56dc14beac3f2ceaa026092addd3e18c9821b42cb8b3",
+    "events_in_ledger": 24640,
+    "generation": 385,
+    "subject": "other",
+    "direct_observations": 12288,
+    "support": 6144,
+    "refute": 6144,
+    "sources_support": 348,
+    "sources_refute": 348,
+    "sources_intersection": 0,
+    "verified_pages_per_query": 192,
+    "verified_leaf_bytes_per_query": 1077907,
+    "category_bytes": 197,
+    "support_groups_bytes": 9010,
+    "refute_groups_bytes": 9062,
+    "sql_seconds": [12.598,12.463,12.055],
+    "operator_seconds": 39.174,
+    "policy_only_seconds": [0.468,0.439,0.435,0.451],
+    "policy_outcomes": ["support","refute","held-tie","held-unranked"],
+    "full_verified_head_unchanged": true
+  },
+  "mixed_wal8": {
+    "head_sha256": "159c48f06c26ba8922751dba742852df529c0d4c42d183e08d6c83de4c27e0f3",
+    "subject": "target",
+    "generation_full_pass": 13,
+    "nodes_full_pass": 242,
+    "generation_full_rejected": 195,
+    "nodes_full_rejected": 3845,
+    "support_roots_full_rejected": 3841,
+    "refute_roots_full_rejected": 1,
+    "bytes_full_rejected": 1165870,
+    "rejection": "seed execution step quota with zero stdout",
+    "grouped_operator_mixed": "held-full-proof-required"
+  },
+  "native_regression": {
+    "explicit_rejections_logic": 6,
+    "explicit_rejections_operator": 6,
+    "no_stdout_rejections": true,
+    "quoted_subject_literal": true,
+    "million_observation_summary_synthetic": true
+  }
+}
