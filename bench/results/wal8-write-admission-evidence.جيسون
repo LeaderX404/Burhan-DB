@@ -1,0 +1,61 @@
+{
+  "base_commit": "b7732ab096a568a8f9827d373d7a5f538e647381",
+  "source_sha256": {
+    "استعلام_SQL_أصلي.برهان": "8ce552ece1491d11cba99fae238c433adc2b728bbe35b64ea3f9345021766178",
+    "tests/قبول-كتابة-WAL8-موقع.برهان": "a73eaaa5ed6f4b5e33e120a5cfec1dc379d962c633f0ec4540471167e080ce50"
+  },
+  "binary_sha256": {
+    "write-evidence-read-v5": "cf57dabce5f33be9c68d372034e599849a3fad37b5ed78f4fcabfe525a62b24f",
+    "write-evidence-search-v5": "33b464f2472475e1a3e99093d05d425e332269094b41728594c745fb1ca8b951",
+    "write-evidence-router-v5": "bd5d462035d82d7ac1d10c817ec736af130b2dafd05c030aa767bf81da56c9da",
+    "write-evidence-native-test-v2": "5f0f064271f10b60309b107d5a21ba1dad7323d758f795f574881bdc4918bc8c",
+    "checkpoint": "784c9a6b71d3d5d62dd59054dafeea31cbe765b120419433591ed307b8f642d8"
+  },
+  "binary_bytes": {
+    "write-evidence-read-v5": 253632,
+    "write-evidence-search-v5": 205677,
+    "write-evidence-router-v5": 121465,
+    "write-evidence-native-test-v2": 19914,
+    "checkpoint": 20147
+  },
+  "native_profiles": [
+    "read",
+    "search",
+    "router"
+  ],
+  "per_profile": {
+    "admission_accept": 3,
+    "admission_refused": 13,
+    "exact_export_import_pairs": 3,
+    "export_refused_no_output": 2,
+    "import_refused_no_output": 10,
+    "wide_policy_entries": 1200
+  },
+  "large_final": {
+    "policy_entries": 64500,
+    "policy_bytes": 4192725,
+    "evidence_bytes": 4193535,
+    "evidence_sha256": "1feb2a718ab6e57253e0e6a3f13bd42308ff6c7b6b456aa624d51bd753a2abed",
+    "exact_bytes": true,
+    "export_seconds": 0.18286162099684589,
+    "verify_seconds": 0.2824634179996792,
+    "oversize_policy_bytes": 4199225,
+    "oversize_refusal_stdout_bytes": 0,
+    "independent_anchor": true
+  },
+  "independent_validation": {
+    "malformed_fields_and_payloads_refused": true,
+    "stale_policy_refused": true,
+    "revocation_refused": true,
+    "rollback_refused": true,
+    "local_epoch8_advances_on_epoch9_evidence_refusal": true,
+    "rollback_to7_refused": true
+  },
+  "regression": {
+    "read_sha256": "f52e560d0ae7cd5431f908477b70a4e811face116592972fdfb3630abc8cd608",
+    "search_sha256": "2eb17c848f14d6df3ff9a0f62f6b0282fe44469f530a848134d28c64ea8c63f7",
+    "matching_previous": true,
+    "valid_http_read_capability_all_profiles": true
+  },
+  "scope": "portable evidence only; no transport, no historical admission or quorum assertion"
+}
