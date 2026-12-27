@@ -1,0 +1,150 @@
+{
+  "base_commit": "6da0353def626083e7df2b0dfe8f5c8e53505cdc",
+  "source_sha256": {
+    "خادم_HTTP_محلي.برهان": "fefd3ed6ce89886a18c894019fe2541cbf8bd2b05263de5494a014440ea769ec",
+    "tests/تحقق-التقاط-متواز-HTTP-P4.برهان": "4c20077bce337d083ad85316f767a871c6eed11a76a3a5c224bf56b0970aff19",
+    "tests/عامل-التقاط-متواز-HTTP.برهان": "4fcbbffc696401c45c8de8c00964bea9ed58ac287a76c75d5b0421f948df11ff"
+  },
+  "binary_sha256": {
+    "parallel-native-batch-gateway-v2": "3115e96a8cdadfabc5dc4963d095ea5c245869e7cbf0e5eab3829a09c33d18cd",
+    "parallel-native-batch-gateway-v3": "4785283b7e7a49ae7097ef9e6db56cbe5c103a73a624c7b1aeb5f58232fceb12",
+    "parallel-capture-test-v3": "66c476b263e676b8865f30acc7a64ce53c83c4063f368f43976d3d2173136f00",
+    "parallel-capture-worker": "99358a8d3a4bef7832fd9b1f0cff8491b182ef2af7ab0766b611ca7e410c76b9",
+    "parallel-assembler-test": "89bf9fd9a7e4fdf67e5fb85c0f43e63d88fbd03deae56a7a030fa99cf3a55c40",
+    "native-wide-batch-signed-client": "46a688a3638eae697872acad751d4956583c252b4fa0c14373e485cb9c238c57"
+  },
+  "binary_revision_note": "V3 adds explicit upper bound (4) for worker argument; V2 and V3 use identical extraction/verification paths for valid options. Unsigned comparison and signed HTTP V2; signed RESP and final guard V3.",
+  "limits": {
+    "default_workers": 1,
+    "max_workers": 4,
+    "deadline_seconds": 120,
+    "raw_item_max": 16777216,
+    "sealed_item_max": 16777216,
+    "total_max": 16777216
+  },
+  "fixture": {
+    "events": 3845,
+    "generations": 195,
+    "request_generations": [
+      95,
+      110,
+      95,
+      2
+    ],
+    "unique_requests": 3,
+    "http_bytes": 1778457,
+    "http_sha256": "77fb7da82e25b3ce9655576764a634eb8af5918957e35702d9bc0140c9b56e1f"
+  },
+  "qemu_unsigned": {
+    "virtual_cpus": 2,
+    "single_worker": {
+      "total_seconds": 81.476286,
+      "ttfb_seconds": 81.451793
+    },
+    "two_workers": {
+      "total_seconds": 54.777304,
+      "ttfb_seconds": 54.757638
+    },
+    "same_bytes": true,
+    "fds_before_after": [
+      4,
+      4
+    ],
+    "reference_validator_calls_two_runs": 2,
+    "head_unchanged": true,
+    "single_observation_per_configuration": true
+  },
+  "signed_http": {
+    "total_seconds": 63.289222,
+    "exact_bytes": 1778457,
+    "wrong_scope_status": 403,
+    "revoked_prefix_bytes": 131072,
+    "curl_exit": 18,
+    "anchor_epoch": 8,
+    "fresh_status": 200,
+    "old_status": 403,
+    "fds_before_after": [
+      4,
+      4
+    ],
+    "head_unchanged": true
+  },
+  "signed_resp": {
+    "request_generations": [
+      95,
+      2
+    ],
+    "exact_wire_bytes": 567467,
+    "sha256": "f86d419048c51d76d750167a2bc7e2bf383bdc97d0861aed6659c65dea7d556e",
+    "revoked_prefix_bytes": 65536,
+    "old_denied": true,
+    "fresh_recovered": true,
+    "anchor_epoch": 8,
+    "fds_before_after": [
+      4,
+      4
+    ],
+    "head_unchanged": true
+  },
+  "native_supervisor": {
+    "two_distinct_workers": true,
+    "overflow_cancels_sibling": true,
+    "ordinary_failure": true,
+    "actual_deadline": true,
+    "invalid_budget_descriptor_expired_start": 3,
+    "wait4_echild": true,
+    "invalid_startup_refusals": 9
+  },
+  "assembler_regression": {
+    "http_exact_bytes": 2338545,
+    "resp_exact_bytes": 2338683,
+    "one_byte_short_refusals": 2,
+    "refused_output_bytes": 0
+  },
+  "final_v3_unsigned": {
+    "max_workers": 4,
+    "unique_requests": 3,
+    "raw_quota_bytes": 650339,
+    "total_quota_bytes": 1778457,
+    "exact_bytes": 1778457,
+    "total_seconds": 60.309615,
+    "ttfb_seconds": 60.28064,
+    "first_attempt_raw_short_refusal": {
+      "raw_quota_bytes": 650338,
+      "status": 500,
+      "error_bytes": 26,
+      "note": "Raw file includes trailing LF; corrected exact quota from 650338 to 650339."
+    },
+    "corrupt_last_item": {
+      "status": 500,
+      "error_bytes": 26,
+      "seconds": 55.061628,
+      "no_success_body": true,
+      "recovery_status": 200,
+      "recovery_bytes": 6731,
+      "recovery_seconds": 2.495074,
+      "recovery_sha256": "b4eb36c6e140403cb72771e30f175b7dfaa457300fc669c0e26ac40b728ac9cb",
+      "fds_before_after": [
+        4,
+        4
+      ]
+    },
+    "two_worker_raw_short": {
+      "workers": 2,
+      "raw_quota_bytes": 650338,
+      "status": 500,
+      "error_bytes": 26,
+      "seconds": 48.96995,
+      "recovery_status": 200,
+      "recovery_bytes": 6731,
+      "recovery_seconds": 2.62881,
+      "recovery_sha256": "b4eb36c6e140403cb72771e30f175b7dfaa457300fc669c0e26ac40b728ac9cb",
+      "fds_before_after": [
+        4,
+        4
+      ]
+    },
+    "head_unchanged": true,
+    "guest_powered_down_after_done": true
+  }
+}
