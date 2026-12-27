@@ -28,10 +28,10 @@
 
 ### تدقيق النتائج
 
-ابنِ `فحص_صمود_المعاملات.برهان` ببذرة برهان وشغّله على أحد تقريري الحمل وعلى ملف القطع الموافق. يفحص المدقّق شروط النجاح المسجلة ولا يحل محل إعادة تشغيل QEMU أو إعادة الضغط على المنفذ.
+ابنِ [`tests/فحص_صمود_المعاملات.برهان`](../tests/فحص_صمود_المعاملات.برهان) ببذرة برهان وشغّله على أحد تقريري الحمل وعلى ملف القطع الموافق. يفحص المدقّق شروط النجاح المسجلة ولا يحل محل إعادة تشغيل QEMU أو إعادة الضغط على المنفذ.
 
 ```text
-/absolute/path/to/seed1 فحص_صمود_المعاملات.برهان -o /tmp/bdb-resilience-gate
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-resilience-gate-build بناء-اختبار tests/فحص_صمود_المعاملات.برهان /tmp/bdb-resilience-gate
 /tmp/bdb-resilience-gate bench/results/acid-power-baseline.جيسون bench/results/acid-soak-baseline.جيسون
 /tmp/bdb-resilience-gate bench/results/acid-power-candidate.جيسون bench/results/acid-soak-candidate.جيسون
 ```
