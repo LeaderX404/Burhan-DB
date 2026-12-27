@@ -42,7 +42,7 @@
 تضم [عينات السلسلة](../tests/fixtures/decision/chain.جيسون) مفتاح ناشر اصطناعيًا عامًا وبيانين ومحتويي اللقطتين وتوقيعيهما، دون أي مفتاح خاص. رأس التأسيس وبصمة المفتاح والرأس النهائي مكتوبة في حقول `genesis` و`issuer` و`head` للاختبار فقط؛ تثبت هذه القيم من قناة موثوقة في تشغيل حقيقي. الدفتر `decision-lab`، والنقطتان تضمان 5 ثم 8 أحداث جاهزية الذاكرة.
 
 ```text
-/absolute/seed1 اختبار_عينات_أجسام_عضوية.برهان -o /tmp/bdb-decision-points
+/tmp/bdb-test /absolute/seed1 /tmp/bdb-decision-points-build بناء-اختبار tests/اختبار_عينات_أجسام_عضوية.برهان /tmp/bdb-decision-points
 /absolute/seed1 قرار_موثق_منطق.برهان -o /tmp/bdb-decision-format
 ```
 

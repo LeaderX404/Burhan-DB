@@ -76,8 +76,8 @@
 ## إعادة الاختبار والبناء النظيف
 
 ```text
-/absolute/seed1 اختبار_عينات_أجسام_عضوية.برهان -o /tmp/bdb-extractor
-/absolute/seed1 اختبار_فساد_مستهلك_قرار.برهان -o /tmp/bdb-corrupt-consumer
+/tmp/bdb-test /absolute/seed1 /tmp/bdb-extractor-build بناء-اختبار tests/اختبار_عينات_أجسام_عضوية.برهان /tmp/bdb-extractor
+/tmp/bdb-test /absolute/seed1 /tmp/bdb-corrupt-consumer-build بناء-اختبار tests/اختبار_فساد_مستهلك_قرار.برهان /tmp/bdb-corrupt-consumer
 /tmp/bdb-test-core < tests/مشرف-مستهلك-معطوب.برهان > /tmp/bdb-fake-consumer.hex
 /tmp/bdb-test-packer /tmp/bdb-fake-consumer.hex /tmp/bdb-fake-consumer
 /tmp/bdb-test-core < tests/مستهلك-قرار.برهان > /tmp/bdb-test-consumer.hex
