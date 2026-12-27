@@ -1,0 +1,422 @@
+{
+  "format": "BURHAN-PARALLEL-BUCKET-AUDIT/1",
+  "date_utc": "2026-12-27",
+  "environment": {
+    "kernel": "Linux 6.18.64 x86_64",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "visible_logical_processors": 9,
+    "filesystem": "overlay",
+    "other_writer_measurement_running": true,
+    "qemu_guests_ended": true,
+    "dedicated_host": false
+  },
+  "package_manifest_sha256": "d706c945204374d84dc24a153cf5728d33c0df5db9500f3d5636b9d8adc25f50",
+  "native_executable_sha256": {
+    "builder4": "6be740970d5b2ded5c93eee7c773b4dbef9164a365d1631dea7dfc4e49fa9c1b",
+    "reaudit4": "8fa5fd506f038dddeac97dd7a67a08eb6065edca95af049f73cb3ae77be7be67",
+    "fake-x": "6c53802308a61d086284b12f1663353f0bb44deefe2379f0ac69040ffa7854d1"
+  },
+  "small_4096": {
+    "final": {
+      "واسع": {
+        "real_seconds": 11.277,
+        "user_seconds": 6.808,
+        "sys_seconds": 1.32,
+        "manifest_sha256": "45501d0e40e80f9985d396db3781023c5c7e61f11ef0c94dba4b4bed8322d5cc",
+        "parallel_bucket_jobs": 0,
+        "parallel_bucket_peak": 0
+      },
+      "واسع-متواز-2": {
+        "real_seconds": 8.125,
+        "user_seconds": 8.003,
+        "sys_seconds": 1.363,
+        "manifest_sha256": "45501d0e40e80f9985d396db3781023c5c7e61f11ef0c94dba4b4bed8322d5cc",
+        "parallel_bucket_jobs": 2366,
+        "parallel_bucket_peak": 2
+      },
+      "واسع-متواز-4": {
+        "real_seconds": 6.823,
+        "user_seconds": 9.021,
+        "sys_seconds": 1.456,
+        "manifest_sha256": "45501d0e40e80f9985d396db3781023c5c7e61f11ef0c94dba4b4bed8322d5cc",
+        "parallel_bucket_jobs": 2366,
+        "parallel_bucket_peak": 4
+      }
+    },
+    "final_order": [
+      "واسع-متواز-4",
+      "واسع-متواز-2",
+      "واسع"
+    ],
+    "overlapped_million_reaudit": true,
+    "previous_candidate": {
+      "واسع": {
+        "real_seconds": 8.551,
+        "user_seconds": 5.512,
+        "sys_seconds": 1.158,
+        "manifest_sha256": "45501d0e40e80f9985d396db3781023c5c7e61f11ef0c94dba4b4bed8322d5cc",
+        "parallel_bucket_jobs": 0,
+        "parallel_bucket_peak": 0
+      },
+      "واسع-متواز-2": {
+        "real_seconds": 5.848,
+        "user_seconds": 6.287,
+        "sys_seconds": 1.082,
+        "manifest_sha256": "45501d0e40e80f9985d396db3781023c5c7e61f11ef0c94dba4b4bed8322d5cc",
+        "parallel_bucket_jobs": 2366,
+        "parallel_bucket_peak": 2
+      },
+      "واسع-متواز-4": {
+        "real_seconds": 3.916,
+        "user_seconds": 6.857,
+        "sys_seconds": 0.855,
+        "manifest_sha256": "45501d0e40e80f9985d396db3781023c5c7e61f11ef0c94dba4b4bed8322d5cc",
+        "parallel_bucket_jobs": 2366,
+        "parallel_bucket_peak": 4
+      }
+    },
+    "previous_candidate_order": [
+      "واسع",
+      "واسع-متواز-2",
+      "واسع-متواز-4"
+    ],
+    "previous_candidate_not_final_hash": true,
+    "byte_exact": true
+  },
+  "wide_65536": {
+    "audit": {
+      "واسع": {
+        "real_seconds": 73.775,
+        "user_seconds": 63.891,
+        "sys_seconds": 4.566,
+        "manifest_sha256": "22d1f543e47dd915c3ad5d13b10e74093cb1ed127df75ca08daf44fa3c6c0001",
+        "parallel_bucket_jobs": 0,
+        "parallel_bucket_peak": 0
+      },
+      "واسع-متواز-4": {
+        "real_seconds": 31.993,
+        "user_seconds": 77.926,
+        "sys_seconds": 3.777,
+        "manifest_sha256": "22d1f543e47dd915c3ad5d13b10e74093cb1ed127df75ca08daf44fa3c6c0001",
+        "parallel_bucket_jobs": 5078,
+        "parallel_bucket_peak": 4
+      }
+    },
+    "order": [
+      "واسع-متواز-4",
+      "واسع"
+    ],
+    "wall_reduction_percent": 56.63436123348018,
+    "wall_speed_ratio": 2.3059731816334827,
+    "cpu_combined_change_percent": 19.349372598857695,
+    "all_three_manifests_exact": true,
+    "verified_health_wal8": {
+      "status": "verified",
+      "scope": "pinned-wal8",
+      "head": "b73c957d22740a92625814f46625f960ac8582b17b4b46db07a30402af738f7d",
+      "segments": 16,
+      "generation": 1024,
+      "events": 65536,
+      "verified_segment_bytes": 5137076,
+      "verified_object_reads": 7126,
+      "verified_object_read_bytes": 9475050,
+      "authenticated_space_leaves": [
+        982,
+        4096,
+        1024,
+        1024,
+        0,
+        0
+      ],
+      "elapsed_seconds": 1,
+      "elapsed_nanoseconds": 933632023,
+      "verifier_peak_rss_kib": 492,
+      "child_peak_rss_kib": 260,
+      "min_available_percent": null,
+      "disk_gate": null,
+      "filesystems": {
+        "source": {
+          "device": 27,
+          "fragment_size": 4096,
+          "total_blocks": 16500619,
+          "free_blocks": 8436773,
+          "available_blocks": 7593817,
+          "total_inodes": 4194304,
+          "free_inodes": 1054812
+        },
+        "objects": {
+          "device": 27,
+          "fragment_size": 4096,
+          "total_blocks": 16500619,
+          "free_blocks": 8436773,
+          "available_blocks": 7593817,
+          "total_inodes": 4194304,
+          "free_inodes": 1054812
+        },
+        "tree": {
+          "device": 27,
+          "fragment_size": 4096,
+          "total_blocks": 16500619,
+          "free_blocks": 8436773,
+          "available_blocks": 7593817,
+          "total_inodes": 4194304,
+          "free_inodes": 1054812
+        }
+      }
+    },
+    "last_proof": {
+      "البرهان": [
+        {
+          "أدلة": [],
+          "إشارة": "+",
+          "رقم": 65536,
+          "شروط": [],
+          "قاعدة": 0,
+          "مصدر": "قياس",
+          "مكتمل": true,
+          "موضوع": "موضوع-65535",
+          "ناقص": [],
+          "نوع": "O"
+        }
+      ],
+      "تأييد": [
+        65536
+      ],
+      "تعارض": [],
+      "ثقة": null,
+      "حالة": "صحيح",
+      "معلّق": [],
+      "موضوع": "موضوع-65535",
+      "نسخة": 65536,
+      "نفي": []
+    }
+  },
+  "mixed_3845": {
+    "full_builder": {
+      "واسع": {
+        "real_seconds": 15.95,
+        "user_seconds": 14.31,
+        "sys_seconds": 0.727,
+        "manifest_sha256": "ca05685fd2ff7617cab468675fa6e7a0bc330a3f50fb49f409de63870d4a514d",
+        "parallel_bucket_jobs": 0,
+        "parallel_bucket_peak": 0
+      },
+      "واسع-متواز-4": {
+        "real_seconds": 14.517,
+        "user_seconds": 15.974,
+        "sys_seconds": 1.02,
+        "manifest_sha256": "ca05685fd2ff7617cab468675fa6e7a0bc330a3f50fb49f409de63870d4a514d",
+        "parallel_bucket_jobs": 193,
+        "parallel_bucket_peak": 4
+      }
+    },
+    "type_counts": {
+      "O": 2,
+      "R": 1,
+      "D": 3840,
+      "V": 2
+    },
+    "same_manifest": true
+  },
+  "hot_512": {
+    "full_builder": {
+      "واسع": {
+        "real_seconds": 1.573,
+        "user_seconds": 1.359,
+        "sys_seconds": 0.138,
+        "manifest_sha256": "410f3d3fe662a1673c53ead1f41bf91cb7f062ed0c927aa9e361b5cf4692dd03",
+        "parallel_bucket_jobs": 0,
+        "parallel_bucket_peak": 0
+      },
+      "واسع-متواز-4": {
+        "real_seconds": 1.008,
+        "user_seconds": 1.242,
+        "sys_seconds": 0.052,
+        "manifest_sha256": "410f3d3fe662a1673c53ead1f41bf91cb7f062ed0c927aa9e361b5cf4692dd03",
+        "parallel_bucket_jobs": 8,
+        "parallel_bucket_peak": 4
+      }
+    },
+    "oversized_o_bucket_bytes": 75668,
+    "serial_chunk_fallback_exercised": true,
+    "same_manifest": true
+  },
+  "rejection_cases": [
+    {
+      "case": "missing-O",
+      "exit": 1,
+      "diagnostic": "عدد الصفوف المدققة لا يطابق الرأس.",
+      "published_new_manifest": false
+    },
+    {
+      "case": "missing-P",
+      "exit": 1,
+      "diagnostic": "رد مدقق الدلو غير مكتمل أو زائد.",
+      "published_new_manifest": false
+    },
+    {
+      "case": "missing-G",
+      "exit": 1,
+      "diagnostic": "تعذر فحص ملف المخزن.",
+      "published_new_manifest": false
+    },
+    {
+      "case": "corrupt-T",
+      "exit": 1,
+      "diagnostic": "رد مدقق الدلو غير مكتمل أو زائد.",
+      "published_new_manifest": false
+    },
+    {
+      "case": "corrupt-O",
+      "exit": 1,
+      "diagnostic": "رد مدقق الدلو غير مكتمل أو زائد.",
+      "published_new_manifest": false
+    },
+    {
+      "case": "extra-O",
+      "exit": 1,
+      "diagnostic": "دلو زيادة خارج المرحلة الواسعة.",
+      "published_new_manifest": false
+    },
+    {
+      "case": "extra-P",
+      "exit": 1,
+      "diagnostic": "صفحة زيادة خارج رأس الفهرس.",
+      "published_new_manifest": false
+    },
+    {
+      "case": "extra-G",
+      "exit": 1,
+      "diagnostic": "اسم زائد أو حد جيل خارج الفهرس.",
+      "published_new_manifest": false
+    },
+    {
+      "case": "empty-O",
+      "exit": 1,
+      "diagnostic": "دلو فارغ زائد؛ الموزع الواسع لا ينشره.",
+      "published_new_manifest": false
+    },
+    {
+      "case": "symlink-O",
+      "exit": 1,
+      "diagnostic": "تعذر فحص ملف المخزن.",
+      "published_new_manifest": false
+    },
+    {
+      "case": "fifo-P",
+      "exit": 1,
+      "diagnostic": "المخزن يحتاج ملفات خاصة يملكها مستخدم العملية.",
+      "published_new_manifest": false
+    },
+    {
+      "case": "fake-overflow",
+      "exit": 1,
+      "diagnostic": "رد مدقق الدلو غير مكتمل أو زائد.",
+      "published_new_manifest": false
+    },
+    {
+      "case": "fake-count",
+      "exit": 1,
+      "diagnostic": "عدد الدلو لا يطابق سطور الصورة المختومة.",
+      "published_new_manifest": false
+    },
+    {
+      "case": "fake-exit",
+      "exit": 1,
+      "diagnostic": "رد مدقق الدلو غير مكتمل أو زائد.",
+      "published_new_manifest": false
+    },
+    {
+      "case": "fake-change",
+      "exit": 1,
+      "diagnostic": "تغيرت بايتات دلو بعد تصويره.",
+      "published_new_manifest": false
+    },
+    {
+      "case": "preexisting",
+      "exit": 1,
+      "diagnostic": "يحظر إعادة نشر فهرس له بيان قائم.",
+      "published_new_manifest": false
+    }
+  ],
+  "million": {
+    "status": "verified_exact",
+    "synthetic_observations": 1048576,
+    "generations": 16384,
+    "segments": 256,
+    "scope": "reaudit of independently copied previously-derived index; no rebuild or speedup ratio versus full build",
+    "started_utc": "Sun Dec 27 22:46:47 UTC 2026",
+    "finished_utc": "Sun Dec 27 22:54:41 UTC 2026",
+    "timing": {
+      "real_seconds": 474.202,
+      "user_seconds": 1283.139,
+      "sys_seconds": 47.288
+    },
+    "parallel_bucket_jobs": 8036,
+    "parallel_bucket_peak": 4,
+    "manifest_sha256": "355a1766b2c00eb3722b90d9d8f989c048ec5cc66e429c10aac6ff2167d1e98d",
+    "manifest_bytes": 1015111,
+    "manifest_lines": 40808,
+    "regular_files": 40807,
+    "manifest_byte_exact_to_previous": true,
+    "entire_derived_index_tree_recursive_byte_comparison_exact": true,
+    "original_retained": true,
+    "shared_workload_writer_and_other_test_gates": true,
+    "comparable_serial_million_reaudit_not_run": true,
+    "no_full_builder_speedup_claim": true
+  },
+  "final_fake_guard": {
+    "binary_sha256": "46280070f4a459da7cc4f53076959df40b5b2283e474cd1f51ad1e1d188820ca",
+    "modes": {
+      "x": {
+        "exit": 1,
+        "diagnostic": "رد مدقق الدلو غير مكتمل أو زائد.",
+        "published_manifest": false,
+        "timeout": false
+      },
+      "n": {
+        "exit": 1,
+        "diagnostic": "عدد الدلو لا يطابق سطور الصورة المختومة.",
+        "published_manifest": false,
+        "timeout": false
+      },
+      "e": {
+        "exit": 1,
+        "diagnostic": "رد مدقق الدلو غير مكتمل أو زائد.",
+        "published_manifest": false,
+        "timeout": false
+      },
+      "m": {
+        "exit": 1,
+        "diagnostic": "تغيرت بايتات دلو بعد تصويره.",
+        "published_manifest": false,
+        "timeout": false
+      },
+      "c": {
+        "exit": 1,
+        "diagnostic": "عدد الدلو لا يطابق سطور الصورة المختومة.",
+        "published_manifest": false,
+        "timeout": false
+      },
+      "k": {
+        "exit": 1,
+        "diagnostic": "رد مدقق الدلو غير مكتمل أو زائد.",
+        "published_manifest": false,
+        "timeout": false
+      }
+    },
+    "rejected_after_first_worker_invalid_result": [
+      4190,
+      4226,
+      4241
+    ],
+    "rejected_after_first_worker_SIGKILL": [
+      4190,
+      4226,
+      4241
+    ],
+    "all_three_started_then_blocked": true,
+    "all_six_sibling_pids_absent_after_parent_exit": true,
+    "all_rechecked_after_final_fixture_extension": true
+  }
+}
