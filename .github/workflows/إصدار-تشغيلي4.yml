@@ -1,0 +1,157 @@
+name: Burhan-DB operational preview 4
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'release-notices/تشغيل-preview4.فقرة'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: burhan-db-operational-preview4
+  cancel-in-progress: false
+jobs:
+  qualified-release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Checkout pinned Burhan seed and compiler
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: LeaderX404/Burhan
+          ref: cdadecf1bc124ecdddf6f28470899af624535706
+          path: .burhan-language
+          persist-credentials: false
+      - name: Build and verify the native operational distribution
+        run: |
+          set -euo pipefail
+          umask 077
+          root="$GITHUB_WORKSPACE"
+          lang="$root/.burhan-language"
+          seed="$lang/لينكس/إكس86_64/بذرة1"
+          echo '16d627c60867ff7ec81e03c5dedc99fb6000cf25a22d0ee1bfc8cb3b3978dcae  '"$seed" | sha256sum -c -
+          chmod +x "$seed"
+          b="$RUNNER_TEMP/burhan-release-build"
+          a="$RUNNER_TEMP/burhan-release-artifacts"
+          mkdir -m700 "$b" "$a"
+          "$seed" ولد_نواة_الاختبار.برهان -o "$b/core-generator"
+          "$b/core-generator" "$lang" "$b/core.برهان"
+          "$seed" "$b/core.برهان" -o "$b/core"
+          "$seed" غلف_المشغل.برهان -o "$b/packer"
+          "$b/core" < tools/بناء_حزمة_تشغيل_4.برهان > "$b/builder.hex"
+          "$b/packer" "$b/builder.hex" "$b/builder"
+          "$b/core" < tools/أرشيف_تشغيل_4.برهان > "$b/archive.hex"
+          "$b/packer" "$b/archive.hex" "$b/archive"
+          "$b/core" < tests/تشغيل-حزمة4.برهان > "$b/smoke.hex"
+          "$b/packer" "$b/smoke.hex" "$b/smoke"
+          "$b/builder" "$root" "$seed" "$b/core" "$b/packer" "$a/bundle-a" > "$a/pin-a"
+          "$b/builder" "$root" "$seed" "$b/core" "$b/packer" "$a/bundle-b" > "$a/pin-b"
+          cmp "$a/pin-a" "$a/pin-b"
+          cmp "$a/bundle-a/manifest.sha256" "$a/bundle-b/manifest.sha256"
+          pin="$(cat "$a/pin-a")"
+          archive="burhan-db-0.1.0-preview.4-linux-x86_64.tar.gz"
+          "$b/archive" "$a/bundle-a" "$pin" "$a/$archive" > "$a/archive.sha"
+          "$b/archive" "$a/bundle-b" "$pin" "$a/repro.tar.gz" > "$a/repro.sha"
+          cmp "$a/$archive" "$a/repro.tar.gz"
+          test "$pin" = "fef782965a92ef3989769cf0a371e39960d43ed3661b8d1b6422813fde6fc505"
+          test "$(cat "$a/archive.sha")" = "bfbb0beb32143a9a6cc7cbc4b5de97367d97b3c66d38f265c2c75d5c1e1d263d"
+          mkdir -m700 "$a/extracted"
+          tar --no-same-owner --no-same-permissions -xzf "$a/$archive" -C "$a/extracted"
+          (cd "$a/extracted/burhan-db" && sha256sum -c manifest.sha256)
+          "$b/smoke" "$a/extracted/burhan-db" "$pin" "$a/smoke-lab" > "$a/smoke.log"
+          cat "$a/smoke.log"
+          head="$(sed -n 's/^HEAD|//p' "$a/smoke.log")"
+          test "${#head}" = 64
+          "$b/core" < tests/مفاتيح-بوابات-حزمة4.برهان > "$b/keys.hex"
+          "$b/packer" "$b/keys.hex" "$b/keys"
+          "$b/keys" "$a/keys" "$head"
+          # The clients are external protocol references; the product and fixture generator are Burhan.
+          command -v psql >/dev/null && command -v redis-cli >/dev/null && command -v curl >/dev/null || {
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends postgresql-client redis-tools curl
+          }
+          p="$a/extracted/burhan-db/burhan-db"
+          f="$a/keys"
+          issuer="$(cat "$f/issuer.pin")"
+          aud="$(cat "$f/audience")"
+          policy="$(cat "$f/policy.pin")"
+          epoch=0000000000000007
+          "$p" policy-anchor-init "$pin" "$a/anchor" "$issuer" "$aud" "$epoch" "$policy"
+          "$p" query "$pin" "$a/smoke-lab/db" "$head" "$a/direct" "$f/query.sql" > "$a/direct.json"
+          pid=""
+          trap 'if test -n "$pid"; then kill "$pid" 2>/dev/null || true; fi' EXIT
+          start() {
+            mode="$1"; sock="$2"
+            "$p" "serve-$mode" "$pin" "$a/smoke-lab/db" "$head" "$a/$mode" "$f/issuer.der" "$issuer" "$aud" "$f/policy" "$f/policy.sig" "$epoch" "$policy" "$a/anchor" > "$a/$mode.log" 2>&1 &
+            pid=$!
+            for i in $(seq 1 120); do
+              test -S "$a/$mode/$sock" && return
+              kill -0 "$pid"
+              sleep .1
+            done
+            return 1
+          }
+          stop() {
+            "$p" stop "$pin" "$a/$mode"
+            wait "$pid"
+            pid=""
+            test ! -S "$a/$mode/$sock"
+            test -f "$a/$mode/.stop"
+          }
+          query="$(cat "$f/query.sql")"
+          start pg .s.PGSQL.6543
+          PGPASSWORD="$(cat "$f/pg.cap.hex").$(cat "$f/pg.sig.hex")" PGSSLMODE=disable psql -X -w -h "$a/pg" -p 6543 -U burhan -d burhan_signed -A -t -P pager=off -v ON_ERROR_STOP=1 -c "$query" > "$a/pg.out"
+          test "$(cat "$a/pg.out")" = 2
+          grep -F '"rows":[[2]]' "$a/direct.json"
+          if PGPASSWORD='' PGSSLMODE=disable psql -X -w -h "$a/pg" -p 6543 -U burhan -d burhan_signed -A -t -P pager=off -v ON_ERROR_STOP=1 -c "$query" > "$a/pg-deny.out" 2>/dev/null; then exit 1; fi
+          test ! -s "$a/pg-deny.out"
+          stop
+          start http http.sock
+          code="$(curl --unix-socket "$a/http/http.sock" -sS -o "$a/http.json" -w '%{http_code}' -H 'Content-Type: application/sql' -H "Burhan-Capability: $(cat "$f/http.cap.hex")" -H "Burhan-Signature: $(cat "$f/http.sig.hex")" --data-binary @"$f/query.sql" http://localhost/v1/sql)"
+          test "$code" = 200
+          printf '%s' "$(cat "$a/direct.json")" > "$a/direct-body.json"
+          cmp "$a/http.json" "$a/direct-body.json"
+          code="$(curl --unix-socket "$a/http/http.sock" -sS -o "$a/http-deny.json" -w '%{http_code}' -H 'Content-Type: application/sql' --data-binary @"$f/query.sql" http://localhost/v1/sql)"
+          test "$code" = 403
+          stop
+          start resp2 resp.sock
+          REDISCLI_AUTH="$(cat "$f/resp.sig.hex")" redis-cli -s "$a/resp2/resp.sock" --user "$(cat "$f/resp.cap.hex")" --raw -e GET 'proof:2:order-1' > "$a/resp.out"
+          grep -F 'order-1' "$a/resp.out"
+          grep -F 'متناقض' "$a/resp.out"
+          if redis-cli -s "$a/resp2/resp.sock" --raw -e GET 'proof:2:order-1' > "$a/resp-deny.out" 2>/dev/null; then exit 1; fi
+          stop
+          test "$("$p" verify "$pin" "$a/smoke-lab/db" "$head")" = "$head"
+          echo PASS_PREVIEW4_SIGNED_GATEWAYS
+          cp "$a/extracted/burhan-db/manifest.sha256" "$a/burhan-db-0.1.0-preview.4-manifest.sha256"
+          cp "$a/extracted/burhan-db/إصدار.جيسون" "$a/burhan-db-0.1.0-preview.4-metadata.json"
+          (cd "$a" && sha256sum "$archive" burhan-db-0.1.0-preview.4-manifest.sha256 burhan-db-0.1.0-preview.4-metadata.json > SHA256SUMS)
+      - name: Publish the tested GitHub prerelease without replacement
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=v0.1.0-preview.4
+          a="$RUNNER_TEMP/burhan-release-artifacts"
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release already exists; refusing replacement."
+            exit 1
+          fi
+          if git ls-remote --exit-code --tags origin "refs/tags/$tag" >/dev/null; then
+            echo "Tag already exists; refusing replacement."
+            exit 1
+          else
+            rc=$?
+            test "$rc" -eq 2
+          fi
+          gh release create "$tag" \
+            "$a/burhan-db-0.1.0-preview.4-linux-x86_64.tar.gz" \
+            "$a/burhan-db-0.1.0-preview.4-manifest.sha256" \
+            "$a/burhan-db-0.1.0-preview.4-metadata.json" \
+            "$a/SHA256SUMS" \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease \
+            --title 'Burhan-DB 0.1.0-preview.4 — Local WAL8 and signed Unix gateways' \
+            --notes-file release-notices/تشغيل-preview4.فقرة

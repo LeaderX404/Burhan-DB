@@ -1,0 +1,24 @@
+{
+  "release": "0.1.0-preview.4",
+  "target": "linux-x86_64",
+  "engine_source": "abd36f35a3035e74d599df66bfa72f56bf2ba680",
+  "language_source": "cdadecf1bc124ecdddf6f28470899af624535706",
+  "seed_sha256": "16d627c60867ff7ec81e03c5dedc99fb6000cf25a22d0ee1bfc8cb3b3978dcae",
+  "data_format": {
+    "init": "new private WAL3 followed by isolated WAL6/WAL7/WAL8 derivation",
+    "read": "BURHAN-WAL/8-LAB-HEAD",
+    "write": "local WAL8 staged candidate and expected head commit",
+    "backup": "local WAL8 externally pinned head",
+    "restore": "read-only WAL8; no voting or write authority",
+    "identity_index": "BWIP1/BWIP2 pinned generation audit; independent of local WAL8 authority",
+    "live_upgrade": false
+  },
+  "interfaces": {
+    "transport": "private AF_UNIX only, same service UID",
+    "protocols": ["PostgreSQL restricted read", "HTTP restricted read", "RESP2 restricted read"],
+    "authorization": "external Ed25519 issuer, exact request capabilities, durable pinned policy anchor",
+    "public_network": false
+  },
+  "runtime": "Linux x86-64; sha256sum for manifest verification; OpenSSL for signed paths",
+  "status": "operational-development-preview"
+}
