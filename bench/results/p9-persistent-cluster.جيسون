@@ -1,0 +1,44 @@
+{
+  "format": "BURHAN-DB-PERSISTENT-CLUSTER-QUALIFICATION/1",
+  "date_utc": "2026-12-27",
+  "scope": "3 isolated QEMU Linux guests on one physical host, 128 MiB independent virtual disks; cache=writethrough; no physical power failure or production claim",
+  "archive_manifest_sha256": "2d2cd2064fd1cf2ac1e7f479ba5b87279c9b428ab31b233949c5a37a7b46e0dc",
+  "ext2_without_journal": {
+    "frames": 845,
+    "dropped_forwardings": 304,
+    "network_election_and_healing": true,
+    "all_three_qemu_processes_killed_without_guest_sync": true,
+    "node_11_reopened_matching_head": true,
+    "node_23_reopened": false,
+    "observed_error": "ext4 driver: block bitmap corrupt on ext2 filesystem; STATUS_FAILED",
+    "qualification": "FAILED",
+    "trace_sha256": "b70bf94e9a709c3a5857beca92fa2d05d51ca9f0e0236245ccfa6c4fbe06e8bd"
+  },
+  "ext4_journaled": {
+    "mke2fs": "1.47.2",
+    "block_size_bytes": 1024,
+    "journal_blocks": 4096,
+    "frames": 838,
+    "dropped_forwardings": 299,
+    "nodes_reopened_existing_store": [11, 23, 37],
+    "head_before_and_after_sha256": "6f090b3ab5ecd3dd9e0fec73d22cbc3716181542145ee8c4b38732ecf9142041",
+    "receipt_before_and_after_sha256": "5667bb6c03a45cec31c7ef97fe716a2811257e3368d296a0e87b49afc8f6f47f",
+    "post_reopen_election_term": 3,
+    "post_reopen_leader": 37,
+    "post_reopen_committed_barrier_index": 5,
+    "journal_replay_e2fsck_p_on_disposable_copies_exit": [0, 0, 0],
+    "full_e2fsck_fn_on_copies_after_journal_exit": [0, 0, 0],
+    "qualification": "PASS_NATIVE_EVIDENCE_THREE_PERSISTENT_GUESTS",
+    "trace_sha256": "60dc3f26eba0d03342bae741d67d1d7c4e7f569dec1fd5500cd4b2bd97c8a366",
+    "guest_log_sha256": {
+      "11": "8ff48c2e4c9e88924b170c3f9d30bb5fa51cb3c35058767e78d0e1556d070b54",
+      "23": "b637ddbc0be2e7aeb98b1fbbd8428e02f29fbdae84faa53b15adb0a5eea9475c",
+      "37": "1281df1c4def1c6669798b97104e65ea5e6b90b79cacbb276b2db1400ab00ccb"
+    }
+  },
+  "native_evidence": {
+    "binary_sha256": "b4b465ce9c79152844654570b767c72453acca3555bc3278b9b6dccf48ccfbc1",
+    "refusals": 6,
+    "refusals_with_empty_stdout": 6
+  }
+}
