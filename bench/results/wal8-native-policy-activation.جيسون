@@ -1,0 +1,43 @@
+{
+  "scope": "local private signed-policy activation; one isolated QEMU guest on copied actual node disk; not published package or production, no automatic policy distribution",
+  "native_tests": {
+    "accepts": 3,
+    "policy_rejections": 11,
+    "receipt_rejections": 7,
+    "output": "PASS_NATIVE_POLICY_ACTIVATION_THREE_ACCEPTS_ELEVEN_REJECTIONS_SEVEN_RECEIPT_REJECTIONS",
+    "existing_revocation": "نجحت 43 حالة إبطال: 15 قبولًا و28 رفضًا، دون خرج بيانات.",
+    "existing_anchor": "نجحت مرساة الإبطال: 23 استدعاءً وتنافس كاتبين، ورفض الرجوع والتضارب والفقد والروابط والفساد."
+  },
+  "toolchain_sha256": {
+    "sql": "6a9be01cd2ebea93ccae7212a824c2934b8b4fb52ab42ea1c723e0bed806d445",
+    "sql-b": "6a9be01cd2ebea93ccae7212a824c2934b8b4fb52ab42ea1c723e0bed806d445",
+    "anchor-final": "71b04246b053b8355f1f599f5786adf0fa1f378f6333cde7ae1059ee1fedf7d7",
+    "anchor-b": "71b04246b053b8355f1f599f5786adf0fa1f378f6333cde7ae1059ee1fedf7d7",
+    "clusterctl": "2ea325247b513727200f86c5467337dd00f1cafc98b349c1ba68d7ab41ac9ec2",
+    "clusterctl-b": "2ea325247b513727200f86c5467337dd00f1cafc98b349c1ba68d7ab41ac9ec2",
+    "test-final": "92dadede5dc0c75863c6b32f217aa1a70eec3a6eae593c50572355074f962eeb"
+  },
+  "actual_old_live_evidence": {
+    "rc": 0,
+    "stdout_bytes": 0,
+    "rollback_rc": 1,
+    "rollback_stdout_bytes": 0,
+    "identical_persisted_anchor": "9145381d600572c18fe50c50b4fe9eb3e196e4f546956e844dc955b43694c08e"
+  },
+  "isolated_guest": {
+    "policy_anchor_before_sha256": "bea362e3cc129fddc2bac17db62723dfad0dce6a01205926ff48c6020c4543c7",
+    "policy_anchor_after_sha256": "9145381d600572c18fe50c50b4fe9eb3e196e4f546956e844dc955b43694c08e",
+    "head": "37bac84d274c52b98599e90be1ce1f30ec3b1d5bc85fd83aa26d37e222d1f01a",
+    "receipt": "13807733ce9eacbf0393089981273db77bab8bcb9f9c747774ad7ede10a61fe4",
+    "package_pin": "de2fdecad188d121cc2da9d7975646d46514c83990e4a4b165ec6f9f73932dda",
+    "test_archive_sha256": "a5a43a6fff6eaa45c8129444947ed5f59cdd1dc8afd7edacc380fa83b47907b0",
+    "trust_sha256": "74985fec0c3b947d1b9dbb0b8cbeab958c5d04a287d82ae2a8e4f9202e2d27cb",
+    "scope": "one isolated QEMU guest, actual copied original node11 disk, test-only reconstructed package, no network peers"
+  },
+  "guest_log_sha256": "71ec80adee5027779ae7b7cde8e01ec926f0c5b0111b777c95572a8bcfbde894",
+  "guest_qualification_sha256": "2a0c2c6142557d232ea66317aca9f9c89b8e8e548ef895055e8ba6a40ba44d19",
+  "guest_pass_markers": [
+    "PASS_GUEST_POLICY_ACTIVATION_NO_WRITE_AND_ROLLBACK_REJECTED",
+    "PASS_REOPEN_PERSISTED_ACTIVATION_SAME_HEAD_STATUS_RECEIPT"
+  ]
+}
