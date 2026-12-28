@@ -1,0 +1,102 @@
+{
+  "body3": "2f6d778db48d67db886499cf6c1955a947bd3e1e94de269ecc3559e9321db025",
+  "head3": "37bac84d274c52b98599e90be1ce1f30ec3b1d5bc85fd83aa26d37e222d1f01a",
+  "receipt2": "5667bb6c03a45cec31c7ef97fe716a2811257e3368d296a0e87b49afc8f6f47f",
+  "receipt3": "13807733ce9eacbf0393089981273db77bab8bcb9f9c747774ad7ede10a61fe4",
+  "pre_restart_frames": 841,
+  "pre_restart_dropped": 309,
+  "manifest": "a221e8048915a7f605a53995a3816b43d78b1a322439fa7c382c2585f141ff49",
+  "archive_sha": "13b058cec1c5975f04d5e6048b776c13eb5bb8c7a330713818ee318ccb76f58f",
+  "run_status": "commit_and_all_receipts_observed; final anchor assertion rc1 on historical follower",
+  "policy_anchors_after_history": {
+    "11": "0000000000000007",
+    "23": "0000000000000008",
+    "37": "0000000000000008"
+  },
+  "disk_checks": [
+    {
+      "node": 11,
+      "fsck_replay": 0,
+      "fsck_readonly": 0,
+      "semantic": [
+        "BURHAN-WAL8-SEMANTIC/1",
+        "37bac84d274c52b98599e90be1ce1f30ec3b1d5bc85fd83aa26d37e222d1f01a",
+        "3850",
+        "198",
+        "195",
+        "6",
+        "61",
+        "198",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "node": 23,
+      "fsck_replay": 0,
+      "fsck_readonly": 0,
+      "semantic": [
+        "BURHAN-WAL8-SEMANTIC/1",
+        "37bac84d274c52b98599e90be1ce1f30ec3b1d5bc85fd83aa26d37e222d1f01a",
+        "3850",
+        "198",
+        "195",
+        "6",
+        "61",
+        "198",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "node": 37,
+      "fsck_replay": 0,
+      "fsck_readonly": 0,
+      "semantic": [
+        "BURHAN-WAL8-SEMANTIC/1",
+        "37bac84d274c52b98599e90be1ce1f30ec3b1d5bc85fd83aa26d37e222d1f01a",
+        "3850",
+        "198",
+        "195",
+        "6",
+        "61",
+        "198",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "live_policy_copy_check": {
+    "node11_before_epoch": 7,
+    "node11_copy_after_epoch": 8,
+    "equal_to_node23_checkpoint": true,
+    "rollback_rc": 1,
+    "rollback_stdout_bytes": 0,
+    "checkpoint_sha256_after": "9145381d600572c18fe50c50b4fe9eb3e196e4f546956e844dc955b43694c08e",
+    "signed_policy_sha256": "391fb85f7196bbb0108f129701d11d7565be713b48b6b6e937c73a46071da7c4",
+    "original_disk_modified_by_check": false
+  },
+  "scope": "three isolated QEMU Linux guests, single physical host, separate ext4 disk images; no production",
+  "evidence_checks": {
+    "positive": "PASS_NATIVE_PREVIEW4_PERSISTENT_QUORUM_AND_POST_RESTART_WRITE",
+    "negative": 10
+  },
+  "artifact_sha256": {
+    "evidence-final": "a0a65820747be7e524b76a374d7be0837e5675e345b41e8447ed1427f1b5cb87",
+    "reject-final": "44b450bd42d5ab5e162c2ce035c26c21dcc33f766c33c97ef0ffef5c36e58c58",
+    "network.log": "d03edfa6fd1cce26dff1eadd60b01142b1b936e000057837632243dc54edb2c4",
+    "guest-11.log": "9fabe9fc857712b677e12370930271f92143fd1559b3f48f788abbafa86749c5",
+    "guest-23.log": "666474ca87668271cd287354eacc96e0379b16d759277473eb32368aeda57631",
+    "guest-37.log": "11e651984ca4e1ab64375dc89cd3dd179201d83f643b319b904bdb10da5f2ebe"
+  },
+  "resumed_run": {
+    "archive_sha": "13b058cec1c5975f04d5e6048b776c13eb5bb8c7a330713818ee318ccb76f58f",
+    "body3": "2f6d778db48d67db886499cf6c1955a947bd3e1e94de269ecc3559e9321db025",
+    "head3": "37bac84d274c52b98599e90be1ce1f30ec3b1d5bc85fd83aa26d37e222d1f01a",
+    "manifest": "a221e8048915a7f605a53995a3816b43d78b1a322439fa7c382c2585f141ff49",
+    "post_restart_dropped": 0,
+    "post_restart_frames": 331,
+    "receipt2": "5667bb6c03a45cec31c7ef97fe716a2811257e3368d296a0e87b49afc8f6f47f",
+    "receipt3": "13807733ce9eacbf0393089981273db77bab8bcb9f9c747774ad7ede10a61fe4"
+  }
+}
