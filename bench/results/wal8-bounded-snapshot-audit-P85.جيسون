@@ -1,0 +1,88 @@
+{
+  "scope": "one local Linux host, closed synthetic WAL8 snapshots; no production certification",
+  "native": {
+    "positive": 2,
+    "invalid_deadline": 5,
+    "million_deadline_refusal": 2
+  },
+  "p84_regression": {
+    "positive": 2,
+    "structural_accept_semantic_reject": 11,
+    "scope_refusal": 2
+  },
+  "actual_process_observer": [
+    {
+      "seconds": 1,
+      "wall_seconds": 1.0368108620023122,
+      "groups": 2,
+      "observed_members": 2,
+      "stopped_worker": false,
+      "live_survivors": 0,
+      "output_bytes": 0,
+      "returncode": 1
+    },
+    {
+      "seconds": 2,
+      "wall_seconds": 2.0341110070003197,
+      "groups": 2,
+      "observed_members": 2,
+      "stopped_worker": true,
+      "live_survivors": 0,
+      "output_bytes": 0,
+      "returncode": 1
+    },
+    {
+      "seconds": 1,
+      "wall_seconds": 1.0363986390002538,
+      "groups": 2,
+      "observed_members": 2,
+      "stopped_worker": false,
+      "live_survivors": 0,
+      "output_bytes": 0,
+      "returncode": 1
+    }
+  ],
+  "synthetic_descendant_fault_observer": [
+    {
+      "seconds": 1,
+      "wall_seconds": 1.0311727679945761,
+      "groups": 2,
+      "observed_members": 4,
+      "stopped_worker": false,
+      "live_survivors": 0,
+      "output_bytes": 0,
+      "returncode": 1
+    },
+    {
+      "seconds": 2,
+      "wall_seconds": 2.027489214000525,
+      "groups": 2,
+      "observed_members": 4,
+      "stopped_worker": true,
+      "live_survivors": 0,
+      "output_bytes": 0,
+      "returncode": 1
+    },
+    {
+      "seconds": 1,
+      "wall_seconds": 1.0393803070037393,
+      "groups": 2,
+      "observed_members": 4,
+      "stopped_worker": false,
+      "live_survivors": 0,
+      "output_bytes": 0,
+      "returncode": 1
+    }
+  ],
+  "million_success": {
+    "deadline_seconds": 120,
+    "wall_seconds": 44.898899377993075,
+    "canonical_matches_p84": true,
+    "events": 1056768,
+    "generation": 16512,
+    "head": "ccd91fadf38803f2f3b33f419a6223db9828680448cf43bb98d4d07da30ecf46"
+  },
+  "identical_package_manifest_sha256": "0b14f1318e4b173aef035b92047bb7e518962675347dbc89850164eab2beb98f",
+  "identical_archive_sha256": "15ea326e90fd89bd5fc8e0dea2130b0b6ea9e3a4e7f5064b2e04fe317c358f07",
+  "extracted_demo": "PASS_OPERATIONAL_WAL8_INIT_QUERY_COMMIT_BACKUP_RESTORE_READONLY\nHEAD|aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a"
+}
