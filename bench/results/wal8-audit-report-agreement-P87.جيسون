@@ -1,0 +1,178 @@
+{
+  "mutation_cases": 31,
+  "previous_accepted": 31,
+  "new_audit_refusals": 93,
+  "new_restore_refusals": 4,
+  "valid_synthetic_modes": 3,
+  "case_results": [
+    {
+      "case": "semantic-events",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "semantic-generation",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "semantic-T",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "semantic-O",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "semantic-P",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "semantic-G",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "semantic-X",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "semantic-Y",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "structural-events",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "structural-generation",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "structural-leaf-0",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "structural-leaf-1",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "structural-leaf-2",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "structural-leaf-3",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "structural-leaf-4",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "structural-leaf-5",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "wrong-structural-head",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "wrong-status",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "wrong-scope",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "duplicate-events",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "structural-leading-zero",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "structural-malformed-tail",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "structural-extra-line",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "semantic-leading-zero",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "semantic-extra-line",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "semantic-missing-leaf",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "semantic-negative",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "semantic-too-long",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "structural-missing-metric",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "structural-invalid-metric",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    },
+    {
+      "case": "second-structural-object",
+      "old_accepted": true,
+      "new_mode_refusals": 3
+    }
+  ],
+  "scope": "local single-host; synthetic faulty report workers in separately pinned packages; real WAL8 snapshot verification",
+  "million": {
+    "deadline_seconds": 120,
+    "wall_seconds": 44.40243090299191,
+    "canonical_matches_p84": true,
+    "events": 1056768,
+    "generation": 16512,
+    "head": "ccd91fadf38803f2f3b33f419a6223db9828680448cf43bb98d4d07da30ecf46"
+  },
+  "p84_regression": "PASS_P84_2_ACCEPTS_11_STRUCTURALLY_VALID_SEMANTIC_REFUSALS_AND_2_SCOPE_REFUSALS",
+  "p85_regression": "PASS_P85_TWO_ACCEPTS_FIVE_INVALID_DEADLINES_TWO_MILLION_TIMEOUTS",
+  "identical_package_manifest_sha256": "17a28e070440ffc9f60ee05e4faf87618ed7756c50eee28bca4510a2bad25b96",
+  "identical_archive_sha256": "e99cfed7cc6baeedbdbfc538fd3b799fcb6fc6cdeccc01fe6621ab52857fa598",
+  "extracted_demo": "PASS_OPERATIONAL_WAL8_INIT_QUERY_COMMIT_BACKUP_RESTORE_READONLY\nHEAD|aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a"
+}
