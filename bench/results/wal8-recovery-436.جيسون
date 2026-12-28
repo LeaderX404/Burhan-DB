@@ -1,0 +1,313 @@
+{
+  "scope": "closed synthetic WAL8 local host and one offline clean QEMU Linux guest, not physical production or distributed certification",
+  "package_members": 38,
+  "source_lock_sha256": "2e6c9ab88f42cb42cc39557932e949d4aad7fcb2e44c60dc7a15160e02beff89",
+  "source_lock_entries": 93,
+  "manifest_sha256": "7bd53454644a8f659c6c46df4b6e690739d91c6085c904edfb8203c0977d70b4",
+  "archive_sha256": "c0b232b7ce93f8f0fcf0d531a51a273eb5b69eef82bb76ee06adfbec5b845f15",
+  "reproducible": true,
+  "executables": {
+    "burhan-db": "9568c225f40acf898e22d182f9742617521eb7ede4d26776ed92687a3d40db43",
+    "index": "b44dfd8bac1dfc882ba9fdcf3669a2cac038619eca6dd0898f45a2c831492cb2",
+    "sql": "6a9be01cd2ebea93ccae7212a824c2934b8b4fb52ab42ea1c723e0bed806d445",
+    "author-stream": "290a4500d653d90aa7f416c0d97bfba1ad535617e3184d2b60b822822cd3cf29",
+    "author-policy": "03c49cc84d867ba0612cb5d74c2771ca5db7c6d0d44d077a1095ef0afe05e4dd"
+  },
+  "native_smoke": [
+    "PASS_WRITABLE_RESTORE_COMMIT_ORIGIN_READONLY",
+    "bd2dcbd6c9e4caa39de2553dfc3edd4581b6f1c568f9592e4a7ff8bb3a096941"
+  ],
+  "refusals_and_process_cuts": [
+    {
+      "case": "wrong-head",
+      "rc": 1,
+      "elapsed": 0.08510217400180409,
+      "stdout": 0
+    },
+    {
+      "case": "ordinary-writer-not-backup",
+      "rc": 1,
+      "elapsed": 0.0833194650040241,
+      "stdout": 0
+    },
+    {
+      "case": "inside-backup",
+      "rc": 1,
+      "elapsed": 0.0801818510008161,
+      "stdout": 0
+    },
+    {
+      "case": "nonprivate-parent",
+      "rc": 1,
+      "elapsed": 0.07921556999644963,
+      "stdout": 0
+    },
+    {
+      "case": "forged-marker",
+      "rc": 1,
+      "elapsed": 0.07995283199852565,
+      "stdout": 0
+    },
+    {
+      "case": "no-replacement",
+      "rc": 1,
+      "elapsed": 0.07076179500290891,
+      "stdout": 0
+    },
+    {
+      "case": "cut-1",
+      "rc": -9,
+      "elapsed": 0.004082544000993948,
+      "stdout": 0
+    },
+    {
+      "case": "cut-2",
+      "rc": -9,
+      "elapsed": 0.014228754000214394,
+      "stdout": 0
+    },
+    {
+      "case": "cut-3",
+      "rc": -9,
+      "elapsed": 0.039988037999137305,
+      "stdout": 0
+    },
+    {
+      "case": "cut-4",
+      "rc": -9,
+      "elapsed": 0.05784066700289259,
+      "stdout": 0
+    },
+    {
+      "case": "cut-5",
+      "rc": -9,
+      "elapsed": 0.06378319399664178,
+      "stdout": 0
+    },
+    {
+      "case": "cut-6",
+      "rc": -9,
+      "elapsed": 0.06911175300047034,
+      "stdout": 0
+    }
+  ],
+  "large": {
+    "fixture_scope": "P76 closed synthetic fixture",
+    "fixture_sha256": "355874672a79f38b39378d5cbf1ff11030ebe9b57c2c9c1516a60a649247b1a3",
+    "source_head": "ccd91fadf38803f2f3b33f419a6223db9828680448cf43bb98d4d07da30ecf46",
+    "native_backup_seconds": 77.967,
+    "writable_restore_seconds": 77.949,
+    "prepare_seconds": 23.457,
+    "commit_seconds": 23.786,
+    "receipt": {
+      "إيصالات": [
+        {
+          "أحداث": [
+            1056769,
+            1056770,
+            1056771,
+            1056772,
+            1056773,
+            1056774,
+            1056775,
+            1056776,
+            1056777,
+            1056778,
+            1056779,
+            1056780,
+            1056781,
+            1056782,
+            1056783,
+            1056784,
+            1056785,
+            1056786,
+            1056787,
+            1056788,
+            1056789,
+            1056790,
+            1056791,
+            1056792,
+            1056793,
+            1056794,
+            1056795,
+            1056796,
+            1056797,
+            1056798,
+            1056799,
+            1056800,
+            1056801,
+            1056802,
+            1056803,
+            1056804,
+            1056805,
+            1056806,
+            1056807,
+            1056808,
+            1056809,
+            1056810,
+            1056811,
+            1056812,
+            1056813,
+            1056814,
+            1056815,
+            1056816,
+            1056817,
+            1056818,
+            1056819,
+            1056820,
+            1056821,
+            1056822,
+            1056823,
+            1056824,
+            1056825,
+            1056826,
+            1056827,
+            1056828,
+            1056829,
+            1056830,
+            1056831,
+            1056832
+          ],
+          "أساس": 16512,
+          "جيل": 16513,
+          "حالة": "ملتزمة",
+          "حد": 1056832,
+          "معاملة": "recovery-million-16512",
+          "هوية": "wal4-cost"
+        }
+      ],
+      "حالة": "ملتزمة"
+    },
+    "new_head": "8058179978152514b3cbd7cd7282d4d493c00969b5b7ec5532aa9d71e4c8197c",
+    "audit": {
+      "status": "verified",
+      "scope": "pinned-wal8",
+      "head": "8058179978152514b3cbd7cd7282d4d493c00969b5b7ec5532aa9d71e4c8197c",
+      "segments": 289,
+      "generation": 16513,
+      "events": 1056832,
+      "verified_segment_bytes": 81910131,
+      "verified_object_reads": 41052,
+      "verified_object_read_bytes": 156815671,
+      "authenticated_space_leaves": [
+        3948,
+        4078,
+        16513,
+        16513,
+        0,
+        0
+      ],
+      "elapsed_seconds": 25,
+      "elapsed_nanoseconds": 340932257,
+      "verifier_peak_rss_kib": 512,
+      "child_peak_rss_kib": 528,
+      "min_available_percent": null,
+      "disk_gate": null,
+      "filesystems": {
+        "source": {
+          "device": 27,
+          "fragment_size": 4096,
+          "total_blocks": 16500619,
+          "free_blocks": 2134254,
+          "available_blocks": 1291298,
+          "total_inodes": 4194304,
+          "free_inodes": 102771
+        },
+        "objects": {
+          "device": 27,
+          "fragment_size": 4096,
+          "total_blocks": 16500619,
+          "free_blocks": 2134254,
+          "available_blocks": 1291298,
+          "total_inodes": 4194304,
+          "free_inodes": 102771
+        },
+        "tree": {
+          "device": 27,
+          "fragment_size": 4096,
+          "total_blocks": 16500619,
+          "free_blocks": 2134254,
+          "available_blocks": 1291298,
+          "total_inodes": 4194304,
+          "free_inodes": 102771
+        }
+      }
+    },
+    "reference_new_O": [
+      "BURHAN-WAL8-O-SEMANTIC/1",
+      "8058179978152514b3cbd7cd7282d4d493c00969b5b7ec5532aa9d71e4c8197c",
+      "1056832",
+      "16513",
+      "3948",
+      "4078",
+      "16513",
+      "16513",
+      "0",
+      "0"
+    ],
+    "reference_backup_O": [
+      "BURHAN-WAL8-O-SEMANTIC/1",
+      "ccd91fadf38803f2f3b33f419a6223db9828680448cf43bb98d4d07da30ecf46",
+      "1056768",
+      "16512",
+      "3948",
+      "4078",
+      "16512",
+      "16512",
+      "0",
+      "0"
+    ],
+    "reference_new_seconds": 45.311,
+    "reference_backup_seconds": 45.893,
+    "first_fixture_extract_failed": "ENOSPC exhausted host inodes; no backup attempted; retry after removing private redundant synthetic fixtures"
+  },
+  "guest": {
+    "distribution": "Linux 6.12.122 x86-64, QEMU TCG, 1 vCPU, 768 MiB, clean ext4 offline",
+    "client_versions": [
+      "psql 17.12",
+      "curl 8.14.1",
+      "redis-cli 8.0.2"
+    ],
+    "first_attempt": "harness expected 1 instead of 2 unsigned independently verified query rows; no certification, fresh disk retry",
+    "successful_markers": [
+      "PASS_OPERATIONAL_WAL8_INIT_QUERY_COMMIT_BACKUP_RESTORE_READONLY",
+      "PASS_WRITABLE_RESTORE_COMMIT_ORIGIN_READONLY",
+      "PASS_TEMPORARY_GATEWAY_CAPABILITIES",
+      "PASS_SIGNED_POSTGRESQL_AND_REJECTION",
+      "{\"columns\":[\"count\"],\"head\":\"aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a\",\"rows\":[[2]]}PASS_SIGNED_HTTP_AND_REJECTION",
+      "PASS_SIGNED_RESP2_AND_REJECTION",
+      "PASS_CLEAN_LINUX_RC1_OPERATIONAL_GATEWAYS"
+    ],
+    "kernel_power_down_seconds": 35.894
+  },
+  "closed_lab8": {
+    "scope": "copy of closed previous LAB8 data only, no membership or credentials",
+    "old_head": "4e2c0810335657ab7445f0357c1ea462aef0e76b758cad520df7c03c7f119a41",
+    "backup_seconds": 2.382,
+    "restore_readonly_seconds": 2.36,
+    "query_byte_exact": true,
+    "query": {
+      "columns": [
+        "count"
+      ],
+      "head": "4e2c0810335657ab7445f0357c1ea462aef0e76b758cad520df7c03c7f119a41",
+      "rows": [
+        [
+          3
+        ]
+      ]
+    },
+    "semantic": [
+      "BURHAN-WAL8-SEMANTIC/1",
+      "4e2c0810335657ab7445f0357c1ea462aef0e76b758cad520df7c03c7f119a41",
+      "9673",
+      "154",
+      "154",
+      "925",
+      "152",
+      "154",
+      "0",
+      "0"
+    ]
+  }
+}
