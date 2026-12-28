@@ -1,0 +1,71 @@
+{
+  "scope": "local read-only independent raw manifest audit, not end-to-end builder performance",
+  "events": 1048576,
+  "generations": 16384,
+  "files": {
+    "T": 3944,
+    "O": 3,
+    "P": 16384,
+    "G": 16384,
+    "manifest_and_locks": 3
+  },
+  "head_sha256": "fa2d65f510bae60c1af88391d83788e3d32dd4dc0634ec5d1b8c6756d64091cc",
+  "chain_sha256": "ea65bfdb6e26b739ec8c086aad4f6ff841003f7abcdae6d86d5bbe3752d0ba99",
+  "trials": [
+    {
+      "seconds": 42.31207633399754,
+      "peak_kib": 174080,
+      "rc": 0
+    },
+    {
+      "seconds": 35.584878141002264,
+      "peak_kib": 174208,
+      "rc": 0
+    },
+    {
+      "seconds": 34.93008120400191,
+      "peak_kib": 174208,
+      "rc": 0
+    }
+  ],
+  "median_seconds": 35.584878141002264,
+  "executables_sha256": {
+    "a": "131c47fe7e15e4a2b1b15304c7050a51f7986d8922e0c81b2724b353654e3491",
+    "b": "131c47fe7e15e4a2b1b15304c7050a51f7986d8922e0c81b2724b353654e3491",
+    "test": "8aca5a004edb04879cd3fb9ed88f10c9f2495f23d5cf22c99545569dca416d25"
+  },
+  "wide_fixture": {
+    "events": 33024,
+    "generations": 516,
+    "head_sha256": "be181cb1fb8d417c7a71701ac795d031692c0b736680374c7fe8ffc804b69430",
+    "chain_sha256": "98b26771855d7a25d0b560f24100b113228e9979e5fc307c677b11e2a1ac80a7",
+    "native_rejections": {
+      "receipt-duplicate": "إيصال مكرر أو خارج ترتيب الدلو.",
+      "receipt-forged-adler": "صف دلو لا يطابق اشتقاقه أو توجيهه.",
+      "event-forged-adler": "صف دلو لا يطابق اشتقاقه أو توجيهه.",
+      "page-forged-adler": "صفحة خام لا تطابق الاشتقاق.",
+      "generation-forged-adler": "حد جيل لا يطابق الاشتقاق.",
+      "missing-file": "ملف فهرس خام غير خاص أو غير موجود.",
+      "extra-file": "أسماء زائدة أو ناقصة في الفهرس الخام.",
+      "manifest-reorder": "تكرار أو عدادات بيان غير معيارية.",
+      "bad-checksum": "طول ملف خام لا يطابق البيان.",
+      "symlink": "ملف فهرس خام غير خاص أو غير موجود.",
+      "bad-head": "رأس لا يطابق المرساة.",
+      "bad-chain": "بصمة سلسلة أو مقطع أخير مختلفة.",
+      "bad-adler": "مجموع ملف خام لا يطابق البيان."
+    },
+    "wal8_regression_output": [
+      "BURHAN-WAL8-SEMANTIC/1",
+      "43a76a79e1c069fa75c279813b7fde063cb433bdd86e0c8e8be07c4a9f8d98b3",
+      "33024",
+      "516",
+      "505",
+      "3",
+      "516",
+      "516",
+      "0",
+      "0"
+    ]
+  },
+  "prior_full_builder_seconds": 1828.537
+}
