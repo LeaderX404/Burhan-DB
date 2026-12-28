@@ -1,0 +1,20 @@
+{
+  "edition": "burhan-db-l4-local-operator-preview9",
+  "status": "development-lab-only",
+  "architecture": "linux-x86_64",
+  "language_source": "cdadecf1bc124ecdddf6f28470899af624535706",
+  "trust": "WAL8-WRITE-REQUIRED/3",
+  "writes": "durable signed sequential evidence, fully synchronized isolated prepare; quorum required",
+  "onboarding": "closed verified export and public keys, atomic initialization without replacement",
+  "network_listener": false,
+  "automatic_keys": false,
+  "runtime": "Linux, sha256sum, OpenSSL, realpath; SSH only for explicitly configured external transport helpers",
+  "source_identity": "source lock tools/مصادر-عنقود9-WAL8.بصمة-256",
+  "source_validation": "complete source chain; pinned index after P75 and high-level Adler after P74; unchanged WAL8 contract",
+  "policy_activation": "explicit local signed policy activation with pinned trust; no write capability or automatic distribution",
+  "engine_base": "2bc295b8d2c1d09e204d03336d8cdaced080c2d7",
+  "prepare_wait": "optional local monotonic WAIT_SECONDS 0..1200; 0 is fail-fast; no signature or submission retries",
+  "profile": "LAB; no WID membership",
+  "certificate_idle": "continuous verified idle only; adaptive up to 4 intervals, 30s and audit window, never below baseline; reset on progress, role, bound, fault or audit",
+  "topology": "local laboratory, no physical independence certified"
+}

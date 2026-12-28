@@ -1,0 +1,1027 @@
+[
+  {
+    "case": "one-host",
+    "input": {
+      "نطاق": "مختبر-مضيف-واحد",
+      "إقرار-الأقلية": false,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        }
+      ]
+    },
+    "expected": "مختبر-مضيف-واحد"
+  },
+  {
+    "case": "claimed-independent",
+    "input": {
+      "نطاق": "مستقل-مدعى",
+      "إقرار-الأقلية": false,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "domain-0",
+          "مضيف": "host-0",
+          "بصمة-دليل-مضيف": "4444444444444444444444444444444444444444444444444444444444444444",
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "domain-1",
+          "مضيف": "host-1",
+          "بصمة-دليل-مضيف": "5555555555555555555555555555555555555555555555555555555555555555",
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "domain-2",
+          "مضيف": "host-2",
+          "بصمة-دليل-مضيف": "6666666666666666666666666666666666666666666666666666666666666666",
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        }
+      ]
+    },
+    "expected": "يتطلب-تحققًا-خارجيًا"
+  },
+  {
+    "case": "duplicate-id",
+    "input": {
+      "نطاق": "مختبر-مضيف-واحد",
+      "إقرار-الأقلية": false,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "case": "duplicate-address",
+    "input": {
+      "نطاق": "مختبر-مضيف-واحد",
+      "إقرار-الأقلية": false,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "case": "duplicate-key",
+    "input": {
+      "نطاق": "مختبر-مضيف-واحد",
+      "إقرار-الأقلية": false,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "case": "head-mismatch",
+    "input": {
+      "نطاق": "مختبر-مضيف-واحد",
+      "إقرار-الأقلية": false,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "case": "receipt-mismatch",
+    "input": {
+      "نطاق": "مختبر-مضيف-واحد",
+      "إقرار-الأقلية": false,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "case": "term-mismatch",
+    "input": {
+      "نطاق": "مختبر-مضيف-واحد",
+      "إقرار-الأقلية": false,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 10,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "case": "two-leaders",
+    "input": {
+      "نطاق": "مختبر-مضيف-واحد",
+      "إقرار-الأقلية": false,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "case": "zero-leaders",
+    "input": {
+      "نطاق": "مختبر-مضيف-واحد",
+      "إقرار-الأقلية": false,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "case": "minority-ack",
+    "input": {
+      "نطاق": "مختبر-مضيف-واحد",
+      "إقرار-الأقلية": true,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "case": "minority-not-bool",
+    "input": {
+      "نطاق": "مختبر-مضيف-واحد",
+      "إقرار-الأقلية": 0,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "case": "duplicate-domain",
+    "input": {
+      "نطاق": "مستقل-مدعى",
+      "إقرار-الأقلية": false,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "domain-0",
+          "مضيف": "host-0",
+          "بصمة-دليل-مضيف": "4444444444444444444444444444444444444444444444444444444444444444",
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "domain-0",
+          "مضيف": "host-1",
+          "بصمة-دليل-مضيف": "5555555555555555555555555555555555555555555555555555555555555555",
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "domain-2",
+          "مضيف": "host-2",
+          "بصمة-دليل-مضيف": "6666666666666666666666666666666666666666666666666666666666666666",
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "case": "duplicate-host",
+    "input": {
+      "نطاق": "مستقل-مدعى",
+      "إقرار-الأقلية": false,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "domain-0",
+          "مضيف": "host-0",
+          "بصمة-دليل-مضيف": "4444444444444444444444444444444444444444444444444444444444444444",
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "domain-1",
+          "مضيف": "host-0",
+          "بصمة-دليل-مضيف": "5555555555555555555555555555555555555555555555555555555555555555",
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "domain-2",
+          "مضيف": "host-2",
+          "بصمة-دليل-مضيف": "6666666666666666666666666666666666666666666666666666666666666666",
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "case": "missing-evidence",
+    "input": {
+      "نطاق": "مستقل-مدعى",
+      "إقرار-الأقلية": false,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "domain-0",
+          "مضيف": "host-0",
+          "بصمة-دليل-مضيف": "4444444444444444444444444444444444444444444444444444444444444444",
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "domain-1",
+          "مضيف": "host-1",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "domain-2",
+          "مضيف": "host-2",
+          "بصمة-دليل-مضيف": "6666666666666666666666666666666666666666666666666666666666666666",
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "case": "duplicate-evidence",
+    "input": {
+      "نطاق": "مستقل-مدعى",
+      "إقرار-الأقلية": false,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "domain-0",
+          "مضيف": "host-0",
+          "بصمة-دليل-مضيف": "4444444444444444444444444444444444444444444444444444444444444444",
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "domain-1",
+          "مضيف": "host-1",
+          "بصمة-دليل-مضيف": "4444444444444444444444444444444444444444444444444444444444444444",
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "domain-2",
+          "مضيف": "host-2",
+          "بصمة-دليل-مضيف": "6666666666666666666666666666666666666666666666666666666666666666",
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "case": "bad-fingerprint",
+    "input": {
+      "نطاق": "مستقل-مدعى",
+      "إقرار-الأقلية": false,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "domain-0",
+          "مضيف": "host-0",
+          "بصمة-دليل-مضيف": "4444444444444444444444444444444444444444444444444444444444444444",
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "domain-1",
+          "مضيف": "host-1",
+          "بصمة-دليل-مضيف": "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "domain-2",
+          "مضيف": "host-2",
+          "بصمة-دليل-مضيف": "6666666666666666666666666666666666666666666666666666666666666666",
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "case": "lab-claimed-evidence",
+    "input": {
+      "نطاق": "مختبر-مضيف-واحد",
+      "إقرار-الأقلية": false,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "case": "lab-inconsistent-host",
+    "input": {
+      "نطاق": "مختبر-مضيف-واحد",
+      "إقرار-الأقلية": false,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-two",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "case": "four-nodes",
+    "input": {
+      "نطاق": "مختبر-مضيف-واحد",
+      "إقرار-الأقلية": false,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "case": "unexpected-field",
+    "input": {
+      "نطاق": "مختبر-مضيف-واحد",
+      "إقرار-الأقلية": false,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 2
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        }
+      ],
+      "اعتماد-توزيع": true
+    },
+    "expected": null
+  },
+  {
+    "case": "numeric-role-string",
+    "input": {
+      "نطاق": "مختبر-مضيف-واحد",
+      "إقرار-الأقلية": false,
+      "عقد": [
+        {
+          "معرف": 11,
+          "عنوان": "192.168.99.11",
+          "بصمة-مفتاح": "1111111111111111111111111111111111111111111111111111111111111111",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": "2"
+        },
+        {
+          "معرف": 23,
+          "عنوان": "192.168.99.23",
+          "بصمة-مفتاح": "2222222222222222222222222222222222222222222222222222222222222222",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        },
+        {
+          "معرف": 37,
+          "عنوان": "192.168.99.37",
+          "بصمة-مفتاح": "3333333333333333333333333333333333333333333333333333333333333333",
+          "مجال-فشل": "lab-host",
+          "مضيف": "host-one",
+          "بصمة-دليل-مضيف": null,
+          "رأس": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "إيصال": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "مدة": 9,
+          "دور": 0
+        }
+      ]
+    },
+    "expected": null
+  }
+]
