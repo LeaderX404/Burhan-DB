@@ -60,7 +60,29 @@
     "healed_all_three": true,
     "policy_epoch": 8,
     "policy_anchor_sha256": "ee8810e9a669a5b8dbc33637d39e931006267cfd0b138235257f585c19397ae0",
-    "reopen_after_sigkill": true
+    "reopen_after_sigkill": true,
+    "election_after_cut": {
+      "leader": 37,
+      "term": 3,
+      "commit_limit": 5
+    }
   },
-  "scope": "three QEMU virtual guests on one host; no physical multi-host qualification; patched package test-only, not a release"
+  "scope": "three QEMU virtual guests on one host; no physical multi-host qualification; patched package test-only, not a release",
+  "final_replay": {
+    "events": 8262,
+    "generation": 131,
+    "authenticated_space_leaves": [
+      131,
+      7,
+      130,
+      131,
+      0,
+      0
+    ],
+    "three_reports_identical": true,
+    "semantic_sha256": "fdfbd7e3c448e4f9f79463e1bab9441ce75ab21231b92e4b778d9fc7079e7a9a",
+    "ext4_checks": "all three restored copies e2fsck -p and -fn exit 0",
+    "phase3_frames": 667,
+    "phase3_drops": 365
+  }
 }
