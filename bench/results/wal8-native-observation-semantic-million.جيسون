@@ -1,0 +1,136 @@
+{
+  "scope": "local fixed-snapshot O-only semantic replay, not database throughput",
+  "binary_sha256": "ffdb2009868939bb632ccb4aca201f5a83232edf69f827d822d0a9fd806e3c5e",
+  "peak_child_rss_kib": 206208,
+  "cases": [
+    {
+      "case": "million",
+      "pin": "e4e33b63a990211f2a9e4f3f0115f28a71e98067c10d030ac9e3b74c434df28d",
+      "events": 1048576,
+      "generations": 16384,
+      "leaf_counts": [
+        3940,
+        4096,
+        16384,
+        16384,
+        0,
+        0
+      ],
+      "seconds": 46.051345
+    },
+    {
+      "case": "wide",
+      "pin": "e0481aa2c247e989c227c63b6cb5fe394e934782d9b0c3a2fd75cbf03284bf5f",
+      "events": 33024,
+      "generations": 516,
+      "leaf_counts": [
+        505,
+        2,
+        516,
+        516,
+        0,
+        0
+      ],
+      "seconds": 1.53221
+    },
+    {
+      "case": "wide-varied",
+      "pin": "82c7a61fc086873893db56dc14beac3f2ceaa026092addd3e18c9821b42cb8b3",
+      "events": 24640,
+      "generations": 385,
+      "leaf_counts": [
+        381,
+        2,
+        385,
+        385,
+        0,
+        0
+      ],
+      "seconds": 0.7997
+    },
+    {
+      "case": "paged",
+      "pin": "93ada77020b04540c44952c85630a9a2f82700f3f6e816e2df3027cb2c29ad48",
+      "events": 1282,
+      "generations": 21,
+      "leaf_counts": [
+        1,
+        4,
+        21,
+        21,
+        20,
+        6
+      ],
+      "seconds": 0.378595
+    },
+    {
+      "case": "paged-appended",
+      "pin": "60b1b79c3b9efa6ece5e78fe0572a7406f5b3970c008e5a354a4d2c2c5b1a823",
+      "events": 1284,
+      "generations": 22,
+      "leaf_counts": [
+        1,
+        4,
+        21,
+        22,
+        20,
+        9
+      ],
+      "seconds": 0.370426
+    },
+    {
+      "case": "unicode",
+      "pin": "ff283dd8defbdca9140d4f8421620b5da6dc8c9065813d217ab098bd133beee1",
+      "events": 4,
+      "generations": 1,
+      "leaf_counts": [
+        1,
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "seconds": 0.003528
+    },
+    {
+      "case": "small",
+      "pin": "d1b0d441f4805fac6385477eca0f7426e33c6136e49a77c4813ccc39a49c33f7",
+      "events": 4096,
+      "generations": 64,
+      "leaf_counts": [
+        64,
+        2302,
+        64,
+        64,
+        0,
+        0
+      ],
+      "seconds": 0.264881
+    }
+  ],
+  "qualification": {
+    "byte_valid_leaf_rejections_in_both": 9,
+    "byte_valid_frame_rejections_native_O": 8,
+    "positive_leaf_qualification_runs": 4,
+    "legacy_general_positive_runs": 3,
+    "legacy_general_semantic_rejects": 9,
+    "legacy_general_utf8_rejects": 2,
+    "byte_and_leaf_modes_exact_legacy_matches": 4,
+    "mixed_O_mode_rejected_without_stdout": true,
+    "escaped_native_commit": {
+      "events": 1285,
+      "generations": 22,
+      "pin": "94161f683419f3a25f52ce310032bc459826b7ec60992d19aa67ec1586497784",
+      "leaf_counts": [
+        2,
+        6,
+        21,
+        22,
+        20,
+        6
+      ],
+      "general_and_native_match": true
+    }
+  }
+}
