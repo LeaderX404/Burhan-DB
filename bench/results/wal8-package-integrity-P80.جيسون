@@ -1,0 +1,58 @@
+{
+  "test": "P80 local package inventory",
+  "scope": "same host, warm caches, alternating, not database throughput",
+  "cases": {
+    "accept": 3,
+    "reject": 12,
+    "partial_accept_output": 0
+  },
+  "identical_packages": 2,
+  "identical_archives": 2,
+  "package_members_including_manifest": 39,
+  "unchanged_members_from_rc1": 34,
+  "manifest_sha256": "6e46563b1593183bf187753b33244de6e9d46bdee3515b273be8d9b67f0a6867",
+  "archive_sha256": "94e7b1d00892843e31772c6a15ead567672bc742dd16ddd5ff521215c5bf25e5",
+  "source_lock_sha256": "0d1dd25b56b3cb93ef38c6e06a4e7a52002ab15377aaf1e7478e3b361112dd97",
+  "operator_sha256": "5113d067f5dfdd2d673e06ece5bbbf71e74581c6411562e77a6248625135afde",
+  "demo_head": "aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a",
+  "demo_from_archive": true,
+  "timings_ms": {
+    "rc1": [
+      79.11026,
+      68.177381,
+      67.094972,
+      65.848871,
+      68.015943,
+      64.885084,
+      69.630168,
+      64.293445,
+      63.20941,
+      61.805955,
+      62.677357,
+      68.11218,
+      64.532285,
+      66.183291,
+      63.748278
+    ],
+    "rc2": [
+      70.876261,
+      67.570282,
+      65.245242,
+      67.377461,
+      74.034174,
+      62.478357,
+      65.987808,
+      66.068146,
+      62.169179,
+      66.358777,
+      62.341008,
+      63.197246,
+      63.076894,
+      65.466244,
+      70.230413
+    ],
+    "median_rc1": 65.848871,
+    "median_rc2": 65.987808
+  },
+  "distributed_certification": false
+}
