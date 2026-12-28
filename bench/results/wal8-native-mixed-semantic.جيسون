@@ -1,0 +1,161 @@
+{
+  "scope": "independent native mixed O/R/D/V semantic verification on fixed local WAL8 snapshot; not DB throughput",
+  "binary_sha256": "deaad5c2c902132e9b8c072ff17beb725ae4049af1b0aac019ccc149927a7f12",
+  "cases": [
+    {
+      "case": "wide",
+      "pin": "43a76a79e1c069fa75c279813b7fde063cb433bdd86e0c8e8be07c4a9f8d98b3",
+      "events": 33024,
+      "generations": 516,
+      "leaf_counts": [
+        505,
+        3,
+        516,
+        516,
+        0,
+        0
+      ],
+      "seconds": [
+        1.476533,
+        1.369225,
+        1.186498
+      ],
+      "peak_rss_cumulative_kib": 11008
+    },
+    {
+      "case": "large",
+      "pin": "f6b62b13fe0faccdd3b380d9ff8ac5760a93faa532c6f8b9dce8c0baa1ebaa80",
+      "events": 131072,
+      "generations": 2048,
+      "leaf_counts": [
+        1587,
+        3,
+        2048,
+        2048,
+        0,
+        0
+      ],
+      "seconds": [
+        4.668632,
+        5.399247,
+        4.794426
+      ],
+      "peak_rss_cumulative_kib": 31784
+    },
+    {
+      "case": "paged-mixed",
+      "pin": "8035dd666e9f6e71848484d1d6db0a6065ee206cad8a06b0c931db56bf7b2d4f",
+      "events": 1294,
+      "generations": 22,
+      "leaf_counts": [
+        2,
+        7,
+        21,
+        22,
+        20,
+        6
+      ],
+      "seconds": [
+        0.364251
+      ],
+      "peak_rss_cumulative_kib": 31784
+    },
+    {
+      "case": "cluster-local",
+      "pin": "dca08547715e9cc4bb85582934c589067a1bc4f15d63cec8aab0fe7c9f876038",
+      "events": 3845,
+      "generations": 195,
+      "leaf_counts": [
+        192,
+        2,
+        61,
+        195,
+        0,
+        0
+      ],
+      "seconds": [
+        0.304803
+      ],
+      "peak_rss_cumulative_kib": 31784
+    },
+    {
+      "case": "atomic",
+      "pin": "66343a131eb38bbd965647dc7368a2f1ffb31134bcd4b2b8cf37b927cd6eb00d",
+      "events": 4098,
+      "generations": 66,
+      "leaf_counts": [
+        66,
+        2302,
+        65,
+        66,
+        0,
+        0
+      ],
+      "seconds": [
+        0.302305
+      ],
+      "peak_rss_cumulative_kib": 31784
+    },
+    {
+      "case": "grouped",
+      "pin": "3e15a73118d5ad3c45aed7fbb48bdb3f93b3357d6bae69e99ad8d723fbc85471",
+      "events": 4104,
+      "generations": 66,
+      "leaf_counts": [
+        66,
+        2306,
+        65,
+        66,
+        0,
+        0
+      ],
+      "seconds": [
+        0.265112
+      ],
+      "peak_rss_cumulative_kib": 31784
+    }
+  ],
+  "large_operation_counts": {
+    "O": 49152,
+    "R": 16384,
+    "D": 32768,
+    "V": 32768
+  },
+  "initial_large_semantic_seconds": 10.441,
+  "initial_large_full_build_seconds": 246.329,
+  "large_verified_segment_bytes": 12804202,
+  "large_verified_object_bytes": 24869521,
+  "large_verified_object_reads": 5686,
+  "legacy_general_wide": {
+    "seconds": 9.541,
+    "partitions": 8,
+    "exit": 1,
+    "stdout_bytes": 0,
+    "failure": "step budget"
+  },
+  "legacy_O_million_regression": {
+    "events": 1048576,
+    "generations": 16384,
+    "seconds": 57.656,
+    "counts": [
+      3940,
+      4096,
+      16384,
+      16384,
+      0,
+      0
+    ],
+    "same_pin": true
+  },
+  "qualification": {
+    "mixed_general_positive": 3,
+    "mixed_native_positive": 2,
+    "byte_valid_mixed_rejections_both": 20,
+    "utf8_rejections_both": 2,
+    "paged_positive_all_three": 6,
+    "paged_byte_valid_leaf_rejections_all_three": 9,
+    "O_frame_rejections_both_native": 8,
+    "old_three_modes_exact_matches": 4,
+    "actual_million_mixed_qualified": false
+  }
+}
