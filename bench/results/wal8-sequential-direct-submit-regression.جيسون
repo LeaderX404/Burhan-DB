@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-28",
+  "historical_archive_sha256": "ab9aa346af70b9357d3e1e3acdb2fd772ab69f08767ea7dd1fb8a2f01a70a07c",
+  "historical_manifest_sha256": "24ee0448d7176693adbc55636de7cce96633d331398f16dfe2c551db00893fb5",
+  "genesis": {
+    "head": "4f5dbd15a1b5c37b01aba9ced0bbcbd52a9bd6e9a38d160a091f07c67677c059",
+    "events": 8256,
+    "generation": 129
+  },
+  "first_write": {
+    "head": "c62a52c2efdb3af302950461acd2fe54c6ea7080266e7ecd0ac282f502e0c56f",
+    "body": "13df9aad6db32bbfc52cb4738305639ccb82b1e1874b493e62488dd3414327f6",
+    "receipt_sha256": "9a0c1fa9bf27332483fd50c3a979fde1de82cb22e89a73736ef288fa71ef62a6",
+    "events": [
+      8257,
+      8258,
+      8259
+    ],
+    "generation": 130,
+    "quorum": [
+      11,
+      23
+    ],
+    "reopen_after_sigkill": true,
+    "revoked_history_catchup": true
+  },
+  "historical_second_submit": {
+    "body": "e5df18f775849221b7d69298951a6450c58b97c63c870777654b3ffa51320322",
+    "term": 1,
+    "position": 3,
+    "rejected": true,
+    "failure": "assumed target was first gate row",
+    "log_sha256": "0eeb2f65e9d3dbf1a4922f21986c1743f07da0a2cc8dd0ea050305fdecb3b7d3"
+  },
+  "patched": {
+    "node_sha256": "e88d21e427e17a01d3487a49dc2e352ead59ea8959ed6c17ed7345d2d3558ac8",
+    "submit_sha256": "c0407c2ef0fad7ef501a84cad2430b95080a71afc6e0a5391db0a379f5e9cce8",
+    "test_sha256": "380f8092d103b49a5c29561c53c9535e6c16895820adaf02ee5d0f2029809f0d",
+    "independent_builds_identical": true,
+    "test_only_manifest_sha256": "d465e228ab077e03724dba2fdd1d3328158a9bdc67687e038c73491336b81212",
+    "test_only_archive_sha256": "e8a1c7a2791efec507b4759b94a7474dc66c7f8fa954fbada9e93f96bd4dc107",
+    "native_regression": "PASS_DIRECT_SUBMIT_AFTER_COMMITTED_BODY_AND_MISSING_PRIOR_REFUSAL",
+    "refusals": 4,
+    "acceptances": 2,
+    "no_inbox_fallback": true,
+    "length_before": 2,
+    "length_after": 3,
+    "commit_limit": 2,
+    "head_unchanged": true,
+    "isolated_pending_unconfirmed": true
+  },
+  "second_quorum": {
+    "quorum": [
+      23,
+      37
+    ],
+    "term": 2,
+    "head": "2aada941c8b2a7957bc2c36c8d4df1aa0916bc0cbc1a5c65d0a15154fe761742",
+    "receipt_sha256": "4b2c00d0f65a110f748edf2a551fbaf007aff44786009a30bf6968547c8bce11",
+    "healed_all_three": true,
+    "policy_epoch": 8,
+    "policy_anchor_sha256": "ee8810e9a669a5b8dbc33637d39e931006267cfd0b138235257f585c19397ae0",
+    "reopen_after_sigkill": true
+  },
+  "scope": "three QEMU virtual guests on one host; no physical multi-host qualification; patched package test-only, not a release"
+}
