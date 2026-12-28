@@ -1,0 +1,245 @@
+{
+  "wide": [
+    {
+      "seed": {
+        "seconds": 0.556641,
+        "max_rss_kib": 10792
+      },
+      "native": {
+        "seconds": 0.010009,
+        "max_rss_kib": 5784
+      }
+    },
+    {
+      "native": {
+        "seconds": 0.009646,
+        "max_rss_kib": 5864
+      },
+      "seed": {
+        "seconds": 0.610542,
+        "max_rss_kib": 10792
+      }
+    },
+    {
+      "seed": {
+        "seconds": 0.539372,
+        "max_rss_kib": 10792
+      },
+      "native": {
+        "seconds": 0.009455,
+        "max_rss_kib": 5868
+      }
+    }
+  ],
+  "spill": [
+    {
+      "seed": {
+        "seconds": 4.563942,
+        "max_rss_kib": 94248
+      },
+      "native": {
+        "seconds": 0.071002,
+        "max_rss_kib": 5868
+      }
+    },
+    {
+      "native": {
+        "seconds": 0.065324,
+        "max_rss_kib": 5868
+      },
+      "seed": {
+        "seconds": 4.374267,
+        "max_rss_kib": 94376
+      }
+    },
+    {
+      "seed": {
+        "seconds": 4.465614,
+        "max_rss_kib": 94248
+      },
+      "native": {
+        "seconds": 0.068599,
+        "max_rss_kib": 5868
+      }
+    }
+  ],
+  "synthetic": {
+    "seconds": 1.026704,
+    "max_rss_kib": 5868,
+    "groups": 131072,
+    "input_bytes": 4738713,
+    "output_bytes": 15376047,
+    "byte_identical_to_independent_native_generator": true
+  },
+  "wide_median_seconds": {
+    "seed": 0.556641,
+    "native": 0.009646
+  },
+  "wide_median_rss_kib": {
+    "seed": 10792,
+    "native": 5864
+  },
+  "wide_exact_bytes": true,
+  "spill_median_seconds": {
+    "seed": 4.465614,
+    "native": 0.068599
+  },
+  "spill_median_rss_kib": {
+    "seed": 94248,
+    "native": 5868
+  },
+  "spill_exact_bytes": true,
+  "scope": "local-verified-SQL-documents-and-separate-synthetic-stress-not-production",
+  "actual_operator_seconds": {
+    "wide": 0.566,
+    "spill": 0.713
+  },
+  "binary_sha256": "959b1983303a156dcab4197a7b0f8fc696733db0f9bd67d67711119163286af7",
+  "two_native_builds_identical": true,
+  "actual_byte_parity": [
+    "rank-plus",
+    "rank-minus",
+    "equal",
+    "unranked",
+    "mixed",
+    "fresh",
+    "different_unicode_source",
+    "absent"
+  ],
+  "randomized_differentials": 100,
+  "synthetic400": {
+    "seconds": 3.824082173,
+    "max_rss_kib": 8320,
+    "groups": 400000,
+    "input_bytes": 14689049,
+    "output_bytes": 47378481,
+    "byte_identical_to_independent_native_generator": true
+  },
+  "negative_cases": {
+    "badutf8": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "bom": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "columns": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "controls": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "count": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "coverage": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "crlf": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "duplicate-key": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "duplicate": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "end-overflow": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "endpoint": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "head": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "kind": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "link": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "noncanonical": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "nul-escape": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "order": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "over-policy": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "over-sql": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "oversource": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "policy-domain": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "policy-duplicate": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "policy-order": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "policy-space": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "public": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "slash": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "surrogate": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "trailing": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "truncated": {
+      "stdout_bytes": 0,
+      "exit": 1
+    },
+    "whitespace": {
+      "stdout_bytes": 0,
+      "exit": 1
+    }
+  },
+  "sealed_input_test": "PASS sealed input remains unchanged after source mutation",
+  "bounds": {
+    "sql_bytes": 16777216,
+    "policy_bytes": 1048576
+  }
+}
