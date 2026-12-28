@@ -1,0 +1,569 @@
+{
+  "scope": "Linux QEMU 3 guests one host, current source laboratory package not production distribution",
+  "engine_source": "2bc295b8d2c1d09e204d03336d8cdaced080c2d7",
+  "source_lock_sha256": "7b4b7742435676b8e707721c4d40cd0505495c43760be2b9a46bc91da0f4c5ae",
+  "source_lock_entries": 86,
+  "package_manifest_sha256": "b764041e2fc9be43449802ae4711ed54c04a42b0137d9900c6d4e932bff54742",
+  "package_archive_sha256": "35984954f71f7e488c4ab7ae8317e8f60716530ae6303f16d41c6c8cba1a27b4",
+  "package_members": 34,
+  "reproducible_archives": true,
+  "package_executables": {
+    "index": "913cf470672198b31f75a78f29924426cc292f5bd35afbe95d228a3fe3aaa00b",
+    "txlogic": "b718e1b1cd1596861ac55204559980dd998509798978a985a5e6199c9d9ab2df",
+    "worker": "7cdc9a2fcf35e07f00ceab91b179de2e4cd3a282b2496fe544db0cbd2082632a"
+  },
+  "topology_tool_sha256": "8c17727a7b0d6b8dcd30df3d92bffddb947429f477679b777e4c1ad078dee33a",
+  "topology_cases": [
+    {
+      "case": "one-host",
+      "status": 0,
+      "stdout": "{\"إيصال\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"اتساق-السجل\":true,\"استقلال-مثبت\":false,\"اعتماد-توزيع\":false,\"حالة\":\"مختبر-مضيف-واحد\",\"رأس\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"عقد\":3,\"قادة\":1,\"مدة\":9}\n",
+      "stderr": ""
+    },
+    {
+      "case": "claimed-independent",
+      "status": 0,
+      "stdout": "{\"إيصال\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"اتساق-السجل\":true,\"استقلال-مثبت\":false,\"اعتماد-توزيع\":false,\"حالة\":\"يتطلب-تحققًا-خارجيًا\",\"رأس\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"عقد\":3,\"قادة\":1,\"مدة\":9}\n",
+      "stderr": ""
+    },
+    {
+      "case": "duplicate-id",
+      "status": 1,
+      "stdout": "",
+      "stderr": "معرف عقدة غير صالح أو مكرر.\n"
+    },
+    {
+      "case": "duplicate-address",
+      "status": 1,
+      "stdout": "",
+      "stderr": "عنوان أو مفتاح عقدة مكرر.\n"
+    },
+    {
+      "case": "duplicate-key",
+      "status": 1,
+      "stdout": "",
+      "stderr": "عنوان أو مفتاح عقدة مكرر.\n"
+    },
+    {
+      "case": "head-mismatch",
+      "status": 1,
+      "stdout": "",
+      "stderr": "رأس أو إيصال أو مدة مختلفة بين العقد.\n"
+    },
+    {
+      "case": "receipt-mismatch",
+      "status": 1,
+      "stdout": "",
+      "stderr": "رأس أو إيصال أو مدة مختلفة بين العقد.\n"
+    },
+    {
+      "case": "term-mismatch",
+      "status": 1,
+      "stdout": "",
+      "stderr": "رأس أو إيصال أو مدة مختلفة بين العقد.\n"
+    },
+    {
+      "case": "two-leaders",
+      "status": 1,
+      "stdout": "",
+      "stderr": "يجب أن يسجل قائد واحد فقط.\n"
+    },
+    {
+      "case": "zero-leaders",
+      "status": 1,
+      "stdout": "",
+      "stderr": "يجب أن يسجل قائد واحد فقط.\n"
+    },
+    {
+      "case": "minority-ack",
+      "status": 1,
+      "stdout": "",
+      "stderr": "لا يقبل سجلًا يدعي إقرارًا من الأقلية.\n"
+    },
+    {
+      "case": "minority-not-bool",
+      "status": 1,
+      "stdout": "",
+      "stderr": "لا يقبل سجلًا يدعي إقرارًا من الأقلية.\n"
+    },
+    {
+      "case": "duplicate-domain",
+      "status": 1,
+      "stdout": "",
+      "stderr": "المضيفات أو مجالات الفشل غير مستقلة حتى في السجل.\n"
+    },
+    {
+      "case": "duplicate-host",
+      "status": 1,
+      "stdout": "",
+      "stderr": "المضيفات أو مجالات الفشل غير مستقلة حتى في السجل.\n"
+    },
+    {
+      "case": "missing-evidence",
+      "status": 1,
+      "stdout": "",
+      "stderr": "بصمة انتشار غير معيارية.\n"
+    },
+    {
+      "case": "duplicate-evidence",
+      "status": 1,
+      "stdout": "",
+      "stderr": "بصمة دليل مضيف مكررة.\n"
+    },
+    {
+      "case": "bad-fingerprint",
+      "status": 1,
+      "stdout": "",
+      "stderr": "بصمة انتشار غير معيارية.\n"
+    },
+    {
+      "case": "lab-claimed-evidence",
+      "status": 1,
+      "stdout": "",
+      "stderr": "لا يعتمد المختبر دليل استقلال مضيف.\n"
+    },
+    {
+      "case": "lab-inconsistent-host",
+      "status": 1,
+      "stdout": "",
+      "stderr": "وصف المختبر غير متسق مع سجل المضيف.\n"
+    },
+    {
+      "case": "four-nodes",
+      "status": 1,
+      "stdout": "",
+      "stderr": "يلزم سجل ثلاث عقد.\n"
+    },
+    {
+      "case": "unexpected-field",
+      "status": 1,
+      "stdout": "",
+      "stderr": "حقول طلب المعاملة ليست مطابقة للعقد.\n"
+    },
+    {
+      "case": "numeric-role-string",
+      "status": 1,
+      "stdout": "",
+      "stderr": "مدة أو دور عقدة غير صالح.\n"
+    }
+  ],
+  "integrity_cases": [
+    {
+      "case": "valid",
+      "status": 0,
+      "stdout": "PASS pinned local WAL8/3 operator package\n",
+      "stderr": ""
+    },
+    {
+      "case": "wrong-pin",
+      "status": 1,
+      "stdout": "",
+      "stderr": "بصمة بيان العنقود مختلفة.\n"
+    },
+    {
+      "case": "modified-index",
+      "status": 1,
+      "stdout": "",
+      "stderr": "ملف حزمة العنقود مختلف.\n"
+    },
+    {
+      "case": "modified-manifest",
+      "status": 1,
+      "stdout": "",
+      "stderr": "بصمة بيان العنقود مختلفة.\n"
+    },
+    {
+      "case": "unexpected-member",
+      "status": 1,
+      "stdout": "",
+      "stderr": "عضو زائد خارج بيان الحزمة.\n"
+    }
+  ],
+  "independent_hosts_verified": false,
+  "cluster_actual": {
+    "test_attempt_1": "new leader elected after 254.983s; prepare rejected until local no-op committed; no bypass",
+    "test_attempt_2": {
+      "baseline_events": 9673,
+      "baseline_generation": 154,
+      "old_leader": 37,
+      "bad_signature_rejected": true,
+      "isolated_old_minority_body": "377cc507da745a23071e61587298e911824297308856432c598d953088bf3eb6",
+      "minority_receipt_absent_all": true,
+      "replacement_leader": 23,
+      "term": 10,
+      "election_elapsed_seconds": 126.25185945499834,
+      "current_term_commit_wait_seconds": 59.70538781600044,
+      "majority_body": "976adf29791976c0308d680d045070ff9c55c0aea7fd6936f0b1acd47922d00b",
+      "receipt": {
+        "إيصالات": [
+          {
+            "أحداث": [
+              9674,
+              9675,
+              9676,
+              9677,
+              9678,
+              9679,
+              9680,
+              9681,
+              9682,
+              9683,
+              9684,
+              9685,
+              9686,
+              9687,
+              9688,
+              9689,
+              9690,
+              9691,
+              9692,
+              9693,
+              9694,
+              9695,
+              9696,
+              9697,
+              9698,
+              9699,
+              9700,
+              9701,
+              9702,
+              9703,
+              9704,
+              9705,
+              9706,
+              9707,
+              9708,
+              9709,
+              9710,
+              9711,
+              9712,
+              9713,
+              9714,
+              9715,
+              9716,
+              9717,
+              9718,
+              9719,
+              9720,
+              9721,
+              9722,
+              9723,
+              9724,
+              9725,
+              9726,
+              9727,
+              9728,
+              9729,
+              9730,
+              9731,
+              9732,
+              9733,
+              9734,
+              9735,
+              9736,
+              9737
+            ],
+            "أساس": 154,
+            "جيل": 155,
+            "حالة": "ملتزمة",
+            "حد": 9737,
+            "معاملة": "cluster-load-25",
+            "هوية": "wal8-mixed-scale"
+          }
+        ],
+        "حالة": "ملتزمة"
+      },
+      "receipt_sha256": "d2add665df4676976f7595cf79e3cf15bc7c0e3c23b9d53b83fd328863736f43",
+      "head": "15761229861451b012cd83a42322dda1e9b882381144a5d2348e694f52bbee68",
+      "frames_dropped": 645,
+      "frames_total": 1976,
+      "after_heal_all_roles": {
+        "11": {
+          "أساس": 0,
+          "جواب": null,
+          "حد": 33,
+          "خرج": [],
+          "دور": 0,
+          "صوت": 23,
+          "طور": 0,
+          "طول": 33,
+          "مدة": 10,
+          "ملتزم": 0
+        },
+        "23": {
+          "أساس": 0,
+          "جواب": null,
+          "حد": 33,
+          "خرج": [],
+          "دور": 2,
+          "صوت": 23,
+          "طور": 0,
+          "طول": 33,
+          "مدة": 10,
+          "ملتزم": 0
+        },
+        "37": {
+          "أساس": 0,
+          "جواب": null,
+          "حد": 33,
+          "خرج": [],
+          "دور": 0,
+          "صوت": 0,
+          "طور": 0,
+          "طول": 33,
+          "مدة": 10,
+          "ملتزم": 0
+        }
+      },
+      "shutdown": "unclean: node 11 supervisor working directory preexisted; passive follower actually received replication; stop refused because no live control descriptor. Lab qemu processes terminated by harness.",
+      "after_unclean_recovery": [
+        {
+          "node": 11,
+          "structural": {
+            "status": "verified",
+            "scope": "pinned-wal8",
+            "head": "15761229861451b012cd83a42322dda1e9b882381144a5d2348e694f52bbee68",
+            "segments": 27,
+            "generation": 155,
+            "events": 9737,
+            "verified_segment_bytes": 930277,
+            "verified_object_reads": 1424,
+            "verified_object_read_bytes": 1759006,
+            "authenticated_space_leaves": [
+              155,
+              960,
+              153,
+              155,
+              0,
+              0
+            ],
+            "elapsed_seconds": 0,
+            "elapsed_nanoseconds": 765487726,
+            "verifier_peak_rss_kib": 548,
+            "child_peak_rss_kib": 404,
+            "min_available_percent": null,
+            "disk_gate": null,
+            "filesystems": {
+              "source": {
+                "device": 27,
+                "fragment_size": 4096,
+                "total_blocks": 16500619,
+                "free_blocks": 2089773,
+                "available_blocks": 1246817,
+                "total_inodes": 4194304,
+                "free_inodes": 94800
+              },
+              "objects": {
+                "device": 27,
+                "fragment_size": 4096,
+                "total_blocks": 16500619,
+                "free_blocks": 2089773,
+                "available_blocks": 1246817,
+                "total_inodes": 4194304,
+                "free_inodes": 94800
+              },
+              "tree": {
+                "device": 27,
+                "fragment_size": 4096,
+                "total_blocks": 16500619,
+                "free_blocks": 2089773,
+                "available_blocks": 1246817,
+                "total_inodes": 4194304,
+                "free_inodes": 94800
+              }
+            }
+          },
+          "semantic": [
+            "BURHAN-WAL8-SEMANTIC/1",
+            "15761229861451b012cd83a42322dda1e9b882381144a5d2348e694f52bbee68",
+            "9737",
+            "155",
+            "155",
+            "960",
+            "153",
+            "155",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "node": 23,
+          "structural": {
+            "status": "verified",
+            "scope": "pinned-wal8",
+            "head": "15761229861451b012cd83a42322dda1e9b882381144a5d2348e694f52bbee68",
+            "segments": 27,
+            "generation": 155,
+            "events": 9737,
+            "verified_segment_bytes": 930277,
+            "verified_object_reads": 1424,
+            "verified_object_read_bytes": 1759006,
+            "authenticated_space_leaves": [
+              155,
+              960,
+              153,
+              155,
+              0,
+              0
+            ],
+            "elapsed_seconds": 0,
+            "elapsed_nanoseconds": 724189955,
+            "verifier_peak_rss_kib": 524,
+            "child_peak_rss_kib": 408,
+            "min_available_percent": null,
+            "disk_gate": null,
+            "filesystems": {
+              "source": {
+                "device": 27,
+                "fragment_size": 4096,
+                "total_blocks": 16500619,
+                "free_blocks": 2071800,
+                "available_blocks": 1228844,
+                "total_inodes": 4194304,
+                "free_inodes": 92559
+              },
+              "objects": {
+                "device": 27,
+                "fragment_size": 4096,
+                "total_blocks": 16500619,
+                "free_blocks": 2071800,
+                "available_blocks": 1228844,
+                "total_inodes": 4194304,
+                "free_inodes": 92559
+              },
+              "tree": {
+                "device": 27,
+                "fragment_size": 4096,
+                "total_blocks": 16500619,
+                "free_blocks": 2071800,
+                "available_blocks": 1228844,
+                "total_inodes": 4194304,
+                "free_inodes": 92559
+              }
+            }
+          },
+          "semantic": [
+            "BURHAN-WAL8-SEMANTIC/1",
+            "15761229861451b012cd83a42322dda1e9b882381144a5d2348e694f52bbee68",
+            "9737",
+            "155",
+            "155",
+            "960",
+            "153",
+            "155",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "node": 37,
+          "structural": {
+            "status": "verified",
+            "scope": "pinned-wal8",
+            "head": "15761229861451b012cd83a42322dda1e9b882381144a5d2348e694f52bbee68",
+            "segments": 27,
+            "generation": 155,
+            "events": 9737,
+            "verified_segment_bytes": 930277,
+            "verified_object_reads": 1424,
+            "verified_object_read_bytes": 1759006,
+            "authenticated_space_leaves": [
+              155,
+              960,
+              153,
+              155,
+              0,
+              0
+            ],
+            "elapsed_seconds": 0,
+            "elapsed_nanoseconds": 727971896,
+            "verifier_peak_rss_kib": 524,
+            "child_peak_rss_kib": 408,
+            "min_available_percent": null,
+            "disk_gate": null,
+            "filesystems": {
+              "source": {
+                "device": 27,
+                "fragment_size": 4096,
+                "total_blocks": 16500619,
+                "free_blocks": 2047870,
+                "available_blocks": 1204914,
+                "total_inodes": 4194304,
+                "free_inodes": 90319
+              },
+              "objects": {
+                "device": 27,
+                "fragment_size": 4096,
+                "total_blocks": 16500619,
+                "free_blocks": 2047870,
+                "available_blocks": 1204914,
+                "total_inodes": 4194304,
+                "free_inodes": 90319
+              },
+              "tree": {
+                "device": 27,
+                "fragment_size": 4096,
+                "total_blocks": 16500619,
+                "free_blocks": 2047870,
+                "available_blocks": 1204914,
+                "total_inodes": 4194304,
+                "free_inodes": 90319
+              }
+            }
+          },
+          "semantic": [
+            "BURHAN-WAL8-SEMANTIC/1",
+            "15761229861451b012cd83a42322dda1e9b882381144a5d2348e694f52bbee68",
+            "9737",
+            "155",
+            "155",
+            "960",
+            "153",
+            "155",
+            "0",
+            "0"
+          ]
+        }
+      ],
+      "topology_report": {
+        "إيصال": "d2add665df4676976f7595cf79e3cf15bc7c0e3c23b9d53b83fd328863736f43",
+        "اتساق-السجل": true,
+        "استقلال-مثبت": false,
+        "اعتماد-توزيع": false,
+        "حالة": "مختبر-مضيف-واحد",
+        "رأس": "15761229861451b012cd83a42322dda1e9b882381144a5d2348e694f52bbee68",
+        "عقد": 3,
+        "قادة": 1,
+        "مدة": 10
+      }
+    },
+    "reboot_attempt_1": {
+      "durable_receipts_exact_all": true,
+      "fresh_supervisors_live": true,
+      "leader_23_exchanges_with_11_and_37": true,
+      "followers_certificate_sweep_ok": true,
+      "harness_result": "incorrect demanded follower-originated exchange, timed out; not clean shutdown; retry with role-aware criteria"
+    },
+    "reboot_attempt_2": {
+      "role_aware": true,
+      "durable_receipts_exact_all": true,
+      "leader_exchanged_with_both_followers": 23,
+      "all_three_certificate_sweeps": true,
+      "all_three_supervisors_clean_stop": true,
+      "all_three_guests_shutdown_cleanly": true,
+      "frames": 334,
+      "drops": 0,
+      "all_three_final_disk_fsck_readonly_success": true,
+      "all_three_final_disk_head_sha256": [
+        "15761229861451b012cd83a42322dda1e9b882381144a5d2348e694f52bbee68",
+        "15761229861451b012cd83a42322dda1e9b882381144a5d2348e694f52bbee68",
+        "15761229861451b012cd83a42322dda1e9b882381144a5d2348e694f52bbee68"
+      ],
+      "supervisor_log_sha256": [
+        "514d6caf521f651744e0d297f75ad312c75feaf099ddbc0899142015caca8f13",
+        "318b06f6067fcc4a12c8a79ebacf388b98d7fb53466842549c395f6aadc2b7ab",
+        "dfadc7aaa65e63a6ff340b866d13bb1d949af45ecd33f26dde17eb358824abb0"
+      ]
+    }
+  }
+}
