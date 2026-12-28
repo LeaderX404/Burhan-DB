@@ -1,0 +1,274 @@
+{
+  "scope": "local-pinned-WAL8-not-production",
+  "rounds_seconds": [
+    {
+      "old": 1.652,
+      "new": 0.96
+    },
+    {
+      "old": 1.448,
+      "new": 0.953
+    },
+    {
+      "old": 1.541,
+      "new": 1.103
+    }
+  ],
+  "median_old_seconds": 1.541,
+  "median_new_seconds": 0.96,
+  "recommendations_identical": true,
+  "wide": {
+    "head": "82c7a61fc086873893db56dc14beac3f2ceaa026092addd3e18c9821b42cb8b3",
+    "rows": 696,
+    "observations": 12288,
+    "combined_metrics": {
+      "verified_pages": 192,
+      "prefetched_node_addresses": 192,
+      "node_address_rounds": 9,
+      "address_cache_hits": 192,
+      "verified_leaf_bytes": 1077907,
+      "group_preaggregation_hits": 11592,
+      "group_spill_records": 0,
+      "group_runs": 0,
+      "group_memory_records": 696,
+      "group_adaptive_memory": 0,
+      "group_capacity": 2048,
+      "group_capacity_spills": 0,
+      "group_probe_spills": 0
+    },
+    "operator_seconds": 1.043,
+    "legacy_and_combined_per_group_exact": true,
+    "policies": {
+      "rank-plus": {
+        "رأس": "82c7a61fc086873893db56dc14beac3f2ceaa026092addd3e18c9821b42cb8b3",
+        "حكم": "متناقض",
+        "ترجيح": "التأييد",
+        "سبب": "رتبة-المصدر-والبرهان",
+        "عدد-تأييد": 6144,
+        "عدد-نفي": 6144,
+        "إسناد": "تسميات-غير-متحققة",
+        "إذن-تنفيذ": false
+      },
+      "rank-minus": {
+        "رأس": "82c7a61fc086873893db56dc14beac3f2ceaa026092addd3e18c9821b42cb8b3",
+        "حكم": "متناقض",
+        "ترجيح": "النفي",
+        "سبب": "رتبة-المصدر-والبرهان",
+        "عدد-تأييد": 6144,
+        "عدد-نفي": 6144,
+        "إسناد": "تسميات-غير-متحققة",
+        "إذن-تنفيذ": false
+      },
+      "equal": {
+        "رأس": "82c7a61fc086873893db56dc14beac3f2ceaa026092addd3e18c9821b42cb8b3",
+        "حكم": "متناقض",
+        "ترجيح": "محجوز",
+        "سبب": "تعادل",
+        "عدد-تأييد": 6144,
+        "عدد-نفي": 6144,
+        "إسناد": "تسميات-غير-متحققة",
+        "إذن-تنفيذ": false
+      },
+      "unranked": {
+        "رأس": "82c7a61fc086873893db56dc14beac3f2ceaa026092addd3e18c9821b42cb8b3",
+        "حكم": "متناقض",
+        "ترجيح": "محجوز",
+        "سبب": "مصدر-غير-مصنف",
+        "عدد-تأييد": 6144,
+        "عدد-نفي": 6144,
+        "إسناد": "تسميات-غير-متحققة",
+        "إذن-تنفيذ": false
+      }
+    }
+  },
+  "spill": {
+    "head": "5df9688269bd8adac7c9835fb9a99da520749a2e570e8a455e50f0a7d1af158c",
+    "events": 10304,
+    "observations": 10240,
+    "groups": 8193,
+    "combined_metrics": {
+      "verified_pages": 160,
+      "prefetched_node_addresses": 160,
+      "node_address_rounds": 8,
+      "address_cache_hits": 160,
+      "verified_leaf_bytes": 895296,
+      "group_preaggregation_hits": 0,
+      "group_spill_records": 8192,
+      "group_runs": 1,
+      "group_memory_records": 2048,
+      "group_adaptive_memory": 1,
+      "group_capacity": 8192,
+      "group_capacity_spills": 1,
+      "group_probe_spills": 0
+    },
+    "sql_combined_seconds": 0.471,
+    "sql_legacy_seconds": {
+      "category": 0.182,
+      "plus": 0.458,
+      "minus": 0.341
+    },
+    "consumer_legacy_seconds": 3.446,
+    "consumer_combined_seconds": 4.202,
+    "operator_seconds": 5.295,
+    "decision": {
+      "رأس": "5df9688269bd8adac7c9835fb9a99da520749a2e570e8a455e50f0a7d1af158c",
+      "حكم": "صحيح",
+      "ترجيح": "محجوز",
+      "سبب": "ليست-حالة-تعارض",
+      "عدد-تأييد": 10240,
+      "عدد-نفي": 0,
+      "إسناد": "تسميات-غير-متحققة",
+      "إذن-تنفيذ": false
+    },
+    "per_group_and_decision_exact": true,
+    "restored_health": "verified"
+  },
+  "other_actual_cases": {
+    "mixed": {
+      "رأس": "3e15a73118d5ad3c45aed7fbb48bdb3f93b3357d6bae69e99ad8d723fbc85471",
+      "حكم": "غير-محسوبة",
+      "ترجيح": "محجوز",
+      "سبب": "برهان-مركب-يتطلب-الفحص-الكامل",
+      "عدد-تأييد": 1,
+      "عدد-نفي": 0,
+      "إسناد": "تسميات-غير-متحققة",
+      "إذن-تنفيذ": false
+    },
+    "fresh": {
+      "رأس": "ff283dd8defbdca9140d4f8421620b5da6dc8c9065813d217ab098bd133beee1",
+      "حكم": "متناقض",
+      "ترجيح": "النفي",
+      "سبب": "ترتيب-إدراج-داخل-المصدر",
+      "عدد-تأييد": 1,
+      "عدد-نفي": 1,
+      "إسناد": "تسميات-غير-متحققة",
+      "إذن-تنفيذ": false
+    },
+    "equal": {
+      "رأس": "ff283dd8defbdca9140d4f8421620b5da6dc8c9065813d217ab098bd133beee1",
+      "حكم": "متناقض",
+      "ترجيح": "محجوز",
+      "سبب": "تعادل",
+      "عدد-تأييد": 1,
+      "عدد-نفي": 1,
+      "إسناد": "تسميات-غير-متحققة",
+      "إذن-تنفيذ": false
+    },
+    "absent": {
+      "رأس": "ff283dd8defbdca9140d4f8421620b5da6dc8c9065813d217ab098bd133beee1",
+      "حكم": "مجهول",
+      "ترجيح": "محجوز",
+      "سبب": "ليست-حالة-تعارض",
+      "عدد-تأييد": 0,
+      "عدد-نفي": 0,
+      "إسناد": "تسميات-غير-متحققة",
+      "إذن-تنفيذ": false
+    }
+  },
+  "sql_rejections": {
+    "order": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "subject": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "subject-reverse": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "ungrouped": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "duplicate": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "distinct": {
+      "exit": 1,
+      "stdout_bytes": 0
+    }
+  },
+  "consumer_rejections": {
+    "duplicate": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "order": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "end-id": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "count": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "kind": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "head": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "coverage": {
+      "exit": 1,
+      "stdout_bytes": 0
+    }
+  },
+  "corruption_rejections": {
+    "O-full": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "O-limit": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "P-full": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "P-limit": {
+      "exit": 1,
+      "stdout_bytes": 0
+    }
+  },
+  "operator_rejections": {
+    "tool-pin": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "policy-pin": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "wrong-head": {
+      "exit": 1,
+      "stdout_bytes": 0
+    }
+  },
+  "literal_quote": {
+    "رأس": "ff283dd8defbdca9140d4f8421620b5da6dc8c9065813d217ab098bd133beee1",
+    "حكم": "مجهول",
+    "ترجيح": "محجوز",
+    "سبب": "ليست-حالة-تعارض",
+    "عدد-تأييد": 0,
+    "عدد-نفي": 0,
+    "إسناد": "تسميات-غير-متحققة",
+    "إذن-تنفيذ": false
+  },
+  "read_module_bytes": 254670,
+  "search_module_bytes": 205941,
+  "read_module_byte_identical": true,
+  "search_module_execution_rejected": true,
+  "signed_query_byte_identical": true,
+  "signed_tamper_stdout_bytes": 0,
+  "legacy_policy_unit_pass": "PASS conflict policy, preservation, propagation, ties, direct-only summary",
+  "new_policy_unit_pass": true
+}
