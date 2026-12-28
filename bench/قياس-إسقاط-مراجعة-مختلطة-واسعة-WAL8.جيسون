@@ -1,0 +1,95 @@
+{
+  "sample_4096": {
+    "sha256": "bb7a2997e090e0c967c756027d07fe7039cbd73def6db4f92be61efd8d4c7130",
+    "bytes": 1366294,
+    "P58_s": [
+      4.545,
+      4.5965,
+      4.5809
+    ],
+    "P59_s": [
+      0.2472,
+      0.2496,
+      0.2288
+    ],
+    "oracle_equal": true
+  },
+  "sample_131072": {
+    "head": "f57f8fc9dad102662ec8a654f72e96b3acb8cf0ca5c95068eb63df18093ee2b0",
+    "events": 131072,
+    "generations": 2048,
+    "accepted": 63488,
+    "rejected": 63488,
+    "results": [
+      {
+        "incoming": 1,
+        "wall_s": 8.043,
+        "rss_kib": 36736,
+        "bytes": 45152704,
+        "sha256": "f8278b78df2db351d3d1fe0e086cbe80564cd884bcf0c1458d3bcd58f325b966",
+        "oracle_equal": true
+      },
+      {
+        "incoming": 62,
+        "wall_s": 6.9,
+        "rss_kib": 54912,
+        "bytes": 45152465,
+        "sha256": "0b2c3c45667faff46c525ea2cc23a7136b02e68023e5a524c897d5362dbdce3b",
+        "oracle_equal": true
+      },
+      {
+        "incoming": 131070,
+        "wall_s": 6.734,
+        "rss_kib": 54944,
+        "bytes": 45168857,
+        "sha256": "253133199f23d7a9fada1705e644a488a2a42f111567a0bf4456dfcfa22e135f",
+        "oracle_equal": true
+      }
+    ]
+  },
+  "regressions": {
+    "vector": 1008,
+    "vector_pass": 28,
+    "mixed": 88,
+    "mixed_pass": 80,
+    "wide": 98,
+    "wide_pass": 88,
+    "prior_million_reports_equal": 2,
+    "escaped_o_equal": 2,
+    "tamper_rejected_zero_output": 24
+  },
+  "group_memory_measured": false,
+  "rss_is_process_only": true,
+  "million": {
+    "head": "e47f7d6d23c6506c65f764cf02c2aaff2a78a5bb919136150e5e482859437340",
+    "events": 1048576,
+    "generations": 16384,
+    "segments": 256,
+    "independent_topics": 16384,
+    "distinct_rules": 2,
+    "types": {
+      "O": 1015808,
+      "R": 32768
+    },
+    "accepted": 507904,
+    "rejected": 507904,
+    "results": [
+      {
+        "incoming": 1,
+        "wall_s": 53.785,
+        "rss_kib": 289920,
+        "bytes": 367535141,
+        "sha256": "d2312a5f53f293797f871d87c4460f53016b5ab3751bd0dbef3e178e06909c05",
+        "oracle_equal": true
+      },
+      {
+        "incoming": 1048574,
+        "wall_s": 53.747,
+        "rss_kib": 289920,
+        "bytes": 367698748,
+        "sha256": "994abb66003fb96842434ff0bc370d3f87fd2e40b1862eeef33d7e469498bf68",
+        "oracle_equal": true
+      }
+    ]
+  }
+}
