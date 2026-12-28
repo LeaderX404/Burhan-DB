@@ -1,0 +1,154 @@
+{
+  "scope": "same local host and tiny synthetic closed starting DB; old path explicitly preapproves prospective root, new local path computes under lock; no network or TPC",
+  "benchmark_operations": 32,
+  "transactions_per_sample": 4,
+  "samples": [
+    {
+      "case": 0,
+      "kind": "old",
+      "seconds": 2.5776521829975536,
+      "prepare": 1.275452412010054,
+      "head": "84e65c9e48766c4d4521db2c1507cca3d963a43048bcc495bc47d1085f75920c"
+    },
+    {
+      "case": 1,
+      "kind": "new",
+      "seconds": 0.1754542290000245,
+      "prepare": 0,
+      "head": "84e65c9e48766c4d4521db2c1507cca3d963a43048bcc495bc47d1085f75920c"
+    },
+    {
+      "case": 2,
+      "kind": "new",
+      "seconds": 0.1754763219942106,
+      "prepare": 0,
+      "head": "84e65c9e48766c4d4521db2c1507cca3d963a43048bcc495bc47d1085f75920c"
+    },
+    {
+      "case": 3,
+      "kind": "old",
+      "seconds": 2.4779771890025586,
+      "prepare": 1.2640926130115986,
+      "head": "84e65c9e48766c4d4521db2c1507cca3d963a43048bcc495bc47d1085f75920c"
+    },
+    {
+      "case": 4,
+      "kind": "new",
+      "seconds": 0.16917934900266118,
+      "prepare": 0,
+      "head": "84e65c9e48766c4d4521db2c1507cca3d963a43048bcc495bc47d1085f75920c"
+    },
+    {
+      "case": 5,
+      "kind": "old",
+      "seconds": 2.553935736999847,
+      "prepare": 1.2674766089912737,
+      "head": "84e65c9e48766c4d4521db2c1507cca3d963a43048bcc495bc47d1085f75920c"
+    },
+    {
+      "case": 6,
+      "kind": "old",
+      "seconds": 2.528049533997546,
+      "prepare": 1.2776276210061042,
+      "head": "84e65c9e48766c4d4521db2c1507cca3d963a43048bcc495bc47d1085f75920c"
+    },
+    {
+      "case": 7,
+      "kind": "new",
+      "seconds": 0.17716041799576487,
+      "prepare": 0,
+      "head": "84e65c9e48766c4d4521db2c1507cca3d963a43048bcc495bc47d1085f75920c"
+    }
+  ],
+  "median_seconds": {
+    "prepare_plus_commit": 2.5409926354986965,
+    "commit_local_batch": 0.17546527549711755
+  },
+  "speedup_local_path": 14.48145582252506,
+  "native_regression": {
+    "events_committed": 512,
+    "transactions": 8,
+    "same_receipts_and_head": true,
+    "retry_identical": true,
+    "refusals": [
+      "stale initial head",
+      "same transaction ID different contents",
+      "read-only restored database"
+    ],
+    "partial_accept_output": 0
+  },
+  "structural_audit": {
+    "status": "verified",
+    "scope": "pinned-wal8",
+    "head": "2f7e2ad426461d08cb9951343435a9cf1c72b75de5265bbbadb8dfeff3cff43c",
+    "segments": 3,
+    "generation": 10,
+    "events": 514,
+    "verified_segment_bytes": 32512,
+    "verified_object_reads": 523,
+    "verified_object_read_bytes": 58186,
+    "authenticated_space_leaves": [
+      10,
+      494,
+      9,
+      10,
+      0,
+      0
+    ],
+    "elapsed_seconds": 0,
+    "elapsed_nanoseconds": 138102839,
+    "verifier_peak_rss_kib": 472,
+    "child_peak_rss_kib": 396,
+    "min_available_percent": null,
+    "disk_gate": null,
+    "filesystems": {
+      "source": {
+        "device": 27,
+        "fragment_size": 4096,
+        "total_blocks": 16500619,
+        "free_blocks": 1813333,
+        "available_blocks": 970377,
+        "total_inodes": 4194304,
+        "free_inodes": 70174
+      },
+      "objects": {
+        "device": 27,
+        "fragment_size": 4096,
+        "total_blocks": 16500619,
+        "free_blocks": 1813333,
+        "available_blocks": 970377,
+        "total_inodes": 4194304,
+        "free_inodes": 70174
+      },
+      "tree": {
+        "device": 27,
+        "fragment_size": 4096,
+        "total_blocks": 16500619,
+        "free_blocks": 1813333,
+        "available_blocks": 970377,
+        "total_inodes": 4194304,
+        "free_inodes": 70174
+      }
+    }
+  },
+  "semantic_report": [
+    "BURHAN-WAL8-SEMANTIC/1",
+    "2f7e2ad426461d08cb9951343435a9cf1c72b75de5265bbbadb8dfeff3cff43c",
+    "514",
+    "10",
+    "10",
+    "494",
+    "9",
+    "10",
+    "0",
+    "0"
+  ],
+  "manifest_sha256": "eb4ca0716dc56060b14f62c72a5c772174423b998fd8efc46e0d4d9d63e57356",
+  "archive_sha256": "e0fb2bb65e17cc892a99ac31b048f95102bbb74ac96dbe83d76da5e16b48725a",
+  "source_lock_sha256": "daac7b8bbd1b1c48da4b69c367ed56a1472a1e6aa1c8214328ce174963ae3b6d",
+  "identical_packages": 2,
+  "identical_archives": 2,
+  "demo_original_and_extracted": true,
+  "prototype_old_512_test": "cancelled, not measured or used in speedup",
+  "distributed_certification": false
+}
