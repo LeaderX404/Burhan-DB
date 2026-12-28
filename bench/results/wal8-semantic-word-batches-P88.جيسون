@@ -1,0 +1,123 @@
+{
+  "scope": "single local Linux host, direct independent semantic reference; synthetic closed snapshot; no TPC or production certification",
+  "word_only_abba": {
+    "runs": [
+      {
+        "run": 0,
+        "mode": "base",
+        "wall_seconds": 44.16658603899123,
+        "cpu_seconds": 44.000803,
+        "output_sha256": "589c69f39c0e8dac74f672b58d670e02e5693b76b40c5c7b76e19b4e69ad3540"
+      },
+      {
+        "run": 1,
+        "mode": "candidate",
+        "wall_seconds": 43.52032308198977,
+        "cpu_seconds": 43.387943,
+        "output_sha256": "589c69f39c0e8dac74f672b58d670e02e5693b76b40c5c7b76e19b4e69ad3540"
+      },
+      {
+        "run": 2,
+        "mode": "candidate",
+        "wall_seconds": 43.99336389200471,
+        "cpu_seconds": 43.88405,
+        "output_sha256": "589c69f39c0e8dac74f672b58d670e02e5693b76b40c5c7b76e19b4e69ad3540"
+      },
+      {
+        "run": 3,
+        "mode": "base",
+        "wall_seconds": 43.980523826001445,
+        "cpu_seconds": 43.87526300000002,
+        "output_sha256": "589c69f39c0e8dac74f672b58d670e02e5693b76b40c5c7b76e19b4e69ad3540"
+      }
+    ],
+    "base_median_s": 44.073554932496336,
+    "candidate_median_s": 43.75684348699724,
+    "ratio": 1.007237986569877
+  },
+  "merged_word_and_route_abba": {
+    "runs": [
+      {
+        "run": 0,
+        "mode": "base",
+        "wall_seconds": 44.604049310000846,
+        "cpu_seconds": 44.530074,
+        "output_sha256": "589c69f39c0e8dac74f672b58d670e02e5693b76b40c5c7b76e19b4e69ad3540"
+      },
+      {
+        "run": 1,
+        "mode": "candidate",
+        "wall_seconds": 43.52979744100594,
+        "cpu_seconds": 43.46282599999999,
+        "output_sha256": "589c69f39c0e8dac74f672b58d670e02e5693b76b40c5c7b76e19b4e69ad3540"
+      },
+      {
+        "run": 2,
+        "mode": "candidate",
+        "wall_seconds": 43.88522388400452,
+        "cpu_seconds": 43.829331999999994,
+        "output_sha256": "589c69f39c0e8dac74f672b58d670e02e5693b76b40c5c7b76e19b4e69ad3540"
+      },
+      {
+        "run": 3,
+        "mode": "base",
+        "wall_seconds": 44.65595883199421,
+        "cpu_seconds": 44.56589500000001,
+        "output_sha256": "589c69f39c0e8dac74f672b58d670e02e5693b76b40c5c7b76e19b4e69ad3540"
+      }
+    ],
+    "base_median_s": 44.63000407099753,
+    "candidate_median_s": 43.70751066250523,
+    "ratio": 1.0211060615100112
+  },
+  "routing_micro_abba": {
+    "runs": [
+      {
+        "run": 0,
+        "mode": "0",
+        "seconds": 5.565300226997351,
+        "checksum": "7f890530"
+      },
+      {
+        "run": 1,
+        "mode": "1",
+        "seconds": 1.4906883450021269,
+        "checksum": "7f890530"
+      },
+      {
+        "run": 2,
+        "mode": "1",
+        "seconds": 1.493971721996786,
+        "checksum": "7f890530"
+      },
+      {
+        "run": 3,
+        "mode": "0",
+        "seconds": 5.428069059998961,
+        "checksum": "7f890530"
+      }
+    ],
+    "base_median_s": 5.496684643498156,
+    "candidate_median_s": 1.4923300334994565,
+    "ratio": 3.6832902374876437
+  },
+  "native_word_4096_guard_lengths": "PASS_P88_GUARDED_4096_LENGTHS_WORD_ZERO_COMPARE",
+  "native_131072_products_4096_routes": "PASS_P88_131072_PRODUCTS_AND_4096_ROUTES",
+  "million_operational_gate": {
+    "deadline_seconds": 120,
+    "wall_seconds": 43.61005442800524,
+    "canonical_matches_p84": true,
+    "events": 1056768,
+    "generation": 16512,
+    "head": "ccd91fadf38803f2f3b33f419a6223db9828680448cf43bb98d4d07da30ecf46"
+  },
+  "P84_regression": "PASS_P84_2_ACCEPTS_11_STRUCTURALLY_VALID_SEMANTIC_REFUSALS_AND_2_SCOPE_REFUSALS",
+  "P85_regression": "PASS_P85_TWO_ACCEPTS_FIVE_INVALID_DEADLINES_TWO_MILLION_TIMEOUTS",
+  "P86_valid_restore_modes": 4,
+  "P86_refusals": 44,
+  "P87_report_mutation_refusals": 93,
+  "P87_valid_modes": 3,
+  "package_manifest_sha256": "f6f4fdd6b4502821534470fd0936e2998168d25abe763f15be96e52e4539f385",
+  "archive_sha256": "d5dc8be9a294af07df82d167c2d65c1cf1a358465c9304db3628258bf7bcfbf8",
+  "extracted_demo": "PASS_OPERATIONAL_WAL8_INIT_QUERY_COMMIT_BACKUP_RESTORE_READONLY\nHEAD|aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a"
+}
