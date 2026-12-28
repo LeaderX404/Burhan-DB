@@ -1,0 +1,142 @@
+{
+  "scope": "same local host, alternating warm-cache package checks; no DB benchmark",
+  "old_package": "P80 rc.2",
+  "new_package": "P81 rc.3",
+  "median_ms": [
+    67.0836955,
+    7.2360050000000005
+  ],
+  "speedup": 9.270819395508987,
+  "raw_ms": [
+    [
+      69.420757,
+      69.396931,
+      67.558238,
+      68.894197,
+      77.815086,
+      77.04055,
+      65.602623,
+      68.594653,
+      69.958913,
+      66.078297,
+      63.336017,
+      68.690475,
+      67.709032,
+      67.443348,
+      65.829959,
+      66.724043,
+      65.689221,
+      62.717139,
+      63.239914,
+      68.589776,
+      66.005939,
+      67.499071,
+      67.455706,
+      66.723843,
+      64.446981,
+      65.067922,
+      64.576644,
+      63.617693,
+      67.493322,
+      64.510305
+    ],
+    [
+      9.297157,
+      7.618141,
+      9.669408,
+      6.888871,
+      8.269875,
+      7.235765,
+      7.306328,
+      6.88838,
+      7.27319,
+      6.800379,
+      8.490822,
+      6.72644,
+      7.082097,
+      6.676056,
+      7.032664,
+      6.781271,
+      6.771537,
+      6.831506,
+      7.180894,
+      7.506255,
+      7.27999,
+      7.236245,
+      7.244308,
+      7.32792,
+      9.661166,
+      7.211709,
+      7.422921,
+      7.039533,
+      7.081026,
+      7.478685
+    ]
+  ],
+  "P80_regression": {
+    "accept": 3,
+    "reject": 12
+  },
+  "native_faults": {
+    "accept": 2,
+    "reject": 3,
+    "actual_injections": [
+      "fork/EAGAIN",
+      "memfd_create/ENOSYS",
+      "fcntl F_ADD_SEALS/EPERM"
+    ]
+  },
+  "pinned_malformed_refusals": [
+    {
+      "case": "swapped",
+      "pin": "c86893aa2dd8bf068b5197084eeac8a95c0897b37c7fd8ab49b6f50c753cc194",
+      "code": 1,
+      "stderr": "ترتيب أو أسماء البيان غير مطابقة."
+    },
+    {
+      "case": "upper_hex",
+      "pin": "d088ac0e4512e4466c2f9cfa767940ac9ab85b2557de67568a27bc8facf58eb0",
+      "code": 1,
+      "stderr": "بصمة عضو ليست معيارية."
+    },
+    {
+      "case": "extra",
+      "pin": "4e006a8c24ee358cdce41f65b9d14ebae7fb19a5ef163f3c05bc582d1d998519",
+      "code": 1,
+      "stderr": "بيان يحوي أعضاء زائدة."
+    },
+    {
+      "case": "missing_lf",
+      "pin": "70e824afe379c76023f2bfe9dd8593afb0561670872bbcf071947b13e0ebb54e",
+      "code": 1,
+      "stderr": "ترتيب أو أسماء البيان غير مطابقة."
+    },
+    {
+      "case": "wrong_hash",
+      "pin": "d5be1dc6ffc38ea77871a7b7868b7b3873d6538c95a4cd44e39aafb8e623df68",
+      "code": 1,
+      "stderr": "sha256sum: WARNING: 1 computed checksum did NOT match\nرفضت الأداة الأصلية الطلب."
+    },
+    {
+      "case": "relative_traversal",
+      "pin": "8cd1584a2a2cfdc8d8ce244d5b261b5d9ce2bd782a8a67909c3410fe55db86e2",
+      "code": 1,
+      "stderr": "ترتيب أو أسماء البيان غير مطابقة."
+    },
+    {
+      "case": "bad_hex",
+      "pin": "d287f195cd91d2c8dd6de586617bf4c4ef89ec8aed9006b50c21e83c8337cf75",
+      "code": 1,
+      "stderr": "بصمة عضو ليست معيارية."
+    }
+  ],
+  "partial_accept_output": 0,
+  "identical_packages": 2,
+  "identical_archives": 2,
+  "manifest_sha256": "3ead3d3b38c6ea8b5d16b56cab48462e3193ed6aa09f6a3da2cac421c8262c57",
+  "archive_sha256": "4502a89f97e9399563fb23da71a01b69b71f162f3ade6668899103a2777881c8",
+  "source_lock_sha256": "1888f9a7c0f627cfd2bcf7c992851da6b854d5d261409b0173e7359e61a40ba6",
+  "demo_from_archive": true,
+  "demo_head": "aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a",
+  "distributed_certification": false
+}
