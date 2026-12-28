@@ -1,0 +1,175 @@
+{
+  "profile": "WID local prototype",
+  "baseline_head": "fa484221de8949883ac5a2b79b7f8407f8cd818b16cb27bc6b22647c2ce72009",
+  "baseline_events": 8265,
+  "baseline_generations": 132,
+  "measurement": "Separate private copies of actual LAB test snapshot; shared-host local elapsed seconds, not throughput or network; no production certification.",
+  "cases": [
+    {
+      "operations": 65,
+      "body_sha256": "c3283df4962a182c21fead3b79bd61f8db58aedb1c3e8289fa552122f0071f07",
+      "head_sha256": "09c7ef8bb8ff30a0dd6e92f4e246de812f31033e37cca56bbc3a6bc595303a54",
+      "receipt_sha256": "3c405201bb9c98f1d9ef2303ecd962da387425b78e43ffdb4299cca921344844",
+      "events": 8330,
+      "generation": 133,
+      "stages": {
+        "body": {
+          "exit": 0,
+          "seconds": 3.252
+        },
+        "verify": {
+          "exit": 0,
+          "seconds": 3.216
+        },
+        "apply": {
+          "exit": 0,
+          "seconds": 3.069
+        },
+        "native": {
+          "exit": 0,
+          "seconds": 0.42
+        },
+        "general": {
+          "exit": 0,
+          "seconds": 12.884
+        },
+        "oldref": {
+          "exit": 1,
+          "seconds": 0.003
+        },
+        "legacy-index": {
+          "exit": 1,
+          "seconds": 0.002
+        },
+        "wide-index": {
+          "exit": 0,
+          "seconds": 0.314
+        },
+        "repeat": {
+          "exit": 0,
+          "seconds": 0.131
+        }
+      },
+      "full_duplicate_match": true,
+      "semantic_match": true
+    },
+    {
+      "operations": 128,
+      "body_sha256": "6821335515d2d2f4a748190b809c7f24f0348f004bd17ec4c1c6b96b10f10de5",
+      "head_sha256": "7e257ccf0f38dac18176e9117c0f7d7073475bb95247cdda19323c998804dc99",
+      "receipt_sha256": "361d40bc8087ca6ca2f91dfafbdf52c66e67a529f5b0efb8c599d0430aece31a",
+      "events": 8393,
+      "generation": 133,
+      "stages": {
+        "body": {
+          "exit": 0,
+          "seconds": 10.438
+        },
+        "verify": {
+          "exit": 0,
+          "seconds": 10.273
+        },
+        "apply": {
+          "exit": 0,
+          "seconds": 10.094
+        },
+        "native": {
+          "exit": 0,
+          "seconds": 0.487
+        },
+        "general": {
+          "exit": 0,
+          "seconds": 13.202
+        },
+        "oldref": {
+          "exit": 1,
+          "seconds": 0.001
+        },
+        "legacy-index": {
+          "exit": 1,
+          "seconds": 0.001
+        },
+        "wide-index": {
+          "exit": 0,
+          "seconds": 0.37
+        },
+        "repeat": {
+          "exit": 0,
+          "seconds": 0.22
+        }
+      },
+      "full_duplicate_match": true,
+      "semantic_match": true
+    },
+    {
+      "operations": 256,
+      "body_sha256": "bbd38c024e58a6fe2386f81aef2d79304c84170ba2a2a63f1d85a54dd2eb0722",
+      "head_sha256": "048bff624de4154aeaad11150467270227d1164dea8eea43f98d72c344b44984",
+      "receipt_sha256": "1805dc5af49e3f98d46e7f02af25b9866e442ad311bfb1d6af74e39c321ad646",
+      "events": 8521,
+      "generation": 133,
+      "stages": {
+        "body": {
+          "exit": 0,
+          "seconds": 40.093
+        },
+        "verify": {
+          "exit": 0,
+          "seconds": 40.117
+        },
+        "apply": {
+          "exit": 0,
+          "seconds": 39.4
+        },
+        "native": {
+          "exit": 0,
+          "seconds": 0.444
+        },
+        "general": {
+          "exit": 0,
+          "seconds": 13.176
+        },
+        "oldref": {
+          "exit": 1,
+          "seconds": 0.001
+        },
+        "legacy-index": {
+          "exit": 1,
+          "seconds": 0.001
+        },
+        "wide-index": {
+          "exit": 0,
+          "seconds": 0.361
+        },
+        "repeat": {
+          "exit": 0,
+          "seconds": 0.338
+        }
+      },
+      "full_duplicate_match": true,
+      "semantic_match": true
+    }
+  ],
+  "legacy_64_body": "58edbc6d4281dbb4c55619ecf87f3cbae547f1a32d39f00649e673e7ceb1bbdb",
+  "legacy_64_head": "7f47b9eb40260272154ba4b05ca2b4a0a25f3cf3001d3358d914e6e9eafe03bb",
+  "negative": [
+    "65 legacy rejected",
+    "257 WID rejected",
+    "future @256 rejected",
+    "WID body rejected by legacy inspector",
+    "LAB head forged over WID history rejected by native index and native verifier",
+    "WID head forged over LAB history rejected by native index and native verifier",
+    "legacy downgrade rejected after WID"
+  ],
+  "second_wid_head": "93d7989d18b00a2d8a96af4bb2f7507c6efbbd068280514f1ead83f72423abbf",
+  "second_wid_events": 8334,
+  "second_wid_generation": 134,
+  "late_branch": {
+    "operations": 68,
+    "body_sha256": "4f679ffd7a8efa650f14c78c5c642ac5cbbcb1aeb75e09dda9fe197f93590d0e",
+    "head_sha256": "926bdc6f195e0cc6436b07fb6bd93e00e575b10d0b2b02998c3cc97930efbc42",
+    "branch_event": 8333,
+    "proof_read": true
+  },
+  "native_body_gate": "PASS WAL8 WID body256, exact rederive, strict domain, legacy/257/future rejection"
+}
