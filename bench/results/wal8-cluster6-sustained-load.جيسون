@@ -1,0 +1,392 @@
+{
+  "scope": "exact immutable LAB preview6; synthetic O/R/D/V; three QEMU TCG guests on one physical host, not production or TPC",
+  "archive_sha256": "31372a749bdb86b27af352804f1d0fbeb1fd9471252a26505c5781c968a2324d",
+  "manifest_sha256": "d6e963f487d3f4b12bee41b1808f39969dc6768ba981ad34d31c8edd0b60f105",
+  "base_generation": 132,
+  "base_events": 8265,
+  "transactions": 16,
+  "events_per_transaction": 64,
+  "new_events": 1024,
+  "offline_follower_events": 256,
+  "offline_batches": [
+    9,
+    10,
+    11,
+    12
+  ],
+  "offline_catchup_seconds": 752.953095122999,
+  "final_head": "80389ae3c3c59004ff3e6053bef57de8e55c50c8d736ae89eb5c3f72b6394eff",
+  "final_events": 9289,
+  "final_generation": 148,
+  "final_receipt_sha256": "0838002db19443a342b29d84b8956188085c4fdea3e1e4fa18c85a89444fcbab",
+  "timed_samples": 14,
+  "excluded_batches": [
+    2,
+    13
+  ],
+  "stats": {
+    "prepare_s": {
+      "count": 14,
+      "min": 51.79602334500032,
+      "median": 60.30793952050044,
+      "max": 63.22963972999969,
+      "sum": 827.0031107610002
+    },
+    "submit_s": {
+      "count": 14,
+      "min": 52.31792690800012,
+      "median": 59.683901923499434,
+      "max": 63.46785786700093,
+      "sum": 826.7304599710005
+    },
+    "quorum_push_s": {
+      "count": 14,
+      "min": 173.29739434600015,
+      "median": 195.76877645900095,
+      "max": 441.19437997299974,
+      "sum": 3143.598491304
+    },
+    "elapsed_s": {
+      "count": 14,
+      "min": 289.51511091500015,
+      "median": 326.0634163759987,
+      "max": 566.5510538009985,
+      "sum": 4907.176309391997
+    }
+  },
+  "timed_events_per_second": 0.18258973053100166,
+  "diagnostic_errors": {
+    "load-resume3-13-0-error-11": "لم يكتمل نقل النظير الموقع؛ لا إقرار.",
+    "load-commit-15-error-11": "تعذر استعادة شهادة قيد اللحاق محليًا.",
+    "load-resume3-14-0-error-11": "لم يكتمل نقل النظير الموقع؛ لا إقرار.",
+    "load-commit-13-error-11": "تعذر استعادة شهادة قيد اللحاق محليًا.",
+    "load-commit-14-error-11": "تعذر استعادة شهادة قيد اللحاق محليًا."
+  },
+  "health": {
+    "11": {
+      "status": "verified",
+      "head": "80389ae3c3c59004ff3e6053bef57de8e55c50c8d736ae89eb5c3f72b6394eff",
+      "segments": 20,
+      "generation": 148,
+      "events": 9289,
+      "verified_segment_bytes": 886885,
+      "verified_object_reads": 1147,
+      "verified_object_read_bytes": 1680620,
+      "authenticated_space_leaves": [
+        148,
+        704,
+        146,
+        148,
+        0,
+        0
+      ],
+      "elapsed_seconds": 0,
+      "elapsed_nanoseconds": 628946181
+    },
+    "23": {
+      "status": "verified",
+      "head": "80389ae3c3c59004ff3e6053bef57de8e55c50c8d736ae89eb5c3f72b6394eff",
+      "segments": 20,
+      "generation": 148,
+      "events": 9289,
+      "verified_segment_bytes": 886885,
+      "verified_object_reads": 1147,
+      "verified_object_read_bytes": 1680620,
+      "authenticated_space_leaves": [
+        148,
+        704,
+        146,
+        148,
+        0,
+        0
+      ],
+      "elapsed_seconds": 0,
+      "elapsed_nanoseconds": 625064266
+    },
+    "37": {
+      "status": "verified",
+      "head": "80389ae3c3c59004ff3e6053bef57de8e55c50c8d736ae89eb5c3f72b6394eff",
+      "segments": 20,
+      "generation": 148,
+      "events": 9289,
+      "verified_segment_bytes": 886885,
+      "verified_object_reads": 1147,
+      "verified_object_read_bytes": 1680620,
+      "authenticated_space_leaves": [
+        148,
+        704,
+        146,
+        148,
+        0,
+        0
+      ],
+      "elapsed_seconds": 0,
+      "elapsed_nanoseconds": 610876534
+    }
+  },
+  "batches": [
+    {
+      "batch": 1,
+      "events": 64,
+      "peers": [
+        23,
+        11
+      ],
+      "prepare_s": 53.096330125999884,
+      "authority_orchestration_s": 0.11368845200013311,
+      "submit_s": 52.31792690800012,
+      "quorum_push_s": 175.5444178939997,
+      "elapsed_s": 291.11120619099984,
+      "head": "189014358d5d2a06298e0591867c77587cafb3655f0a5651e69edfbad8e609bc",
+      "receipt": "4ff503e1f570783032f27c8867cdaa6b434a8889056865ba6e62731779654c20"
+    },
+    {
+      "batch": 2,
+      "events": 64,
+      "peers": [
+        23,
+        11
+      ],
+      "prepare_s": null,
+      "authority_orchestration_s": null,
+      "submit_s": null,
+      "quorum_push_s": null,
+      "elapsed_s": null,
+      "recovery_s": 135.94025342500026,
+      "head": "795958ee06dac397d53d6862bb92c4013c780715c08be15987aefeff5d8d13bc",
+      "receipt": "66abd5546b3c4c20c93102a61952a93b1f30dfb743dc3fc39a83463a93c82123",
+      "note": "recovered after orchestration cycle timeout and abrupt guest shutdown; exclude incomplete timing sample"
+    },
+    {
+      "batch": 3,
+      "events": 64,
+      "peers": [
+        23,
+        11
+      ],
+      "prepare_s": 52.48392264999984,
+      "authority_orchestration_s": 0.09624349600017013,
+      "submit_s": 53.396220887999334,
+      "quorum_push_s": 173.29739434600015,
+      "elapsed_s": 289.51511091500015,
+      "head": "3734b1b42ff0abfc11ef8bf123e5c58df3abf33380ec9c3f821117a610500616",
+      "receipt": "820f6e1370e7692f3f899ff7ec4edd80d2ea7224cb45e2b60d4ee9845cec7ed5"
+    },
+    {
+      "batch": 4,
+      "events": 64,
+      "peers": [
+        23,
+        11
+      ],
+      "prepare_s": 51.79602334500032,
+      "authority_orchestration_s": 0.09531374200014398,
+      "submit_s": 53.04309104799995,
+      "quorum_push_s": 177.32769431600082,
+      "elapsed_s": 292.5469589559998,
+      "head": "afc84b833d7419538328c2dc3919781a93db93f11e335da8db8094cc0ab33ceb",
+      "receipt": "0427e41675ea0975569e60122a40602e3fd0f6d5a519ddb2fb2424d3f0339cc1"
+    },
+    {
+      "batch": 5,
+      "events": 64,
+      "peers": [
+        23,
+        11
+      ],
+      "prepare_s": 56.530933962000745,
+      "authority_orchestration_s": 0.08887220799988427,
+      "submit_s": 56.51529649399981,
+      "quorum_push_s": 192.08168971899977,
+      "elapsed_s": 315.79625835800016,
+      "head": "665f87ed0c80d8bbb1b3e1305a95be44c180a0d6ca9a341668f40dfebca360f2",
+      "receipt": "2998f52f7532b0d00be9604eb2fdf6b00954943af7331de6c1fecec94dc63e88"
+    },
+    {
+      "batch": 6,
+      "events": 64,
+      "peers": [
+        23,
+        11
+      ],
+      "prepare_s": 58.496650346000024,
+      "authority_orchestration_s": 0.12468663599975116,
+      "submit_s": 58.36693922400082,
+      "quorum_push_s": 193.91236448199925,
+      "elapsed_s": 321.53330654399906,
+      "head": "ed39e0158031594e87c61dff076b71acdc45b32de3930d7ee7c04c522dfafb04",
+      "receipt": "0e0eb96e25efc37e09093a753ba72529096f14a5e645d996959d2867fd8645bc"
+    },
+    {
+      "batch": 7,
+      "events": 64,
+      "peers": [
+        23,
+        11
+      ],
+      "prepare_s": 57.85178625200024,
+      "authority_orchestration_s": 0.11302333599996928,
+      "submit_s": 57.82860207300109,
+      "quorum_push_s": 194.46354901200175,
+      "elapsed_s": 320.97552752500087,
+      "head": "16641b200db5721159952f1d417fd18b69f9299525fcacc800c286c48b6ae3b5",
+      "receipt": "1c5bbe2baa9d458413374f3034d6f629533fef0aa8323c72cdea9a6d79b6fd8d"
+    },
+    {
+      "batch": 8,
+      "events": 64,
+      "peers": [
+        23,
+        11
+      ],
+      "prepare_s": 60.48536499700094,
+      "authority_orchestration_s": 0.10468067600049835,
+      "submit_s": 59.40053384199928,
+      "quorum_push_s": 202.47279287699894,
+      "elapsed_s": 333.18945660700047,
+      "head": "b22c756978dce0215340daefa5f7a4984c39bd3b358b756e160ccf396b91b333",
+      "receipt": "36d6f19ea36ff161fce04994f5b8d471e9b756293dd034f20064215535ac1523"
+    },
+    {
+      "batch": 9,
+      "events": 64,
+      "peers": [
+        23
+      ],
+      "prepare_s": 60.13051404399994,
+      "authority_orchestration_s": 0.07172922300014761,
+      "submit_s": 59.96727000499959,
+      "quorum_push_s": 189.1781598359994,
+      "elapsed_s": 316.9500620559993,
+      "head": "dd2fe19f67fd9300c6d282169410ce25cd68401e921c10adceac276ce375a2b0",
+      "receipt": "724f2a75e07ad63f7c2c44c83cc57a7e887d3412ccf6ca4f2c2026d1ab0cc98f"
+    },
+    {
+      "batch": 10,
+      "events": 64,
+      "peers": [
+        23
+      ],
+      "prepare_s": 62.25385335899955,
+      "authority_orchestration_s": 0.09346301199911977,
+      "submit_s": 63.46785786700093,
+      "quorum_push_s": 197.07400390600014,
+      "elapsed_s": 330.59352620799837,
+      "head": "4cd881f5803f928ba1bd1d9b79fb8dfd604a88c46b84bc1e0406060736e252f2",
+      "receipt": "01dca98502a79f383c9e725a0110f39e8f3e6b741922b1305d17d9d2a2aeb485"
+    },
+    {
+      "batch": 11,
+      "events": 64,
+      "peers": [
+        23
+      ],
+      "prepare_s": 62.18792209999992,
+      "authority_orchestration_s": 0.11014887599958456,
+      "submit_s": 62.405782044999796,
+      "quorum_push_s": 198.5394975199997,
+      "elapsed_s": 331.0224766350002,
+      "head": "cf04be92e0fcbec3bb2694211749db5e76ad2c6113805ff01b1deedfe9aab693",
+      "receipt": "3b4d242423f7989bd41a97dbbcc43535152101976f8edc259ee80c6a571d2c9a"
+    },
+    {
+      "batch": 12,
+      "events": 64,
+      "peers": [
+        23
+      ],
+      "prepare_s": 62.98708240000087,
+      "authority_orchestration_s": 0.11036412700013898,
+      "submit_s": 62.64599668499977,
+      "quorum_push_s": 199.22814318400015,
+      "elapsed_s": 332.9266713450015,
+      "head": "40cf8e89763dc3f7305bc653a6fed989481ab845cdd7ba9deb5146fb2d2ae14c",
+      "receipt": "17526e7722193db0a94c17231f7ebfeabd0c26a874011b45c59def689a5d79bc"
+    },
+    {
+      "batch": 13,
+      "events": 64,
+      "peers": [
+        23,
+        11
+      ],
+      "prepare_s": null,
+      "authority_orchestration_s": null,
+      "submit_s": null,
+      "quorum_push_s": null,
+      "elapsed_s": null,
+      "recovery_s": 237.65849472399896,
+      "head": "01334f98da780f119ef330066022a140ee92b966e922d0c457b1e660e2c07210",
+      "receipt": "d9d22ca97d20a900564a5c9bf69339d5027df10781da6dfa4666368c892d469c",
+      "note": "recovered after follower exchange failure during commit; no resubmission; timing excluded"
+    },
+    {
+      "batch": 14,
+      "events": 64,
+      "peers": [
+        23,
+        11
+      ],
+      "prepare_s": 62.322457065998606,
+      "authority_orchestration_s": 0.16451649400005408,
+      "submit_s": 61.53974993100019,
+      "quorum_push_s": 441.19437997299974,
+      "elapsed_s": 566.5510538009985,
+      "head": "8bd525c4108290b63cacabfe1c1e574a4f83861c19b65eb95e6df826e321dad5",
+      "receipt": "f72df9d6bcff021a6396b6691f48ca450a212bc558ec6007d8dc394daeea4380"
+    },
+    {
+      "batch": 15,
+      "events": 64,
+      "peers": [
+        23,
+        11
+      ],
+      "prepare_s": 63.22963972999969,
+      "authority_orchestration_s": 0.06420727200020337,
+      "submit_s": 62.67581910700028,
+      "quorum_push_s": 374.89579349199994,
+      "elapsed_s": 502.30674173899934,
+      "head": "407fed644aee79b3c3492692344128ba2173cc533c23a7c66c1072917c071407",
+      "receipt": "b51a9f94e3f337f9e481dad9e5493910d302f4fa5242e6f6fb0783c08e4ad54f"
+    },
+    {
+      "batch": 16,
+      "events": 64,
+      "peers": [
+        23,
+        11
+      ],
+      "prepare_s": 63.15063038399967,
+      "authority_orchestration_s": 0.09670960400035256,
+      "submit_s": 63.15937385399957,
+      "quorum_push_s": 234.3886107470007,
+      "elapsed_s": 362.1579525119996,
+      "head": "80389ae3c3c59004ff3e6053bef57de8e55c50c8d736ae89eb5c3f72b6394eff",
+      "receipt": "0838002db19443a342b29d84b8956188085c4fdea3e1e4fa18c85a89444fcbab"
+    }
+  ],
+  "fixture_sha256": {
+    "load-final-head.txt": "c07203077c7cb39f21fcb355be2cbafb2d7eb37dee20e8685ada9a04e7487abb",
+    "load-receipt-1": "4ff503e1f570783032f27c8867cdaa6b434a8889056865ba6e62731779654c20",
+    "load-receipt-10": "01dca98502a79f383c9e725a0110f39e8f3e6b741922b1305d17d9d2a2aeb485",
+    "load-receipt-11": "3b4d242423f7989bd41a97dbbcc43535152101976f8edc259ee80c6a571d2c9a",
+    "load-receipt-12": "17526e7722193db0a94c17231f7ebfeabd0c26a874011b45c59def689a5d79bc",
+    "load-receipt-13": "d9d22ca97d20a900564a5c9bf69339d5027df10781da6dfa4666368c892d469c",
+    "load-receipt-14": "f72df9d6bcff021a6396b6691f48ca450a212bc558ec6007d8dc394daeea4380",
+    "load-receipt-15": "b51a9f94e3f337f9e481dad9e5493910d302f4fa5242e6f6fb0783c08e4ad54f",
+    "load-receipt-16": "0838002db19443a342b29d84b8956188085c4fdea3e1e4fa18c85a89444fcbab",
+    "load-receipt-2": "66abd5546b3c4c20c93102a61952a93b1f30dfb743dc3fc39a83463a93c82123",
+    "load-receipt-3": "820f6e1370e7692f3f899ff7ec4edd80d2ea7224cb45e2b60d4ee9845cec7ed5",
+    "load-receipt-4": "0427e41675ea0975569e60122a40602e3fd0f6d5a519ddb2fb2424d3f0339cc1",
+    "load-receipt-5": "2998f52f7532b0d00be9604eb2fdf6b00954943af7331de6c1fecec94dc63e88",
+    "load-receipt-6": "0e0eb96e25efc37e09093a753ba72529096f14a5e645d996959d2867fd8645bc",
+    "load-receipt-7": "1c5bbe2baa9d458413374f3034d6f629533fef0aa8323c72cdea9a6d79b6fd8d",
+    "load-receipt-8": "36d6f19ea36ff161fce04994f5b8d471e9b756293dd034f20064215535ac1523",
+    "load-receipt-9": "724f2a75e07ad63f7c2c44c83cc57a7e887d3412ccf6ca4f2c2026d1ab0cc98f",
+    "semantic-11.json": "69eeb73226e1de04fafd6b602873475c47cb10a2956f7ca840c05f8cc36089dd",
+    "semantic-23.json": "69eeb73226e1de04fafd6b602873475c47cb10a2956f7ca840c05f8cc36089dd",
+    "semantic-37.json": "69eeb73226e1de04fafd6b602873475c47cb10a2956f7ca840c05f8cc36089dd"
+  },
+  "limit": "Independent native semantic verification; fixture gate verifies recorded receipt consistency, not network signatures in isolation. Loss of physical host and production latency not qualified."
+}
