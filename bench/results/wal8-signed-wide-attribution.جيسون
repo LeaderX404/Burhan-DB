@@ -1,0 +1,316 @@
+{
+  "scope": "actual-local-pinned-WAL8-and-ephemeral-test-keys-not-production",
+  "wide_health": {
+    "status": "verified",
+    "head": "e0481aa2c247e989c227c63b6cb5fe394e934782d9b0c3a2fd75cbf03284bf5f",
+    "segments": 4,
+    "generation": 516,
+    "events": 33024,
+    "verified_segment_bytes": 3988149,
+    "verified_object_reads": 1539,
+    "verified_object_read_bytes": 6853142,
+    "authenticated_space_leaves": [
+      505,
+      2,
+      516,
+      516,
+      0,
+      0
+    ],
+    "elapsed_seconds": 0,
+    "elapsed_nanoseconds": 867275893
+  },
+  "wide_verified_page_count": 515,
+  "wide_verified_leaf_bytes": 4756326,
+  "positive_roots": 16512,
+  "negative_roots": 16448,
+  "proof_bytes": 6855482,
+  "proof_sha256": "44383d551eb62bbb9afdacb419927178370466f8a4b9a28a04783668e50817d9",
+  "reference_proof_byte_exact": true,
+  "statements": {
+    "1": {
+      "bytes": 3247664,
+      "sha256": "e9dcbd636c3c37142af8ec86940ba1ed51efbbf0f5666dab812edc3f749ef8a3",
+      "reference_byte_identical": true
+    },
+    "2": {
+      "bytes": 3235134,
+      "sha256": "b335271e87cb59b3b53b8670fa88197b67f034a3ecbfe60b44927ae458892b2c",
+      "reference_byte_identical": true
+    }
+  },
+  "benchmark_rounds": [
+    {
+      "prepare": {
+        "seconds": 1.569305,
+        "max_rss_kib": 6324
+      },
+      "verify": {
+        "seconds": 1.732987,
+        "max_rss_kib": 12680
+      }
+    },
+    {
+      "verify": {
+        "seconds": 1.615191,
+        "max_rss_kib": 12684
+      },
+      "prepare": {
+        "seconds": 1.440098,
+        "max_rss_kib": 6464
+      }
+    },
+    {
+      "prepare": {
+        "seconds": 1.451217,
+        "max_rss_kib": 19728
+      },
+      "verify": {
+        "seconds": 1.663994,
+        "max_rss_kib": 19728
+      }
+    }
+  ],
+  "median_seconds": {
+    "prepare": 1.451217,
+    "verify": 1.663994
+  },
+  "median_max_rss_kib": {
+    "prepare": 6464,
+    "verify": 12684
+  },
+  "reports": {
+    "signed": {
+      "decision": {
+        "رأس": "e0481aa2c247e989c227c63b6cb5fe394e934782d9b0c3a2fd75cbf03284bf5f",
+        "بصمة-سياسة": "16dc9d30f98782242df1e5ec6cfa7b7506a46b1494690b66405c1a32ca77e34a",
+        "جيل": 516,
+        "نسخة": 33024,
+        "حكم": "متناقض",
+        "ترجيح": "التأييد",
+        "سبب": "رتبة-المصدر-والبرهان",
+        "إذن-تنفيذ": false,
+        "عدد-عقد": 32960,
+        "إسناد": "تحقق-محلي-للتوقيعات-المقدمة"
+      },
+      "bytes": 7559714,
+      "sha256": "77d4f6dc4e144688841e5bc64dcf1983420ab267124155b61ac842fd917ef043",
+      "reference_byte_identical": true,
+      "seconds": 1.726
+    },
+    "missing": {
+      "decision": {
+        "رأس": "e0481aa2c247e989c227c63b6cb5fe394e934782d9b0c3a2fd75cbf03284bf5f",
+        "بصمة-سياسة": "16dc9d30f98782242df1e5ec6cfa7b7506a46b1494690b66405c1a32ca77e34a",
+        "جيل": 516,
+        "نسخة": 33024,
+        "حكم": "متناقض",
+        "ترجيح": "محجوز",
+        "سبب": "مصدر-غير-مصنف",
+        "إذن-تنفيذ": false,
+        "عدد-عقد": 32960,
+        "إسناد": "تحقق-محلي-للتوقيعات-المقدمة"
+      },
+      "bytes": 7576145,
+      "sha256": "f9dc59e8239502e7b8f1599c156e2d3acf9d74c7330ffc0615cb178a3aa63e0d",
+      "reference_byte_identical": true,
+      "seconds": 1.846
+    },
+    "swapped": {
+      "decision": {
+        "رأس": "e0481aa2c247e989c227c63b6cb5fe394e934782d9b0c3a2fd75cbf03284bf5f",
+        "بصمة-سياسة": "73800ebad08fc8eca563f74f59b68a2ea7ccf75a2cb46f3c373606373d5d5ce7",
+        "جيل": 516,
+        "نسخة": 33024,
+        "حكم": "متناقض",
+        "ترجيح": "النفي",
+        "سبب": "رتبة-المصدر-والبرهان",
+        "إذن-تنفيذ": false,
+        "عدد-عقد": 32960,
+        "إسناد": "تحقق-محلي-للتوقيعات-المقدمة"
+      },
+      "bytes": 7559710,
+      "sha256": "ae933655d9c8ab0007f5b06875681d40cd8af33d6461c7b0863d0c00a12bd3d0",
+      "reference_byte_identical": true,
+      "seconds": 1.743
+    },
+    "tie": {
+      "decision": {
+        "رأس": "e0481aa2c247e989c227c63b6cb5fe394e934782d9b0c3a2fd75cbf03284bf5f",
+        "بصمة-سياسة": "d170bd72fd8196218b056f4323932ab071ed528cf9b16e3c71fff5f9d750b7bc",
+        "جيل": 516,
+        "نسخة": 33024,
+        "حكم": "متناقض",
+        "ترجيح": "محجوز",
+        "سبب": "تعادل",
+        "إذن-تنفيذ": false,
+        "عدد-عقد": 32960,
+        "إسناد": "تحقق-محلي-للتوقيعات-المقدمة"
+      },
+      "bytes": 7559682,
+      "sha256": "f301d1568707407bb5ccbfec0a3c68f407902add502de26c00d0f27d721fc20b",
+      "reference_byte_identical": true,
+      "seconds": 1.526
+    },
+    "rotated": {
+      "decision": {
+        "رأس": "e0481aa2c247e989c227c63b6cb5fe394e934782d9b0c3a2fd75cbf03284bf5f",
+        "بصمة-سياسة": "da6f1884a43cc0766ad2632372e072a152ff028515c033a6d7a6b1d639252777",
+        "جيل": 516,
+        "نسخة": 33024,
+        "حكم": "متناقض",
+        "ترجيح": "التأييد",
+        "سبب": "رتبة-المصدر-والبرهان",
+        "إذن-تنفيذ": false,
+        "عدد-عقد": 32960,
+        "إسناد": "تحقق-محلي-للتوقيعات-المقدمة"
+      },
+      "bytes": 7559714,
+      "sha256": "d6687b22a557f47818a43657c00791a24e454ed8bad4c75dfca254d1fd324a5c",
+      "reference_byte_identical": true,
+      "seconds": null
+    }
+  },
+  "rejects": {
+    "partial": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "signature": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "wrong-key": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "half-pair": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "extra": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "policy": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "wrong-head": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "policy-pin": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "last-page": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "historical": {
+      "exit": 1,
+      "stdout_bytes": 0
+    },
+    "rotated-old": {
+      "exit": 1,
+      "stdout_bytes": 0
+    }
+  },
+  "restored_health": {
+    "status": "verified",
+    "head": "e0481aa2c247e989c227c63b6cb5fe394e934782d9b0c3a2fd75cbf03284bf5f",
+    "segments": 4,
+    "generation": 516,
+    "events": 33024,
+    "verified_segment_bytes": 3988149,
+    "verified_object_reads": 1539,
+    "verified_object_read_bytes": 6853142,
+    "authenticated_space_leaves": [
+      505,
+      2,
+      516,
+      516,
+      0,
+      0
+    ],
+    "elapsed_seconds": 0,
+    "elapsed_nanoseconds": 815843347
+  },
+  "independent_format": {
+    "output": [
+      "BURHAN-WAL8-BYTES/1",
+      "e0481aa2c247e989c227c63b6cb5fe394e934782d9b0c3a2fd75cbf03284bf5f",
+      "505",
+      "2",
+      "516",
+      "516",
+      "0",
+      "0"
+    ],
+    "seconds": 0.562
+  },
+  "general_semantic_gate": {
+    "parts": 8,
+    "exit": 1,
+    "stdout_bytes": 0,
+    "reason": "تجاوز حد خطوات التنفيذ\nرفض المدقق أو تجاوز ميزانية التنفيذ.",
+    "seconds": 8.759
+  },
+  "many": {
+    "head": "82c7a61fc086873893db56dc14beac3f2ceaa026092addd3e18c9821b42cb8b3",
+    "events": 24640,
+    "observations": 12288,
+    "keys": 696,
+    "positive_sources": 348,
+    "negative_sources": 348,
+    "independent_statements_byte_identical": 696,
+    "manifest_sha256": "9833fef8f8eb96aac96d0449be632acc2de36285c69bd1da2d32e4cf9903351c",
+    "all_proof_byte_identical": true,
+    "all_report_byte_identical": true,
+    "prepare_seconds": 1.687,
+    "verify_seconds": 9.377,
+    "report_bytes": 2695770,
+    "report_sha256": "c0eebd455d22296e3dfaf3900a2418b9a8104df1a3b4eb054561374e5a219b22",
+    "decision": {
+      "رأس": "82c7a61fc086873893db56dc14beac3f2ceaa026092addd3e18c9821b42cb8b3",
+      "بصمة-سياسة": "b6428a8642fd09973fd71e3954b553d865aeaecb8dac086ffae1eed899928676",
+      "جيل": 385,
+      "نسخة": 24640,
+      "حكم": "متناقض",
+      "ترجيح": "التأييد",
+      "سبب": "رتبة-المصدر-والبرهان",
+      "إذن-تنفيذ": false,
+      "عدد-عقد": 12288,
+      "إسناد": "تحقق-محلي-للتوقيعات-المقدمة"
+    },
+    "missing_last": {
+      "decision": {
+        "رأس": "82c7a61fc086873893db56dc14beac3f2ceaa026092addd3e18c9821b42cb8b3",
+        "بصمة-سياسة": "b6428a8642fd09973fd71e3954b553d865aeaecb8dac086ffae1eed899928676",
+        "جيل": 385,
+        "نسخة": 24640,
+        "حكم": "متناقض",
+        "ترجيح": "محجوز",
+        "سبب": "مصدر-غير-مصنف",
+        "إذن-تنفيذ": false,
+        "عدد-عقد": 12288,
+        "إسناد": "تحقق-محلي-للتوقيعات-المقدمة"
+      },
+      "reference_byte_identical": true,
+      "seconds": 8.969
+    },
+    "tampered_last": {
+      "exit": 1,
+      "stdout_bytes": 0
+    }
+  },
+  "two_native_builds": {
+    "author_stream_sha256": "5fbfb2dbdedf00eae149a689c707ea0f6418753b5e36c12dcb277d20e31d0dc3",
+    "policy_indexer_sha256": "f4c8f38e29b927589c0608be81b1fe547ac0591d47b671c80a0accf6c4f2b84e",
+    "generator_equal": true,
+    "reference_equal": true,
+    "varied_reference_equal": true,
+    "old_source_alternating_raw_equal": true
+  }
+}
