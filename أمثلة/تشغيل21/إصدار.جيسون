@@ -1,0 +1,36 @@
+{
+  "release": "0.1.0-rc.12",
+  "target": "linux-x86_64",
+  "engine_source": "P90 atomic proof batch on #449; pinned tools/مصادر-تشغيل21.بصمة-256",
+  "language_source": "cdadecf1bc124ecdddf6f28470899af624535706",
+  "seed_sha256": "16d627c60867ff7ec81e03c5dedc99fb6000cf25a22d0ee1bfc8cb3b3978dcae",
+  "data_format": {
+    "init": "new private WAL3 followed by isolated WAL6/WAL7/WAL8 derivation",
+    "read": "BURHAN-WAL/8-LAB-HEAD",
+    "write": "local WAL8 staged candidate and expected head commit; explicit independent local LAB atomic batch with pinned initial head",
+    "restore": "explicit verified local writable recovery into newly created private destination; ordinary restore remains read-only; no cluster authority; operational read-only and writable restore require independent semantic and structural preflight on pinned closed snapshot before the core publishes; optional audit-worker deadline",
+    "identity_index": "BWIM1/BWIP2 and hierarchical BWIM2/BWIS1/BWIP3; externally pinned migration, union, audit and relief; 64-bit streaming query and insert; direct canonical empty-root bulk construction with general fallback; optional durable staged and direct compact construction, partitioned larger inputs, bounded packed read cache",
+    "live_upgrade": false,
+    "offline_copy_qualification": "closed copy only; qualification evidence separately recorded",
+    "summary_aggregate": "verified source offsets, adaptive exact encoded-source validation cache, bounded word LF scan, exact fixed-node suffix; unchanged WAL8 bytes and proof checks",
+    "parallel_chain": "bounded four worker exact source validation; no WAL8 format or proof change",
+    "parallel_audit": "optional 2/4 worker exact bucket audit, sealed snapshot",
+    "streamed_attribution": "signed per-source complete DAG, advisory ranking; original epistemic states preserved",
+    "audit": "closed private read-only snapshot, structural and independent logically distinct mixed semantic checks; explicit optional two-worker parallel path with both results gated; explicit monotonic worker deadline, group cancellation and bounded reap; canonical structural and semantic output shapes validated, pinned head/events/generation/six leaf counts must agree; independent reference with guarded word batching and equivalent Mersenne routing"
+  },
+  "interfaces": {
+    "transport": "private AF_UNIX only, same service UID",
+    "protocols": [
+      "PostgreSQL restricted read",
+      "HTTP restricted read",
+      "RESP2 restricted read"
+    ],
+    "authorization": "external Ed25519 issuer, exact request capabilities, durable pinned policy anchor",
+    "public_network": false,
+    "local_proof": "proof and proof-hex: pinned WAL8 head + generation + private new stage; full sealed native proof; proof-batch 1–256 canonical requests, 128KiB private input, sealed ordered NDJSON with 64MiB file-size ceiling"
+  },
+  "demo": "new disposable private lab only; random test issuer and audience; 15-minute capabilities",
+  "runtime": "Linux x86-64; sha256sum for manifests, OpenSSL for signed paths, realpath for signed source attribution and path verification",
+  "status": "unpublished-local-release-candidate",
+  "package_integrity": "exact private ownership, permissions, regular single-link members and inventory before and after manifest verification; sealed manifest, complete strict batch verification"
+}
