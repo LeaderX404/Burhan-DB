@@ -1,0 +1,70 @@
+{
+  "scope": "single local host, closed synthetic WAL8 snapshot; 48 queries mixed existence/history/absence; individual operational proof-hex vs ordered sealed proof-batch; not a transactional write or network comparison",
+  "native_test": "PASS_P90_FOUR_PROOFS_ATOMIC_SIX_REFUSALS",
+  "p89_regression": "PASS_P89_EIGHT_IDENTICAL_PROOFS_NINE_REFUSALS",
+  "boundary_256": {
+    "count": 256,
+    "size": 124928,
+    "sha256": "638b4dc4add0ac614d4048550c77c5ed2b095be883714c4c4194294e62bc4b59",
+    "all_rows_identical": true
+  },
+  "synthetic_faults": [
+    {
+      "case": "partial",
+      "stdout_bytes": 0,
+      "rc": 1,
+      "stderr": "جواب البرهان ليس سطرًا كاملًا.",
+      "wall_seconds": 0.009873694987618364
+    },
+    {
+      "case": "over",
+      "stdout_bytes": 0,
+      "rc": 1,
+      "stderr": "رفضت الأداة الأصلية الطلب.",
+      "wall_seconds": 0.1691999490140006
+    }
+  ],
+  "benchmark": {
+    "individual_median_seconds": 12.46638064650324,
+    "batch_median_seconds": 12.098764868504077,
+    "throughput_ratio": 1.0303845708214525,
+    "runs": [
+      {
+        "round": 0,
+        "mode": "individual",
+        "seconds": 12.429708663999918,
+        "queries": 48,
+        "output_bytes": 383466,
+        "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6"
+      },
+      {
+        "round": 1,
+        "mode": "batch",
+        "seconds": 12.120547534010257,
+        "queries": 48,
+        "output_bytes": 383466,
+        "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6"
+      },
+      {
+        "round": 2,
+        "mode": "batch",
+        "seconds": 12.076982202997897,
+        "queries": 48,
+        "output_bytes": 383466,
+        "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6"
+      },
+      {
+        "round": 3,
+        "mode": "individual",
+        "seconds": 12.503052629006561,
+        "queries": 48,
+        "output_bytes": 383466,
+        "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6"
+      }
+    ]
+  },
+  "package_manifest_sha256": "72b495aac2f7a65a6831a49d0124ef43b1f2367bb65a5a2068fbc09a79ca1d6f",
+  "archive_sha256": "ca3be3ad4bd25280b142afcaa68a78e13711122de90e9af71fb7cd3223a34358",
+  "extracted_demo": "PASS_OPERATIONAL_WAL8_INIT_QUERY_COMMIT_BACKUP_RESTORE_READONLY\nHEAD|aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a",
+  "extracted_native": "PASS_P90_FOUR_PROOFS_ATOMIC_SIX_REFUSALS"
+}
