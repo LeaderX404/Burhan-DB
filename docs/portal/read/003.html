@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CLAIMS-L1.فقرة</title><link rel="stylesheet" href="../style.css"></head><body><header><a href="../../index.html">Burhan-DB</a><h1>CLAIMS-L1.فقرة</h1></header><main><p class="muted">نسخة قراءة من مراجعة ثابتة <bdi>98424d45fb290399ff4446d1d70b36b172e92d4d</bdi> · <a href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/CLAIMS-L1.%D9%81%D9%82%D8%B1%D8%A9">المصدر الأصلي</a> · <a href="../../index.html">فهرس التوثيق</a></p><article><h1 id="علاقات-الادعاء-المبرهن-l1">علاقات الادعاء المبرهن (L1)</h1>
+<p>توسّع L1 <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/JUSTIFIED-CLAIM-L0.%D9%81%D9%82%D8%B1%D8%A9">دفتر
+L0</a> نفسه بسجل نسخة <code>V</code>. تبقى المشاهدات <code>O</code>
+والقواعد <code>R</code> والاشتقاقات <code>D</code> وملفات L0 صالحة. هذه
+الإضافة لا تغيّر صيغة لقطة Burhan-DB الأساسية.</p>
+<p><code>ادعاء_فرع(دفتر، أصل، سابق، آباء، تناقض، تعليل، مصدر)</code>
+يضيف نسخة ترث الموضوع والاتجاه والبرهان من ادعاء أسبق، وتضيف تعليلًا
+ومصدرًا. يمكنها استبدال ادعاء سابق عن الموضوع نفسه، والاستناد إلى آباء
+أسبق، والإشارة إلى ادعاءات معاكسة عن الموضوع نفسه. كل المراجع تتجه إلى
+الماضي، ولا يجمع مرجع واحد بين الاستبدال والتعارض.</p>
+<p><code>ادعاء_اسأل_فروع(دفتر، موضوع، نسخة، رؤوس)</code> يقيد السؤال
+بإغلاق الاعتماد والاستبدال للرؤوس المحددة. تمرّ العلاقة العرضية «يناقض»
+إلى الرسم كمرجع، لكنها لا تُدخل الفرع المقابل في النطاق. الرأس المستبدَل
+لا يصوّت في ذلك النطاق، ويظل قابلًا للقراءة من نسخة أسبق أو ضمن رسم
+البرهان. قائمة الرؤوس الفارغة تعني كل ما يظهر حتى النسخة المحددة، كما في
+<code>ادعاء_اسأل</code>.</p>
+<pre class="sh"><code>/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-claim-test ادعاءات
+/tmp/bdb-test /absolute/path/to/seed1 /tmp/bdb-branch-test علاقات</code></pre>
+<p>يعزل الاختبار رأسي مراجعتين متفرعتين من قرار واحد، ويعيد «صحيح» أو
+«باطل» في كل فرع و«متناقض» عند جمعهما. لا ترجيح أو ثقة رقمية أو توقيع،
+ولا تحويل تلقائي للقطة التجريبية السابقة ذات نطاق A إلى دفتر L0/L1؛ لم
+تُنشر تلك الصيغة في <code>main</code>.</p>
+<p>بناء المشغّل: <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/tests/README.md">اختبارات
+برهان الأصلية</a>.</p>
+</article></main></body></html>

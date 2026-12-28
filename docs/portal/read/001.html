@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>README.md</title><link rel="stylesheet" href="../style.css"></head><body><header><a href="../../index.html">Burhan-DB</a><h1>README.md</h1></header><main><p class="muted">نسخة قراءة من مراجعة ثابتة <bdi>98424d45fb290399ff4446d1d70b36b172e92d4d</bdi> · <a href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/README.md">المصدر الأصلي</a> · <a href="../../index.html">فهرس التوثيق</a></p><article><h1 id="burhan-db--قاعدة-البرهان">Burhan-DB | قاعدة البرهان</h1>
+<p><strong>قاعدة بيانات معرفية لا تعيد قيمة مجردة؛ تعيد ادعاءً وحالته
+وبرهانه.</strong></p>
+<p>يتيح Burhan-DB تخزين الادعاءات ومصادرها وتاريخ تصحيحها، والاستعلام عن
+الأدلة التي تبرر الحكم، مع التمييز بين المعرفة المجهولة والمتناقضة
+والمعلّقة. محرك مفتوح المصدر مكتوب بلغة <a
+href="https://github.com/LeaderX404/Burhan">برهان</a>، ويعمل محليًا على
+Linux x86-64.</p>
+<p><strong>الحالة:</strong> معاينة تطويرية. لا يُعد المشروع اعتمادًا
+إنتاجيًا أو بديلًا متوافقًا بالكامل مع PostgreSQL أو Redis.</p>
+<h2 id="جرّبها-في-ثلاث-خطوات">جرّبها في ثلاث خطوات</h2>
+<p>احصل على <a
+href="https://github.com/LeaderX404/Burhan/blob/cdadecf1bc124ecdddf6f28470899af624535706/لينكس/إكس86_64/بذرة1">بذرة
+برهان المختبرة لـ Linux x86-64</a>، وطابق بصمتها مع <a
+href="https://github.com/LeaderX404/Burhan/blob/cdadecf1bc124ecdddf6f28470899af624535706/لينكس/إكس86_64/SHA256SUMS">SHA256SUMS</a>
+باستخدام <code>sha256sum</code>، ثم امنحها إذن التنفيذ
+<code>chmod +x</code>. من جذر هذا المستودع:</p>
+<pre class="sh"><code>seed=/absolute/path/to/بذرة1
+work=&quot;$(mktemp -d)&quot;; &quot;$seed&quot; ادعاءات.برهان -o &quot;$work/claims&quot;
+&quot;$work/claims&quot; اكتب &quot;$work/claims.bdb&quot; &amp;&amp; &quot;$work/claims&quot; اقرأ &quot;$work/claims.bdb&quot;</code></pre>
+<p>يظهر الناتج الحالات المعرفية الخمس: مجهول، معلّق، صحيح، متناقض، وباطل،
+مع مراجع البرهان، ومنها <code>متناقض: 5 / 6</code>، حيث 5 و6 معرفا عقدتي
+الدليل المتعارضتين، وليسا نسبة خمسة ادعاءات من ستة. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D8%A7%D9%82%D8%B6.%D9%81%D9%82%D8%B1%D8%A9">سياسة
+التناقض والترجيح دون محو البرهان</a> و<a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D8%B1%D8%AC%D9%8A%D8%AD-%D9%85%D9%88%D8%AD%D8%AF-WAL8.%D9%81%D9%82%D8%B1%D8%A9">تجميع
+التناقض الموحد</a> و<a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D8%B1%D8%AC%D9%8A%D8%AD-%D9%85%D9%88%D8%AD%D8%AF-%D9%85%D8%AA%D8%AF%D9%81%D9%82-WAL8.%D9%81%D9%82%D8%B1%D8%A9">مستهلكه
+المتدفق</a>، و<a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%A5%D8%B3%D9%86%D8%A7%D8%AF-%D8%AA%D8%B1%D8%AC%D9%8A%D8%AD.%D9%81%D9%82%D8%B1%D8%A9">إسناد
+المصادر الموقع Ed25519</a> للترجيح الموثق دون مساواة تسمية المصدر
+بهويته. اختُبرت خطوات المثال في ضيف Linux نظيف. وللبراهين الواسعة <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%A5%D8%B3%D9%86%D8%A7%D8%AF-%D9%85%D8%AA%D8%AF%D9%81%D9%82.%D9%81%D9%82%D8%B1%D8%A9">مسار
+الإسناد المتدفق</a> و<a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%A5%D8%B3%D9%86%D8%A7%D8%AF-%D9%85%D8%AA%D8%B9%D8%A7%D8%B1%D8%B6-%D9%88%D8%A7%D8%B3%D8%B9-WAL8.%D9%81%D9%82%D8%B1%D8%A9">تأهيل
+الإسناد المتعارض واسع النطاق</a> المؤهل على 3,845 عقدة و7,691 حافة دون
+حذف دليل، مع توقيع المصادر. لا يحتاج المثال خدمة قاعدة بيانات أو OpenSSL
+أو Python. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%B3%D8%AC%D9%84-%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84.%D9%81%D9%82%D8%B1%D8%A9">مثال
+مفصل للقرار قبل التصحيح وبعده</a>.</p>
+<h2 id="الميزات">الميزات</h2>
+<table>
+<thead>
+<tr class="header">
+<th>الميزة</th>
+<th>ما يتيحها المشروع</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>الادعاء المبرهن</td>
+<td>الحكم ومراجع التأييد والنفي وشجرة البرهان، مع خمس حالات معرفية.</td>
+</tr>
+<tr class="even">
+<td>التاريخ والمراجعة</td>
+<td>فروع مرتبطة، تصحيح دون محو التاريخ، وإعادة قراءة نسخة محددة.</td>
+</tr>
+<tr class="odd">
+<td>التحقق والأثر السببي</td>
+<td>فهارس اعتماد وفحص مصادر وأدلة مرتبطة، مع مسارات توقيع صريحة.</td>
+</tr>
+<tr class="even">
+<td>المعاملات والتخزين</td>
+<td>سجل WAL8 محلي، عزل لقطة، واختبارات الاستعادة والفساد؛ التأهيل
+موثق.</td>
+</tr>
+<tr class="odd">
+<td>التوزيع</td>
+<td>نصاب ولحاق وعضوية مبرهنة في المختبر؛ لا اعتماد متعدد المضيفين حتى
+الآن.</td>
+</tr>
+<tr class="even">
+<td>واجهات القراءة</td>
+<td>SQL وPostgreSQL وHTTP وRESP2 المحلية المحدودة، والتفويض والإبطال
+الموقّعان.</td>
+</tr>
+<tr class="odd">
+<td>التكامل الخارجي</td>
+<td>سبعة موصلات قراءة اختيارية: PostgreSQL، Valkey، SQLite، DuckDB،
+MariaDB، etcd، Qdrant.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="التشغيل-والمعاينات">التشغيل والمعاينات</h2>
+<ul>
+<li><strong>محلي:</strong> <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-P6-9.%D9%81%D9%82%D8%B1%D8%A9">مرشح
+المعاينة التاسعة</a> مؤهل في ضيف Linux نظيف؛ مسودة للرفع اليدوي.</li>
+<li><strong>عنقود تجريبي:</strong> <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AD%D8%B2%D9%85%D8%A9-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%B9%D9%86%D9%82%D9%88%D8%AF6-WAL8.%D9%81%D9%82%D8%B1%D8%A9">مرشح
+المعاينة السادسة</a> اختُبر على ثلاث عقد افتراضية على مضيف واحد؛ <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AD%D9%85%D9%84-%D8%B9%D9%86%D9%82%D9%88%D8%AF6-WAL8.%D9%81%D9%82%D8%B1%D8%A9">حمل
+1,024 حدثًا و16 معاملة مع الانقطاع واللحاق</a>. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%AF%D8%A9-%D8%B9%D9%86%D9%82%D9%88%D8%AF6-WAL8.%D9%81%D9%82%D8%B1%D8%A9">استعادة
+تلقائية لمعاملتين بعد الانقطاع وإعادة فتح المشرف</a>. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AD%D8%B2%D9%85%D8%A9-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%B9%D9%86%D9%82%D9%88%D8%AF7-WAL8.%D9%81%D9%82%D8%B1%D8%A9">معاينة
+LAB7 بانتظار التحضير الأصلي</a> اختبرت رفض المهلة والقدرة المنقضية ثم
+التزامًا جديدًا ولحاقًا. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8-%D8%B9%D9%86%D9%82%D9%88%D8%AF7-WAL8.%D9%81%D9%82%D8%B1%D8%A9">انتخاب
+بديل تلقائيًا والكتابة واللحاق بعد فقد القائد</a>. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%A7%D9%86%D9%82%D8%B3%D8%A7%D9%85-%D8%B9%D9%86%D9%82%D9%88%D8%AF7-WAL8.%D9%81%D9%82%D8%B1%D8%A9">تأهيل
+الانقسام دون إقرار الأقلية</a>. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AD%D8%B2%D9%85%D8%A9-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%B9%D9%86%D9%82%D9%88%D8%AF8-WAL8.%D9%81%D9%82%D8%B1%D8%A9">LAB8
+بعامل شهادات تكيفي</a> خفّض الجولات الخاملة في قياس مستقل واختبر انتقال
+القيادة. يبقى تأهيل المضيفين الفيزيائيين المستقلين مطلوبًا.</li>
+<li><a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%B9%D9%82%D8%AF-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A9-256-WAL8.%D9%81%D9%82%D8%B1%D8%A9">العقد
+WID الموسع</a> — مستقل عن LAB، حتى 256 عملية؛ <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%B9%D9%86%D9%82%D9%88%D8%AF-WID.%D9%81%D9%82%D8%B1%D8%A9">تأهيل
+عنقود WID</a> أثبت نصاب معاملتين موقّعتين (256 ثم 68 عملية)، واللحاق
+وتطابق التحقق بعد الانقطاع على ثلاث عقد افتراضية، لا مضيفين
+مستقلين.</li>
+</ul>
+<p>راجع <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D9%81%D9%87%D8%B1%D8%B3-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A7%D8%AA.%D9%81%D9%82%D8%B1%D8%A9">فهرس
+المعاينات والتأهيل</a> للتاريخ والتفاصيل، و<a
+href="https://github.com/LeaderX404/Burhan-DB/releases">GitHub
+Releases</a> للإصدارات المنشورة فعليًا.</p>
+<h2 id="قياس-مختبري-على-المليون">قياس مختبري على المليون</h2>
+<p><a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AF%D9%81%D8%B9%D8%A7%D8%AA-%D8%B0%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%8A%D9%88%D9%86-WAL8.%D9%81%D9%82%D8%B1%D8%A9">دفعات
+الكتابة الذرية</a>: قياسان محليان على المليون، المعاملات المجمعة
+والاستباق المشترك، مع مطابقة الإيصالات والبراهين واختبارات قطع قبل الرأس
+وبعد مزامنته. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A7%D8%AA-%D8%B0%D8%B1%D9%8A%D8%A9-WAL8.%D9%81%D9%82%D8%B1%D8%A9">مجموعات
+ذرية متعددة</a> اختُبرت على 512 مشاهدة جديدة فوق المليون، مع 1,024 تحققًا
+من البراهين والغياب التاريخي.</p>
+<p>على 1,048,576 مشاهدة و16,384 جيلًا: نجح التدقيق الكامل و600 قراءة
+مبرهنة في جولتين. كانت p95 للوجود الحديث 176.3 و159.3 مللي ثانية؛
+والتاريخي 179.1 و178.4؛ ولإثبات الغياب 135.0 و136.7. بلغ الفهرس المنشور
+170.7 MB منطقيًا و269.6 MB مخصصة. بناء الفهرس استغرق 27:22 دقيقة،
+والكتابة المحلية (16 معاملة، 64 مشاهدة لكل منها، مع التحضير والتطبيق)
+4.433 مشاهدة/ث. هذه فجوة أداء حقيقية، لا قياس TPC أو حمل إنتاج أو منافسة
+تحت ضمانات مكافئة. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D9%82%D9%8A%D8%A7%D8%B3-%D8%A7%D9%84%D9%85%D9%84%D9%8A%D9%88%D9%86-WAL8.%D9%81%D9%82%D8%B1%D8%A9">النتائج
+والمنهج</a>. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D8%B3%D8%B1%D9%8A%D8%B9-%D9%83%D8%AA%D8%A7%D8%A8%D8%A9-%D8%AF%D9%81%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%8A%D9%88%D9%86-P66.%D9%81%D9%82%D8%B1%D8%A9">قياس
+P66</a> على corpus موجب آخر: 4×64 مشاهدة، 25.50 مشاهدة/ث في وسيط جولتين
+محسنتين مقابل 22.26 للمرجع على الرأس نفسه.</p>
+<p>على العينة الموجبة ذات المرساة نفسها: <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D9%88%D8%A7%D8%B2%D9%8A-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF%D8%A7%D8%AA-%D9%88%D8%AF%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D9%83%D8%A7%D8%AA%D8%A8-P67.%D9%81%D9%82%D8%B1%D8%A9">P67
+توازي الاعتمادات</a>، <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D8%BA%D9%8A%D8%A7%D8%A8-%D9%83%D8%A7%D8%AA%D8%A8-WAL8-P68.%D9%81%D9%82%D8%B1%D8%A9">P68
+شهادة غياب مختومة</a>، ثم <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85-%D9%85%D8%AD%D9%84%D9%8A-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-WAL8-P69.%D9%81%D9%82%D8%B1%D8%A9">P69
+التزام LAB المحلي المباشر</a>: وسيط 37.42 ← 77.25 مشاهدة/ث لأربع معاملات
+×64، بإزالة إعادة التحضير المستقلة في <strong>المسار المحلي فقط</strong>
+مع بقاء التحقق والمتانة. لا ينطبق على WID أو النصاب، ولا يدّعي تفوقًا
+عالميًا. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D8%B3%D8%B1%D9%8A%D8%B9-%D8%AA%D8%AC%D8%B2%D8%A6%D8%A9-WAL8-P70.%D9%81%D9%82%D8%B1%D8%A9">P70
+تسريع SHA-256 الأصلي</a>: على مسار LAB المباشر نفسه 73.66 ← 85.86
+مشاهدة/ث (+16.56%) مع تطابق التحقق. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D9%88%D8%A7%D8%B2%D9%8A-%D8%AA%D8%AB%D8%A8%D9%8A%D8%AA-%D9%83%D8%A7%D8%A6%D9%86%D8%A7%D8%AA-WAL8-P71.%D9%81%D9%82%D8%B1%D8%A9">P71
+توازي تثبيت الكائنات</a>: قياس مستقل على LAB نفسه 83.85 ← 92.33 مشاهدة/ث
+(+10.11%). <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D8%B3%D8%B1%D9%8A%D8%B9-%D9%85%D9%86%D8%B7%D9%82-%D9%83%D8%A7%D8%AA%D8%A8-WAL8-P72.%D9%81%D9%82%D8%B1%D8%A9">P72
+تسريع منطق الكاتب والتوجيه</a>: وسيط 12 جولة على المرساة نفسها 93.69 ←
+96.80 مشاهدة/ث (+3.31%)، مع تطابق بصمات التوجيه والنتائج. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AF%D9%81%D8%B9%D8%A7%D8%AA-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF%D8%A7%D8%AA-%D9%88%D8%AA%D8%AF%D9%82%D9%8A%D9%82-WAL8-P73.%D9%81%D9%82%D8%B1%D8%A9">P73
+دفعات الاعتمادات والتدقيق</a>: في ثماني جولات محلية مطابقة 93.46 ← 96.04
+مشاهدة/ث (+2.77%)؛ لا تغيير في تنسيق WAL8 أو ضمانات التحقق. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AC%D9%85%D8%B9-%D9%85%D9%82%D8%B7%D8%B9-WAL8-P74.%D9%81%D9%82%D8%B1%D8%A9">P74
+جمع المقطع</a>: 96.80 ← 101.08 مشاهدة/ث (+4.42%، 12 جولة)، مع توثيق حد
+مخزن المترجم عند 2MiB في اختبار الجمع عالي المستوى. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AB%D8%A8%D8%A7%D8%AA-%D8%B7%D9%84%D8%A8-WAL8-P75.%D9%81%D9%82%D8%B1%D8%A9">P75
+تثبيت الطلب المحلي</a>: حماية صورة الإدخال عبر الاعتمادات، بفرق إنتاجية
+محلي -0.24% في ثماني جولات. هذه تحسينات شيفرة المستودع الحالي وليست
+إعلان إصدار جديد.</p>
+<h2 id="ابدأ-من-هنا">ابدأ من هنا</h2>
+<ul>
+<li><p><a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%A8%D9%88%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-437.%D9%81%D9%82%D8%B1%D8%A9">بوابة
+الإصدار 437</a> — هدف التأهيل التشغيلي، لا إعلان جاهزية.</p></li>
+<li><p><a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%85%D9%84-%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84%D9%8A-434.%D9%81%D9%82%D8%B1%D8%A9">تأهيل
+الحمل 434</a> — 8,192 مشاهدة مكتوبة فعليًا في 32 دفعة على عينة المليون،
+وحدود الطلب والتنافس والاسترداد المختبرية.</p></li>
+<li><p><a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%A7%D9%84%D8%B9%D9%86%D9%82%D9%88%D8%AF-435.%D9%81%D9%82%D8%B1%D8%A9">تأهيل
+العنقود 435</a> — حزمة LAB9 مختبرية مثبتة، وبوابة تمنع اعتماد الانتشار
+من سجل الاتساق وحده.</p></li>
+<li><p><a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D8%B2%D9%85%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%AF%D8%A9-436.%D9%81%D9%82%D8%B1%D8%A9">تأهيل
+الحزمة والاستعادة 436</a> — حزمة محلية مرشحة، استعادة أكثر من مليون
+مشاهدة وكتابة جديدة فعلية، وواجهات موقعة في ضيف Linux نظيف.</p></li>
+<li><p><a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D9%85%D8%B1%D8%B4%D8%AD-437.%D9%81%D9%82%D8%B1%D8%A9">مرشح
+الإصدار التشغيلي المحلي 437</a> — حزمة Linux x86-64 مؤهلة، أدلة وبصمات
+وقيد النطاق؛ العنقود مختبري وغير معتمد عالميًا.</p></li>
+<li><p><a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/tests/README.md">دليل
+البناء والتجربة</a> — المتطلبات والأوامر والاختبارات.</p></li>
+<li><p><a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%AA%D8%B2%D8%A7%D9%8A%D8%AF%D9%8A%D8%A9.%D9%81%D9%82%D8%B1%D8%A9">مراجعة
+المشاهدات التزايدية</a> — منظور قراءة متسق دون محو دليل، مع شهود
+الاستبعاد. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-WAL8.%D9%81%D9%82%D8%B1%D8%A9">WAL8
+المصادق</a> يراجع جيلًا ملتزمًا؛ <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%A8%D8%AB-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%85%D8%AA%D8%B9%D8%A7%D8%B1%D8%B6-O-WAL8.%D9%81%D9%82%D8%B1%D8%A9">تأهيل
+مليون O متعارض</a> و<a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%A8%D8%AB-%D8%A7%D9%84%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D9%84%D8%B7-WAL8.%D9%81%D9%82%D8%B1%D8%A9">المليون
+المختلط ذي النظرية المميزة الصغيرة</a> بتقارير كاملة وبراهين استبعاد
+مطابقة لمرجع حسابي. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%A5%D8%B3%D9%82%D8%A7%D8%B7-%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%85%D8%AE%D8%AA%D9%84%D8%B7%D8%A9-%D9%88%D8%A7%D8%B3%D8%B9%D8%A9-WAL8.%D9%81%D9%82%D8%B1%D8%A9">مراجعة
+مليون مختلط مع 16,384 موضوعًا مستقلًا</a> و507,904 براهين استبعاد. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D9%85%D8%B1%D8%A7%D9%88%D8%AD-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D9%88%D8%A7%D8%B3%D8%B9%D8%A9-WAL8.%D9%81%D9%82%D8%B1%D8%A9">تأهيل
+مليون حدث مع 32,768 قاعدة مميزة في مراوح مستقلة</a> بتقرير كامل مطابق؛
+<a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%A7%D8%B3%D8%AA%D8%AF%D9%84%D8%A7%D9%84-%D8%B9%D9%88%D8%AF%D9%8A-%D8%A3%D8%AD%D8%A7%D8%AF%D9%8A-WAL8.%D9%81%D9%82%D8%B1%D8%A9">الاستدلال
+العودي أحادي المقدمة</a> <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%B9%D9%88%D8%AF%D9%8A-%D9%85%D8%AA%D8%B9%D8%AF%D8%AF-WAL8.%D9%81%D9%82%D8%B1%D8%A9">ثم
+الإغلاق التزايدي العودي</a> يؤهّلان براهين متصلة وإغلاق مشاهدات متعددة
+بترتيب شهود دقيق. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%A7%D8%B3%D8%AA%D8%AF%D9%84%D8%A7%D9%84-%D9%85%D8%AA%D8%B9%D8%AF%D8%AF-%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A7%D8%AA-WAL8.%D9%81%D9%82%D8%B1%D8%A9">الاستدلال
+متعدد المقدمات</a> يؤهل سلاسل بأربعة شروط لكل قاعدة. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%B0%D8%A7%D9%83%D8%B1%D8%A9-%D8%B1%D9%81%D8%B6-%D8%B9%D9%88%D8%AF%D9%8A-WAL8.%D9%81%D9%82%D8%B1%D8%A9">ذاكرة
+الرفض المتكرر</a> تسرع إثبات الرفض مع حفظ معرّفات الأدلة. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%A8%D8%B1%D9%87%D8%A7%D9%86-%D8%A7%D9%84%D9%88%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D8%B0%D8%B1-WAL8.%D9%81%D9%82%D8%B1%D8%A9">برهان
+الوارد المتعذر</a> يبث التعارض الذاتي مع حالة الخروج المميزة. المسار
+العام للأولويات والنظريات العودية المتصلة لم يُؤهّل على مليون
+بعد.</p></li>
+<li><p><a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D9%86%D8%B8%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9.%D9%81%D9%82%D8%B1%D8%A9">نظرية
+AGM الكلاسيكية</a> — مراجعة وتقليص وتوسيع في منطق قضايا محدود بعشر ذرات؛
+مراجعة بنفي الإرسال تجعله باطلًا، وتقليص الاعتقاد به يجعله غير محسوم.
+مسار مستقل عن مراجعة المشاهدات والتأهيل الإنتاجي.</p></li>
+<li><p><a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/JUSTIFIED-CLAIM-L0.%D9%81%D9%82%D8%B1%D8%A9">عقد
+الادعاء المبرهن</a> — النموذج وواجهات الاستخدام.</p></li>
+<li><p><a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A9-WAL8.%D9%81%D9%82%D8%B1%D8%A9">مواصفة
+WAL8 العامة ومتجهات التحقق</a> — البايتات، التجزئة، وحدود تحقق القارئ
+المرجعي.</p></li>
+<li><p><a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D8%AD%D9%82%D9%82-%D8%AF%D9%84%D8%A7%D9%84%D8%A9-WAL8.%D9%81%D9%82%D8%B1%D8%A9">التحقق
+الدلالي المستقل</a> — إعادة تطبيق O/R/D/V وتطابق الصفوف والإيصالات، مع
+متجهات رفض صحيحة التجزئة. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%84%D8%A7%D9%84%D8%A9-O-WAL8.%D9%81%D9%82%D8%B1%D8%A9">المسار
+الأصلي O</a>: تدقيق 1,048,576 مشاهدة في 46.051 ثانية محليًا؛ لا يشمل
+R/D/V عند المليون. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%AF%D9%84%D8%A7%D9%84%D8%A9-%D9%85%D8%AE%D8%AA%D9%84%D8%B7%D8%A9-WAL8.%D9%81%D9%82%D8%B1%D8%A9">المسار
+الأصلي المختلط</a> تحقق من 1,048,576 عملية O/R/D/V في وسيط 41.317 ثانية،
+بعد بناء فهرس فعلي وتحويل WAL8. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D9%81%D9%87%D8%B1%D8%B3-%D8%AE%D8%A7%D9%85-WAL6.%D9%81%D9%82%D8%B1%D8%A9">مدقق
+الفهرس الخام المستقل</a> تحقق من الفهرس السابق للترقية على المليون
+المختلط في وسيط 35.585 ثانية؛ <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%A8%D9%86%D8%A7%D8%A1-%D9%81%D9%87%D8%B1%D8%B3-%D8%AE%D8%A7%D9%85-%D8%A8%D8%AA%D8%AF%D9%82%D9%8A%D9%82-%D8%A3%D8%B5%D9%84%D9%8A-WAL6.%D9%81%D9%82%D8%B1%D8%A9">بناء
+الفهرس تحت التدقيق الأصلي</a> يضيف وضعًا اختياريًا خفّض الزمن المرصود لبناء
+المليون المختلط من 30 دقيقة و28.537 ثانية إلى 14 دقيقة و14.293 ثانية، مع
+تطابق كل ملفات الفهرس؛ قياس محلي لا معيار إنتاج أو مقارنة
+عالمية.</p></li>
+<li><p><a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D9%85%D8%AA%D8%B1%D8%AC%D9%85.%D9%81%D9%82%D8%B1%D8%A9">تأهيل
+مترجم برهان</a> — تثبيت السلسلة وعقد ABI وبناءان للمعاينة الثامنة؛ لا
+برهان صحة شامل للمترجم. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D9%85%D8%B6%D9%8A%D9%81-%D9%85%D8%AA%D9%86%D9%88%D8%B9-%D9%84%D9%84%D9%85%D8%AA%D8%B1%D8%AC%D9%85.%D9%81%D9%82%D8%B1%D8%A9">تأهيل
+مضيف متنوع</a>: 18 تنفيذًا أصليًا متطابقًا عبر x64 وi386، مع فجوة Unicode
+موثقة لعامل المضيف i386. <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D9%85%D8%AA%D8%B1%D8%AC%D9%85-%D9%83%D8%A7%D8%AA%D8%A8-WAL8.%D9%81%D9%82%D8%B1%D8%A9">تأهيل
+مترجم الكاتب المتوازي</a>: 2,496 مقارنة SHA-256 وأربعة أعطال نواة
+محقونة.</p></li>
+<li><p><a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%B3%D8%AC%D9%84-%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84.%D9%81%D9%82%D8%B1%D8%A9">المعمارية
+وسجل التطوير والتأهيل</a> — الطبقات L0–L4 وتفاصيل P0–P4 ونتائج
+الاختبارات.</p></li>
+<li><p><a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D9%85%D8%B5%D9%81%D9%88%D9%81%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%81%D8%B3%D8%A9.%D9%81%D9%82%D8%B1%D8%A9">مصفوفة
+المنافسة والقياسات</a> — مقارنة موثقة وحدود منهجية، لا ترتيب
+تسويقي.</p></li>
+<li><p><a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D9%82%D9%8A%D8%A7%D8%B3-%D8%A7%D9%84%D9%85%D9%84%D9%8A%D9%88%D9%86-WAL8.%D9%81%D9%82%D8%B1%D8%A9">مختبر
+المليون مشاهدة</a> — 1,048,576 مشاهدة مدققة و600 استعلام مبرهن و1,024
+مشاهدة مكتوبة فعليًا إلى نسخة مستقلة.</p></li>
+<li><p><a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/%D9%85%D9%88%D8%B5%D9%84%D8%A7%D8%AA/README.md">الموصلات</a>
+· <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/tools/README.md">أدوات
+الحزم</a> · <a
+href="https://github.com/LeaderX404/Burhan-DB/releases">الإصدارات
+التجريبية</a>.</p></li>
+<li><p><a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%A7%D9%85%D8%AA%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A8%D8%B1%D9%87%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9.%D9%81%D9%82%D8%B1%D8%A9">الامتدادات
+العربية</a> و<a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%A7%D9%85%D8%AA%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A8%D8%B1%D9%87%D8%A7%D9%86.%D9%81%D9%82%D8%B1%D8%A9">خريطة
+البيانات</a> · <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D8%AF%D8%B9.%D9%81%D9%82%D8%B1%D8%A9">تنظيم
+المستودع</a> · <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AA%D8%AD%D9%82%D9%82-%D9%85%D8%AE%D8%AA%D9%84%D8%B7-%D8%A3%D8%B5%D9%84%D9%8A-P4.%D9%81%D9%82%D8%B1%D8%A9">البرهان
+المختلط</a> · <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%AF%D9%81%D8%B9%D8%A7%D8%AA-%D8%A8%D8%B1%D9%87%D8%A7%D9%86-%D8%A3%D8%B5%D9%84%D9%8A%D8%A9-%D9%88%D8%A7%D8%B3%D8%B9%D8%A9-P4.%D9%81%D9%82%D8%B1%D8%A9">الدفعات
+البرهانية</a>.</p></li>
+</ul>
+<h2 id="بنية-المستودع">بنية المستودع</h2>
+<table>
+<thead>
+<tr class="header">
+<th>المجلد</th>
+<th>المحتوى</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>lib/</code></td>
+<td>المكتبات والمنطق المشترك</td>
+</tr>
+<tr class="even">
+<td><code>tests/</code></td>
+<td>الاختبارات وعينات البيانات</td>
+</tr>
+<tr class="odd">
+<td><code>docs/</code></td>
+<td>المواصفات والمعمارية والتأهيل</td>
+</tr>
+<tr class="even">
+<td><code>bench/</code></td>
+<td>القياسات والنتائج القابلة للمراجعة</td>
+</tr>
+<tr class="odd">
+<td><code>tools/</code></td>
+<td>أدوات البناء والتحقق والحزم</td>
+</tr>
+<tr class="even">
+<td><code>موصلات/</code> · <code>أمثلة/</code></td>
+<td>التكاملات وأمثلة الاستخدام</td>
+</tr>
+</tbody>
+</table>
+<p><strong>الرخصة:</strong> <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/LICENSE">Apache-2.0</a>
+· <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/LICENSING.md">إشعارات
+التراخيص</a>.</p>
+<h2 id="english">English</h2>
+<p><strong>Burhan-DB is an Arabic-native, proof-carrying knowledge
+database.</strong> Queries return a claim, its epistemic state, and
+supporting or conflicting evidence. The project is a Linux x86-64
+development preview with a documented local WAL8 engine, read
+interfaces, and optional external connectors. See the <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/tests/README.md">build
+and test guide</a> and <a
+href="https://github.com/LeaderX404/Burhan-DB/blob/98424d45fb290399ff4446d1d70b36b172e92d4d/docs/%D8%B3%D8%AC%D9%84-%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84.%D9%81%D9%82%D8%B1%D8%A9">architecture
+and evaluation record</a>.</p>
+</article></main></body></html>
