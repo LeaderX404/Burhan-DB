@@ -1,0 +1,80 @@
+{
+  "scope": "local operational release candidate only, not distributed certification",
+  "package_source_commit": "7fd85d92d45d30013b08604928de793e9da81c41",
+  "archive_sha256": "c0b232b7ce93f8f0fcf0d531a51a273eb5b69eef82bb76ee06adfbec5b845f15",
+  "manifest_sha256": "7bd53454644a8f659c6c46df4b6e690739d91c6085c904edfb8203c0977d70b4",
+  "gate_executable_sha256": "cad88e9a3bebc5e90995853269793d2912bcb1f9f0158ab7c0d5b9fb9bebd013",
+  "independent_gate_builds_equal": true,
+  "native_test": "PASS_LOCAL_GATE_AND_SCOPE_ARCHIVE_REFUSALS",
+  "actual_cases": [
+    {
+      "case": "qualified-local",
+      "status": 0,
+      "stdout": "PASS_LOCAL_RELEASE_CANDIDATE_437\nDISTRIBUTED_CERTIFICATION=false\n",
+      "stderr": ""
+    },
+    {
+      "case": "claim-distributed",
+      "status": 1,
+      "stdout": "",
+      "stderr": "اعتماد التوزيع يحتاج تحقق مضيفات مستقلة؛ مرفوض.\n"
+    },
+    {
+      "case": "mutated-archive",
+      "status": 1,
+      "stdout": "",
+      "stderr": "بصمة مدخل بناء غير مطابقة.\n"
+    },
+    {
+      "case": "changed-manifest",
+      "status": 1,
+      "stdout": "",
+      "stderr": "بصمة مدخل بناء غير مطابقة.\n"
+    },
+    {
+      "case": "changed-index",
+      "status": 1,
+      "stdout": "",
+      "stderr": "ملف حزمة مختلف.\nرفضت الأداة الأصلية الطلب.\n"
+    },
+    {
+      "case": "changed-operator",
+      "status": 1,
+      "stdout": "",
+      "stderr": "بصمة مدخل بناء غير مطابقة.\n"
+    },
+    {
+      "case": "extra-member",
+      "status": 1,
+      "stdout": "",
+      "stderr": "الحزمة تحوي عضوًا زائدًا أو مكررًا.\n"
+    },
+    {
+      "case": "lock-input-copied-exact",
+      "status": 0,
+      "stdout": "PASS_LOCAL_RELEASE_CANDIDATE_437\nDISTRIBUTED_CERTIFICATION=false\n",
+      "stderr": ""
+    },
+    {
+      "case": "changed-evidence",
+      "status": 1,
+      "stdout": "",
+      "stderr": "بصمة مدخل بناء غير مطابقة.\n"
+    },
+    {
+      "case": "changed-source-lock",
+      "status": 1,
+      "stdout": "",
+      "stderr": "بصمة مدخل بناء غير مطابقة.\n"
+    },
+    {
+      "case": "changed-locked-source",
+      "status": 1,
+      "stdout": "",
+      "stderr": "sha256sum: WARNING: 1 computed checksum did NOT match\nرفضت الأداة الأصلية الطلب.\n"
+    }
+  ],
+  "first_candidate_extra_member": "accepted by doctor alone; gate now checks exact 39 named members before and after doctor, actual extra-member refusal verified",
+  "package_rebuilt_after_435_equal": true,
+  "distributed_certification": false
+}
