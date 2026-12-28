@@ -1,0 +1,313 @@
+{
+  "scope": "one local host; closed read-only synthetic WAL8 snapshot; no production or competitor certification",
+  "stable_arena": {
+    "collision_and_release_runs": 64
+  },
+  "native_vectors": {
+    "accept": 2,
+    "structural_accept_semantic_reject": 11,
+    "scope_refusal": 2,
+    "partial_accept_output": 0
+  },
+  "archive_sha256": "4793adf81e67f64b7ef32f8e4f99ad82f8c2d62871bc0ef124664a3189041c6a",
+  "archives_identical": true,
+  "extracted_package_demo": "PASS_OPERATIONAL_WAL8_INIT_QUERY_COMMIT_BACKUP_RESTORE_READONLY\nHEAD|aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a",
+  "million": {
+    "order": "serial, parallel, parallel, serial",
+    "serial_median_seconds": 69.08295930099848,
+    "parallel_median_seconds": 43.98893030749605,
+    "speedup": 1.5704623599184502,
+    "wall_reduction_percent": 36.32448471723148,
+    "canonical_reports_identical": true,
+    "runs": [
+      {
+        "run": 0,
+        "mode": "audit-snapshot",
+        "wall_seconds": 68.81814417699934,
+        "cpu_seconds": 68.559675,
+        "structure": {
+          "status": "verified",
+          "scope": "pinned-wal8",
+          "head": "ccd91fadf38803f2f3b33f419a6223db9828680448cf43bb98d4d07da30ecf46",
+          "segments": 288,
+          "generation": 16512,
+          "events": 1056768,
+          "verified_segment_bytes": 81902807,
+          "verified_object_reads": 41050,
+          "verified_object_read_bytes": 156802542,
+          "authenticated_space_leaves": [
+            3948,
+            4078,
+            16512,
+            16512,
+            0,
+            0
+          ],
+          "elapsed_seconds": 24,
+          "elapsed_nanoseconds": 863354632,
+          "verifier_peak_rss_kib": 384,
+          "child_peak_rss_kib": 524,
+          "min_available_percent": null,
+          "disk_gate": null,
+          "filesystems": {
+            "source": {
+              "device": 27,
+              "fragment_size": 4096,
+              "total_blocks": 16500619,
+              "free_blocks": 1764794,
+              "available_blocks": 921838,
+              "total_inodes": 4194304,
+              "free_inodes": 66103
+            },
+            "objects": {
+              "device": 27,
+              "fragment_size": 4096,
+              "total_blocks": 16500619,
+              "free_blocks": 1764794,
+              "available_blocks": 921838,
+              "total_inodes": 4194304,
+              "free_inodes": 66103
+            },
+            "tree": {
+              "device": 27,
+              "fragment_size": 4096,
+              "total_blocks": 16500619,
+              "free_blocks": 1764794,
+              "available_blocks": 921838,
+              "total_inodes": 4194304,
+              "free_inodes": 66103
+            }
+          }
+        },
+        "semantic": [
+          "BURHAN-WAL8-SEMANTIC/1",
+          "ccd91fadf38803f2f3b33f419a6223db9828680448cf43bb98d4d07da30ecf46",
+          "1056768",
+          "16512",
+          "3948",
+          "4078",
+          "16512",
+          "16512",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "run": 1,
+        "mode": "audit-snapshot-parallel",
+        "wall_seconds": 43.93595352699049,
+        "cpu_seconds": 68.391335,
+        "structure": {
+          "status": "verified",
+          "scope": "pinned-wal8",
+          "head": "ccd91fadf38803f2f3b33f419a6223db9828680448cf43bb98d4d07da30ecf46",
+          "segments": 288,
+          "generation": 16512,
+          "events": 1056768,
+          "verified_segment_bytes": 81902807,
+          "verified_object_reads": 41050,
+          "verified_object_read_bytes": 156802542,
+          "authenticated_space_leaves": [
+            3948,
+            4078,
+            16512,
+            16512,
+            0,
+            0
+          ],
+          "elapsed_seconds": 24,
+          "elapsed_nanoseconds": 526731256,
+          "verifier_peak_rss_kib": 512,
+          "child_peak_rss_kib": 520,
+          "min_available_percent": null,
+          "disk_gate": null,
+          "filesystems": {
+            "source": {
+              "device": 27,
+              "fragment_size": 4096,
+              "total_blocks": 16500619,
+              "free_blocks": 1764791,
+              "available_blocks": 921835,
+              "total_inodes": 4194304,
+              "free_inodes": 66100
+            },
+            "objects": {
+              "device": 27,
+              "fragment_size": 4096,
+              "total_blocks": 16500619,
+              "free_blocks": 1764791,
+              "available_blocks": 921835,
+              "total_inodes": 4194304,
+              "free_inodes": 66100
+            },
+            "tree": {
+              "device": 27,
+              "fragment_size": 4096,
+              "total_blocks": 16500619,
+              "free_blocks": 1764791,
+              "available_blocks": 921835,
+              "total_inodes": 4194304,
+              "free_inodes": 66100
+            }
+          }
+        },
+        "semantic": [
+          "BURHAN-WAL8-SEMANTIC/1",
+          "ccd91fadf38803f2f3b33f419a6223db9828680448cf43bb98d4d07da30ecf46",
+          "1056768",
+          "16512",
+          "3948",
+          "4078",
+          "16512",
+          "16512",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "run": 2,
+        "mode": "audit-snapshot-parallel",
+        "wall_seconds": 44.04190708800161,
+        "cpu_seconds": 68.31209900000002,
+        "structure": {
+          "status": "verified",
+          "scope": "pinned-wal8",
+          "head": "ccd91fadf38803f2f3b33f419a6223db9828680448cf43bb98d4d07da30ecf46",
+          "segments": 288,
+          "generation": 16512,
+          "events": 1056768,
+          "verified_segment_bytes": 81902807,
+          "verified_object_reads": 41050,
+          "verified_object_read_bytes": 156802542,
+          "authenticated_space_leaves": [
+            3948,
+            4078,
+            16512,
+            16512,
+            0,
+            0
+          ],
+          "elapsed_seconds": 24,
+          "elapsed_nanoseconds": 378341572,
+          "verifier_peak_rss_kib": 512,
+          "child_peak_rss_kib": 524,
+          "min_available_percent": null,
+          "disk_gate": null,
+          "filesystems": {
+            "source": {
+              "device": 27,
+              "fragment_size": 4096,
+              "total_blocks": 16500619,
+              "free_blocks": 1764790,
+              "available_blocks": 921834,
+              "total_inodes": 4194304,
+              "free_inodes": 66098
+            },
+            "objects": {
+              "device": 27,
+              "fragment_size": 4096,
+              "total_blocks": 16500619,
+              "free_blocks": 1764790,
+              "available_blocks": 921834,
+              "total_inodes": 4194304,
+              "free_inodes": 66098
+            },
+            "tree": {
+              "device": 27,
+              "fragment_size": 4096,
+              "total_blocks": 16500619,
+              "free_blocks": 1764790,
+              "available_blocks": 921834,
+              "total_inodes": 4194304,
+              "free_inodes": 66098
+            }
+          }
+        },
+        "semantic": [
+          "BURHAN-WAL8-SEMANTIC/1",
+          "ccd91fadf38803f2f3b33f419a6223db9828680448cf43bb98d4d07da30ecf46",
+          "1056768",
+          "16512",
+          "3948",
+          "4078",
+          "16512",
+          "16512",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "run": 3,
+        "mode": "audit-snapshot",
+        "wall_seconds": 69.34777442499762,
+        "cpu_seconds": 69.22470899999999,
+        "structure": {
+          "status": "verified",
+          "scope": "pinned-wal8",
+          "head": "ccd91fadf38803f2f3b33f419a6223db9828680448cf43bb98d4d07da30ecf46",
+          "segments": 288,
+          "generation": 16512,
+          "events": 1056768,
+          "verified_segment_bytes": 81902807,
+          "verified_object_reads": 41050,
+          "verified_object_read_bytes": 156802542,
+          "authenticated_space_leaves": [
+            3948,
+            4078,
+            16512,
+            16512,
+            0,
+            0
+          ],
+          "elapsed_seconds": 24,
+          "elapsed_nanoseconds": 944818595,
+          "verifier_peak_rss_kib": 512,
+          "child_peak_rss_kib": 524,
+          "min_available_percent": null,
+          "disk_gate": null,
+          "filesystems": {
+            "source": {
+              "device": 27,
+              "fragment_size": 4096,
+              "total_blocks": 16500619,
+              "free_blocks": 1764788,
+              "available_blocks": 921832,
+              "total_inodes": 4194304,
+              "free_inodes": 66096
+            },
+            "objects": {
+              "device": 27,
+              "fragment_size": 4096,
+              "total_blocks": 16500619,
+              "free_blocks": 1764788,
+              "available_blocks": 921832,
+              "total_inodes": 4194304,
+              "free_inodes": 66096
+            },
+            "tree": {
+              "device": 27,
+              "fragment_size": 4096,
+              "total_blocks": 16500619,
+              "free_blocks": 1764788,
+              "available_blocks": 921832,
+              "total_inodes": 4194304,
+              "free_inodes": 66096
+            }
+          }
+        },
+        "semantic": [
+          "BURHAN-WAL8-SEMANTIC/1",
+          "ccd91fadf38803f2f3b33f419a6223db9828680448cf43bb98d4d07da30ecf46",
+          "1056768",
+          "16512",
+          "3948",
+          "4078",
+          "16512",
+          "16512",
+          "0",
+          "0"
+        ]
+      }
+    ]
+  }
+}
