@@ -1,0 +1,7903 @@
+{
+  "scope": "single QEMU TCG guest, 1 vCPU, 1536 MiB configured RAM, 1505112 KiB visible, ext4 virtio raw disk with cache writethrough, NIC none, no production",
+  "postgresql": "17.12 Debian package; data checksums, fsync, synchronous_commit, full_page_writes on; jit off; shared_buffers 128MB; local Unix socket",
+  "burhan_manifest_sha256": "ef7190388352804bac5334914898b4b7db79921dc8f66e7b2e8ac1214c0315b4",
+  "prior_manifest_sha256": "6852950e5bb45e625d6214b722c43b89f6953555a8bb34902797abd93e90d138",
+  "head": "ccd91fadf38803f2f3b33f419a6223db9828680448cf43bb98d4d07da30ecf46",
+  "dataset": {
+    "topics": 16384,
+    "observations": 1048576,
+    "observations_per_topic": 64,
+    "end_generation": 16384,
+    "snapshot_generation": 16512,
+    "snapshot_events": 1056768,
+    "data_model": "positive O-only prefix, source قياس; identical full logical JSON, different integrity guarantees"
+  },
+  "measured": 600,
+  "warmups_excluded": 12,
+  "pilot_excluded": 6,
+  "pilot_warmups_excluded": 6,
+  "method": "ABBA burhan-a pg-a pg-b burhan-b, 50 x3 per round; separate client processes, named SQL function vs native proof; exact golden verified per query; nearest rank",
+  "runs": [
+    {
+      "name": "pg-pilot",
+      "mode": 2,
+      "n_per_class": 1,
+      "rows": [
+        {
+          "class": 0,
+          "sample": 0,
+          "subject_number": 863,
+          "generation": 16384,
+          "latency_us": 63288
+        },
+        {
+          "class": 1,
+          "sample": 0,
+          "subject_number": 894,
+          "generation": 895,
+          "latency_us": 66193
+        },
+        {
+          "class": 2,
+          "sample": 0,
+          "subject_number": 17309,
+          "generation": 16384,
+          "latency_us": 62946
+        }
+      ],
+      "summaries": [
+        {
+          "class": 0,
+          "p50_us": 63288,
+          "p95_us": 63288,
+          "p99_us": 63288,
+          "total_us": 63288
+        },
+        {
+          "class": 1,
+          "p50_us": 66193,
+          "p95_us": 66193,
+          "p99_us": 66193,
+          "total_us": 66193
+        },
+        {
+          "class": 2,
+          "p50_us": 62946,
+          "p95_us": 62946,
+          "p99_us": 62946,
+          "total_us": 62946
+        }
+      ]
+    },
+    {
+      "name": "burhan-pilot",
+      "mode": 1,
+      "n_per_class": 1,
+      "rows": [
+        {
+          "class": 0,
+          "sample": 0,
+          "subject_number": 863,
+          "generation": 16384,
+          "latency_us": 812872
+        },
+        {
+          "class": 1,
+          "sample": 0,
+          "subject_number": 894,
+          "generation": 895,
+          "latency_us": 1030457
+        },
+        {
+          "class": 2,
+          "sample": 0,
+          "subject_number": 17309,
+          "generation": 16384,
+          "latency_us": 675739
+        }
+      ],
+      "summaries": [
+        {
+          "class": 0,
+          "p50_us": 812872,
+          "p95_us": 812872,
+          "p99_us": 812872,
+          "total_us": 812872
+        },
+        {
+          "class": 1,
+          "p50_us": 1030457,
+          "p95_us": 1030457,
+          "p99_us": 1030457,
+          "total_us": 1030457
+        },
+        {
+          "class": 2,
+          "p50_us": 675739,
+          "p95_us": 675739,
+          "p99_us": 675739,
+          "total_us": 675739
+        }
+      ]
+    },
+    {
+      "name": "burhan-a",
+      "mode": 1,
+      "n_per_class": 50,
+      "rows": [
+        {
+          "class": 0,
+          "sample": 0,
+          "subject_number": 863,
+          "generation": 16384,
+          "latency_us": 787223
+        },
+        {
+          "class": 1,
+          "sample": 0,
+          "subject_number": 894,
+          "generation": 895,
+          "latency_us": 1058180
+        },
+        {
+          "class": 2,
+          "sample": 0,
+          "subject_number": 17309,
+          "generation": 16384,
+          "latency_us": 663640
+        },
+        {
+          "class": 0,
+          "sample": 1,
+          "subject_number": 10870,
+          "generation": 16384,
+          "latency_us": 678661
+        },
+        {
+          "class": 1,
+          "sample": 1,
+          "subject_number": 10901,
+          "generation": 10902,
+          "latency_us": 1355691
+        },
+        {
+          "class": 2,
+          "sample": 1,
+          "subject_number": 27316,
+          "generation": 16384,
+          "latency_us": 532293
+        },
+        {
+          "class": 0,
+          "sample": 2,
+          "subject_number": 4493,
+          "generation": 16384,
+          "latency_us": 1000552
+        },
+        {
+          "class": 1,
+          "sample": 2,
+          "subject_number": 4524,
+          "generation": 4525,
+          "latency_us": 1144443
+        },
+        {
+          "class": 2,
+          "sample": 2,
+          "subject_number": 20939,
+          "generation": 16384,
+          "latency_us": 528904
+        },
+        {
+          "class": 0,
+          "sample": 3,
+          "subject_number": 14500,
+          "generation": 16384,
+          "latency_us": 823771
+        },
+        {
+          "class": 1,
+          "sample": 3,
+          "subject_number": 14531,
+          "generation": 14532,
+          "latency_us": 1206166
+        },
+        {
+          "class": 2,
+          "sample": 3,
+          "subject_number": 30946,
+          "generation": 16384,
+          "latency_us": 676423
+        },
+        {
+          "class": 0,
+          "sample": 4,
+          "subject_number": 8123,
+          "generation": 16384,
+          "latency_us": 982004
+        },
+        {
+          "class": 1,
+          "sample": 4,
+          "subject_number": 8154,
+          "generation": 8155,
+          "latency_us": 1173654
+        },
+        {
+          "class": 2,
+          "sample": 4,
+          "subject_number": 24569,
+          "generation": 16384,
+          "latency_us": 383542
+        },
+        {
+          "class": 0,
+          "sample": 5,
+          "subject_number": 1746,
+          "generation": 16384,
+          "latency_us": 667132
+        },
+        {
+          "class": 1,
+          "sample": 5,
+          "subject_number": 1777,
+          "generation": 1778,
+          "latency_us": 856980
+        },
+        {
+          "class": 2,
+          "sample": 5,
+          "subject_number": 18192,
+          "generation": 16384,
+          "latency_us": 524435
+        },
+        {
+          "class": 0,
+          "sample": 6,
+          "subject_number": 11753,
+          "generation": 16384,
+          "latency_us": 1050822
+        },
+        {
+          "class": 1,
+          "sample": 6,
+          "subject_number": 11784,
+          "generation": 11785,
+          "latency_us": 1165952
+        },
+        {
+          "class": 2,
+          "sample": 6,
+          "subject_number": 28199,
+          "generation": 16384,
+          "latency_us": 452087
+        },
+        {
+          "class": 0,
+          "sample": 7,
+          "subject_number": 5376,
+          "generation": 16384,
+          "latency_us": 721883
+        },
+        {
+          "class": 1,
+          "sample": 7,
+          "subject_number": 5407,
+          "generation": 5408,
+          "latency_us": 1012688
+        },
+        {
+          "class": 2,
+          "sample": 7,
+          "subject_number": 21822,
+          "generation": 16384,
+          "latency_us": 855877
+        },
+        {
+          "class": 0,
+          "sample": 8,
+          "subject_number": 15383,
+          "generation": 16384,
+          "latency_us": 1063449
+        },
+        {
+          "class": 1,
+          "sample": 8,
+          "subject_number": 15414,
+          "generation": 15415,
+          "latency_us": 506035
+        },
+        {
+          "class": 2,
+          "sample": 8,
+          "subject_number": 31829,
+          "generation": 16384,
+          "latency_us": 827587
+        },
+        {
+          "class": 0,
+          "sample": 9,
+          "subject_number": 9006,
+          "generation": 16384,
+          "latency_us": 755645
+        },
+        {
+          "class": 1,
+          "sample": 9,
+          "subject_number": 9037,
+          "generation": 9038,
+          "latency_us": 762408
+        },
+        {
+          "class": 2,
+          "sample": 9,
+          "subject_number": 25452,
+          "generation": 16384,
+          "latency_us": 324725
+        },
+        {
+          "class": 0,
+          "sample": 10,
+          "subject_number": 2629,
+          "generation": 16384,
+          "latency_us": 1034096
+        },
+        {
+          "class": 1,
+          "sample": 10,
+          "subject_number": 2660,
+          "generation": 2661,
+          "latency_us": 1107721
+        },
+        {
+          "class": 2,
+          "sample": 10,
+          "subject_number": 19075,
+          "generation": 16384,
+          "latency_us": 1069724
+        },
+        {
+          "class": 0,
+          "sample": 11,
+          "subject_number": 12636,
+          "generation": 16384,
+          "latency_us": 983119
+        },
+        {
+          "class": 1,
+          "sample": 11,
+          "subject_number": 12667,
+          "generation": 12668,
+          "latency_us": 767398
+        },
+        {
+          "class": 2,
+          "sample": 11,
+          "subject_number": 29082,
+          "generation": 16384,
+          "latency_us": 686830
+        },
+        {
+          "class": 0,
+          "sample": 12,
+          "subject_number": 6259,
+          "generation": 16384,
+          "latency_us": 835892
+        },
+        {
+          "class": 1,
+          "sample": 12,
+          "subject_number": 6290,
+          "generation": 6291,
+          "latency_us": 1157428
+        },
+        {
+          "class": 2,
+          "sample": 12,
+          "subject_number": 22705,
+          "generation": 16384,
+          "latency_us": 622266
+        },
+        {
+          "class": 0,
+          "sample": 13,
+          "subject_number": 16266,
+          "generation": 16384,
+          "latency_us": 895666
+        },
+        {
+          "class": 1,
+          "sample": 13,
+          "subject_number": 16297,
+          "generation": 16298,
+          "latency_us": 776355
+        },
+        {
+          "class": 2,
+          "sample": 13,
+          "subject_number": 32712,
+          "generation": 16384,
+          "latency_us": 662210
+        },
+        {
+          "class": 0,
+          "sample": 14,
+          "subject_number": 9889,
+          "generation": 16384,
+          "latency_us": 861449
+        },
+        {
+          "class": 1,
+          "sample": 14,
+          "subject_number": 9920,
+          "generation": 9921,
+          "latency_us": 1233094
+        },
+        {
+          "class": 2,
+          "sample": 14,
+          "subject_number": 26335,
+          "generation": 16384,
+          "latency_us": 521557
+        },
+        {
+          "class": 0,
+          "sample": 15,
+          "subject_number": 3512,
+          "generation": 16384,
+          "latency_us": 1142517
+        },
+        {
+          "class": 1,
+          "sample": 15,
+          "subject_number": 3543,
+          "generation": 3544,
+          "latency_us": 1297027
+        },
+        {
+          "class": 2,
+          "sample": 15,
+          "subject_number": 19958,
+          "generation": 16384,
+          "latency_us": 550522
+        },
+        {
+          "class": 0,
+          "sample": 16,
+          "subject_number": 13519,
+          "generation": 16384,
+          "latency_us": 1101077
+        },
+        {
+          "class": 1,
+          "sample": 16,
+          "subject_number": 13550,
+          "generation": 13551,
+          "latency_us": 904093
+        },
+        {
+          "class": 2,
+          "sample": 16,
+          "subject_number": 29965,
+          "generation": 16384,
+          "latency_us": 456117
+        },
+        {
+          "class": 0,
+          "sample": 17,
+          "subject_number": 7142,
+          "generation": 16384,
+          "latency_us": 966281
+        },
+        {
+          "class": 1,
+          "sample": 17,
+          "subject_number": 7173,
+          "generation": 7174,
+          "latency_us": 1023084
+        },
+        {
+          "class": 2,
+          "sample": 17,
+          "subject_number": 23588,
+          "generation": 16384,
+          "latency_us": 316940
+        },
+        {
+          "class": 0,
+          "sample": 18,
+          "subject_number": 765,
+          "generation": 16384,
+          "latency_us": 716317
+        },
+        {
+          "class": 1,
+          "sample": 18,
+          "subject_number": 796,
+          "generation": 797,
+          "latency_us": 1023295
+        },
+        {
+          "class": 2,
+          "sample": 18,
+          "subject_number": 17211,
+          "generation": 16384,
+          "latency_us": 446586
+        },
+        {
+          "class": 0,
+          "sample": 19,
+          "subject_number": 10772,
+          "generation": 16384,
+          "latency_us": 607271
+        },
+        {
+          "class": 1,
+          "sample": 19,
+          "subject_number": 10803,
+          "generation": 10804,
+          "latency_us": 925309
+        },
+        {
+          "class": 2,
+          "sample": 19,
+          "subject_number": 27218,
+          "generation": 16384,
+          "latency_us": 586342
+        },
+        {
+          "class": 0,
+          "sample": 20,
+          "subject_number": 4395,
+          "generation": 16384,
+          "latency_us": 1113314
+        },
+        {
+          "class": 1,
+          "sample": 20,
+          "subject_number": 4426,
+          "generation": 4427,
+          "latency_us": 1002546
+        },
+        {
+          "class": 2,
+          "sample": 20,
+          "subject_number": 20841,
+          "generation": 16384,
+          "latency_us": 499433
+        },
+        {
+          "class": 0,
+          "sample": 21,
+          "subject_number": 14402,
+          "generation": 16384,
+          "latency_us": 832935
+        },
+        {
+          "class": 1,
+          "sample": 21,
+          "subject_number": 14433,
+          "generation": 14434,
+          "latency_us": 1206457
+        },
+        {
+          "class": 2,
+          "sample": 21,
+          "subject_number": 30848,
+          "generation": 16384,
+          "latency_us": 651807
+        },
+        {
+          "class": 0,
+          "sample": 22,
+          "subject_number": 8025,
+          "generation": 16384,
+          "latency_us": 881890
+        },
+        {
+          "class": 1,
+          "sample": 22,
+          "subject_number": 8056,
+          "generation": 8057,
+          "latency_us": 996245
+        },
+        {
+          "class": 2,
+          "sample": 22,
+          "subject_number": 24471,
+          "generation": 16384,
+          "latency_us": 721171
+        },
+        {
+          "class": 0,
+          "sample": 23,
+          "subject_number": 1648,
+          "generation": 16384,
+          "latency_us": 759266
+        },
+        {
+          "class": 1,
+          "sample": 23,
+          "subject_number": 1679,
+          "generation": 1680,
+          "latency_us": 756854
+        },
+        {
+          "class": 2,
+          "sample": 23,
+          "subject_number": 18094,
+          "generation": 16384,
+          "latency_us": 556126
+        },
+        {
+          "class": 0,
+          "sample": 24,
+          "subject_number": 11655,
+          "generation": 16384,
+          "latency_us": 581137
+        },
+        {
+          "class": 1,
+          "sample": 24,
+          "subject_number": 11686,
+          "generation": 11687,
+          "latency_us": 801023
+        },
+        {
+          "class": 2,
+          "sample": 24,
+          "subject_number": 28101,
+          "generation": 16384,
+          "latency_us": 524163
+        },
+        {
+          "class": 0,
+          "sample": 25,
+          "subject_number": 5278,
+          "generation": 16384,
+          "latency_us": 835229
+        },
+        {
+          "class": 1,
+          "sample": 25,
+          "subject_number": 5309,
+          "generation": 5310,
+          "latency_us": 972905
+        },
+        {
+          "class": 2,
+          "sample": 25,
+          "subject_number": 21724,
+          "generation": 16384,
+          "latency_us": 801833
+        },
+        {
+          "class": 0,
+          "sample": 26,
+          "subject_number": 15285,
+          "generation": 16384,
+          "latency_us": 934270
+        },
+        {
+          "class": 1,
+          "sample": 26,
+          "subject_number": 15316,
+          "generation": 15317,
+          "latency_us": 642843
+        },
+        {
+          "class": 2,
+          "sample": 26,
+          "subject_number": 31731,
+          "generation": 16384,
+          "latency_us": 458060
+        },
+        {
+          "class": 0,
+          "sample": 27,
+          "subject_number": 8908,
+          "generation": 16384,
+          "latency_us": 907108
+        },
+        {
+          "class": 1,
+          "sample": 27,
+          "subject_number": 8939,
+          "generation": 8940,
+          "latency_us": 989154
+        },
+        {
+          "class": 2,
+          "sample": 27,
+          "subject_number": 25354,
+          "generation": 16384,
+          "latency_us": 797306
+        },
+        {
+          "class": 0,
+          "sample": 28,
+          "subject_number": 2531,
+          "generation": 16384,
+          "latency_us": 959288
+        },
+        {
+          "class": 1,
+          "sample": 28,
+          "subject_number": 2562,
+          "generation": 2563,
+          "latency_us": 1109576
+        },
+        {
+          "class": 2,
+          "sample": 28,
+          "subject_number": 18977,
+          "generation": 16384,
+          "latency_us": 549224
+        },
+        {
+          "class": 0,
+          "sample": 29,
+          "subject_number": 12538,
+          "generation": 16384,
+          "latency_us": 1154486
+        },
+        {
+          "class": 1,
+          "sample": 29,
+          "subject_number": 12569,
+          "generation": 12570,
+          "latency_us": 850465
+        },
+        {
+          "class": 2,
+          "sample": 29,
+          "subject_number": 28984,
+          "generation": 16384,
+          "latency_us": 715412
+        },
+        {
+          "class": 0,
+          "sample": 30,
+          "subject_number": 6161,
+          "generation": 16384,
+          "latency_us": 712314
+        },
+        {
+          "class": 1,
+          "sample": 30,
+          "subject_number": 6192,
+          "generation": 6193,
+          "latency_us": 705347
+        },
+        {
+          "class": 2,
+          "sample": 30,
+          "subject_number": 22607,
+          "generation": 16384,
+          "latency_us": 760689
+        },
+        {
+          "class": 0,
+          "sample": 31,
+          "subject_number": 16168,
+          "generation": 16384,
+          "latency_us": 644591
+        },
+        {
+          "class": 1,
+          "sample": 31,
+          "subject_number": 16199,
+          "generation": 16200,
+          "latency_us": 581232
+        },
+        {
+          "class": 2,
+          "sample": 31,
+          "subject_number": 32614,
+          "generation": 16384,
+          "latency_us": 405993
+        },
+        {
+          "class": 0,
+          "sample": 32,
+          "subject_number": 9791,
+          "generation": 16384,
+          "latency_us": 790539
+        },
+        {
+          "class": 1,
+          "sample": 32,
+          "subject_number": 9822,
+          "generation": 9823,
+          "latency_us": 1039106
+        },
+        {
+          "class": 2,
+          "sample": 32,
+          "subject_number": 26237,
+          "generation": 16384,
+          "latency_us": 338835
+        },
+        {
+          "class": 0,
+          "sample": 33,
+          "subject_number": 3414,
+          "generation": 16384,
+          "latency_us": 1068319
+        },
+        {
+          "class": 1,
+          "sample": 33,
+          "subject_number": 3445,
+          "generation": 3446,
+          "latency_us": 1225830
+        },
+        {
+          "class": 2,
+          "sample": 33,
+          "subject_number": 19860,
+          "generation": 16384,
+          "latency_us": 506156
+        },
+        {
+          "class": 0,
+          "sample": 34,
+          "subject_number": 13421,
+          "generation": 16384,
+          "latency_us": 752725
+        },
+        {
+          "class": 1,
+          "sample": 34,
+          "subject_number": 13452,
+          "generation": 13453,
+          "latency_us": 1082316
+        },
+        {
+          "class": 2,
+          "sample": 34,
+          "subject_number": 29867,
+          "generation": 16384,
+          "latency_us": 676006
+        },
+        {
+          "class": 0,
+          "sample": 35,
+          "subject_number": 7044,
+          "generation": 16384,
+          "latency_us": 761176
+        },
+        {
+          "class": 1,
+          "sample": 35,
+          "subject_number": 7075,
+          "generation": 7076,
+          "latency_us": 975380
+        },
+        {
+          "class": 2,
+          "sample": 35,
+          "subject_number": 23490,
+          "generation": 16384,
+          "latency_us": 445015
+        },
+        {
+          "class": 0,
+          "sample": 36,
+          "subject_number": 667,
+          "generation": 16384,
+          "latency_us": 824383
+        },
+        {
+          "class": 1,
+          "sample": 36,
+          "subject_number": 698,
+          "generation": 699,
+          "latency_us": 1059114
+        },
+        {
+          "class": 2,
+          "sample": 36,
+          "subject_number": 17113,
+          "generation": 16384,
+          "latency_us": 371452
+        },
+        {
+          "class": 0,
+          "sample": 37,
+          "subject_number": 10674,
+          "generation": 16384,
+          "latency_us": 729428
+        },
+        {
+          "class": 1,
+          "sample": 37,
+          "subject_number": 10705,
+          "generation": 10706,
+          "latency_us": 940196
+        },
+        {
+          "class": 2,
+          "sample": 37,
+          "subject_number": 27120,
+          "generation": 16384,
+          "latency_us": 769739
+        },
+        {
+          "class": 0,
+          "sample": 38,
+          "subject_number": 4297,
+          "generation": 16384,
+          "latency_us": 1005593
+        },
+        {
+          "class": 1,
+          "sample": 38,
+          "subject_number": 4328,
+          "generation": 4329,
+          "latency_us": 866474
+        },
+        {
+          "class": 2,
+          "sample": 38,
+          "subject_number": 20743,
+          "generation": 16384,
+          "latency_us": 457076
+        },
+        {
+          "class": 0,
+          "sample": 39,
+          "subject_number": 14304,
+          "generation": 16384,
+          "latency_us": 628089
+        },
+        {
+          "class": 1,
+          "sample": 39,
+          "subject_number": 14335,
+          "generation": 14336,
+          "latency_us": 644430
+        },
+        {
+          "class": 2,
+          "sample": 39,
+          "subject_number": 30750,
+          "generation": 16384,
+          "latency_us": 503671
+        },
+        {
+          "class": 0,
+          "sample": 40,
+          "subject_number": 7927,
+          "generation": 16384,
+          "latency_us": 645054
+        },
+        {
+          "class": 1,
+          "sample": 40,
+          "subject_number": 7958,
+          "generation": 7959,
+          "latency_us": 622160
+        },
+        {
+          "class": 2,
+          "sample": 40,
+          "subject_number": 24373,
+          "generation": 16384,
+          "latency_us": 609508
+        },
+        {
+          "class": 0,
+          "sample": 41,
+          "subject_number": 1550,
+          "generation": 16384,
+          "latency_us": 860609
+        },
+        {
+          "class": 1,
+          "sample": 41,
+          "subject_number": 1581,
+          "generation": 1582,
+          "latency_us": 785926
+        },
+        {
+          "class": 2,
+          "sample": 41,
+          "subject_number": 17996,
+          "generation": 16384,
+          "latency_us": 510432
+        },
+        {
+          "class": 0,
+          "sample": 42,
+          "subject_number": 11557,
+          "generation": 16384,
+          "latency_us": 778054
+        },
+        {
+          "class": 1,
+          "sample": 42,
+          "subject_number": 11588,
+          "generation": 11589,
+          "latency_us": 709736
+        },
+        {
+          "class": 2,
+          "sample": 42,
+          "subject_number": 28003,
+          "generation": 16384,
+          "latency_us": 806846
+        },
+        {
+          "class": 0,
+          "sample": 43,
+          "subject_number": 5180,
+          "generation": 16384,
+          "latency_us": 1183331
+        },
+        {
+          "class": 1,
+          "sample": 43,
+          "subject_number": 5211,
+          "generation": 5212,
+          "latency_us": 1170071
+        },
+        {
+          "class": 2,
+          "sample": 43,
+          "subject_number": 21626,
+          "generation": 16384,
+          "latency_us": 641395
+        },
+        {
+          "class": 0,
+          "sample": 44,
+          "subject_number": 15187,
+          "generation": 16384,
+          "latency_us": 851199
+        },
+        {
+          "class": 1,
+          "sample": 44,
+          "subject_number": 15218,
+          "generation": 15219,
+          "latency_us": 751206
+        },
+        {
+          "class": 2,
+          "sample": 44,
+          "subject_number": 31633,
+          "generation": 16384,
+          "latency_us": 589121
+        },
+        {
+          "class": 0,
+          "sample": 45,
+          "subject_number": 8810,
+          "generation": 16384,
+          "latency_us": 1260307
+        },
+        {
+          "class": 1,
+          "sample": 45,
+          "subject_number": 8841,
+          "generation": 8842,
+          "latency_us": 1120940
+        },
+        {
+          "class": 2,
+          "sample": 45,
+          "subject_number": 25256,
+          "generation": 16384,
+          "latency_us": 646764
+        },
+        {
+          "class": 0,
+          "sample": 46,
+          "subject_number": 2433,
+          "generation": 16384,
+          "latency_us": 1101029
+        },
+        {
+          "class": 1,
+          "sample": 46,
+          "subject_number": 2464,
+          "generation": 2465,
+          "latency_us": 1133112
+        },
+        {
+          "class": 2,
+          "sample": 46,
+          "subject_number": 18879,
+          "generation": 16384,
+          "latency_us": 352578
+        },
+        {
+          "class": 0,
+          "sample": 47,
+          "subject_number": 12440,
+          "generation": 16384,
+          "latency_us": 927664
+        },
+        {
+          "class": 1,
+          "sample": 47,
+          "subject_number": 12471,
+          "generation": 12472,
+          "latency_us": 1022967
+        },
+        {
+          "class": 2,
+          "sample": 47,
+          "subject_number": 28886,
+          "generation": 16384,
+          "latency_us": 448192
+        },
+        {
+          "class": 0,
+          "sample": 48,
+          "subject_number": 6063,
+          "generation": 16384,
+          "latency_us": 680008
+        },
+        {
+          "class": 1,
+          "sample": 48,
+          "subject_number": 6094,
+          "generation": 6095,
+          "latency_us": 894565
+        },
+        {
+          "class": 2,
+          "sample": 48,
+          "subject_number": 22509,
+          "generation": 16384,
+          "latency_us": 776810
+        },
+        {
+          "class": 0,
+          "sample": 49,
+          "subject_number": 16070,
+          "generation": 16384,
+          "latency_us": 693628
+        },
+        {
+          "class": 1,
+          "sample": 49,
+          "subject_number": 16101,
+          "generation": 16102,
+          "latency_us": 885172
+        },
+        {
+          "class": 2,
+          "sample": 49,
+          "subject_number": 32516,
+          "generation": 16384,
+          "latency_us": 397009
+        }
+      ],
+      "summaries": [
+        {
+          "class": 0,
+          "p50_us": 835892,
+          "p95_us": 1154486,
+          "p99_us": 1260307,
+          "total_us": 43531790
+        },
+        {
+          "class": 1,
+          "p50_us": 989154,
+          "p95_us": 1233094,
+          "p99_us": 1355691,
+          "total_us": 48000349
+        },
+        {
+          "class": 2,
+          "p50_us": 549224,
+          "p95_us": 827587,
+          "p99_us": 1069724,
+          "total_us": 28976429
+        }
+      ]
+    },
+    {
+      "name": "pg-a",
+      "mode": 2,
+      "n_per_class": 50,
+      "rows": [
+        {
+          "class": 0,
+          "sample": 0,
+          "subject_number": 863,
+          "generation": 16384,
+          "latency_us": 63215
+        },
+        {
+          "class": 1,
+          "sample": 0,
+          "subject_number": 894,
+          "generation": 895,
+          "latency_us": 53386
+        },
+        {
+          "class": 2,
+          "sample": 0,
+          "subject_number": 17309,
+          "generation": 16384,
+          "latency_us": 54463
+        },
+        {
+          "class": 0,
+          "sample": 1,
+          "subject_number": 10870,
+          "generation": 16384,
+          "latency_us": 53009
+        },
+        {
+          "class": 1,
+          "sample": 1,
+          "subject_number": 10901,
+          "generation": 10902,
+          "latency_us": 60508
+        },
+        {
+          "class": 2,
+          "sample": 1,
+          "subject_number": 27316,
+          "generation": 16384,
+          "latency_us": 46119
+        },
+        {
+          "class": 0,
+          "sample": 2,
+          "subject_number": 4493,
+          "generation": 16384,
+          "latency_us": 56506
+        },
+        {
+          "class": 1,
+          "sample": 2,
+          "subject_number": 4524,
+          "generation": 4525,
+          "latency_us": 59714
+        },
+        {
+          "class": 2,
+          "sample": 2,
+          "subject_number": 20939,
+          "generation": 16384,
+          "latency_us": 65533
+        },
+        {
+          "class": 0,
+          "sample": 3,
+          "subject_number": 14500,
+          "generation": 16384,
+          "latency_us": 71088
+        },
+        {
+          "class": 1,
+          "sample": 3,
+          "subject_number": 14531,
+          "generation": 14532,
+          "latency_us": 54875
+        },
+        {
+          "class": 2,
+          "sample": 3,
+          "subject_number": 30946,
+          "generation": 16384,
+          "latency_us": 58798
+        },
+        {
+          "class": 0,
+          "sample": 4,
+          "subject_number": 8123,
+          "generation": 16384,
+          "latency_us": 59190
+        },
+        {
+          "class": 1,
+          "sample": 4,
+          "subject_number": 8154,
+          "generation": 8155,
+          "latency_us": 67603
+        },
+        {
+          "class": 2,
+          "sample": 4,
+          "subject_number": 24569,
+          "generation": 16384,
+          "latency_us": 60830
+        },
+        {
+          "class": 0,
+          "sample": 5,
+          "subject_number": 1746,
+          "generation": 16384,
+          "latency_us": 63696
+        },
+        {
+          "class": 1,
+          "sample": 5,
+          "subject_number": 1777,
+          "generation": 1778,
+          "latency_us": 63908
+        },
+        {
+          "class": 2,
+          "sample": 5,
+          "subject_number": 18192,
+          "generation": 16384,
+          "latency_us": 58827
+        },
+        {
+          "class": 0,
+          "sample": 6,
+          "subject_number": 11753,
+          "generation": 16384,
+          "latency_us": 59730
+        },
+        {
+          "class": 1,
+          "sample": 6,
+          "subject_number": 11784,
+          "generation": 11785,
+          "latency_us": 54573
+        },
+        {
+          "class": 2,
+          "sample": 6,
+          "subject_number": 28199,
+          "generation": 16384,
+          "latency_us": 56050
+        },
+        {
+          "class": 0,
+          "sample": 7,
+          "subject_number": 5376,
+          "generation": 16384,
+          "latency_us": 59007
+        },
+        {
+          "class": 1,
+          "sample": 7,
+          "subject_number": 5407,
+          "generation": 5408,
+          "latency_us": 53476
+        },
+        {
+          "class": 2,
+          "sample": 7,
+          "subject_number": 21822,
+          "generation": 16384,
+          "latency_us": 53576
+        },
+        {
+          "class": 0,
+          "sample": 8,
+          "subject_number": 15383,
+          "generation": 16384,
+          "latency_us": 61675
+        },
+        {
+          "class": 1,
+          "sample": 8,
+          "subject_number": 15414,
+          "generation": 15415,
+          "latency_us": 59800
+        },
+        {
+          "class": 2,
+          "sample": 8,
+          "subject_number": 31829,
+          "generation": 16384,
+          "latency_us": 54370
+        },
+        {
+          "class": 0,
+          "sample": 9,
+          "subject_number": 9006,
+          "generation": 16384,
+          "latency_us": 61148
+        },
+        {
+          "class": 1,
+          "sample": 9,
+          "subject_number": 9037,
+          "generation": 9038,
+          "latency_us": 60375
+        },
+        {
+          "class": 2,
+          "sample": 9,
+          "subject_number": 25452,
+          "generation": 16384,
+          "latency_us": 58916
+        },
+        {
+          "class": 0,
+          "sample": 10,
+          "subject_number": 2629,
+          "generation": 16384,
+          "latency_us": 66222
+        },
+        {
+          "class": 1,
+          "sample": 10,
+          "subject_number": 2660,
+          "generation": 2661,
+          "latency_us": 55914
+        },
+        {
+          "class": 2,
+          "sample": 10,
+          "subject_number": 19075,
+          "generation": 16384,
+          "latency_us": 55603
+        },
+        {
+          "class": 0,
+          "sample": 11,
+          "subject_number": 12636,
+          "generation": 16384,
+          "latency_us": 54621
+        },
+        {
+          "class": 1,
+          "sample": 11,
+          "subject_number": 12667,
+          "generation": 12668,
+          "latency_us": 62125
+        },
+        {
+          "class": 2,
+          "sample": 11,
+          "subject_number": 29082,
+          "generation": 16384,
+          "latency_us": 57421
+        },
+        {
+          "class": 0,
+          "sample": 12,
+          "subject_number": 6259,
+          "generation": 16384,
+          "latency_us": 54525
+        },
+        {
+          "class": 1,
+          "sample": 12,
+          "subject_number": 6290,
+          "generation": 6291,
+          "latency_us": 57639
+        },
+        {
+          "class": 2,
+          "sample": 12,
+          "subject_number": 22705,
+          "generation": 16384,
+          "latency_us": 55685
+        },
+        {
+          "class": 0,
+          "sample": 13,
+          "subject_number": 16266,
+          "generation": 16384,
+          "latency_us": 56475
+        },
+        {
+          "class": 1,
+          "sample": 13,
+          "subject_number": 16297,
+          "generation": 16298,
+          "latency_us": 51056
+        },
+        {
+          "class": 2,
+          "sample": 13,
+          "subject_number": 32712,
+          "generation": 16384,
+          "latency_us": 66131
+        },
+        {
+          "class": 0,
+          "sample": 14,
+          "subject_number": 9889,
+          "generation": 16384,
+          "latency_us": 61020
+        },
+        {
+          "class": 1,
+          "sample": 14,
+          "subject_number": 9920,
+          "generation": 9921,
+          "latency_us": 60335
+        },
+        {
+          "class": 2,
+          "sample": 14,
+          "subject_number": 26335,
+          "generation": 16384,
+          "latency_us": 61478
+        },
+        {
+          "class": 0,
+          "sample": 15,
+          "subject_number": 3512,
+          "generation": 16384,
+          "latency_us": 60670
+        },
+        {
+          "class": 1,
+          "sample": 15,
+          "subject_number": 3543,
+          "generation": 3544,
+          "latency_us": 58267
+        },
+        {
+          "class": 2,
+          "sample": 15,
+          "subject_number": 19958,
+          "generation": 16384,
+          "latency_us": 63027
+        },
+        {
+          "class": 0,
+          "sample": 16,
+          "subject_number": 13519,
+          "generation": 16384,
+          "latency_us": 65305
+        },
+        {
+          "class": 1,
+          "sample": 16,
+          "subject_number": 13550,
+          "generation": 13551,
+          "latency_us": 57561
+        },
+        {
+          "class": 2,
+          "sample": 16,
+          "subject_number": 29965,
+          "generation": 16384,
+          "latency_us": 57275
+        },
+        {
+          "class": 0,
+          "sample": 17,
+          "subject_number": 7142,
+          "generation": 16384,
+          "latency_us": 62685
+        },
+        {
+          "class": 1,
+          "sample": 17,
+          "subject_number": 7173,
+          "generation": 7174,
+          "latency_us": 58078
+        },
+        {
+          "class": 2,
+          "sample": 17,
+          "subject_number": 23588,
+          "generation": 16384,
+          "latency_us": 58648
+        },
+        {
+          "class": 0,
+          "sample": 18,
+          "subject_number": 765,
+          "generation": 16384,
+          "latency_us": 62190
+        },
+        {
+          "class": 1,
+          "sample": 18,
+          "subject_number": 796,
+          "generation": 797,
+          "latency_us": 58202
+        },
+        {
+          "class": 2,
+          "sample": 18,
+          "subject_number": 17211,
+          "generation": 16384,
+          "latency_us": 57194
+        },
+        {
+          "class": 0,
+          "sample": 19,
+          "subject_number": 10772,
+          "generation": 16384,
+          "latency_us": 65829
+        },
+        {
+          "class": 1,
+          "sample": 19,
+          "subject_number": 10803,
+          "generation": 10804,
+          "latency_us": 60006
+        },
+        {
+          "class": 2,
+          "sample": 19,
+          "subject_number": 27218,
+          "generation": 16384,
+          "latency_us": 64013
+        },
+        {
+          "class": 0,
+          "sample": 20,
+          "subject_number": 4395,
+          "generation": 16384,
+          "latency_us": 60070
+        },
+        {
+          "class": 1,
+          "sample": 20,
+          "subject_number": 4426,
+          "generation": 4427,
+          "latency_us": 81203
+        },
+        {
+          "class": 2,
+          "sample": 20,
+          "subject_number": 20841,
+          "generation": 16384,
+          "latency_us": 63002
+        },
+        {
+          "class": 0,
+          "sample": 21,
+          "subject_number": 14402,
+          "generation": 16384,
+          "latency_us": 65977
+        },
+        {
+          "class": 1,
+          "sample": 21,
+          "subject_number": 14433,
+          "generation": 14434,
+          "latency_us": 61112
+        },
+        {
+          "class": 2,
+          "sample": 21,
+          "subject_number": 30848,
+          "generation": 16384,
+          "latency_us": 68520
+        },
+        {
+          "class": 0,
+          "sample": 22,
+          "subject_number": 8025,
+          "generation": 16384,
+          "latency_us": 56447
+        },
+        {
+          "class": 1,
+          "sample": 22,
+          "subject_number": 8056,
+          "generation": 8057,
+          "latency_us": 57544
+        },
+        {
+          "class": 2,
+          "sample": 22,
+          "subject_number": 24471,
+          "generation": 16384,
+          "latency_us": 55290
+        },
+        {
+          "class": 0,
+          "sample": 23,
+          "subject_number": 1648,
+          "generation": 16384,
+          "latency_us": 69118
+        },
+        {
+          "class": 1,
+          "sample": 23,
+          "subject_number": 1679,
+          "generation": 1680,
+          "latency_us": 66121
+        },
+        {
+          "class": 2,
+          "sample": 23,
+          "subject_number": 18094,
+          "generation": 16384,
+          "latency_us": 57335
+        },
+        {
+          "class": 0,
+          "sample": 24,
+          "subject_number": 11655,
+          "generation": 16384,
+          "latency_us": 67534
+        },
+        {
+          "class": 1,
+          "sample": 24,
+          "subject_number": 11686,
+          "generation": 11687,
+          "latency_us": 57196
+        },
+        {
+          "class": 2,
+          "sample": 24,
+          "subject_number": 28101,
+          "generation": 16384,
+          "latency_us": 54201
+        },
+        {
+          "class": 0,
+          "sample": 25,
+          "subject_number": 5278,
+          "generation": 16384,
+          "latency_us": 64884
+        },
+        {
+          "class": 1,
+          "sample": 25,
+          "subject_number": 5309,
+          "generation": 5310,
+          "latency_us": 61370
+        },
+        {
+          "class": 2,
+          "sample": 25,
+          "subject_number": 21724,
+          "generation": 16384,
+          "latency_us": 51282
+        },
+        {
+          "class": 0,
+          "sample": 26,
+          "subject_number": 15285,
+          "generation": 16384,
+          "latency_us": 61485
+        },
+        {
+          "class": 1,
+          "sample": 26,
+          "subject_number": 15316,
+          "generation": 15317,
+          "latency_us": 57076
+        },
+        {
+          "class": 2,
+          "sample": 26,
+          "subject_number": 31731,
+          "generation": 16384,
+          "latency_us": 59057
+        },
+        {
+          "class": 0,
+          "sample": 27,
+          "subject_number": 8908,
+          "generation": 16384,
+          "latency_us": 80396
+        },
+        {
+          "class": 1,
+          "sample": 27,
+          "subject_number": 8939,
+          "generation": 8940,
+          "latency_us": 58423
+        },
+        {
+          "class": 2,
+          "sample": 27,
+          "subject_number": 25354,
+          "generation": 16384,
+          "latency_us": 51876
+        },
+        {
+          "class": 0,
+          "sample": 28,
+          "subject_number": 2531,
+          "generation": 16384,
+          "latency_us": 59761
+        },
+        {
+          "class": 1,
+          "sample": 28,
+          "subject_number": 2562,
+          "generation": 2563,
+          "latency_us": 56897
+        },
+        {
+          "class": 2,
+          "sample": 28,
+          "subject_number": 18977,
+          "generation": 16384,
+          "latency_us": 55955
+        },
+        {
+          "class": 0,
+          "sample": 29,
+          "subject_number": 12538,
+          "generation": 16384,
+          "latency_us": 59091
+        },
+        {
+          "class": 1,
+          "sample": 29,
+          "subject_number": 12569,
+          "generation": 12570,
+          "latency_us": 59615
+        },
+        {
+          "class": 2,
+          "sample": 29,
+          "subject_number": 28984,
+          "generation": 16384,
+          "latency_us": 53634
+        },
+        {
+          "class": 0,
+          "sample": 30,
+          "subject_number": 6161,
+          "generation": 16384,
+          "latency_us": 61459
+        },
+        {
+          "class": 1,
+          "sample": 30,
+          "subject_number": 6192,
+          "generation": 6193,
+          "latency_us": 60542
+        },
+        {
+          "class": 2,
+          "sample": 30,
+          "subject_number": 22607,
+          "generation": 16384,
+          "latency_us": 56597
+        },
+        {
+          "class": 0,
+          "sample": 31,
+          "subject_number": 16168,
+          "generation": 16384,
+          "latency_us": 54019
+        },
+        {
+          "class": 1,
+          "sample": 31,
+          "subject_number": 16199,
+          "generation": 16200,
+          "latency_us": 54932
+        },
+        {
+          "class": 2,
+          "sample": 31,
+          "subject_number": 32614,
+          "generation": 16384,
+          "latency_us": 55724
+        },
+        {
+          "class": 0,
+          "sample": 32,
+          "subject_number": 9791,
+          "generation": 16384,
+          "latency_us": 63524
+        },
+        {
+          "class": 1,
+          "sample": 32,
+          "subject_number": 9822,
+          "generation": 9823,
+          "latency_us": 60082
+        },
+        {
+          "class": 2,
+          "sample": 32,
+          "subject_number": 26237,
+          "generation": 16384,
+          "latency_us": 59269
+        },
+        {
+          "class": 0,
+          "sample": 33,
+          "subject_number": 3414,
+          "generation": 16384,
+          "latency_us": 77799
+        },
+        {
+          "class": 1,
+          "sample": 33,
+          "subject_number": 3445,
+          "generation": 3446,
+          "latency_us": 57529
+        },
+        {
+          "class": 2,
+          "sample": 33,
+          "subject_number": 19860,
+          "generation": 16384,
+          "latency_us": 56090
+        },
+        {
+          "class": 0,
+          "sample": 34,
+          "subject_number": 13421,
+          "generation": 16384,
+          "latency_us": 71340
+        },
+        {
+          "class": 1,
+          "sample": 34,
+          "subject_number": 13452,
+          "generation": 13453,
+          "latency_us": 59309
+        },
+        {
+          "class": 2,
+          "sample": 34,
+          "subject_number": 29867,
+          "generation": 16384,
+          "latency_us": 57623
+        },
+        {
+          "class": 0,
+          "sample": 35,
+          "subject_number": 7044,
+          "generation": 16384,
+          "latency_us": 67008
+        },
+        {
+          "class": 1,
+          "sample": 35,
+          "subject_number": 7075,
+          "generation": 7076,
+          "latency_us": 55189
+        },
+        {
+          "class": 2,
+          "sample": 35,
+          "subject_number": 23490,
+          "generation": 16384,
+          "latency_us": 58281
+        },
+        {
+          "class": 0,
+          "sample": 36,
+          "subject_number": 667,
+          "generation": 16384,
+          "latency_us": 57409
+        },
+        {
+          "class": 1,
+          "sample": 36,
+          "subject_number": 698,
+          "generation": 699,
+          "latency_us": 63593
+        },
+        {
+          "class": 2,
+          "sample": 36,
+          "subject_number": 17113,
+          "generation": 16384,
+          "latency_us": 58920
+        },
+        {
+          "class": 0,
+          "sample": 37,
+          "subject_number": 10674,
+          "generation": 16384,
+          "latency_us": 62513
+        },
+        {
+          "class": 1,
+          "sample": 37,
+          "subject_number": 10705,
+          "generation": 10706,
+          "latency_us": 59941
+        },
+        {
+          "class": 2,
+          "sample": 37,
+          "subject_number": 27120,
+          "generation": 16384,
+          "latency_us": 63496
+        },
+        {
+          "class": 0,
+          "sample": 38,
+          "subject_number": 4297,
+          "generation": 16384,
+          "latency_us": 60328
+        },
+        {
+          "class": 1,
+          "sample": 38,
+          "subject_number": 4328,
+          "generation": 4329,
+          "latency_us": 55311
+        },
+        {
+          "class": 2,
+          "sample": 38,
+          "subject_number": 20743,
+          "generation": 16384,
+          "latency_us": 60784
+        },
+        {
+          "class": 0,
+          "sample": 39,
+          "subject_number": 14304,
+          "generation": 16384,
+          "latency_us": 61450
+        },
+        {
+          "class": 1,
+          "sample": 39,
+          "subject_number": 14335,
+          "generation": 14336,
+          "latency_us": 60337
+        },
+        {
+          "class": 2,
+          "sample": 39,
+          "subject_number": 30750,
+          "generation": 16384,
+          "latency_us": 53792
+        },
+        {
+          "class": 0,
+          "sample": 40,
+          "subject_number": 7927,
+          "generation": 16384,
+          "latency_us": 68300
+        },
+        {
+          "class": 1,
+          "sample": 40,
+          "subject_number": 7958,
+          "generation": 7959,
+          "latency_us": 62998
+        },
+        {
+          "class": 2,
+          "sample": 40,
+          "subject_number": 24373,
+          "generation": 16384,
+          "latency_us": 59020
+        },
+        {
+          "class": 0,
+          "sample": 41,
+          "subject_number": 1550,
+          "generation": 16384,
+          "latency_us": 57720
+        },
+        {
+          "class": 1,
+          "sample": 41,
+          "subject_number": 1581,
+          "generation": 1582,
+          "latency_us": 60535
+        },
+        {
+          "class": 2,
+          "sample": 41,
+          "subject_number": 17996,
+          "generation": 16384,
+          "latency_us": 57657
+        },
+        {
+          "class": 0,
+          "sample": 42,
+          "subject_number": 11557,
+          "generation": 16384,
+          "latency_us": 60004
+        },
+        {
+          "class": 1,
+          "sample": 42,
+          "subject_number": 11588,
+          "generation": 11589,
+          "latency_us": 59965
+        },
+        {
+          "class": 2,
+          "sample": 42,
+          "subject_number": 28003,
+          "generation": 16384,
+          "latency_us": 58224
+        },
+        {
+          "class": 0,
+          "sample": 43,
+          "subject_number": 5180,
+          "generation": 16384,
+          "latency_us": 64453
+        },
+        {
+          "class": 1,
+          "sample": 43,
+          "subject_number": 5211,
+          "generation": 5212,
+          "latency_us": 54413
+        },
+        {
+          "class": 2,
+          "sample": 43,
+          "subject_number": 21626,
+          "generation": 16384,
+          "latency_us": 49878
+        },
+        {
+          "class": 0,
+          "sample": 44,
+          "subject_number": 15187,
+          "generation": 16384,
+          "latency_us": 60527
+        },
+        {
+          "class": 1,
+          "sample": 44,
+          "subject_number": 15218,
+          "generation": 15219,
+          "latency_us": 53192
+        },
+        {
+          "class": 2,
+          "sample": 44,
+          "subject_number": 31633,
+          "generation": 16384,
+          "latency_us": 54281
+        },
+        {
+          "class": 0,
+          "sample": 45,
+          "subject_number": 8810,
+          "generation": 16384,
+          "latency_us": 66161
+        },
+        {
+          "class": 1,
+          "sample": 45,
+          "subject_number": 8841,
+          "generation": 8842,
+          "latency_us": 65032
+        },
+        {
+          "class": 2,
+          "sample": 45,
+          "subject_number": 25256,
+          "generation": 16384,
+          "latency_us": 62495
+        },
+        {
+          "class": 0,
+          "sample": 46,
+          "subject_number": 2433,
+          "generation": 16384,
+          "latency_us": 66055
+        },
+        {
+          "class": 1,
+          "sample": 46,
+          "subject_number": 2464,
+          "generation": 2465,
+          "latency_us": 61055
+        },
+        {
+          "class": 2,
+          "sample": 46,
+          "subject_number": 18879,
+          "generation": 16384,
+          "latency_us": 60599
+        },
+        {
+          "class": 0,
+          "sample": 47,
+          "subject_number": 12440,
+          "generation": 16384,
+          "latency_us": 62226
+        },
+        {
+          "class": 1,
+          "sample": 47,
+          "subject_number": 12471,
+          "generation": 12472,
+          "latency_us": 66282
+        },
+        {
+          "class": 2,
+          "sample": 47,
+          "subject_number": 28886,
+          "generation": 16384,
+          "latency_us": 61996
+        },
+        {
+          "class": 0,
+          "sample": 48,
+          "subject_number": 6063,
+          "generation": 16384,
+          "latency_us": 62742
+        },
+        {
+          "class": 1,
+          "sample": 48,
+          "subject_number": 6094,
+          "generation": 6095,
+          "latency_us": 62755
+        },
+        {
+          "class": 2,
+          "sample": 48,
+          "subject_number": 22509,
+          "generation": 16384,
+          "latency_us": 56895
+        },
+        {
+          "class": 0,
+          "sample": 49,
+          "subject_number": 16070,
+          "generation": 16384,
+          "latency_us": 66224
+        },
+        {
+          "class": 1,
+          "sample": 49,
+          "subject_number": 16101,
+          "generation": 16102,
+          "latency_us": 69283
+        },
+        {
+          "class": 2,
+          "sample": 49,
+          "subject_number": 32516,
+          "generation": 16384,
+          "latency_us": 64993
+        }
+      ],
+      "summaries": [
+        {
+          "class": 0,
+          "p50_us": 61675,
+          "p95_us": 71340,
+          "p99_us": 80396,
+          "total_us": 3133830
+        },
+        {
+          "class": 1,
+          "p50_us": 59714,
+          "p95_us": 67603,
+          "p99_us": 81203,
+          "total_us": 2986233
+        },
+        {
+          "class": 2,
+          "p50_us": 57623,
+          "p95_us": 65533,
+          "p99_us": 68520,
+          "total_us": 2900723
+        }
+      ]
+    },
+    {
+      "name": "pg-b",
+      "mode": 2,
+      "n_per_class": 50,
+      "rows": [
+        {
+          "class": 0,
+          "sample": 0,
+          "subject_number": 863,
+          "generation": 16384,
+          "latency_us": 64714
+        },
+        {
+          "class": 1,
+          "sample": 0,
+          "subject_number": 894,
+          "generation": 895,
+          "latency_us": 57171
+        },
+        {
+          "class": 2,
+          "sample": 0,
+          "subject_number": 17309,
+          "generation": 16384,
+          "latency_us": 56850
+        },
+        {
+          "class": 0,
+          "sample": 1,
+          "subject_number": 10870,
+          "generation": 16384,
+          "latency_us": 64120
+        },
+        {
+          "class": 1,
+          "sample": 1,
+          "subject_number": 10901,
+          "generation": 10902,
+          "latency_us": 55485
+        },
+        {
+          "class": 2,
+          "sample": 1,
+          "subject_number": 27316,
+          "generation": 16384,
+          "latency_us": 62593
+        },
+        {
+          "class": 0,
+          "sample": 2,
+          "subject_number": 4493,
+          "generation": 16384,
+          "latency_us": 58867
+        },
+        {
+          "class": 1,
+          "sample": 2,
+          "subject_number": 4524,
+          "generation": 4525,
+          "latency_us": 58517
+        },
+        {
+          "class": 2,
+          "sample": 2,
+          "subject_number": 20939,
+          "generation": 16384,
+          "latency_us": 58693
+        },
+        {
+          "class": 0,
+          "sample": 3,
+          "subject_number": 14500,
+          "generation": 16384,
+          "latency_us": 61101
+        },
+        {
+          "class": 1,
+          "sample": 3,
+          "subject_number": 14531,
+          "generation": 14532,
+          "latency_us": 54237
+        },
+        {
+          "class": 2,
+          "sample": 3,
+          "subject_number": 30946,
+          "generation": 16384,
+          "latency_us": 56314
+        },
+        {
+          "class": 0,
+          "sample": 4,
+          "subject_number": 8123,
+          "generation": 16384,
+          "latency_us": 65683
+        },
+        {
+          "class": 1,
+          "sample": 4,
+          "subject_number": 8154,
+          "generation": 8155,
+          "latency_us": 65367
+        },
+        {
+          "class": 2,
+          "sample": 4,
+          "subject_number": 24569,
+          "generation": 16384,
+          "latency_us": 53273
+        },
+        {
+          "class": 0,
+          "sample": 5,
+          "subject_number": 1746,
+          "generation": 16384,
+          "latency_us": 61459
+        },
+        {
+          "class": 1,
+          "sample": 5,
+          "subject_number": 1777,
+          "generation": 1778,
+          "latency_us": 59029
+        },
+        {
+          "class": 2,
+          "sample": 5,
+          "subject_number": 18192,
+          "generation": 16384,
+          "latency_us": 56585
+        },
+        {
+          "class": 0,
+          "sample": 6,
+          "subject_number": 11753,
+          "generation": 16384,
+          "latency_us": 59580
+        },
+        {
+          "class": 1,
+          "sample": 6,
+          "subject_number": 11784,
+          "generation": 11785,
+          "latency_us": 57417
+        },
+        {
+          "class": 2,
+          "sample": 6,
+          "subject_number": 28199,
+          "generation": 16384,
+          "latency_us": 54311
+        },
+        {
+          "class": 0,
+          "sample": 7,
+          "subject_number": 5376,
+          "generation": 16384,
+          "latency_us": 64675
+        },
+        {
+          "class": 1,
+          "sample": 7,
+          "subject_number": 5407,
+          "generation": 5408,
+          "latency_us": 58178
+        },
+        {
+          "class": 2,
+          "sample": 7,
+          "subject_number": 21822,
+          "generation": 16384,
+          "latency_us": 56385
+        },
+        {
+          "class": 0,
+          "sample": 8,
+          "subject_number": 15383,
+          "generation": 16384,
+          "latency_us": 51144
+        },
+        {
+          "class": 1,
+          "sample": 8,
+          "subject_number": 15414,
+          "generation": 15415,
+          "latency_us": 67822
+        },
+        {
+          "class": 2,
+          "sample": 8,
+          "subject_number": 31829,
+          "generation": 16384,
+          "latency_us": 56282
+        },
+        {
+          "class": 0,
+          "sample": 9,
+          "subject_number": 9006,
+          "generation": 16384,
+          "latency_us": 61028
+        },
+        {
+          "class": 1,
+          "sample": 9,
+          "subject_number": 9037,
+          "generation": 9038,
+          "latency_us": 53427
+        },
+        {
+          "class": 2,
+          "sample": 9,
+          "subject_number": 25452,
+          "generation": 16384,
+          "latency_us": 56948
+        },
+        {
+          "class": 0,
+          "sample": 10,
+          "subject_number": 2629,
+          "generation": 16384,
+          "latency_us": 55558
+        },
+        {
+          "class": 1,
+          "sample": 10,
+          "subject_number": 2660,
+          "generation": 2661,
+          "latency_us": 64555
+        },
+        {
+          "class": 2,
+          "sample": 10,
+          "subject_number": 19075,
+          "generation": 16384,
+          "latency_us": 53380
+        },
+        {
+          "class": 0,
+          "sample": 11,
+          "subject_number": 12636,
+          "generation": 16384,
+          "latency_us": 56912
+        },
+        {
+          "class": 1,
+          "sample": 11,
+          "subject_number": 12667,
+          "generation": 12668,
+          "latency_us": 53311
+        },
+        {
+          "class": 2,
+          "sample": 11,
+          "subject_number": 29082,
+          "generation": 16384,
+          "latency_us": 57169
+        },
+        {
+          "class": 0,
+          "sample": 12,
+          "subject_number": 6259,
+          "generation": 16384,
+          "latency_us": 60079
+        },
+        {
+          "class": 1,
+          "sample": 12,
+          "subject_number": 6290,
+          "generation": 6291,
+          "latency_us": 57184
+        },
+        {
+          "class": 2,
+          "sample": 12,
+          "subject_number": 22705,
+          "generation": 16384,
+          "latency_us": 56848
+        },
+        {
+          "class": 0,
+          "sample": 13,
+          "subject_number": 16266,
+          "generation": 16384,
+          "latency_us": 58941
+        },
+        {
+          "class": 1,
+          "sample": 13,
+          "subject_number": 16297,
+          "generation": 16298,
+          "latency_us": 58415
+        },
+        {
+          "class": 2,
+          "sample": 13,
+          "subject_number": 32712,
+          "generation": 16384,
+          "latency_us": 53965
+        },
+        {
+          "class": 0,
+          "sample": 14,
+          "subject_number": 9889,
+          "generation": 16384,
+          "latency_us": 61662
+        },
+        {
+          "class": 1,
+          "sample": 14,
+          "subject_number": 9920,
+          "generation": 9921,
+          "latency_us": 52800
+        },
+        {
+          "class": 2,
+          "sample": 14,
+          "subject_number": 26335,
+          "generation": 16384,
+          "latency_us": 56037
+        },
+        {
+          "class": 0,
+          "sample": 15,
+          "subject_number": 3512,
+          "generation": 16384,
+          "latency_us": 63163
+        },
+        {
+          "class": 1,
+          "sample": 15,
+          "subject_number": 3543,
+          "generation": 3544,
+          "latency_us": 57399
+        },
+        {
+          "class": 2,
+          "sample": 15,
+          "subject_number": 19958,
+          "generation": 16384,
+          "latency_us": 53153
+        },
+        {
+          "class": 0,
+          "sample": 16,
+          "subject_number": 13519,
+          "generation": 16384,
+          "latency_us": 63567
+        },
+        {
+          "class": 1,
+          "sample": 16,
+          "subject_number": 13550,
+          "generation": 13551,
+          "latency_us": 61153
+        },
+        {
+          "class": 2,
+          "sample": 16,
+          "subject_number": 29965,
+          "generation": 16384,
+          "latency_us": 54087
+        },
+        {
+          "class": 0,
+          "sample": 17,
+          "subject_number": 7142,
+          "generation": 16384,
+          "latency_us": 64752
+        },
+        {
+          "class": 1,
+          "sample": 17,
+          "subject_number": 7173,
+          "generation": 7174,
+          "latency_us": 62883
+        },
+        {
+          "class": 2,
+          "sample": 17,
+          "subject_number": 23588,
+          "generation": 16384,
+          "latency_us": 60124
+        },
+        {
+          "class": 0,
+          "sample": 18,
+          "subject_number": 765,
+          "generation": 16384,
+          "latency_us": 76748
+        },
+        {
+          "class": 1,
+          "sample": 18,
+          "subject_number": 796,
+          "generation": 797,
+          "latency_us": 68076
+        },
+        {
+          "class": 2,
+          "sample": 18,
+          "subject_number": 17211,
+          "generation": 16384,
+          "latency_us": 51991
+        },
+        {
+          "class": 0,
+          "sample": 19,
+          "subject_number": 10772,
+          "generation": 16384,
+          "latency_us": 70646
+        },
+        {
+          "class": 1,
+          "sample": 19,
+          "subject_number": 10803,
+          "generation": 10804,
+          "latency_us": 63892
+        },
+        {
+          "class": 2,
+          "sample": 19,
+          "subject_number": 27218,
+          "generation": 16384,
+          "latency_us": 60025
+        },
+        {
+          "class": 0,
+          "sample": 20,
+          "subject_number": 4395,
+          "generation": 16384,
+          "latency_us": 61936
+        },
+        {
+          "class": 1,
+          "sample": 20,
+          "subject_number": 4426,
+          "generation": 4427,
+          "latency_us": 60863
+        },
+        {
+          "class": 2,
+          "sample": 20,
+          "subject_number": 20841,
+          "generation": 16384,
+          "latency_us": 61538
+        },
+        {
+          "class": 0,
+          "sample": 21,
+          "subject_number": 14402,
+          "generation": 16384,
+          "latency_us": 61349
+        },
+        {
+          "class": 1,
+          "sample": 21,
+          "subject_number": 14433,
+          "generation": 14434,
+          "latency_us": 71409
+        },
+        {
+          "class": 2,
+          "sample": 21,
+          "subject_number": 30848,
+          "generation": 16384,
+          "latency_us": 63267
+        },
+        {
+          "class": 0,
+          "sample": 22,
+          "subject_number": 8025,
+          "generation": 16384,
+          "latency_us": 66137
+        },
+        {
+          "class": 1,
+          "sample": 22,
+          "subject_number": 8056,
+          "generation": 8057,
+          "latency_us": 58165
+        },
+        {
+          "class": 2,
+          "sample": 22,
+          "subject_number": 24471,
+          "generation": 16384,
+          "latency_us": 59367
+        },
+        {
+          "class": 0,
+          "sample": 23,
+          "subject_number": 1648,
+          "generation": 16384,
+          "latency_us": 59866
+        },
+        {
+          "class": 1,
+          "sample": 23,
+          "subject_number": 1679,
+          "generation": 1680,
+          "latency_us": 53842
+        },
+        {
+          "class": 2,
+          "sample": 23,
+          "subject_number": 18094,
+          "generation": 16384,
+          "latency_us": 53921
+        },
+        {
+          "class": 0,
+          "sample": 24,
+          "subject_number": 11655,
+          "generation": 16384,
+          "latency_us": 60104
+        },
+        {
+          "class": 1,
+          "sample": 24,
+          "subject_number": 11686,
+          "generation": 11687,
+          "latency_us": 64476
+        },
+        {
+          "class": 2,
+          "sample": 24,
+          "subject_number": 28101,
+          "generation": 16384,
+          "latency_us": 56852
+        },
+        {
+          "class": 0,
+          "sample": 25,
+          "subject_number": 5278,
+          "generation": 16384,
+          "latency_us": 60220
+        },
+        {
+          "class": 1,
+          "sample": 25,
+          "subject_number": 5309,
+          "generation": 5310,
+          "latency_us": 53892
+        },
+        {
+          "class": 2,
+          "sample": 25,
+          "subject_number": 21724,
+          "generation": 16384,
+          "latency_us": 65139
+        },
+        {
+          "class": 0,
+          "sample": 26,
+          "subject_number": 15285,
+          "generation": 16384,
+          "latency_us": 61535
+        },
+        {
+          "class": 1,
+          "sample": 26,
+          "subject_number": 15316,
+          "generation": 15317,
+          "latency_us": 59510
+        },
+        {
+          "class": 2,
+          "sample": 26,
+          "subject_number": 31731,
+          "generation": 16384,
+          "latency_us": 57504
+        },
+        {
+          "class": 0,
+          "sample": 27,
+          "subject_number": 8908,
+          "generation": 16384,
+          "latency_us": 73504
+        },
+        {
+          "class": 1,
+          "sample": 27,
+          "subject_number": 8939,
+          "generation": 8940,
+          "latency_us": 56047
+        },
+        {
+          "class": 2,
+          "sample": 27,
+          "subject_number": 25354,
+          "generation": 16384,
+          "latency_us": 58584
+        },
+        {
+          "class": 0,
+          "sample": 28,
+          "subject_number": 2531,
+          "generation": 16384,
+          "latency_us": 57822
+        },
+        {
+          "class": 1,
+          "sample": 28,
+          "subject_number": 2562,
+          "generation": 2563,
+          "latency_us": 60234
+        },
+        {
+          "class": 2,
+          "sample": 28,
+          "subject_number": 18977,
+          "generation": 16384,
+          "latency_us": 47095
+        },
+        {
+          "class": 0,
+          "sample": 29,
+          "subject_number": 12538,
+          "generation": 16384,
+          "latency_us": 64904
+        },
+        {
+          "class": 1,
+          "sample": 29,
+          "subject_number": 12569,
+          "generation": 12570,
+          "latency_us": 59161
+        },
+        {
+          "class": 2,
+          "sample": 29,
+          "subject_number": 28984,
+          "generation": 16384,
+          "latency_us": 49342
+        },
+        {
+          "class": 0,
+          "sample": 30,
+          "subject_number": 6161,
+          "generation": 16384,
+          "latency_us": 67347
+        },
+        {
+          "class": 1,
+          "sample": 30,
+          "subject_number": 6192,
+          "generation": 6193,
+          "latency_us": 60103
+        },
+        {
+          "class": 2,
+          "sample": 30,
+          "subject_number": 22607,
+          "generation": 16384,
+          "latency_us": 52227
+        },
+        {
+          "class": 0,
+          "sample": 31,
+          "subject_number": 16168,
+          "generation": 16384,
+          "latency_us": 65298
+        },
+        {
+          "class": 1,
+          "sample": 31,
+          "subject_number": 16199,
+          "generation": 16200,
+          "latency_us": 61216
+        },
+        {
+          "class": 2,
+          "sample": 31,
+          "subject_number": 32614,
+          "generation": 16384,
+          "latency_us": 52595
+        },
+        {
+          "class": 0,
+          "sample": 32,
+          "subject_number": 9791,
+          "generation": 16384,
+          "latency_us": 57322
+        },
+        {
+          "class": 1,
+          "sample": 32,
+          "subject_number": 9822,
+          "generation": 9823,
+          "latency_us": 65970
+        },
+        {
+          "class": 2,
+          "sample": 32,
+          "subject_number": 26237,
+          "generation": 16384,
+          "latency_us": 51941
+        },
+        {
+          "class": 0,
+          "sample": 33,
+          "subject_number": 3414,
+          "generation": 16384,
+          "latency_us": 65468
+        },
+        {
+          "class": 1,
+          "sample": 33,
+          "subject_number": 3445,
+          "generation": 3446,
+          "latency_us": 64744
+        },
+        {
+          "class": 2,
+          "sample": 33,
+          "subject_number": 19860,
+          "generation": 16384,
+          "latency_us": 60389
+        },
+        {
+          "class": 0,
+          "sample": 34,
+          "subject_number": 13421,
+          "generation": 16384,
+          "latency_us": 60538
+        },
+        {
+          "class": 1,
+          "sample": 34,
+          "subject_number": 13452,
+          "generation": 13453,
+          "latency_us": 65879
+        },
+        {
+          "class": 2,
+          "sample": 34,
+          "subject_number": 29867,
+          "generation": 16384,
+          "latency_us": 52729
+        },
+        {
+          "class": 0,
+          "sample": 35,
+          "subject_number": 7044,
+          "generation": 16384,
+          "latency_us": 55823
+        },
+        {
+          "class": 1,
+          "sample": 35,
+          "subject_number": 7075,
+          "generation": 7076,
+          "latency_us": 57943
+        },
+        {
+          "class": 2,
+          "sample": 35,
+          "subject_number": 23490,
+          "generation": 16384,
+          "latency_us": 47264
+        },
+        {
+          "class": 0,
+          "sample": 36,
+          "subject_number": 667,
+          "generation": 16384,
+          "latency_us": 62117
+        },
+        {
+          "class": 1,
+          "sample": 36,
+          "subject_number": 698,
+          "generation": 699,
+          "latency_us": 57561
+        },
+        {
+          "class": 2,
+          "sample": 36,
+          "subject_number": 17113,
+          "generation": 16384,
+          "latency_us": 56215
+        },
+        {
+          "class": 0,
+          "sample": 37,
+          "subject_number": 10674,
+          "generation": 16384,
+          "latency_us": 55892
+        },
+        {
+          "class": 1,
+          "sample": 37,
+          "subject_number": 10705,
+          "generation": 10706,
+          "latency_us": 62687
+        },
+        {
+          "class": 2,
+          "sample": 37,
+          "subject_number": 27120,
+          "generation": 16384,
+          "latency_us": 53819
+        },
+        {
+          "class": 0,
+          "sample": 38,
+          "subject_number": 4297,
+          "generation": 16384,
+          "latency_us": 62273
+        },
+        {
+          "class": 1,
+          "sample": 38,
+          "subject_number": 4328,
+          "generation": 4329,
+          "latency_us": 57107
+        },
+        {
+          "class": 2,
+          "sample": 38,
+          "subject_number": 20743,
+          "generation": 16384,
+          "latency_us": 53965
+        },
+        {
+          "class": 0,
+          "sample": 39,
+          "subject_number": 14304,
+          "generation": 16384,
+          "latency_us": 57831
+        },
+        {
+          "class": 1,
+          "sample": 39,
+          "subject_number": 14335,
+          "generation": 14336,
+          "latency_us": 59865
+        },
+        {
+          "class": 2,
+          "sample": 39,
+          "subject_number": 30750,
+          "generation": 16384,
+          "latency_us": 49579
+        },
+        {
+          "class": 0,
+          "sample": 40,
+          "subject_number": 7927,
+          "generation": 16384,
+          "latency_us": 61765
+        },
+        {
+          "class": 1,
+          "sample": 40,
+          "subject_number": 7958,
+          "generation": 7959,
+          "latency_us": 58260
+        },
+        {
+          "class": 2,
+          "sample": 40,
+          "subject_number": 24373,
+          "generation": 16384,
+          "latency_us": 66110
+        },
+        {
+          "class": 0,
+          "sample": 41,
+          "subject_number": 1550,
+          "generation": 16384,
+          "latency_us": 62320
+        },
+        {
+          "class": 1,
+          "sample": 41,
+          "subject_number": 1581,
+          "generation": 1582,
+          "latency_us": 52511
+        },
+        {
+          "class": 2,
+          "sample": 41,
+          "subject_number": 17996,
+          "generation": 16384,
+          "latency_us": 62013
+        },
+        {
+          "class": 0,
+          "sample": 42,
+          "subject_number": 11557,
+          "generation": 16384,
+          "latency_us": 61927
+        },
+        {
+          "class": 1,
+          "sample": 42,
+          "subject_number": 11588,
+          "generation": 11589,
+          "latency_us": 54046
+        },
+        {
+          "class": 2,
+          "sample": 42,
+          "subject_number": 28003,
+          "generation": 16384,
+          "latency_us": 53586
+        },
+        {
+          "class": 0,
+          "sample": 43,
+          "subject_number": 5180,
+          "generation": 16384,
+          "latency_us": 60512
+        },
+        {
+          "class": 1,
+          "sample": 43,
+          "subject_number": 5211,
+          "generation": 5212,
+          "latency_us": 56762
+        },
+        {
+          "class": 2,
+          "sample": 43,
+          "subject_number": 21626,
+          "generation": 16384,
+          "latency_us": 54718
+        },
+        {
+          "class": 0,
+          "sample": 44,
+          "subject_number": 15187,
+          "generation": 16384,
+          "latency_us": 52996
+        },
+        {
+          "class": 1,
+          "sample": 44,
+          "subject_number": 15218,
+          "generation": 15219,
+          "latency_us": 57545
+        },
+        {
+          "class": 2,
+          "sample": 44,
+          "subject_number": 31633,
+          "generation": 16384,
+          "latency_us": 51799
+        },
+        {
+          "class": 0,
+          "sample": 45,
+          "subject_number": 8810,
+          "generation": 16384,
+          "latency_us": 50991
+        },
+        {
+          "class": 1,
+          "sample": 45,
+          "subject_number": 8841,
+          "generation": 8842,
+          "latency_us": 59594
+        },
+        {
+          "class": 2,
+          "sample": 45,
+          "subject_number": 25256,
+          "generation": 16384,
+          "latency_us": 51973
+        },
+        {
+          "class": 0,
+          "sample": 46,
+          "subject_number": 2433,
+          "generation": 16384,
+          "latency_us": 57560
+        },
+        {
+          "class": 1,
+          "sample": 46,
+          "subject_number": 2464,
+          "generation": 2465,
+          "latency_us": 53148
+        },
+        {
+          "class": 2,
+          "sample": 46,
+          "subject_number": 18879,
+          "generation": 16384,
+          "latency_us": 59790
+        },
+        {
+          "class": 0,
+          "sample": 47,
+          "subject_number": 12440,
+          "generation": 16384,
+          "latency_us": 51937
+        },
+        {
+          "class": 1,
+          "sample": 47,
+          "subject_number": 12471,
+          "generation": 12472,
+          "latency_us": 59174
+        },
+        {
+          "class": 2,
+          "sample": 47,
+          "subject_number": 28886,
+          "generation": 16384,
+          "latency_us": 50096
+        },
+        {
+          "class": 0,
+          "sample": 48,
+          "subject_number": 6063,
+          "generation": 16384,
+          "latency_us": 62100
+        },
+        {
+          "class": 1,
+          "sample": 48,
+          "subject_number": 6094,
+          "generation": 6095,
+          "latency_us": 51676
+        },
+        {
+          "class": 2,
+          "sample": 48,
+          "subject_number": 22509,
+          "generation": 16384,
+          "latency_us": 48795
+        },
+        {
+          "class": 0,
+          "sample": 49,
+          "subject_number": 16070,
+          "generation": 16384,
+          "latency_us": 62415
+        },
+        {
+          "class": 1,
+          "sample": 49,
+          "subject_number": 16101,
+          "generation": 16102,
+          "latency_us": 54335
+        },
+        {
+          "class": 2,
+          "sample": 49,
+          "subject_number": 32516,
+          "generation": 16384,
+          "latency_us": 56635
+        }
+      ],
+      "summaries": [
+        {
+          "class": 0,
+          "p50_us": 61459,
+          "p95_us": 70646,
+          "p99_us": 76748,
+          "total_us": 3066208
+        },
+        {
+          "class": 1,
+          "p50_us": 58260,
+          "p95_us": 67822,
+          "p99_us": 71409,
+          "total_us": 2954043
+        },
+        {
+          "class": 2,
+          "p50_us": 56037,
+          "p95_us": 63267,
+          "p99_us": 66110,
+          "total_us": 2783860
+        }
+      ]
+    },
+    {
+      "name": "burhan-b",
+      "mode": 1,
+      "n_per_class": 50,
+      "rows": [
+        {
+          "class": 0,
+          "sample": 0,
+          "subject_number": 863,
+          "generation": 16384,
+          "latency_us": 760740
+        },
+        {
+          "class": 1,
+          "sample": 0,
+          "subject_number": 894,
+          "generation": 895,
+          "latency_us": 1041870
+        },
+        {
+          "class": 2,
+          "sample": 0,
+          "subject_number": 17309,
+          "generation": 16384,
+          "latency_us": 637903
+        },
+        {
+          "class": 0,
+          "sample": 1,
+          "subject_number": 10870,
+          "generation": 16384,
+          "latency_us": 693573
+        },
+        {
+          "class": 1,
+          "sample": 1,
+          "subject_number": 10901,
+          "generation": 10902,
+          "latency_us": 1302015
+        },
+        {
+          "class": 2,
+          "sample": 1,
+          "subject_number": 27316,
+          "generation": 16384,
+          "latency_us": 499096
+        },
+        {
+          "class": 0,
+          "sample": 2,
+          "subject_number": 4493,
+          "generation": 16384,
+          "latency_us": 924631
+        },
+        {
+          "class": 1,
+          "sample": 2,
+          "subject_number": 4524,
+          "generation": 4525,
+          "latency_us": 1123176
+        },
+        {
+          "class": 2,
+          "sample": 2,
+          "subject_number": 20939,
+          "generation": 16384,
+          "latency_us": 512562
+        },
+        {
+          "class": 0,
+          "sample": 3,
+          "subject_number": 14500,
+          "generation": 16384,
+          "latency_us": 682502
+        },
+        {
+          "class": 1,
+          "sample": 3,
+          "subject_number": 14531,
+          "generation": 14532,
+          "latency_us": 1161909
+        },
+        {
+          "class": 2,
+          "sample": 3,
+          "subject_number": 30946,
+          "generation": 16384,
+          "latency_us": 653494
+        },
+        {
+          "class": 0,
+          "sample": 4,
+          "subject_number": 8123,
+          "generation": 16384,
+          "latency_us": 994371
+        },
+        {
+          "class": 1,
+          "sample": 4,
+          "subject_number": 8154,
+          "generation": 8155,
+          "latency_us": 1158331
+        },
+        {
+          "class": 2,
+          "sample": 4,
+          "subject_number": 24569,
+          "generation": 16384,
+          "latency_us": 346154
+        },
+        {
+          "class": 0,
+          "sample": 5,
+          "subject_number": 1746,
+          "generation": 16384,
+          "latency_us": 672777
+        },
+        {
+          "class": 1,
+          "sample": 5,
+          "subject_number": 1777,
+          "generation": 1778,
+          "latency_us": 822448
+        },
+        {
+          "class": 2,
+          "sample": 5,
+          "subject_number": 18192,
+          "generation": 16384,
+          "latency_us": 534572
+        },
+        {
+          "class": 0,
+          "sample": 6,
+          "subject_number": 11753,
+          "generation": 16384,
+          "latency_us": 1045885
+        },
+        {
+          "class": 1,
+          "sample": 6,
+          "subject_number": 11784,
+          "generation": 11785,
+          "latency_us": 1123644
+        },
+        {
+          "class": 2,
+          "sample": 6,
+          "subject_number": 28199,
+          "generation": 16384,
+          "latency_us": 459680
+        },
+        {
+          "class": 0,
+          "sample": 7,
+          "subject_number": 5376,
+          "generation": 16384,
+          "latency_us": 755943
+        },
+        {
+          "class": 1,
+          "sample": 7,
+          "subject_number": 5407,
+          "generation": 5408,
+          "latency_us": 1016381
+        },
+        {
+          "class": 2,
+          "sample": 7,
+          "subject_number": 21822,
+          "generation": 16384,
+          "latency_us": 879364
+        },
+        {
+          "class": 0,
+          "sample": 8,
+          "subject_number": 15383,
+          "generation": 16384,
+          "latency_us": 1097376
+        },
+        {
+          "class": 1,
+          "sample": 8,
+          "subject_number": 15414,
+          "generation": 15415,
+          "latency_us": 465211
+        },
+        {
+          "class": 2,
+          "sample": 8,
+          "subject_number": 31829,
+          "generation": 16384,
+          "latency_us": 789460
+        },
+        {
+          "class": 0,
+          "sample": 9,
+          "subject_number": 9006,
+          "generation": 16384,
+          "latency_us": 753290
+        },
+        {
+          "class": 1,
+          "sample": 9,
+          "subject_number": 9037,
+          "generation": 9038,
+          "latency_us": 813822
+        },
+        {
+          "class": 2,
+          "sample": 9,
+          "subject_number": 25452,
+          "generation": 16384,
+          "latency_us": 355061
+        },
+        {
+          "class": 0,
+          "sample": 10,
+          "subject_number": 2629,
+          "generation": 16384,
+          "latency_us": 1025843
+        },
+        {
+          "class": 1,
+          "sample": 10,
+          "subject_number": 2660,
+          "generation": 2661,
+          "latency_us": 999830
+        },
+        {
+          "class": 2,
+          "sample": 10,
+          "subject_number": 19075,
+          "generation": 16384,
+          "latency_us": 981865
+        },
+        {
+          "class": 0,
+          "sample": 11,
+          "subject_number": 12636,
+          "generation": 16384,
+          "latency_us": 876667
+        },
+        {
+          "class": 1,
+          "sample": 11,
+          "subject_number": 12667,
+          "generation": 12668,
+          "latency_us": 821516
+        },
+        {
+          "class": 2,
+          "sample": 11,
+          "subject_number": 29082,
+          "generation": 16384,
+          "latency_us": 728848
+        },
+        {
+          "class": 0,
+          "sample": 12,
+          "subject_number": 6259,
+          "generation": 16384,
+          "latency_us": 907081
+        },
+        {
+          "class": 1,
+          "sample": 12,
+          "subject_number": 6290,
+          "generation": 6291,
+          "latency_us": 971289
+        },
+        {
+          "class": 2,
+          "sample": 12,
+          "subject_number": 22705,
+          "generation": 16384,
+          "latency_us": 668470
+        },
+        {
+          "class": 0,
+          "sample": 13,
+          "subject_number": 16266,
+          "generation": 16384,
+          "latency_us": 974163
+        },
+        {
+          "class": 1,
+          "sample": 13,
+          "subject_number": 16297,
+          "generation": 16298,
+          "latency_us": 833268
+        },
+        {
+          "class": 2,
+          "sample": 13,
+          "subject_number": 32712,
+          "generation": 16384,
+          "latency_us": 777679
+        },
+        {
+          "class": 0,
+          "sample": 14,
+          "subject_number": 9889,
+          "generation": 16384,
+          "latency_us": 848568
+        },
+        {
+          "class": 1,
+          "sample": 14,
+          "subject_number": 9920,
+          "generation": 9921,
+          "latency_us": 1235879
+        },
+        {
+          "class": 2,
+          "sample": 14,
+          "subject_number": 26335,
+          "generation": 16384,
+          "latency_us": 525408
+        },
+        {
+          "class": 0,
+          "sample": 15,
+          "subject_number": 3512,
+          "generation": 16384,
+          "latency_us": 1108822
+        },
+        {
+          "class": 1,
+          "sample": 15,
+          "subject_number": 3543,
+          "generation": 3544,
+          "latency_us": 1325082
+        },
+        {
+          "class": 2,
+          "sample": 15,
+          "subject_number": 19958,
+          "generation": 16384,
+          "latency_us": 572946
+        },
+        {
+          "class": 0,
+          "sample": 16,
+          "subject_number": 13519,
+          "generation": 16384,
+          "latency_us": 1150435
+        },
+        {
+          "class": 1,
+          "sample": 16,
+          "subject_number": 13550,
+          "generation": 13551,
+          "latency_us": 885907
+        },
+        {
+          "class": 2,
+          "sample": 16,
+          "subject_number": 29965,
+          "generation": 16384,
+          "latency_us": 466727
+        },
+        {
+          "class": 0,
+          "sample": 17,
+          "subject_number": 7142,
+          "generation": 16384,
+          "latency_us": 1009653
+        },
+        {
+          "class": 1,
+          "sample": 17,
+          "subject_number": 7173,
+          "generation": 7174,
+          "latency_us": 1155169
+        },
+        {
+          "class": 2,
+          "sample": 17,
+          "subject_number": 23588,
+          "generation": 16384,
+          "latency_us": 350564
+        },
+        {
+          "class": 0,
+          "sample": 18,
+          "subject_number": 765,
+          "generation": 16384,
+          "latency_us": 774736
+        },
+        {
+          "class": 1,
+          "sample": 18,
+          "subject_number": 796,
+          "generation": 797,
+          "latency_us": 1124520
+        },
+        {
+          "class": 2,
+          "sample": 18,
+          "subject_number": 17211,
+          "generation": 16384,
+          "latency_us": 482777
+        },
+        {
+          "class": 0,
+          "sample": 19,
+          "subject_number": 10772,
+          "generation": 16384,
+          "latency_us": 597707
+        },
+        {
+          "class": 1,
+          "sample": 19,
+          "subject_number": 10803,
+          "generation": 10804,
+          "latency_us": 929743
+        },
+        {
+          "class": 2,
+          "sample": 19,
+          "subject_number": 27218,
+          "generation": 16384,
+          "latency_us": 576156
+        },
+        {
+          "class": 0,
+          "sample": 20,
+          "subject_number": 4395,
+          "generation": 16384,
+          "latency_us": 1038324
+        },
+        {
+          "class": 1,
+          "sample": 20,
+          "subject_number": 4426,
+          "generation": 4427,
+          "latency_us": 934702
+        },
+        {
+          "class": 2,
+          "sample": 20,
+          "subject_number": 20841,
+          "generation": 16384,
+          "latency_us": 529025
+        },
+        {
+          "class": 0,
+          "sample": 21,
+          "subject_number": 14402,
+          "generation": 16384,
+          "latency_us": 790424
+        },
+        {
+          "class": 1,
+          "sample": 21,
+          "subject_number": 14433,
+          "generation": 14434,
+          "latency_us": 1235856
+        },
+        {
+          "class": 2,
+          "sample": 21,
+          "subject_number": 30848,
+          "generation": 16384,
+          "latency_us": 646155
+        },
+        {
+          "class": 0,
+          "sample": 22,
+          "subject_number": 8025,
+          "generation": 16384,
+          "latency_us": 879018
+        },
+        {
+          "class": 1,
+          "sample": 22,
+          "subject_number": 8056,
+          "generation": 8057,
+          "latency_us": 985003
+        },
+        {
+          "class": 2,
+          "sample": 22,
+          "subject_number": 24471,
+          "generation": 16384,
+          "latency_us": 677025
+        },
+        {
+          "class": 0,
+          "sample": 23,
+          "subject_number": 1648,
+          "generation": 16384,
+          "latency_us": 756533
+        },
+        {
+          "class": 1,
+          "sample": 23,
+          "subject_number": 1679,
+          "generation": 1680,
+          "latency_us": 743589
+        },
+        {
+          "class": 2,
+          "sample": 23,
+          "subject_number": 18094,
+          "generation": 16384,
+          "latency_us": 579944
+        },
+        {
+          "class": 0,
+          "sample": 24,
+          "subject_number": 11655,
+          "generation": 16384,
+          "latency_us": 605289
+        },
+        {
+          "class": 1,
+          "sample": 24,
+          "subject_number": 11686,
+          "generation": 11687,
+          "latency_us": 813741
+        },
+        {
+          "class": 2,
+          "sample": 24,
+          "subject_number": 28101,
+          "generation": 16384,
+          "latency_us": 518774
+        },
+        {
+          "class": 0,
+          "sample": 25,
+          "subject_number": 5278,
+          "generation": 16384,
+          "latency_us": 805423
+        },
+        {
+          "class": 1,
+          "sample": 25,
+          "subject_number": 5309,
+          "generation": 5310,
+          "latency_us": 870385
+        },
+        {
+          "class": 2,
+          "sample": 25,
+          "subject_number": 21724,
+          "generation": 16384,
+          "latency_us": 803892
+        },
+        {
+          "class": 0,
+          "sample": 26,
+          "subject_number": 15285,
+          "generation": 16384,
+          "latency_us": 895724
+        },
+        {
+          "class": 1,
+          "sample": 26,
+          "subject_number": 15316,
+          "generation": 15317,
+          "latency_us": 614488
+        },
+        {
+          "class": 2,
+          "sample": 26,
+          "subject_number": 31731,
+          "generation": 16384,
+          "latency_us": 472272
+        },
+        {
+          "class": 0,
+          "sample": 27,
+          "subject_number": 8908,
+          "generation": 16384,
+          "latency_us": 830005
+        },
+        {
+          "class": 1,
+          "sample": 27,
+          "subject_number": 8939,
+          "generation": 8940,
+          "latency_us": 973516
+        },
+        {
+          "class": 2,
+          "sample": 27,
+          "subject_number": 25354,
+          "generation": 16384,
+          "latency_us": 782168
+        },
+        {
+          "class": 0,
+          "sample": 28,
+          "subject_number": 2531,
+          "generation": 16384,
+          "latency_us": 996265
+        },
+        {
+          "class": 1,
+          "sample": 28,
+          "subject_number": 2562,
+          "generation": 2563,
+          "latency_us": 1070992
+        },
+        {
+          "class": 2,
+          "sample": 28,
+          "subject_number": 18977,
+          "generation": 16384,
+          "latency_us": 576954
+        },
+        {
+          "class": 0,
+          "sample": 29,
+          "subject_number": 12538,
+          "generation": 16384,
+          "latency_us": 1140401
+        },
+        {
+          "class": 1,
+          "sample": 29,
+          "subject_number": 12569,
+          "generation": 12570,
+          "latency_us": 846009
+        },
+        {
+          "class": 2,
+          "sample": 29,
+          "subject_number": 28984,
+          "generation": 16384,
+          "latency_us": 711706
+        },
+        {
+          "class": 0,
+          "sample": 30,
+          "subject_number": 6161,
+          "generation": 16384,
+          "latency_us": 769125
+        },
+        {
+          "class": 1,
+          "sample": 30,
+          "subject_number": 6192,
+          "generation": 6193,
+          "latency_us": 748860
+        },
+        {
+          "class": 2,
+          "sample": 30,
+          "subject_number": 22607,
+          "generation": 16384,
+          "latency_us": 791050
+        },
+        {
+          "class": 0,
+          "sample": 31,
+          "subject_number": 16168,
+          "generation": 16384,
+          "latency_us": 674268
+        },
+        {
+          "class": 1,
+          "sample": 31,
+          "subject_number": 16199,
+          "generation": 16200,
+          "latency_us": 549360
+        },
+        {
+          "class": 2,
+          "sample": 31,
+          "subject_number": 32614,
+          "generation": 16384,
+          "latency_us": 425079
+        },
+        {
+          "class": 0,
+          "sample": 32,
+          "subject_number": 9791,
+          "generation": 16384,
+          "latency_us": 787514
+        },
+        {
+          "class": 1,
+          "sample": 32,
+          "subject_number": 9822,
+          "generation": 9823,
+          "latency_us": 1124270
+        },
+        {
+          "class": 2,
+          "sample": 32,
+          "subject_number": 26237,
+          "generation": 16384,
+          "latency_us": 357106
+        },
+        {
+          "class": 0,
+          "sample": 33,
+          "subject_number": 3414,
+          "generation": 16384,
+          "latency_us": 1077889
+        },
+        {
+          "class": 1,
+          "sample": 33,
+          "subject_number": 3445,
+          "generation": 3446,
+          "latency_us": 1417885
+        },
+        {
+          "class": 2,
+          "sample": 33,
+          "subject_number": 19860,
+          "generation": 16384,
+          "latency_us": 519406
+        },
+        {
+          "class": 0,
+          "sample": 34,
+          "subject_number": 13421,
+          "generation": 16384,
+          "latency_us": 717518
+        },
+        {
+          "class": 1,
+          "sample": 34,
+          "subject_number": 13452,
+          "generation": 13453,
+          "latency_us": 1033889
+        },
+        {
+          "class": 2,
+          "sample": 34,
+          "subject_number": 29867,
+          "generation": 16384,
+          "latency_us": 698647
+        },
+        {
+          "class": 0,
+          "sample": 35,
+          "subject_number": 7044,
+          "generation": 16384,
+          "latency_us": 770476
+        },
+        {
+          "class": 1,
+          "sample": 35,
+          "subject_number": 7075,
+          "generation": 7076,
+          "latency_us": 951593
+        },
+        {
+          "class": 2,
+          "sample": 35,
+          "subject_number": 23490,
+          "generation": 16384,
+          "latency_us": 444137
+        },
+        {
+          "class": 0,
+          "sample": 36,
+          "subject_number": 667,
+          "generation": 16384,
+          "latency_us": 807427
+        },
+        {
+          "class": 1,
+          "sample": 36,
+          "subject_number": 698,
+          "generation": 699,
+          "latency_us": 1011855
+        },
+        {
+          "class": 2,
+          "sample": 36,
+          "subject_number": 17113,
+          "generation": 16384,
+          "latency_us": 342501
+        },
+        {
+          "class": 0,
+          "sample": 37,
+          "subject_number": 10674,
+          "generation": 16384,
+          "latency_us": 742102
+        },
+        {
+          "class": 1,
+          "sample": 37,
+          "subject_number": 10705,
+          "generation": 10706,
+          "latency_us": 846039
+        },
+        {
+          "class": 2,
+          "sample": 37,
+          "subject_number": 27120,
+          "generation": 16384,
+          "latency_us": 746289
+        },
+        {
+          "class": 0,
+          "sample": 38,
+          "subject_number": 4297,
+          "generation": 16384,
+          "latency_us": 1029121
+        },
+        {
+          "class": 1,
+          "sample": 38,
+          "subject_number": 4328,
+          "generation": 4329,
+          "latency_us": 931108
+        },
+        {
+          "class": 2,
+          "sample": 38,
+          "subject_number": 20743,
+          "generation": 16384,
+          "latency_us": 470582
+        },
+        {
+          "class": 0,
+          "sample": 39,
+          "subject_number": 14304,
+          "generation": 16384,
+          "latency_us": 681853
+        },
+        {
+          "class": 1,
+          "sample": 39,
+          "subject_number": 14335,
+          "generation": 14336,
+          "latency_us": 680246
+        },
+        {
+          "class": 2,
+          "sample": 39,
+          "subject_number": 30750,
+          "generation": 16384,
+          "latency_us": 524473
+        },
+        {
+          "class": 0,
+          "sample": 40,
+          "subject_number": 7927,
+          "generation": 16384,
+          "latency_us": 632764
+        },
+        {
+          "class": 1,
+          "sample": 40,
+          "subject_number": 7958,
+          "generation": 7959,
+          "latency_us": 618468
+        },
+        {
+          "class": 2,
+          "sample": 40,
+          "subject_number": 24373,
+          "generation": 16384,
+          "latency_us": 572159
+        },
+        {
+          "class": 0,
+          "sample": 41,
+          "subject_number": 1550,
+          "generation": 16384,
+          "latency_us": 862072
+        },
+        {
+          "class": 1,
+          "sample": 41,
+          "subject_number": 1581,
+          "generation": 1582,
+          "latency_us": 756496
+        },
+        {
+          "class": 2,
+          "sample": 41,
+          "subject_number": 17996,
+          "generation": 16384,
+          "latency_us": 507376
+        },
+        {
+          "class": 0,
+          "sample": 42,
+          "subject_number": 11557,
+          "generation": 16384,
+          "latency_us": 750850
+        },
+        {
+          "class": 1,
+          "sample": 42,
+          "subject_number": 11588,
+          "generation": 11589,
+          "latency_us": 660128
+        },
+        {
+          "class": 2,
+          "sample": 42,
+          "subject_number": 28003,
+          "generation": 16384,
+          "latency_us": 751188
+        },
+        {
+          "class": 0,
+          "sample": 43,
+          "subject_number": 5180,
+          "generation": 16384,
+          "latency_us": 1161524
+        },
+        {
+          "class": 1,
+          "sample": 43,
+          "subject_number": 5211,
+          "generation": 5212,
+          "latency_us": 1202803
+        },
+        {
+          "class": 2,
+          "sample": 43,
+          "subject_number": 21626,
+          "generation": 16384,
+          "latency_us": 636233
+        },
+        {
+          "class": 0,
+          "sample": 44,
+          "subject_number": 15187,
+          "generation": 16384,
+          "latency_us": 861633
+        },
+        {
+          "class": 1,
+          "sample": 44,
+          "subject_number": 15218,
+          "generation": 15219,
+          "latency_us": 773633
+        },
+        {
+          "class": 2,
+          "sample": 44,
+          "subject_number": 31633,
+          "generation": 16384,
+          "latency_us": 582293
+        },
+        {
+          "class": 0,
+          "sample": 45,
+          "subject_number": 8810,
+          "generation": 16384,
+          "latency_us": 1223837
+        },
+        {
+          "class": 1,
+          "sample": 45,
+          "subject_number": 8841,
+          "generation": 8842,
+          "latency_us": 1119940
+        },
+        {
+          "class": 2,
+          "sample": 45,
+          "subject_number": 25256,
+          "generation": 16384,
+          "latency_us": 629556
+        },
+        {
+          "class": 0,
+          "sample": 46,
+          "subject_number": 2433,
+          "generation": 16384,
+          "latency_us": 1061839
+        },
+        {
+          "class": 1,
+          "sample": 46,
+          "subject_number": 2464,
+          "generation": 2465,
+          "latency_us": 1086560
+        },
+        {
+          "class": 2,
+          "sample": 46,
+          "subject_number": 18879,
+          "generation": 16384,
+          "latency_us": 331838
+        },
+        {
+          "class": 0,
+          "sample": 47,
+          "subject_number": 12440,
+          "generation": 16384,
+          "latency_us": 911464
+        },
+        {
+          "class": 1,
+          "sample": 47,
+          "subject_number": 12471,
+          "generation": 12472,
+          "latency_us": 1045563
+        },
+        {
+          "class": 2,
+          "sample": 47,
+          "subject_number": 28886,
+          "generation": 16384,
+          "latency_us": 451720
+        },
+        {
+          "class": 0,
+          "sample": 48,
+          "subject_number": 6063,
+          "generation": 16384,
+          "latency_us": 692436
+        },
+        {
+          "class": 1,
+          "sample": 48,
+          "subject_number": 6094,
+          "generation": 6095,
+          "latency_us": 885807
+        },
+        {
+          "class": 2,
+          "sample": 48,
+          "subject_number": 22509,
+          "generation": 16384,
+          "latency_us": 731614
+        },
+        {
+          "class": 0,
+          "sample": 49,
+          "subject_number": 16070,
+          "generation": 16384,
+          "latency_us": 679649
+        },
+        {
+          "class": 1,
+          "sample": 49,
+          "subject_number": 16101,
+          "generation": 16102,
+          "latency_us": 798627
+        },
+        {
+          "class": 2,
+          "sample": 49,
+          "subject_number": 32516,
+          "generation": 16384,
+          "latency_us": 408062
+        }
+      ],
+      "summaries": [
+        {
+          "class": 0,
+          "p50_us": 830005,
+          "p95_us": 1150435,
+          "p99_us": 1223837,
+          "total_us": 43287530
+        },
+        {
+          "class": 1,
+          "p50_us": 951593,
+          "p95_us": 1302015,
+          "p99_us": 1417885,
+          "total_us": 47642421
+        },
+        {
+          "class": 2,
+          "p50_us": 572159,
+          "p95_us": 803892,
+          "p99_us": 981865,
+          "total_us": 29018010
+        }
+      ]
+    },
+    {
+      "name": "old-a",
+      "mode": 1,
+      "n_per_class": 24,
+      "rows": [
+        {
+          "class": 0,
+          "sample": 0,
+          "subject_number": 863,
+          "generation": 16384,
+          "latency_us": 710755
+        },
+        {
+          "class": 1,
+          "sample": 0,
+          "subject_number": 894,
+          "generation": 895,
+          "latency_us": 1031971
+        },
+        {
+          "class": 2,
+          "sample": 0,
+          "subject_number": 17309,
+          "generation": 16384,
+          "latency_us": 646708
+        },
+        {
+          "class": 0,
+          "sample": 1,
+          "subject_number": 10870,
+          "generation": 16384,
+          "latency_us": 667146
+        },
+        {
+          "class": 1,
+          "sample": 1,
+          "subject_number": 10901,
+          "generation": 10902,
+          "latency_us": 1263989
+        },
+        {
+          "class": 2,
+          "sample": 1,
+          "subject_number": 27316,
+          "generation": 16384,
+          "latency_us": 508821
+        },
+        {
+          "class": 0,
+          "sample": 2,
+          "subject_number": 4493,
+          "generation": 16384,
+          "latency_us": 906335
+        },
+        {
+          "class": 1,
+          "sample": 2,
+          "subject_number": 4524,
+          "generation": 4525,
+          "latency_us": 1099195
+        },
+        {
+          "class": 2,
+          "sample": 2,
+          "subject_number": 20939,
+          "generation": 16384,
+          "latency_us": 485215
+        },
+        {
+          "class": 0,
+          "sample": 3,
+          "subject_number": 14500,
+          "generation": 16384,
+          "latency_us": 672700
+        },
+        {
+          "class": 1,
+          "sample": 3,
+          "subject_number": 14531,
+          "generation": 14532,
+          "latency_us": 1157629
+        },
+        {
+          "class": 2,
+          "sample": 3,
+          "subject_number": 30946,
+          "generation": 16384,
+          "latency_us": 650641
+        },
+        {
+          "class": 0,
+          "sample": 4,
+          "subject_number": 8123,
+          "generation": 16384,
+          "latency_us": 1040373
+        },
+        {
+          "class": 1,
+          "sample": 4,
+          "subject_number": 8154,
+          "generation": 8155,
+          "latency_us": 1155734
+        },
+        {
+          "class": 2,
+          "sample": 4,
+          "subject_number": 24569,
+          "generation": 16384,
+          "latency_us": 371616
+        },
+        {
+          "class": 0,
+          "sample": 5,
+          "subject_number": 1746,
+          "generation": 16384,
+          "latency_us": 684921
+        },
+        {
+          "class": 1,
+          "sample": 5,
+          "subject_number": 1777,
+          "generation": 1778,
+          "latency_us": 769690
+        },
+        {
+          "class": 2,
+          "sample": 5,
+          "subject_number": 18192,
+          "generation": 16384,
+          "latency_us": 488319
+        },
+        {
+          "class": 0,
+          "sample": 6,
+          "subject_number": 11753,
+          "generation": 16384,
+          "latency_us": 976599
+        },
+        {
+          "class": 1,
+          "sample": 6,
+          "subject_number": 11784,
+          "generation": 11785,
+          "latency_us": 1104832
+        },
+        {
+          "class": 2,
+          "sample": 6,
+          "subject_number": 28199,
+          "generation": 16384,
+          "latency_us": 449406
+        },
+        {
+          "class": 0,
+          "sample": 7,
+          "subject_number": 5376,
+          "generation": 16384,
+          "latency_us": 813179
+        },
+        {
+          "class": 1,
+          "sample": 7,
+          "subject_number": 5407,
+          "generation": 5408,
+          "latency_us": 1054740
+        },
+        {
+          "class": 2,
+          "sample": 7,
+          "subject_number": 21822,
+          "generation": 16384,
+          "latency_us": 859172
+        },
+        {
+          "class": 0,
+          "sample": 8,
+          "subject_number": 15383,
+          "generation": 16384,
+          "latency_us": 1025208
+        },
+        {
+          "class": 1,
+          "sample": 8,
+          "subject_number": 15414,
+          "generation": 15415,
+          "latency_us": 486753
+        },
+        {
+          "class": 2,
+          "sample": 8,
+          "subject_number": 31829,
+          "generation": 16384,
+          "latency_us": 735166
+        },
+        {
+          "class": 0,
+          "sample": 9,
+          "subject_number": 9006,
+          "generation": 16384,
+          "latency_us": 723975
+        },
+        {
+          "class": 1,
+          "sample": 9,
+          "subject_number": 9037,
+          "generation": 9038,
+          "latency_us": 799654
+        },
+        {
+          "class": 2,
+          "sample": 9,
+          "subject_number": 25452,
+          "generation": 16384,
+          "latency_us": 338019
+        },
+        {
+          "class": 0,
+          "sample": 10,
+          "subject_number": 2629,
+          "generation": 16384,
+          "latency_us": 968934
+        },
+        {
+          "class": 1,
+          "sample": 10,
+          "subject_number": 2660,
+          "generation": 2661,
+          "latency_us": 947812
+        },
+        {
+          "class": 2,
+          "sample": 10,
+          "subject_number": 19075,
+          "generation": 16384,
+          "latency_us": 915947
+        },
+        {
+          "class": 0,
+          "sample": 11,
+          "subject_number": 12636,
+          "generation": 16384,
+          "latency_us": 840342
+        },
+        {
+          "class": 1,
+          "sample": 11,
+          "subject_number": 12667,
+          "generation": 12668,
+          "latency_us": 783049
+        },
+        {
+          "class": 2,
+          "sample": 11,
+          "subject_number": 29082,
+          "generation": 16384,
+          "latency_us": 704008
+        },
+        {
+          "class": 0,
+          "sample": 12,
+          "subject_number": 6259,
+          "generation": 16384,
+          "latency_us": 884590
+        },
+        {
+          "class": 1,
+          "sample": 12,
+          "subject_number": 6290,
+          "generation": 6291,
+          "latency_us": 981196
+        },
+        {
+          "class": 2,
+          "sample": 12,
+          "subject_number": 22705,
+          "generation": 16384,
+          "latency_us": 619952
+        },
+        {
+          "class": 0,
+          "sample": 13,
+          "subject_number": 16266,
+          "generation": 16384,
+          "latency_us": 908946
+        },
+        {
+          "class": 1,
+          "sample": 13,
+          "subject_number": 16297,
+          "generation": 16298,
+          "latency_us": 791532
+        },
+        {
+          "class": 2,
+          "sample": 13,
+          "subject_number": 32712,
+          "generation": 16384,
+          "latency_us": 672014
+        },
+        {
+          "class": 0,
+          "sample": 14,
+          "subject_number": 9889,
+          "generation": 16384,
+          "latency_us": 806724
+        },
+        {
+          "class": 1,
+          "sample": 14,
+          "subject_number": 9920,
+          "generation": 9921,
+          "latency_us": 1216354
+        },
+        {
+          "class": 2,
+          "sample": 14,
+          "subject_number": 26335,
+          "generation": 16384,
+          "latency_us": 511668
+        },
+        {
+          "class": 0,
+          "sample": 15,
+          "subject_number": 3512,
+          "generation": 16384,
+          "latency_us": 1164761
+        },
+        {
+          "class": 1,
+          "sample": 15,
+          "subject_number": 3543,
+          "generation": 3544,
+          "latency_us": 1258306
+        },
+        {
+          "class": 2,
+          "sample": 15,
+          "subject_number": 19958,
+          "generation": 16384,
+          "latency_us": 626363
+        },
+        {
+          "class": 0,
+          "sample": 16,
+          "subject_number": 13519,
+          "generation": 16384,
+          "latency_us": 1178525
+        },
+        {
+          "class": 1,
+          "sample": 16,
+          "subject_number": 13550,
+          "generation": 13551,
+          "latency_us": 917669
+        },
+        {
+          "class": 2,
+          "sample": 16,
+          "subject_number": 29965,
+          "generation": 16384,
+          "latency_us": 509198
+        },
+        {
+          "class": 0,
+          "sample": 17,
+          "subject_number": 7142,
+          "generation": 16384,
+          "latency_us": 1083839
+        },
+        {
+          "class": 1,
+          "sample": 17,
+          "subject_number": 7173,
+          "generation": 7174,
+          "latency_us": 1100781
+        },
+        {
+          "class": 2,
+          "sample": 17,
+          "subject_number": 23588,
+          "generation": 16384,
+          "latency_us": 341915
+        },
+        {
+          "class": 0,
+          "sample": 18,
+          "subject_number": 765,
+          "generation": 16384,
+          "latency_us": 756834
+        },
+        {
+          "class": 1,
+          "sample": 18,
+          "subject_number": 796,
+          "generation": 797,
+          "latency_us": 1104716
+        },
+        {
+          "class": 2,
+          "sample": 18,
+          "subject_number": 17211,
+          "generation": 16384,
+          "latency_us": 470284
+        },
+        {
+          "class": 0,
+          "sample": 19,
+          "subject_number": 10772,
+          "generation": 16384,
+          "latency_us": 589979
+        },
+        {
+          "class": 1,
+          "sample": 19,
+          "subject_number": 10803,
+          "generation": 10804,
+          "latency_us": 931660
+        },
+        {
+          "class": 2,
+          "sample": 19,
+          "subject_number": 27218,
+          "generation": 16384,
+          "latency_us": 599198
+        },
+        {
+          "class": 0,
+          "sample": 20,
+          "subject_number": 4395,
+          "generation": 16384,
+          "latency_us": 1091403
+        },
+        {
+          "class": 1,
+          "sample": 20,
+          "subject_number": 4426,
+          "generation": 4427,
+          "latency_us": 947234
+        },
+        {
+          "class": 2,
+          "sample": 20,
+          "subject_number": 20841,
+          "generation": 16384,
+          "latency_us": 521290
+        },
+        {
+          "class": 0,
+          "sample": 21,
+          "subject_number": 14402,
+          "generation": 16384,
+          "latency_us": 806884
+        },
+        {
+          "class": 1,
+          "sample": 21,
+          "subject_number": 14433,
+          "generation": 14434,
+          "latency_us": 1178477
+        },
+        {
+          "class": 2,
+          "sample": 21,
+          "subject_number": 30848,
+          "generation": 16384,
+          "latency_us": 629120
+        },
+        {
+          "class": 0,
+          "sample": 22,
+          "subject_number": 8025,
+          "generation": 16384,
+          "latency_us": 903972
+        },
+        {
+          "class": 1,
+          "sample": 22,
+          "subject_number": 8056,
+          "generation": 8057,
+          "latency_us": 968501
+        },
+        {
+          "class": 2,
+          "sample": 22,
+          "subject_number": 24471,
+          "generation": 16384,
+          "latency_us": 731515
+        },
+        {
+          "class": 0,
+          "sample": 23,
+          "subject_number": 1648,
+          "generation": 16384,
+          "latency_us": 808313
+        },
+        {
+          "class": 1,
+          "sample": 23,
+          "subject_number": 1679,
+          "generation": 1680,
+          "latency_us": 752233
+        },
+        {
+          "class": 2,
+          "sample": 23,
+          "subject_number": 18094,
+          "generation": 16384,
+          "latency_us": 583999
+        }
+      ],
+      "summaries": [
+        {
+          "class": 0,
+          "p50_us": 840342,
+          "p95_us": 1164761,
+          "p99_us": 1178525,
+          "total_us": 21015237
+        },
+        {
+          "class": 1,
+          "p50_us": 981196,
+          "p95_us": 1258306,
+          "p99_us": 1263989,
+          "total_us": 23803707
+        },
+        {
+          "class": 2,
+          "p50_us": 583999,
+          "p95_us": 859172,
+          "p99_us": 915947,
+          "total_us": 13969554
+        }
+      ]
+    },
+    {
+      "name": "final-a",
+      "mode": 1,
+      "n_per_class": 24,
+      "rows": [
+        {
+          "class": 0,
+          "sample": 0,
+          "subject_number": 863,
+          "generation": 16384,
+          "latency_us": 765674
+        },
+        {
+          "class": 1,
+          "sample": 0,
+          "subject_number": 894,
+          "generation": 895,
+          "latency_us": 1011806
+        },
+        {
+          "class": 2,
+          "sample": 0,
+          "subject_number": 17309,
+          "generation": 16384,
+          "latency_us": 669962
+        },
+        {
+          "class": 0,
+          "sample": 1,
+          "subject_number": 10870,
+          "generation": 16384,
+          "latency_us": 637691
+        },
+        {
+          "class": 1,
+          "sample": 1,
+          "subject_number": 10901,
+          "generation": 10902,
+          "latency_us": 1301695
+        },
+        {
+          "class": 2,
+          "sample": 1,
+          "subject_number": 27316,
+          "generation": 16384,
+          "latency_us": 500721
+        },
+        {
+          "class": 0,
+          "sample": 2,
+          "subject_number": 4493,
+          "generation": 16384,
+          "latency_us": 923502
+        },
+        {
+          "class": 1,
+          "sample": 2,
+          "subject_number": 4524,
+          "generation": 4525,
+          "latency_us": 1177768
+        },
+        {
+          "class": 2,
+          "sample": 2,
+          "subject_number": 20939,
+          "generation": 16384,
+          "latency_us": 523273
+        },
+        {
+          "class": 0,
+          "sample": 3,
+          "subject_number": 14500,
+          "generation": 16384,
+          "latency_us": 699707
+        },
+        {
+          "class": 1,
+          "sample": 3,
+          "subject_number": 14531,
+          "generation": 14532,
+          "latency_us": 1181974
+        },
+        {
+          "class": 2,
+          "sample": 3,
+          "subject_number": 30946,
+          "generation": 16384,
+          "latency_us": 644462
+        },
+        {
+          "class": 0,
+          "sample": 4,
+          "subject_number": 8123,
+          "generation": 16384,
+          "latency_us": 980940
+        },
+        {
+          "class": 1,
+          "sample": 4,
+          "subject_number": 8154,
+          "generation": 8155,
+          "latency_us": 1150285
+        },
+        {
+          "class": 2,
+          "sample": 4,
+          "subject_number": 24569,
+          "generation": 16384,
+          "latency_us": 332557
+        },
+        {
+          "class": 0,
+          "sample": 5,
+          "subject_number": 1746,
+          "generation": 16384,
+          "latency_us": 733363
+        },
+        {
+          "class": 1,
+          "sample": 5,
+          "subject_number": 1777,
+          "generation": 1778,
+          "latency_us": 844458
+        },
+        {
+          "class": 2,
+          "sample": 5,
+          "subject_number": 18192,
+          "generation": 16384,
+          "latency_us": 526664
+        },
+        {
+          "class": 0,
+          "sample": 6,
+          "subject_number": 11753,
+          "generation": 16384,
+          "latency_us": 1045601
+        },
+        {
+          "class": 1,
+          "sample": 6,
+          "subject_number": 11784,
+          "generation": 11785,
+          "latency_us": 1144375
+        },
+        {
+          "class": 2,
+          "sample": 6,
+          "subject_number": 28199,
+          "generation": 16384,
+          "latency_us": 495996
+        },
+        {
+          "class": 0,
+          "sample": 7,
+          "subject_number": 5376,
+          "generation": 16384,
+          "latency_us": 765476
+        },
+        {
+          "class": 1,
+          "sample": 7,
+          "subject_number": 5407,
+          "generation": 5408,
+          "latency_us": 1022444
+        },
+        {
+          "class": 2,
+          "sample": 7,
+          "subject_number": 21822,
+          "generation": 16384,
+          "latency_us": 1172275
+        },
+        {
+          "class": 0,
+          "sample": 8,
+          "subject_number": 15383,
+          "generation": 16384,
+          "latency_us": 1108576
+        },
+        {
+          "class": 1,
+          "sample": 8,
+          "subject_number": 15414,
+          "generation": 15415,
+          "latency_us": 546496
+        },
+        {
+          "class": 2,
+          "sample": 8,
+          "subject_number": 31829,
+          "generation": 16384,
+          "latency_us": 792244
+        },
+        {
+          "class": 0,
+          "sample": 9,
+          "subject_number": 9006,
+          "generation": 16384,
+          "latency_us": 741890
+        },
+        {
+          "class": 1,
+          "sample": 9,
+          "subject_number": 9037,
+          "generation": 9038,
+          "latency_us": 783726
+        },
+        {
+          "class": 2,
+          "sample": 9,
+          "subject_number": 25452,
+          "generation": 16384,
+          "latency_us": 367408
+        },
+        {
+          "class": 0,
+          "sample": 10,
+          "subject_number": 2629,
+          "generation": 16384,
+          "latency_us": 998213
+        },
+        {
+          "class": 1,
+          "sample": 10,
+          "subject_number": 2660,
+          "generation": 2661,
+          "latency_us": 965091
+        },
+        {
+          "class": 2,
+          "sample": 10,
+          "subject_number": 19075,
+          "generation": 16384,
+          "latency_us": 1013002
+        },
+        {
+          "class": 0,
+          "sample": 11,
+          "subject_number": 12636,
+          "generation": 16384,
+          "latency_us": 905537
+        },
+        {
+          "class": 1,
+          "sample": 11,
+          "subject_number": 12667,
+          "generation": 12668,
+          "latency_us": 831068
+        },
+        {
+          "class": 2,
+          "sample": 11,
+          "subject_number": 29082,
+          "generation": 16384,
+          "latency_us": 719057
+        },
+        {
+          "class": 0,
+          "sample": 12,
+          "subject_number": 6259,
+          "generation": 16384,
+          "latency_us": 999601
+        },
+        {
+          "class": 1,
+          "sample": 12,
+          "subject_number": 6290,
+          "generation": 6291,
+          "latency_us": 881550
+        },
+        {
+          "class": 2,
+          "sample": 12,
+          "subject_number": 22705,
+          "generation": 16384,
+          "latency_us": 646308
+        },
+        {
+          "class": 0,
+          "sample": 13,
+          "subject_number": 16266,
+          "generation": 16384,
+          "latency_us": 981274
+        },
+        {
+          "class": 1,
+          "sample": 13,
+          "subject_number": 16297,
+          "generation": 16298,
+          "latency_us": 859046
+        },
+        {
+          "class": 2,
+          "sample": 13,
+          "subject_number": 32712,
+          "generation": 16384,
+          "latency_us": 756773
+        },
+        {
+          "class": 0,
+          "sample": 14,
+          "subject_number": 9889,
+          "generation": 16384,
+          "latency_us": 861893
+        },
+        {
+          "class": 1,
+          "sample": 14,
+          "subject_number": 9920,
+          "generation": 9921,
+          "latency_us": 1270955
+        },
+        {
+          "class": 2,
+          "sample": 14,
+          "subject_number": 26335,
+          "generation": 16384,
+          "latency_us": 512355
+        },
+        {
+          "class": 0,
+          "sample": 15,
+          "subject_number": 3512,
+          "generation": 16384,
+          "latency_us": 1099153
+        },
+        {
+          "class": 1,
+          "sample": 15,
+          "subject_number": 3543,
+          "generation": 3544,
+          "latency_us": 1246681
+        },
+        {
+          "class": 2,
+          "sample": 15,
+          "subject_number": 19958,
+          "generation": 16384,
+          "latency_us": 662919
+        },
+        {
+          "class": 0,
+          "sample": 16,
+          "subject_number": 13519,
+          "generation": 16384,
+          "latency_us": 1184118
+        },
+        {
+          "class": 1,
+          "sample": 16,
+          "subject_number": 13550,
+          "generation": 13551,
+          "latency_us": 931927
+        },
+        {
+          "class": 2,
+          "sample": 16,
+          "subject_number": 29965,
+          "generation": 16384,
+          "latency_us": 507798
+        },
+        {
+          "class": 0,
+          "sample": 17,
+          "subject_number": 7142,
+          "generation": 16384,
+          "latency_us": 1011658
+        },
+        {
+          "class": 1,
+          "sample": 17,
+          "subject_number": 7173,
+          "generation": 7174,
+          "latency_us": 1058305
+        },
+        {
+          "class": 2,
+          "sample": 17,
+          "subject_number": 23588,
+          "generation": 16384,
+          "latency_us": 331147
+        },
+        {
+          "class": 0,
+          "sample": 18,
+          "subject_number": 765,
+          "generation": 16384,
+          "latency_us": 796471
+        },
+        {
+          "class": 1,
+          "sample": 18,
+          "subject_number": 796,
+          "generation": 797,
+          "latency_us": 1092565
+        },
+        {
+          "class": 2,
+          "sample": 18,
+          "subject_number": 17211,
+          "generation": 16384,
+          "latency_us": 467291
+        },
+        {
+          "class": 0,
+          "sample": 19,
+          "subject_number": 10772,
+          "generation": 16384,
+          "latency_us": 652219
+        },
+        {
+          "class": 1,
+          "sample": 19,
+          "subject_number": 10803,
+          "generation": 10804,
+          "latency_us": 935905
+        },
+        {
+          "class": 2,
+          "sample": 19,
+          "subject_number": 27218,
+          "generation": 16384,
+          "latency_us": 601502
+        },
+        {
+          "class": 0,
+          "sample": 20,
+          "subject_number": 4395,
+          "generation": 16384,
+          "latency_us": 1100651
+        },
+        {
+          "class": 1,
+          "sample": 20,
+          "subject_number": 4426,
+          "generation": 4427,
+          "latency_us": 999290
+        },
+        {
+          "class": 2,
+          "sample": 20,
+          "subject_number": 20841,
+          "generation": 16384,
+          "latency_us": 529929
+        },
+        {
+          "class": 0,
+          "sample": 21,
+          "subject_number": 14402,
+          "generation": 16384,
+          "latency_us": 810339
+        },
+        {
+          "class": 1,
+          "sample": 21,
+          "subject_number": 14433,
+          "generation": 14434,
+          "latency_us": 1255096
+        },
+        {
+          "class": 2,
+          "sample": 21,
+          "subject_number": 30848,
+          "generation": 16384,
+          "latency_us": 679687
+        },
+        {
+          "class": 0,
+          "sample": 22,
+          "subject_number": 8025,
+          "generation": 16384,
+          "latency_us": 886543
+        },
+        {
+          "class": 1,
+          "sample": 22,
+          "subject_number": 8056,
+          "generation": 8057,
+          "latency_us": 1015816
+        },
+        {
+          "class": 2,
+          "sample": 22,
+          "subject_number": 24471,
+          "generation": 16384,
+          "latency_us": 718053
+        },
+        {
+          "class": 0,
+          "sample": 23,
+          "subject_number": 1648,
+          "generation": 16384,
+          "latency_us": 811530
+        },
+        {
+          "class": 1,
+          "sample": 23,
+          "subject_number": 1679,
+          "generation": 1680,
+          "latency_us": 829405
+        },
+        {
+          "class": 2,
+          "sample": 23,
+          "subject_number": 18094,
+          "generation": 16384,
+          "latency_us": 624660
+        }
+      ],
+      "summaries": [
+        {
+          "class": 0,
+          "p50_us": 886543,
+          "p95_us": 1108576,
+          "p99_us": 1184118,
+          "total_us": 21501620
+        },
+        {
+          "class": 1,
+          "p50_us": 1011806,
+          "p95_us": 1270955,
+          "p99_us": 1301695,
+          "total_us": 24337727
+        },
+        {
+          "class": 2,
+          "p50_us": 601502,
+          "p95_us": 1013002,
+          "p99_us": 1172275,
+          "total_us": 14796043
+        }
+      ]
+    },
+    {
+      "name": "warm-a",
+      "mode": 3,
+      "n_per_class": 24,
+      "rows": [
+        {
+          "class": 0,
+          "sample": 0,
+          "subject_number": 863,
+          "generation": 16384,
+          "latency_us": 786856
+        },
+        {
+          "class": 1,
+          "sample": 0,
+          "subject_number": 894,
+          "generation": 895,
+          "latency_us": 1043647
+        },
+        {
+          "class": 2,
+          "sample": 0,
+          "subject_number": 17309,
+          "generation": 16384,
+          "latency_us": 578886
+        },
+        {
+          "class": 0,
+          "sample": 1,
+          "subject_number": 10870,
+          "generation": 16384,
+          "latency_us": 597214
+        },
+        {
+          "class": 1,
+          "sample": 1,
+          "subject_number": 10901,
+          "generation": 10902,
+          "latency_us": 1254360
+        },
+        {
+          "class": 2,
+          "sample": 1,
+          "subject_number": 27316,
+          "generation": 16384,
+          "latency_us": 575026
+        },
+        {
+          "class": 0,
+          "sample": 2,
+          "subject_number": 4493,
+          "generation": 16384,
+          "latency_us": 1033938
+        },
+        {
+          "class": 1,
+          "sample": 2,
+          "subject_number": 4524,
+          "generation": 4525,
+          "latency_us": 1069542
+        },
+        {
+          "class": 2,
+          "sample": 2,
+          "subject_number": 20939,
+          "generation": 16384,
+          "latency_us": 475862
+        },
+        {
+          "class": 0,
+          "sample": 3,
+          "subject_number": 14500,
+          "generation": 16384,
+          "latency_us": 678532
+        },
+        {
+          "class": 1,
+          "sample": 3,
+          "subject_number": 14531,
+          "generation": 14532,
+          "latency_us": 1194313
+        },
+        {
+          "class": 2,
+          "sample": 3,
+          "subject_number": 30946,
+          "generation": 16384,
+          "latency_us": 596322
+        },
+        {
+          "class": 0,
+          "sample": 4,
+          "subject_number": 8123,
+          "generation": 16384,
+          "latency_us": 995678
+        },
+        {
+          "class": 1,
+          "sample": 4,
+          "subject_number": 8154,
+          "generation": 8155,
+          "latency_us": 1185103
+        },
+        {
+          "class": 2,
+          "sample": 4,
+          "subject_number": 24569,
+          "generation": 16384,
+          "latency_us": 297107
+        },
+        {
+          "class": 0,
+          "sample": 5,
+          "subject_number": 1746,
+          "generation": 16384,
+          "latency_us": 753872
+        },
+        {
+          "class": 1,
+          "sample": 5,
+          "subject_number": 1777,
+          "generation": 1778,
+          "latency_us": 773791
+        },
+        {
+          "class": 2,
+          "sample": 5,
+          "subject_number": 18192,
+          "generation": 16384,
+          "latency_us": 480410
+        },
+        {
+          "class": 0,
+          "sample": 6,
+          "subject_number": 11753,
+          "generation": 16384,
+          "latency_us": 955304
+        },
+        {
+          "class": 1,
+          "sample": 6,
+          "subject_number": 11784,
+          "generation": 11785,
+          "latency_us": 1100194
+        },
+        {
+          "class": 2,
+          "sample": 6,
+          "subject_number": 28199,
+          "generation": 16384,
+          "latency_us": 403244
+        },
+        {
+          "class": 0,
+          "sample": 7,
+          "subject_number": 5376,
+          "generation": 16384,
+          "latency_us": 720432
+        },
+        {
+          "class": 1,
+          "sample": 7,
+          "subject_number": 5407,
+          "generation": 5408,
+          "latency_us": 1006005
+        },
+        {
+          "class": 2,
+          "sample": 7,
+          "subject_number": 21822,
+          "generation": 16384,
+          "latency_us": 839614
+        },
+        {
+          "class": 0,
+          "sample": 8,
+          "subject_number": 15383,
+          "generation": 16384,
+          "latency_us": 1051489
+        },
+        {
+          "class": 1,
+          "sample": 8,
+          "subject_number": 15414,
+          "generation": 15415,
+          "latency_us": 434841
+        },
+        {
+          "class": 2,
+          "sample": 8,
+          "subject_number": 31829,
+          "generation": 16384,
+          "latency_us": 712606
+        },
+        {
+          "class": 0,
+          "sample": 9,
+          "subject_number": 9006,
+          "generation": 16384,
+          "latency_us": 718147
+        },
+        {
+          "class": 1,
+          "sample": 9,
+          "subject_number": 9037,
+          "generation": 9038,
+          "latency_us": 752692
+        },
+        {
+          "class": 2,
+          "sample": 9,
+          "subject_number": 25452,
+          "generation": 16384,
+          "latency_us": 263816
+        },
+        {
+          "class": 0,
+          "sample": 10,
+          "subject_number": 2629,
+          "generation": 16384,
+          "latency_us": 986149
+        },
+        {
+          "class": 1,
+          "sample": 10,
+          "subject_number": 2660,
+          "generation": 2661,
+          "latency_us": 936644
+        },
+        {
+          "class": 2,
+          "sample": 10,
+          "subject_number": 19075,
+          "generation": 16384,
+          "latency_us": 920719
+        },
+        {
+          "class": 0,
+          "sample": 11,
+          "subject_number": 12636,
+          "generation": 16384,
+          "latency_us": 827618
+        },
+        {
+          "class": 1,
+          "sample": 11,
+          "subject_number": 12667,
+          "generation": 12668,
+          "latency_us": 748450
+        },
+        {
+          "class": 2,
+          "sample": 11,
+          "subject_number": 29082,
+          "generation": 16384,
+          "latency_us": 648213
+        },
+        {
+          "class": 0,
+          "sample": 12,
+          "subject_number": 6259,
+          "generation": 16384,
+          "latency_us": 827349
+        },
+        {
+          "class": 1,
+          "sample": 12,
+          "subject_number": 6290,
+          "generation": 6291,
+          "latency_us": 871243
+        },
+        {
+          "class": 2,
+          "sample": 12,
+          "subject_number": 22705,
+          "generation": 16384,
+          "latency_us": 595448
+        },
+        {
+          "class": 0,
+          "sample": 13,
+          "subject_number": 16266,
+          "generation": 16384,
+          "latency_us": 966348
+        },
+        {
+          "class": 1,
+          "sample": 13,
+          "subject_number": 16297,
+          "generation": 16298,
+          "latency_us": 763828
+        },
+        {
+          "class": 2,
+          "sample": 13,
+          "subject_number": 32712,
+          "generation": 16384,
+          "latency_us": 656801
+        },
+        {
+          "class": 0,
+          "sample": 14,
+          "subject_number": 9889,
+          "generation": 16384,
+          "latency_us": 812347
+        },
+        {
+          "class": 1,
+          "sample": 14,
+          "subject_number": 9920,
+          "generation": 9921,
+          "latency_us": 1241254
+        },
+        {
+          "class": 2,
+          "sample": 14,
+          "subject_number": 26335,
+          "generation": 16384,
+          "latency_us": 450407
+        },
+        {
+          "class": 0,
+          "sample": 15,
+          "subject_number": 3512,
+          "generation": 16384,
+          "latency_us": 1362348
+        },
+        {
+          "class": 1,
+          "sample": 15,
+          "subject_number": 3543,
+          "generation": 3544,
+          "latency_us": 1152734
+        },
+        {
+          "class": 2,
+          "sample": 15,
+          "subject_number": 19958,
+          "generation": 16384,
+          "latency_us": 511936
+        },
+        {
+          "class": 0,
+          "sample": 16,
+          "subject_number": 13519,
+          "generation": 16384,
+          "latency_us": 1136239
+        },
+        {
+          "class": 1,
+          "sample": 16,
+          "subject_number": 13550,
+          "generation": 13551,
+          "latency_us": 884814
+        },
+        {
+          "class": 2,
+          "sample": 16,
+          "subject_number": 29965,
+          "generation": 16384,
+          "latency_us": 411531
+        },
+        {
+          "class": 0,
+          "sample": 17,
+          "subject_number": 7142,
+          "generation": 16384,
+          "latency_us": 985364
+        },
+        {
+          "class": 1,
+          "sample": 17,
+          "subject_number": 7173,
+          "generation": 7174,
+          "latency_us": 980263
+        },
+        {
+          "class": 2,
+          "sample": 17,
+          "subject_number": 23588,
+          "generation": 16384,
+          "latency_us": 254499
+        },
+        {
+          "class": 0,
+          "sample": 18,
+          "subject_number": 765,
+          "generation": 16384,
+          "latency_us": 720067
+        },
+        {
+          "class": 1,
+          "sample": 18,
+          "subject_number": 796,
+          "generation": 797,
+          "latency_us": 1069793
+        },
+        {
+          "class": 2,
+          "sample": 18,
+          "subject_number": 17211,
+          "generation": 16384,
+          "latency_us": 414287
+        },
+        {
+          "class": 0,
+          "sample": 19,
+          "subject_number": 10772,
+          "generation": 16384,
+          "latency_us": 555249
+        },
+        {
+          "class": 1,
+          "sample": 19,
+          "subject_number": 10803,
+          "generation": 10804,
+          "latency_us": 918276
+        },
+        {
+          "class": 2,
+          "sample": 19,
+          "subject_number": 27218,
+          "generation": 16384,
+          "latency_us": 538981
+        },
+        {
+          "class": 0,
+          "sample": 20,
+          "subject_number": 4395,
+          "generation": 16384,
+          "latency_us": 1060617
+        },
+        {
+          "class": 1,
+          "sample": 20,
+          "subject_number": 4426,
+          "generation": 4427,
+          "latency_us": 957770
+        },
+        {
+          "class": 2,
+          "sample": 20,
+          "subject_number": 20841,
+          "generation": 16384,
+          "latency_us": 483733
+        },
+        {
+          "class": 0,
+          "sample": 21,
+          "subject_number": 14402,
+          "generation": 16384,
+          "latency_us": 785437
+        },
+        {
+          "class": 1,
+          "sample": 21,
+          "subject_number": 14433,
+          "generation": 14434,
+          "latency_us": 1315876
+        },
+        {
+          "class": 2,
+          "sample": 21,
+          "subject_number": 30848,
+          "generation": 16384,
+          "latency_us": 637851
+        },
+        {
+          "class": 0,
+          "sample": 22,
+          "subject_number": 8025,
+          "generation": 16384,
+          "latency_us": 881948
+        },
+        {
+          "class": 1,
+          "sample": 22,
+          "subject_number": 8056,
+          "generation": 8057,
+          "latency_us": 934375
+        },
+        {
+          "class": 2,
+          "sample": 22,
+          "subject_number": 24471,
+          "generation": 16384,
+          "latency_us": 637970
+        },
+        {
+          "class": 0,
+          "sample": 23,
+          "subject_number": 1648,
+          "generation": 16384,
+          "latency_us": 746818
+        },
+        {
+          "class": 1,
+          "sample": 23,
+          "subject_number": 1679,
+          "generation": 1680,
+          "latency_us": 798024
+        },
+        {
+          "class": 2,
+          "sample": 23,
+          "subject_number": 18094,
+          "generation": 16384,
+          "latency_us": 507662
+        }
+      ],
+      "summaries": [
+        {
+          "class": 0,
+          "p50_us": 827349,
+          "p95_us": 1136239,
+          "p99_us": 1362348,
+          "total_us": 20945360
+        },
+        {
+          "class": 1,
+          "p50_us": 957770,
+          "p95_us": 1254360,
+          "p99_us": 1315876,
+          "total_us": 23387832
+        },
+        {
+          "class": 2,
+          "p50_us": 511936,
+          "p95_us": 839614,
+          "p99_us": 920719,
+          "total_us": 12892931
+        }
+      ],
+      "startup_us": 193464
+    },
+    {
+      "name": "warm-b",
+      "mode": 3,
+      "n_per_class": 24,
+      "rows": [
+        {
+          "class": 0,
+          "sample": 0,
+          "subject_number": 863,
+          "generation": 16384,
+          "latency_us": 748464
+        },
+        {
+          "class": 1,
+          "sample": 0,
+          "subject_number": 894,
+          "generation": 895,
+          "latency_us": 992308
+        },
+        {
+          "class": 2,
+          "sample": 0,
+          "subject_number": 17309,
+          "generation": 16384,
+          "latency_us": 594399
+        },
+        {
+          "class": 0,
+          "sample": 1,
+          "subject_number": 10870,
+          "generation": 16384,
+          "latency_us": 627928
+        },
+        {
+          "class": 1,
+          "sample": 1,
+          "subject_number": 10901,
+          "generation": 10902,
+          "latency_us": 1297835
+        },
+        {
+          "class": 2,
+          "sample": 1,
+          "subject_number": 27316,
+          "generation": 16384,
+          "latency_us": 452533
+        },
+        {
+          "class": 0,
+          "sample": 2,
+          "subject_number": 4493,
+          "generation": 16384,
+          "latency_us": 886229
+        },
+        {
+          "class": 1,
+          "sample": 2,
+          "subject_number": 4524,
+          "generation": 4525,
+          "latency_us": 1092442
+        },
+        {
+          "class": 2,
+          "sample": 2,
+          "subject_number": 20939,
+          "generation": 16384,
+          "latency_us": 466684
+        },
+        {
+          "class": 0,
+          "sample": 3,
+          "subject_number": 14500,
+          "generation": 16384,
+          "latency_us": 643230
+        },
+        {
+          "class": 1,
+          "sample": 3,
+          "subject_number": 14531,
+          "generation": 14532,
+          "latency_us": 1144106
+        },
+        {
+          "class": 2,
+          "sample": 3,
+          "subject_number": 30946,
+          "generation": 16384,
+          "latency_us": 588450
+        },
+        {
+          "class": 0,
+          "sample": 4,
+          "subject_number": 8123,
+          "generation": 16384,
+          "latency_us": 927493
+        },
+        {
+          "class": 1,
+          "sample": 4,
+          "subject_number": 8154,
+          "generation": 8155,
+          "latency_us": 1098460
+        },
+        {
+          "class": 2,
+          "sample": 4,
+          "subject_number": 24569,
+          "generation": 16384,
+          "latency_us": 297076
+        },
+        {
+          "class": 0,
+          "sample": 5,
+          "subject_number": 1746,
+          "generation": 16384,
+          "latency_us": 622656
+        },
+        {
+          "class": 1,
+          "sample": 5,
+          "subject_number": 1777,
+          "generation": 1778,
+          "latency_us": 808564
+        },
+        {
+          "class": 2,
+          "sample": 5,
+          "subject_number": 18192,
+          "generation": 16384,
+          "latency_us": 444890
+        },
+        {
+          "class": 0,
+          "sample": 6,
+          "subject_number": 11753,
+          "generation": 16384,
+          "latency_us": 1004611
+        },
+        {
+          "class": 1,
+          "sample": 6,
+          "subject_number": 11784,
+          "generation": 11785,
+          "latency_us": 1046394
+        },
+        {
+          "class": 2,
+          "sample": 6,
+          "subject_number": 28199,
+          "generation": 16384,
+          "latency_us": 404764
+        },
+        {
+          "class": 0,
+          "sample": 7,
+          "subject_number": 5376,
+          "generation": 16384,
+          "latency_us": 691202
+        },
+        {
+          "class": 1,
+          "sample": 7,
+          "subject_number": 5407,
+          "generation": 5408,
+          "latency_us": 989936
+        },
+        {
+          "class": 2,
+          "sample": 7,
+          "subject_number": 21822,
+          "generation": 16384,
+          "latency_us": 861330
+        },
+        {
+          "class": 0,
+          "sample": 8,
+          "subject_number": 15383,
+          "generation": 16384,
+          "latency_us": 1027153
+        },
+        {
+          "class": 1,
+          "sample": 8,
+          "subject_number": 15414,
+          "generation": 15415,
+          "latency_us": 469367
+        },
+        {
+          "class": 2,
+          "sample": 8,
+          "subject_number": 31829,
+          "generation": 16384,
+          "latency_us": 721328
+        },
+        {
+          "class": 0,
+          "sample": 9,
+          "subject_number": 9006,
+          "generation": 16384,
+          "latency_us": 726892
+        },
+        {
+          "class": 1,
+          "sample": 9,
+          "subject_number": 9037,
+          "generation": 9038,
+          "latency_us": 844097
+        },
+        {
+          "class": 2,
+          "sample": 9,
+          "subject_number": 25452,
+          "generation": 16384,
+          "latency_us": 259384
+        },
+        {
+          "class": 0,
+          "sample": 10,
+          "subject_number": 2629,
+          "generation": 16384,
+          "latency_us": 1008383
+        },
+        {
+          "class": 1,
+          "sample": 10,
+          "subject_number": 2660,
+          "generation": 2661,
+          "latency_us": 931228
+        },
+        {
+          "class": 2,
+          "sample": 10,
+          "subject_number": 19075,
+          "generation": 16384,
+          "latency_us": 936919
+        },
+        {
+          "class": 0,
+          "sample": 11,
+          "subject_number": 12636,
+          "generation": 16384,
+          "latency_us": 837087
+        },
+        {
+          "class": 1,
+          "sample": 11,
+          "subject_number": 12667,
+          "generation": 12668,
+          "latency_us": 748140
+        },
+        {
+          "class": 2,
+          "sample": 11,
+          "subject_number": 29082,
+          "generation": 16384,
+          "latency_us": 731005
+        },
+        {
+          "class": 0,
+          "sample": 12,
+          "subject_number": 6259,
+          "generation": 16384,
+          "latency_us": 811542
+        },
+        {
+          "class": 1,
+          "sample": 12,
+          "subject_number": 6290,
+          "generation": 6291,
+          "latency_us": 817139
+        },
+        {
+          "class": 2,
+          "sample": 12,
+          "subject_number": 22705,
+          "generation": 16384,
+          "latency_us": 538474
+        },
+        {
+          "class": 0,
+          "sample": 13,
+          "subject_number": 16266,
+          "generation": 16384,
+          "latency_us": 859614
+        },
+        {
+          "class": 1,
+          "sample": 13,
+          "subject_number": 16297,
+          "generation": 16298,
+          "latency_us": 963736
+        },
+        {
+          "class": 2,
+          "sample": 13,
+          "subject_number": 32712,
+          "generation": 16384,
+          "latency_us": 623182
+        },
+        {
+          "class": 0,
+          "sample": 14,
+          "subject_number": 9889,
+          "generation": 16384,
+          "latency_us": 803699
+        },
+        {
+          "class": 1,
+          "sample": 14,
+          "subject_number": 9920,
+          "generation": 9921,
+          "latency_us": 1223894
+        },
+        {
+          "class": 2,
+          "sample": 14,
+          "subject_number": 26335,
+          "generation": 16384,
+          "latency_us": 480977
+        },
+        {
+          "class": 0,
+          "sample": 15,
+          "subject_number": 3512,
+          "generation": 16384,
+          "latency_us": 1083970
+        },
+        {
+          "class": 1,
+          "sample": 15,
+          "subject_number": 3543,
+          "generation": 3544,
+          "latency_us": 1220358
+        },
+        {
+          "class": 2,
+          "sample": 15,
+          "subject_number": 19958,
+          "generation": 16384,
+          "latency_us": 531521
+        },
+        {
+          "class": 0,
+          "sample": 16,
+          "subject_number": 13519,
+          "generation": 16384,
+          "latency_us": 1073002
+        },
+        {
+          "class": 1,
+          "sample": 16,
+          "subject_number": 13550,
+          "generation": 13551,
+          "latency_us": 834904
+        },
+        {
+          "class": 2,
+          "sample": 16,
+          "subject_number": 29965,
+          "generation": 16384,
+          "latency_us": 389707
+        },
+        {
+          "class": 0,
+          "sample": 17,
+          "subject_number": 7142,
+          "generation": 16384,
+          "latency_us": 942800
+        },
+        {
+          "class": 1,
+          "sample": 17,
+          "subject_number": 7173,
+          "generation": 7174,
+          "latency_us": 1010855
+        },
+        {
+          "class": 2,
+          "sample": 17,
+          "subject_number": 23588,
+          "generation": 16384,
+          "latency_us": 260469
+        },
+        {
+          "class": 0,
+          "sample": 18,
+          "subject_number": 765,
+          "generation": 16384,
+          "latency_us": 726836
+        },
+        {
+          "class": 1,
+          "sample": 18,
+          "subject_number": 796,
+          "generation": 797,
+          "latency_us": 1033274
+        },
+        {
+          "class": 2,
+          "sample": 18,
+          "subject_number": 17211,
+          "generation": 16384,
+          "latency_us": 374615
+        },
+        {
+          "class": 0,
+          "sample": 19,
+          "subject_number": 10772,
+          "generation": 16384,
+          "latency_us": 508000
+        },
+        {
+          "class": 1,
+          "sample": 19,
+          "subject_number": 10803,
+          "generation": 10804,
+          "latency_us": 823179
+        },
+        {
+          "class": 2,
+          "sample": 19,
+          "subject_number": 27218,
+          "generation": 16384,
+          "latency_us": 524660
+        },
+        {
+          "class": 0,
+          "sample": 20,
+          "subject_number": 4395,
+          "generation": 16384,
+          "latency_us": 1015846
+        },
+        {
+          "class": 1,
+          "sample": 20,
+          "subject_number": 4426,
+          "generation": 4427,
+          "latency_us": 960121
+        },
+        {
+          "class": 2,
+          "sample": 20,
+          "subject_number": 20841,
+          "generation": 16384,
+          "latency_us": 463536
+        },
+        {
+          "class": 0,
+          "sample": 21,
+          "subject_number": 14402,
+          "generation": 16384,
+          "latency_us": 716062
+        },
+        {
+          "class": 1,
+          "sample": 21,
+          "subject_number": 14433,
+          "generation": 14434,
+          "latency_us": 1187856
+        },
+        {
+          "class": 2,
+          "sample": 21,
+          "subject_number": 30848,
+          "generation": 16384,
+          "latency_us": 618173
+        },
+        {
+          "class": 0,
+          "sample": 22,
+          "subject_number": 8025,
+          "generation": 16384,
+          "latency_us": 831327
+        },
+        {
+          "class": 1,
+          "sample": 22,
+          "subject_number": 8056,
+          "generation": 8057,
+          "latency_us": 957200
+        },
+        {
+          "class": 2,
+          "sample": 22,
+          "subject_number": 24471,
+          "generation": 16384,
+          "latency_us": 642094
+        },
+        {
+          "class": 0,
+          "sample": 23,
+          "subject_number": 1648,
+          "generation": 16384,
+          "latency_us": 733469
+        },
+        {
+          "class": 1,
+          "sample": 23,
+          "subject_number": 1679,
+          "generation": 1680,
+          "latency_us": 705338
+        },
+        {
+          "class": 2,
+          "sample": 23,
+          "subject_number": 18094,
+          "generation": 16384,
+          "latency_us": 507529
+        }
+      ],
+      "summaries": [
+        {
+          "class": 0,
+          "p50_us": 811542,
+          "p95_us": 1073002,
+          "p99_us": 1083970,
+          "total_us": 19857495
+        },
+        {
+          "class": 1,
+          "p50_us": 963736,
+          "p95_us": 1223894,
+          "p99_us": 1297835,
+          "total_us": 23200731
+        },
+        {
+          "class": 2,
+          "p50_us": 507529,
+          "p95_us": 861330,
+          "p99_us": 936919,
+          "total_us": 12713699
+        }
+      ],
+      "startup_us": 217099
+    },
+    {
+      "name": "final-b",
+      "mode": 1,
+      "n_per_class": 24,
+      "rows": [
+        {
+          "class": 0,
+          "sample": 0,
+          "subject_number": 863,
+          "generation": 16384,
+          "latency_us": 769288
+        },
+        {
+          "class": 1,
+          "sample": 0,
+          "subject_number": 894,
+          "generation": 895,
+          "latency_us": 1013216
+        },
+        {
+          "class": 2,
+          "sample": 0,
+          "subject_number": 17309,
+          "generation": 16384,
+          "latency_us": 674796
+        },
+        {
+          "class": 0,
+          "sample": 1,
+          "subject_number": 10870,
+          "generation": 16384,
+          "latency_us": 696233
+        },
+        {
+          "class": 1,
+          "sample": 1,
+          "subject_number": 10901,
+          "generation": 10902,
+          "latency_us": 1279517
+        },
+        {
+          "class": 2,
+          "sample": 1,
+          "subject_number": 27316,
+          "generation": 16384,
+          "latency_us": 500978
+        },
+        {
+          "class": 0,
+          "sample": 2,
+          "subject_number": 4493,
+          "generation": 16384,
+          "latency_us": 908450
+        },
+        {
+          "class": 1,
+          "sample": 2,
+          "subject_number": 4524,
+          "generation": 4525,
+          "latency_us": 1073262
+        },
+        {
+          "class": 2,
+          "sample": 2,
+          "subject_number": 20939,
+          "generation": 16384,
+          "latency_us": 510012
+        },
+        {
+          "class": 0,
+          "sample": 3,
+          "subject_number": 14500,
+          "generation": 16384,
+          "latency_us": 689168
+        },
+        {
+          "class": 1,
+          "sample": 3,
+          "subject_number": 14531,
+          "generation": 14532,
+          "latency_us": 1194906
+        },
+        {
+          "class": 2,
+          "sample": 3,
+          "subject_number": 30946,
+          "generation": 16384,
+          "latency_us": 615986
+        },
+        {
+          "class": 0,
+          "sample": 4,
+          "subject_number": 8123,
+          "generation": 16384,
+          "latency_us": 970592
+        },
+        {
+          "class": 1,
+          "sample": 4,
+          "subject_number": 8154,
+          "generation": 8155,
+          "latency_us": 1141291
+        },
+        {
+          "class": 2,
+          "sample": 4,
+          "subject_number": 24569,
+          "generation": 16384,
+          "latency_us": 337437
+        },
+        {
+          "class": 0,
+          "sample": 5,
+          "subject_number": 1746,
+          "generation": 16384,
+          "latency_us": 683437
+        },
+        {
+          "class": 1,
+          "sample": 5,
+          "subject_number": 1777,
+          "generation": 1778,
+          "latency_us": 793584
+        },
+        {
+          "class": 2,
+          "sample": 5,
+          "subject_number": 18192,
+          "generation": 16384,
+          "latency_us": 496230
+        },
+        {
+          "class": 0,
+          "sample": 6,
+          "subject_number": 11753,
+          "generation": 16384,
+          "latency_us": 1009444
+        },
+        {
+          "class": 1,
+          "sample": 6,
+          "subject_number": 11784,
+          "generation": 11785,
+          "latency_us": 1107303
+        },
+        {
+          "class": 2,
+          "sample": 6,
+          "subject_number": 28199,
+          "generation": 16384,
+          "latency_us": 430579
+        },
+        {
+          "class": 0,
+          "sample": 7,
+          "subject_number": 5376,
+          "generation": 16384,
+          "latency_us": 755117
+        },
+        {
+          "class": 1,
+          "sample": 7,
+          "subject_number": 5407,
+          "generation": 5408,
+          "latency_us": 1050472
+        },
+        {
+          "class": 2,
+          "sample": 7,
+          "subject_number": 21822,
+          "generation": 16384,
+          "latency_us": 1022347
+        },
+        {
+          "class": 0,
+          "sample": 8,
+          "subject_number": 15383,
+          "generation": 16384,
+          "latency_us": 1087332
+        },
+        {
+          "class": 1,
+          "sample": 8,
+          "subject_number": 15414,
+          "generation": 15415,
+          "latency_us": 494042
+        },
+        {
+          "class": 2,
+          "sample": 8,
+          "subject_number": 31829,
+          "generation": 16384,
+          "latency_us": 748895
+        },
+        {
+          "class": 0,
+          "sample": 9,
+          "subject_number": 9006,
+          "generation": 16384,
+          "latency_us": 734803
+        },
+        {
+          "class": 1,
+          "sample": 9,
+          "subject_number": 9037,
+          "generation": 9038,
+          "latency_us": 775704
+        },
+        {
+          "class": 2,
+          "sample": 9,
+          "subject_number": 25452,
+          "generation": 16384,
+          "latency_us": 323532
+        },
+        {
+          "class": 0,
+          "sample": 10,
+          "subject_number": 2629,
+          "generation": 16384,
+          "latency_us": 974234
+        },
+        {
+          "class": 1,
+          "sample": 10,
+          "subject_number": 2660,
+          "generation": 2661,
+          "latency_us": 950621
+        },
+        {
+          "class": 2,
+          "sample": 10,
+          "subject_number": 19075,
+          "generation": 16384,
+          "latency_us": 1033305
+        },
+        {
+          "class": 0,
+          "sample": 11,
+          "subject_number": 12636,
+          "generation": 16384,
+          "latency_us": 862790
+        },
+        {
+          "class": 1,
+          "sample": 11,
+          "subject_number": 12667,
+          "generation": 12668,
+          "latency_us": 795523
+        },
+        {
+          "class": 2,
+          "sample": 11,
+          "subject_number": 29082,
+          "generation": 16384,
+          "latency_us": 710626
+        },
+        {
+          "class": 0,
+          "sample": 12,
+          "subject_number": 6259,
+          "generation": 16384,
+          "latency_us": 880642
+        },
+        {
+          "class": 1,
+          "sample": 12,
+          "subject_number": 6290,
+          "generation": 6291,
+          "latency_us": 905446
+        },
+        {
+          "class": 2,
+          "sample": 12,
+          "subject_number": 22705,
+          "generation": 16384,
+          "latency_us": 606139
+        },
+        {
+          "class": 0,
+          "sample": 13,
+          "subject_number": 16266,
+          "generation": 16384,
+          "latency_us": 921541
+        },
+        {
+          "class": 1,
+          "sample": 13,
+          "subject_number": 16297,
+          "generation": 16298,
+          "latency_us": 837954
+        },
+        {
+          "class": 2,
+          "sample": 13,
+          "subject_number": 32712,
+          "generation": 16384,
+          "latency_us": 687792
+        },
+        {
+          "class": 0,
+          "sample": 14,
+          "subject_number": 9889,
+          "generation": 16384,
+          "latency_us": 869473
+        },
+        {
+          "class": 1,
+          "sample": 14,
+          "subject_number": 9920,
+          "generation": 9921,
+          "latency_us": 1201020
+        },
+        {
+          "class": 2,
+          "sample": 14,
+          "subject_number": 26335,
+          "generation": 16384,
+          "latency_us": 526757
+        },
+        {
+          "class": 0,
+          "sample": 15,
+          "subject_number": 3512,
+          "generation": 16384,
+          "latency_us": 1061906
+        },
+        {
+          "class": 1,
+          "sample": 15,
+          "subject_number": 3543,
+          "generation": 3544,
+          "latency_us": 1281216
+        },
+        {
+          "class": 2,
+          "sample": 15,
+          "subject_number": 19958,
+          "generation": 16384,
+          "latency_us": 614746
+        },
+        {
+          "class": 0,
+          "sample": 16,
+          "subject_number": 13519,
+          "generation": 16384,
+          "latency_us": 1098701
+        },
+        {
+          "class": 1,
+          "sample": 16,
+          "subject_number": 13550,
+          "generation": 13551,
+          "latency_us": 899658
+        },
+        {
+          "class": 2,
+          "sample": 16,
+          "subject_number": 29965,
+          "generation": 16384,
+          "latency_us": 466391
+        },
+        {
+          "class": 0,
+          "sample": 17,
+          "subject_number": 7142,
+          "generation": 16384,
+          "latency_us": 1004348
+        },
+        {
+          "class": 1,
+          "sample": 17,
+          "subject_number": 7173,
+          "generation": 7174,
+          "latency_us": 1036243
+        },
+        {
+          "class": 2,
+          "sample": 17,
+          "subject_number": 23588,
+          "generation": 16384,
+          "latency_us": 321932
+        },
+        {
+          "class": 0,
+          "sample": 18,
+          "subject_number": 765,
+          "generation": 16384,
+          "latency_us": 751277
+        },
+        {
+          "class": 1,
+          "sample": 18,
+          "subject_number": 796,
+          "generation": 797,
+          "latency_us": 1042296
+        },
+        {
+          "class": 2,
+          "sample": 18,
+          "subject_number": 17211,
+          "generation": 16384,
+          "latency_us": 439857
+        },
+        {
+          "class": 0,
+          "sample": 19,
+          "subject_number": 10772,
+          "generation": 16384,
+          "latency_us": 564002
+        },
+        {
+          "class": 1,
+          "sample": 19,
+          "subject_number": 10803,
+          "generation": 10804,
+          "latency_us": 917881
+        },
+        {
+          "class": 2,
+          "sample": 19,
+          "subject_number": 27218,
+          "generation": 16384,
+          "latency_us": 568280
+        },
+        {
+          "class": 0,
+          "sample": 20,
+          "subject_number": 4395,
+          "generation": 16384,
+          "latency_us": 1103239
+        },
+        {
+          "class": 1,
+          "sample": 20,
+          "subject_number": 4426,
+          "generation": 4427,
+          "latency_us": 952557
+        },
+        {
+          "class": 2,
+          "sample": 20,
+          "subject_number": 20841,
+          "generation": 16384,
+          "latency_us": 505414
+        },
+        {
+          "class": 0,
+          "sample": 21,
+          "subject_number": 14402,
+          "generation": 16384,
+          "latency_us": 764162
+        },
+        {
+          "class": 1,
+          "sample": 21,
+          "subject_number": 14433,
+          "generation": 14434,
+          "latency_us": 1288580
+        },
+        {
+          "class": 2,
+          "sample": 21,
+          "subject_number": 30848,
+          "generation": 16384,
+          "latency_us": 662747
+        },
+        {
+          "class": 0,
+          "sample": 22,
+          "subject_number": 8025,
+          "generation": 16384,
+          "latency_us": 859595
+        },
+        {
+          "class": 1,
+          "sample": 22,
+          "subject_number": 8056,
+          "generation": 8057,
+          "latency_us": 1010372
+        },
+        {
+          "class": 2,
+          "sample": 22,
+          "subject_number": 24471,
+          "generation": 16384,
+          "latency_us": 687713
+        },
+        {
+          "class": 0,
+          "sample": 23,
+          "subject_number": 1648,
+          "generation": 16384,
+          "latency_us": 739863
+        },
+        {
+          "class": 1,
+          "sample": 23,
+          "subject_number": 1679,
+          "generation": 1680,
+          "latency_us": 761465
+        },
+        {
+          "class": 2,
+          "sample": 23,
+          "subject_number": 18094,
+          "generation": 16384,
+          "latency_us": 594892
+        }
+      ],
+      "summaries": [
+        {
+          "class": 0,
+          "p50_us": 862790,
+          "p95_us": 1098701,
+          "p99_us": 1103239,
+          "total_us": 20759637
+        },
+        {
+          "class": 1,
+          "p50_us": 1010372,
+          "p95_us": 1281216,
+          "p99_us": 1288580,
+          "total_us": 23804129
+        },
+        {
+          "class": 2,
+          "p50_us": 568280,
+          "p95_us": 1022347,
+          "p99_us": 1033305,
+          "total_us": 14087383
+        }
+      ]
+    },
+    {
+      "name": "old-b",
+      "mode": 1,
+      "n_per_class": 24,
+      "rows": [
+        {
+          "class": 0,
+          "sample": 0,
+          "subject_number": 863,
+          "generation": 16384,
+          "latency_us": 752709
+        },
+        {
+          "class": 1,
+          "sample": 0,
+          "subject_number": 894,
+          "generation": 895,
+          "latency_us": 1027814
+        },
+        {
+          "class": 2,
+          "sample": 0,
+          "subject_number": 17309,
+          "generation": 16384,
+          "latency_us": 615743
+        },
+        {
+          "class": 0,
+          "sample": 1,
+          "subject_number": 10870,
+          "generation": 16384,
+          "latency_us": 668064
+        },
+        {
+          "class": 1,
+          "sample": 1,
+          "subject_number": 10901,
+          "generation": 10902,
+          "latency_us": 1279784
+        },
+        {
+          "class": 2,
+          "sample": 1,
+          "subject_number": 27316,
+          "generation": 16384,
+          "latency_us": 505135
+        },
+        {
+          "class": 0,
+          "sample": 2,
+          "subject_number": 4493,
+          "generation": 16384,
+          "latency_us": 905225
+        },
+        {
+          "class": 1,
+          "sample": 2,
+          "subject_number": 4524,
+          "generation": 4525,
+          "latency_us": 1096023
+        },
+        {
+          "class": 2,
+          "sample": 2,
+          "subject_number": 20939,
+          "generation": 16384,
+          "latency_us": 581977
+        },
+        {
+          "class": 0,
+          "sample": 3,
+          "subject_number": 14500,
+          "generation": 16384,
+          "latency_us": 829619
+        },
+        {
+          "class": 1,
+          "sample": 3,
+          "subject_number": 14531,
+          "generation": 14532,
+          "latency_us": 1222484
+        },
+        {
+          "class": 2,
+          "sample": 3,
+          "subject_number": 30946,
+          "generation": 16384,
+          "latency_us": 635684
+        },
+        {
+          "class": 0,
+          "sample": 4,
+          "subject_number": 8123,
+          "generation": 16384,
+          "latency_us": 974848
+        },
+        {
+          "class": 1,
+          "sample": 4,
+          "subject_number": 8154,
+          "generation": 8155,
+          "latency_us": 1090939
+        },
+        {
+          "class": 2,
+          "sample": 4,
+          "subject_number": 24569,
+          "generation": 16384,
+          "latency_us": 335023
+        },
+        {
+          "class": 0,
+          "sample": 5,
+          "subject_number": 1746,
+          "generation": 16384,
+          "latency_us": 657718
+        },
+        {
+          "class": 1,
+          "sample": 5,
+          "subject_number": 1777,
+          "generation": 1778,
+          "latency_us": 765409
+        },
+        {
+          "class": 2,
+          "sample": 5,
+          "subject_number": 18192,
+          "generation": 16384,
+          "latency_us": 488715
+        },
+        {
+          "class": 0,
+          "sample": 6,
+          "subject_number": 11753,
+          "generation": 16384,
+          "latency_us": 936023
+        },
+        {
+          "class": 1,
+          "sample": 6,
+          "subject_number": 11784,
+          "generation": 11785,
+          "latency_us": 1026969
+        },
+        {
+          "class": 2,
+          "sample": 6,
+          "subject_number": 28199,
+          "generation": 16384,
+          "latency_us": 518159
+        },
+        {
+          "class": 0,
+          "sample": 7,
+          "subject_number": 5376,
+          "generation": 16384,
+          "latency_us": 752615
+        },
+        {
+          "class": 1,
+          "sample": 7,
+          "subject_number": 5407,
+          "generation": 5408,
+          "latency_us": 1043611
+        },
+        {
+          "class": 2,
+          "sample": 7,
+          "subject_number": 21822,
+          "generation": 16384,
+          "latency_us": 901507
+        },
+        {
+          "class": 0,
+          "sample": 8,
+          "subject_number": 15383,
+          "generation": 16384,
+          "latency_us": 1077175
+        },
+        {
+          "class": 1,
+          "sample": 8,
+          "subject_number": 15414,
+          "generation": 15415,
+          "latency_us": 528309
+        },
+        {
+          "class": 2,
+          "sample": 8,
+          "subject_number": 31829,
+          "generation": 16384,
+          "latency_us": 747043
+        },
+        {
+          "class": 0,
+          "sample": 9,
+          "subject_number": 9006,
+          "generation": 16384,
+          "latency_us": 703864
+        },
+        {
+          "class": 1,
+          "sample": 9,
+          "subject_number": 9037,
+          "generation": 9038,
+          "latency_us": 882353
+        },
+        {
+          "class": 2,
+          "sample": 9,
+          "subject_number": 25452,
+          "generation": 16384,
+          "latency_us": 330781
+        },
+        {
+          "class": 0,
+          "sample": 10,
+          "subject_number": 2629,
+          "generation": 16384,
+          "latency_us": 1025450
+        },
+        {
+          "class": 1,
+          "sample": 10,
+          "subject_number": 2660,
+          "generation": 2661,
+          "latency_us": 973497
+        },
+        {
+          "class": 2,
+          "sample": 10,
+          "subject_number": 19075,
+          "generation": 16384,
+          "latency_us": 962344
+        },
+        {
+          "class": 0,
+          "sample": 11,
+          "subject_number": 12636,
+          "generation": 16384,
+          "latency_us": 986972
+        },
+        {
+          "class": 1,
+          "sample": 11,
+          "subject_number": 12667,
+          "generation": 12668,
+          "latency_us": 880193
+        },
+        {
+          "class": 2,
+          "sample": 11,
+          "subject_number": 29082,
+          "generation": 16384,
+          "latency_us": 760394
+        },
+        {
+          "class": 0,
+          "sample": 12,
+          "subject_number": 6259,
+          "generation": 16384,
+          "latency_us": 887713
+        },
+        {
+          "class": 1,
+          "sample": 12,
+          "subject_number": 6290,
+          "generation": 6291,
+          "latency_us": 921490
+        },
+        {
+          "class": 2,
+          "sample": 12,
+          "subject_number": 22705,
+          "generation": 16384,
+          "latency_us": 670469
+        },
+        {
+          "class": 0,
+          "sample": 13,
+          "subject_number": 16266,
+          "generation": 16384,
+          "latency_us": 989301
+        },
+        {
+          "class": 1,
+          "sample": 13,
+          "subject_number": 16297,
+          "generation": 16298,
+          "latency_us": 849631
+        },
+        {
+          "class": 2,
+          "sample": 13,
+          "subject_number": 32712,
+          "generation": 16384,
+          "latency_us": 770543
+        },
+        {
+          "class": 0,
+          "sample": 14,
+          "subject_number": 9889,
+          "generation": 16384,
+          "latency_us": 807582
+        },
+        {
+          "class": 1,
+          "sample": 14,
+          "subject_number": 9920,
+          "generation": 9921,
+          "latency_us": 1179133
+        },
+        {
+          "class": 2,
+          "sample": 14,
+          "subject_number": 26335,
+          "generation": 16384,
+          "latency_us": 572372
+        },
+        {
+          "class": 0,
+          "sample": 15,
+          "subject_number": 3512,
+          "generation": 16384,
+          "latency_us": 1096751
+        },
+        {
+          "class": 1,
+          "sample": 15,
+          "subject_number": 3543,
+          "generation": 3544,
+          "latency_us": 1198738
+        },
+        {
+          "class": 2,
+          "sample": 15,
+          "subject_number": 19958,
+          "generation": 16384,
+          "latency_us": 597952
+        },
+        {
+          "class": 0,
+          "sample": 16,
+          "subject_number": 13519,
+          "generation": 16384,
+          "latency_us": 1086951
+        },
+        {
+          "class": 1,
+          "sample": 16,
+          "subject_number": 13550,
+          "generation": 13551,
+          "latency_us": 920938
+        },
+        {
+          "class": 2,
+          "sample": 16,
+          "subject_number": 29965,
+          "generation": 16384,
+          "latency_us": 457587
+        },
+        {
+          "class": 0,
+          "sample": 17,
+          "subject_number": 7142,
+          "generation": 16384,
+          "latency_us": 926081
+        },
+        {
+          "class": 1,
+          "sample": 17,
+          "subject_number": 7173,
+          "generation": 7174,
+          "latency_us": 1050990
+        },
+        {
+          "class": 2,
+          "sample": 17,
+          "subject_number": 23588,
+          "generation": 16384,
+          "latency_us": 349050
+        },
+        {
+          "class": 0,
+          "sample": 18,
+          "subject_number": 765,
+          "generation": 16384,
+          "latency_us": 877783
+        },
+        {
+          "class": 1,
+          "sample": 18,
+          "subject_number": 796,
+          "generation": 797,
+          "latency_us": 1047261
+        },
+        {
+          "class": 2,
+          "sample": 18,
+          "subject_number": 17211,
+          "generation": 16384,
+          "latency_us": 447147
+        },
+        {
+          "class": 0,
+          "sample": 19,
+          "subject_number": 10772,
+          "generation": 16384,
+          "latency_us": 641420
+        },
+        {
+          "class": 1,
+          "sample": 19,
+          "subject_number": 10803,
+          "generation": 10804,
+          "latency_us": 899161
+        },
+        {
+          "class": 2,
+          "sample": 19,
+          "subject_number": 27218,
+          "generation": 16384,
+          "latency_us": 573057
+        },
+        {
+          "class": 0,
+          "sample": 20,
+          "subject_number": 4395,
+          "generation": 16384,
+          "latency_us": 1031866
+        },
+        {
+          "class": 1,
+          "sample": 20,
+          "subject_number": 4426,
+          "generation": 4427,
+          "latency_us": 961060
+        },
+        {
+          "class": 2,
+          "sample": 20,
+          "subject_number": 20841,
+          "generation": 16384,
+          "latency_us": 562089
+        },
+        {
+          "class": 0,
+          "sample": 21,
+          "subject_number": 14402,
+          "generation": 16384,
+          "latency_us": 777812
+        },
+        {
+          "class": 1,
+          "sample": 21,
+          "subject_number": 14433,
+          "generation": 14434,
+          "latency_us": 1142636
+        },
+        {
+          "class": 2,
+          "sample": 21,
+          "subject_number": 30848,
+          "generation": 16384,
+          "latency_us": 643495
+        },
+        {
+          "class": 0,
+          "sample": 22,
+          "subject_number": 8025,
+          "generation": 16384,
+          "latency_us": 838998
+        },
+        {
+          "class": 1,
+          "sample": 22,
+          "subject_number": 8056,
+          "generation": 8057,
+          "latency_us": 984847
+        },
+        {
+          "class": 2,
+          "sample": 22,
+          "subject_number": 24471,
+          "generation": 16384,
+          "latency_us": 673745
+        },
+        {
+          "class": 0,
+          "sample": 23,
+          "subject_number": 1648,
+          "generation": 16384,
+          "latency_us": 749888
+        },
+        {
+          "class": 1,
+          "sample": 23,
+          "subject_number": 1679,
+          "generation": 1680,
+          "latency_us": 804382
+        },
+        {
+          "class": 2,
+          "sample": 23,
+          "subject_number": 18094,
+          "generation": 16384,
+          "latency_us": 582513
+        }
+      ],
+      "summaries": [
+        {
+          "class": 0,
+          "p50_us": 877783,
+          "p95_us": 1086951,
+          "p99_us": 1096751,
+          "total_us": 20982428
+        },
+        {
+          "class": 1,
+          "p50_us": 984847,
+          "p95_us": 1222484,
+          "p99_us": 1279784,
+          "total_us": 23777652
+        },
+        {
+          "class": 2,
+          "p50_us": 581977,
+          "p95_us": 901507,
+          "p99_us": 962344,
+          "total_us": 14282524
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "burhan": {
+      "0": {
+        "n": 100,
+        "p50_ms": 835.892,
+        "p95_ms": 1150.435,
+        "p99_ms": 1223.837,
+        "seq_qps": 1.1518173604676931
+      },
+      "1": {
+        "n": 100,
+        "p50_ms": 973.516,
+        "p95_ms": 1235.879,
+        "p99_ms": 1355.691,
+        "seq_qps": 1.0455573379984708
+      },
+      "2": {
+        "n": 100,
+        "p50_ms": 550.522,
+        "p95_ms": 806.846,
+        "p99_ms": 981.865,
+        "seq_qps": 1.7243032560414973
+      }
+    },
+    "postgresql": {
+      "0": {
+        "n": 100,
+        "p50_ms": 61.535,
+        "p95_ms": 71.088,
+        "p99_ms": 77.799,
+        "seq_qps": 16.1289334033114
+      },
+      "1": {
+        "n": 100,
+        "p50_ms": 59.029,
+        "p95_ms": 67.603,
+        "p99_ms": 71.409,
+        "seq_qps": 16.834234638255865
+      },
+      "2": {
+        "n": 100,
+        "p50_ms": 56.635,
+        "p95_ms": 64.993,
+        "p99_ms": 66.131,
+        "seq_qps": 17.591439864630352
+      }
+    }
+  },
+  "balanced_reference": {
+    "measured": 432,
+    "warmups_excluded": 18,
+    "method": "ABCCBA old RC36 cold, RC48 cold, RC48 sealed budget session, each 72 queries twice; all answers checked against same complete golden",
+    "summary": {
+      "old-cold": {
+        "0": {
+          "n": 48,
+          "p50_ms": 877.783,
+          "p95_ms": 1096.751,
+          "p99_ms": 1178.525
+        },
+        "1": {
+          "n": 48,
+          "p50_ms": 984.847,
+          "p95_ms": 1258.306,
+          "p99_ms": 1279.784
+        },
+        "2": {
+          "n": 48,
+          "p50_ms": 582.513,
+          "p95_ms": 901.507,
+          "p99_ms": 962.344
+        }
+      },
+      "final-cold": {
+        "0": {
+          "n": 48,
+          "p50_ms": 869.473,
+          "p95_ms": 1103.239,
+          "p99_ms": 1184.118
+        },
+        "1": {
+          "n": 48,
+          "p50_ms": 1011.806,
+          "p95_ms": 1281.216,
+          "p99_ms": 1301.695
+        },
+        "2": {
+          "n": 48,
+          "p50_ms": 594.892,
+          "p95_ms": 1022.347,
+          "p99_ms": 1172.275
+        }
+      },
+      "final-warm": {
+        "0": {
+          "n": 48,
+          "p50_ms": 827.349,
+          "p95_ms": 1083.97,
+          "p99_ms": 1362.348
+        },
+        "1": {
+          "n": 48,
+          "p50_ms": 963.736,
+          "p95_ms": 1254.36,
+          "p99_ms": 1315.876
+        },
+        "2": {
+          "n": 48,
+          "p50_ms": 511.936,
+          "p95_ms": 861.33,
+          "p99_ms": 936.919
+        }
+      }
+    },
+    "startup_ms": [
+      193.464,
+      217.099
+    ],
+    "improvement_percent": {
+      "0": {
+        "final_vs_old_p95": -0.5915654510458612,
+        "warm_vs_final_p95": 1.74658437564299
+      },
+      "1": {
+        "final_vs_old_p95": -1.820701800674862,
+        "warm_vs_final_p95": 2.096133673010636
+      },
+      "2": {
+        "final_vs_old_p95": -13.404222041537128,
+        "warm_vs_final_p95": 15.749740547974412
+      }
+    }
+  },
+  "ratio_burhan_over_pg": {
+    "0": {
+      "p50_ms": 13.584009100511905,
+      "p95_ms": 16.183251744316905,
+      "p99_ms": 15.730754894021773
+    },
+    "1": {
+      "p50_ms": 16.49216486811567,
+      "p95_ms": 18.28142242208186,
+      "p99_ms": 18.984875855984537
+    },
+    "2": {
+      "p50_ms": 9.720526176392692,
+      "p95_ms": 12.41435231486468,
+      "p99_ms": 14.847272837247282
+    }
+  },
+  "source_head_unchanged": true,
+  "size_allocated_kib": {
+    "/data/source": 80292,
+    "/data/objects": 251092,
+    "/data/tree": 9304,
+    "/data/pg": 390872
+  },
+  "initial_sql_attempt_excluded": false,
+  "previous_cycle": "same disk, same reference table/function and golden test; RC36 prior P115 candidate; RC48 current, same boot separate balanced reference",
+  "console_sha256": "8f3066e3254e614249da6ca2cd23d677c729744364990d81f4efe2b1d2821d56",
+  "prior_cycle": {
+    "manifest_sha256": "6852950e5bb45e625d6214b722c43b89f6953555a8bb34902797abd93e90d138",
+    "summary": {
+      "burhan": {
+        "0": {
+          "n": 100,
+          "p50_ms": 829.037,
+          "p95_ms": 1123.453,
+          "p99_ms": 1189.375,
+          "seq_qps": 1.1680092270860125
+        },
+        "1": {
+          "n": 100,
+          "p50_ms": 955.853,
+          "p95_ms": 1208.344,
+          "p99_ms": 1294.417,
+          "seq_qps": 1.0708165003656518
+        },
+        "2": {
+          "n": 100,
+          "p50_ms": 563.751,
+          "p95_ms": 774.196,
+          "p99_ms": 948.828,
+          "seq_qps": 1.742536350876562
+        }
+      },
+      "postgresql": {
+        "0": {
+          "n": 100,
+          "p50_ms": 59.164,
+          "p95_ms": 65.55,
+          "p99_ms": 71.507,
+          "seq_qps": 16.773091934994206
+        },
+        "1": {
+          "n": 100,
+          "p50_ms": 57.52,
+          "p95_ms": 69.139,
+          "p99_ms": 90.607,
+          "seq_qps": 16.995111356218384
+        },
+        "2": {
+          "n": 100,
+          "p50_ms": 55.611,
+          "p95_ms": 63.636,
+          "p99_ms": 72.376,
+          "seq_qps": 17.901961696962754
+        }
+      }
+    },
+    "ratio_burhan_over_pg": {
+      "0": {
+        "p50_ms": 14.012524508146846,
+        "p95_ms": 17.138871090770404,
+        "p99_ms": 16.632986980295634
+      },
+      "1": {
+        "p50_ms": 16.617750347705144,
+        "p95_ms": 17.477024544757665,
+        "p99_ms": 14.28605957597095
+      },
+      "2": {
+        "p50_ms": 10.13740087392782,
+        "p95_ms": 12.166006662895217,
+        "p99_ms": 13.109704874544047
+      }
+    },
+    "same_logical_coordinates": true,
+    "prior_raw_result_sha256": "ff263d1c97726f9e40da105c279b4e02c4488c98b6fc1a9178db92e05cb4156c"
+  },
+  "improvement_percent_burhan": {
+    "0": {
+      "p50_ms": -0.826862974752629,
+      "p95_ms": -2.401702607941769,
+      "p99_ms": -2.897488176563323
+    },
+    "1": {
+      "p50_ms": -1.8478782825392726,
+      "p95_ms": -2.2787385049290565,
+      "p99_ms": -4.733714096770991
+    },
+    "2": {
+      "p50_ms": 2.3466033763132943,
+      "p95_ms": -4.217278311952,
+      "p99_ms": -3.481874480938596
+    }
+  },
+  "oracle_measured": false,
+  "cockroachdb_measured": false,
+  "comparison_is_not_cryptographically_equivalent": true,
+  "qemu_command_scope": "same QEMU TCG smp1 m1536 nic none cache writethrough image/disk with separate same-boot cold/warm reference",
+  "normalized_console_sha256": "736e021b5828ed82f76b4c4d5c92e658ba828ef422855f5067b6da04d079e534"
+}
