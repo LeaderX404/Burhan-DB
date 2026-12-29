@@ -1,0 +1,103 @@
+SeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from ROM...
+AFALG_ACTIVE
+PASS_P132_144_SHA_AND_FALLBACK
+HEAD_BEFORE 5d18da05dbee8bbff36362fdf245ad71896c4a0fbf285137aed73a608d52b703  /fixture/source/head.bws
+BATCH_PAIR proof-batch-sealed 607740 caa06dc806bf237c69efa4657e1934390d08502b213f9d6e15281f20c987bdd0 4469bc8acaa5c0dad8ce8d73d1030a77ab42663b1adbbd83652141126a3f7539
+BATCH_PAIR proof-batch-parallel-sealed 607740 caa06dc806bf237c69efa4657e1934390d08502b213f9d6e15281f20c987bdd0 4469bc8acaa5c0dad8ce8d73d1030a77ab42663b1adbbd83652141126a3f7539
+BATCH_PAIR proof-batch-parallel-sealed-bounded 607740 caa06dc806bf237c69efa4657e1934390d08502b213f9d6e15281f20c987bdd0 4469bc8acaa5c0dad8ce8d73d1030a77ab42663b1adbbd83652141126a3f7539
+BATCH_PAIR proof-batch-parallel-sealed-budget 607740 caa06dc806bf237c69efa4657e1934390d08502b213f9d6e15281f20c987bdd0 4469bc8acaa5c0dad8ce8d73d1030a77ab42663b1adbbd83652141126a3f7539
+BATCH_PAIR proof-batch-sliding-sealed 607740 caa06dc806bf237c69efa4657e1934390d08502b213f9d6e15281f20c987bdd0 4469bc8acaa5c0dad8ce8d73d1030a77ab42663b1adbbd83652141126a3f7539
+BATCH_SOURCE_REPLACEMENT_PASS parallel
+BATCH_SOURCE_REPLACEMENT_PASS sliding
+BATCH_REFUSAL proof-batch-parallel-sealed-budget malformed 1
+BATCH_REFUSAL proof-batch-parallel-sealed-budget worker 1
+BATCH_REFUSAL proof-batch-parallel-sealed-budget quota 1
+BATCH_REFUSAL proof-batch-parallel-sealed-budget bad-deadline 1
+BATCH_REFUSAL proof-batch-sliding-sealed malformed 1
+BATCH_REFUSAL proof-batch-sliding-sealed worker 1
+BATCH_REFUSAL proof-batch-sliding-sealed quota 1
+BATCH_REFUSAL proof-batch-sliding-sealed bad-deadline 1
+BATCH_BENCH_BEGIN sequential before-a
+805889
+749321
+749864
+782576
+794605
+808325
+774160
+763796
+BATCH_BENCH_END sequential before-a
+BATCH_BENCH_BEGIN sequential after-a
+912954
+953297
+993563
+1035068
+965985
+1072228
+991609
+1048108
+BATCH_BENCH_END sequential after-a
+BATCH_BENCH_BEGIN sequential after-b
+953766
+1007870
+1021679
+1165426
+1094328
+1051980
+1034882
+1048060
+BATCH_BENCH_END sequential after-b
+BATCH_BENCH_BEGIN sequential before-b
+792519
+784538
+785048
+800017
+774602
+751232
+737807
+736577
+BATCH_BENCH_END sequential before-b
+BATCH_BENCH_BEGIN sliding before-a
+785189
+790428
+770414
+900441
+807594
+865977
+785230
+769286
+BATCH_BENCH_END sliding before-a
+BATCH_BENCH_BEGIN sliding after-a
+1008753
+1022039
+1019380
+1021039
+1061848
+1015489
+965118
+1075901
+BATCH_BENCH_END sliding after-a
+BATCH_BENCH_BEGIN sliding after-b
+1005990
+1121446
+1134626
+1011678
+1075181
+1041405
+1088045
+1137663
+BATCH_BENCH_END sliding after-b
+BATCH_BENCH_BEGIN sliding before-b
+823340
+825199
+840171
+813625
+881743
+786782
+803179
+867900
+BATCH_BENCH_END sliding before-b
+HEAD_AFTER 5d18da05dbee8bbff36362fdf245ad71896c4a0fbf285137aed73a608d52b703  /fixture/source/head.bws
+P146_SEALED_BATCH_PASS
+[  101.062675] reboot: Power down
