@@ -1,0 +1,14 @@
+# حزمة برهان مركزة 0.1.0-rc.75
+
+تحتوي المشغل والفهرس والشجرة والدلو وإشعارات الترخيص والوثائق والبيان الموثق. تتحقق من الأعضاء الثلاثة عشر كلهم من بصمة البيان المثبتة الخاصة بها، ولا تستخدم بيان الحزمة الكاملة.
+
+التشغيل:
+- burhan-proof doctor MANIFEST_SHA256
+- burhan-proof version MANIFEST_SHA256
+- burhan-proof proof|proof-hex MANIFEST_SHA256 /db HEAD /new-stage SUBJECT GENERATION
+- burhan-proof proof-sealed|proof-hex-sealed MANIFEST_SHA256 /db HEAD /new-stage SUBJECT GENERATION
+
+- burhan-proof proof-session|proof-session-sealed PIN /db HEAD /new-stage SECONDS BYTES
+- burhan-proof proof-session-budget|proof-session-sealed-budget|proof-session-sealed-ephemeral PIN /db HEAD /new-stage SECONDS BYTES TOTAL [INPUT_SECONDS [OUTPUT_SECONDS]]
+
+الاسم الفعلي للملف التنفيذي burhan-proof يحدد نمط الجرد. لا تقبل الواجهة أوامر الكتابة أو SQL أو الخوادم أو الدفعات أو النسخ الاحتياطي، ولا تعد الحزمة آلية لعزل صلاحيات تنفيذ الفهرس الداخلي أو تقييد المستخدم الذي يستطيع استدعاء محركه مباشرة. استخدم صلاحيات نظام الملفات والدفتر المناسبة. الحزمة الكاملة منفصلة ومتاحة لكل الوظائف؛ لا نشر إنتاجي.
