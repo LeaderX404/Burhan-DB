@@ -1,0 +1,36 @@
+-- Synthetic O-only prefix: 16384 topics × 64 observations. No WAL8 cryptographic proof.
+-- Execute only against a disposable PostgreSQL database on the isolated guest.
+CREATE TABLE proof_observations (
+  id integer PRIMARY KEY,
+  generation integer NOT NULL,
+  subject text NOT NULL,
+  source text NOT NULL,
+  polarity text NOT NULL CHECK (polarity='+')
+);
+INSERT INTO proof_observations(id,generation,subject,source,polarity)
+SELECT i, ((i-1)/64)+1, 'موضوع-'||((i-1)/64)::text, 'قياس', '+'
+FROM generate_series(1,1048576) AS t(i);
+CREATE INDEX proof_observations_subject_generation_idx ON proof_observations(subject,generation,id);
+ANALYZE proof_observations;
+CHECKPOINT;
+CREATE FUNCTION matched_proof(p_subject text, p_generation integer) RETURNS text
+LANGUAGE sql STABLE AS $$
+WITH matching AS (
+  SELECT id,subject,source,polarity
+  FROM proof_observations
+  WHERE subject=p_subject AND generation<=p_generation
+), grouped AS (
+  SELECT
+    count(*) AS n,
+    string_agg('{"أدلة":[],"إشارة":'||to_json(polarity)::text||',"رقم":'||id::text||
+      ',"شروط":[],"قاعدة":0,"مصدر":'||to_json(source)::text||
+      ',"مكتمل":true,"موضوع":'||to_json(subject)::text||',"ناقص":[],"نوع":"O"}',',' ORDER BY id) AS evidence,
+    string_agg(id::text,',' ORDER BY id) FILTER (WHERE polarity='+') AS positives
+  FROM matching
+)
+SELECT '{"البرهان":['||coalesce(evidence,'')||'],"تأييد":['||coalesce(positives,'')||
+  '],"تعارض":[],"ثقة":null,"حالة":'||CASE WHEN n>0 THEN '"صحيح"' ELSE '"مجهول"' END||
+  ',"معلّق":[],"موضوع":'||to_json(p_subject)::text||',"نسخة":'||(p_generation*64)::text||',"نفي":[]}'
+FROM grouped;
+
+$$;
