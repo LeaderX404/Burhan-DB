@@ -1,0 +1,155 @@
+{
+  "historical_observed_ABBA_before_environment_reset": {
+    "raw_console_lost": true,
+    "raw_console_sha256_at_time": "45bbeab87fc3ecb625b2e4e3b7ed15092bbe80e3079d0b46925eb06368f68c57",
+    "head": "dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf",
+    "seconds": [
+      449.000283823,
+      133.596491006,
+      128.364689217,
+      285.35265972
+    ],
+    "stable_fields_exact": true,
+    "kernel_calls_per_arm": 24179,
+    "kernel_bytes_per_arm": 155290746,
+    "reference_median": 367.1764717715,
+    "kernel_median": 130.9805901115,
+    "reduction_pct": 64.32761895674749
+  },
+  "reconstructed_index_sha256": "c179a1c9cbf8f6a2bc0cbe2413edb37a8b91d5e2d48a5ad25988f8f4a02a56af",
+  "reconstructed_launcher_sha256": "f38a84b57b3768be575f81ddfa8ff58086a61bd5c4f9b7c9d369c88ea692212a",
+  "source_lock": "1b3900c11e854b0bd480438dbebffa3ffe3d42a8950303222e13e9f46620a503",
+  "native_host_test": "PASS_P181_64_VECTOR_SHA_AND_FALLBACK",
+  "fresh_BA": {
+    "order": [
+      "kernel",
+      "native_reference"
+    ],
+    "qemu": "10.0.13 TCG",
+    "kernel": "6.12.117+deb13-amd64",
+    "vcpus": 1,
+    "ram_MiB": 1536,
+    "network": "none",
+    "disk": "ext4 virtio writethrough",
+    "seconds": [
+      65.699232567,
+      119.305651024
+    ],
+    "speedup": 1.8159367524168908,
+    "reduction_pct": 44.932002798607016,
+    "raw_console": "wal8-kernel-health-P181-ba.log",
+    "raw_sha256": "9d63b98fd366f630a022884e8072d41105ca53d53066f77a9eac980c2d08a000",
+    "stable_fields_exact": true,
+    "kernel_calls": 24179,
+    "kernel_bytes": 155290746,
+    "stable_report": {
+      "status": "verified",
+      "scope": "pinned-wal8",
+      "head": "dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf",
+      "segments": 256,
+      "generation": 16384,
+      "events": 1048576,
+      "verified_segment_bytes": 81220636,
+      "verified_object_reads": 40563,
+      "verified_object_read_bytes": 155491658,
+      "authenticated_space_leaves": [
+        3940,
+        3855,
+        16384,
+        16384,
+        0,
+        0
+      ],
+      "min_available_percent": null,
+      "disk_gate": null
+    }
+  },
+  "host_fallback": [
+    {
+      "corpus": "corpus",
+      "stable_report": {
+        "status": "verified",
+        "scope": "pinned-wal8",
+        "head": "e4e33b63a990211f2a9e4f3f0115f28a71e98067c10d030ac9e3b74c434df28d",
+        "segments": 256,
+        "generation": 16384,
+        "events": 1048576,
+        "verified_segment_bytes": 84614794,
+        "verified_object_reads": 40804,
+        "verified_object_read_bytes": 160582904,
+        "authenticated_space_leaves": [
+          3940,
+          4096,
+          16384,
+          16384,
+          0,
+          0
+        ],
+        "min_available_percent": null,
+        "disk_gate": null
+      },
+      "kernel_calls": 0,
+      "kernel_bytes": 0,
+      "one_second_worker_timeout_no_output": true
+    },
+    {
+      "corpus": "matched-parallel",
+      "stable_report": {
+        "status": "verified",
+        "scope": "pinned-wal8",
+        "head": "dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf",
+        "segments": 256,
+        "generation": 16384,
+        "events": 1048576,
+        "verified_segment_bytes": 81220636,
+        "verified_object_reads": 40563,
+        "verified_object_read_bytes": 155491658,
+        "authenticated_space_leaves": [
+          3940,
+          3855,
+          16384,
+          16384,
+          0,
+          0
+        ],
+        "min_available_percent": null,
+        "disk_gate": null
+      },
+      "kernel_calls": 0,
+      "kernel_bytes": 0,
+      "one_second_worker_timeout_no_output": true
+    }
+  ],
+  "small_fixture": {
+    "head": "aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a",
+    "stable_native_bounded_kernel_exact": true,
+    "dual_stable_bounded_exact": true,
+    "invalid_inputs_refused": 11,
+    "corrupt_authenticated_inputs_refused": [
+      "head",
+      "segment",
+      "digest_named_pinned_root"
+    ],
+    "legacy_root_alias_modified_same_stable_report": true,
+    "extracted_package_same_report": true
+  },
+  "packages": {
+    "full": {
+      "manifest_sha256": "d691450063b421878e818ea432a8078790e10fcb44b73bfc56ae9f0b35ab84e8",
+      "archive_sha256": "61d301c6b69591739fa283f6644f76f5e1000348a3a5be580a307ffa15900779",
+      "independent_builds": 2
+    },
+    "compact": {
+      "manifest_sha256": "dbf239f84299f36bcb92400f9e6dd4dab79939f73f54b186f8fca8d7b06f20b9",
+      "archive_sha256": "f2f35e98a4b35d0988ca45e682483c3a59a85a68f3687ddee48dc91b7937a5d8",
+      "independent_builds": 2
+    }
+  },
+  "guest_package": {
+    "matched_million_bounded_stable_exact": true,
+    "timeout_no_stdout": true,
+    "kernel_vector_active": true,
+    "raw_console": "wal8-kernel-health-P181-package.log",
+    "raw_sha256": "6233f478ba4a9922ed9e4f3ccfae6f1351633d8cefedf0807c42beeb606f2a65"
+  }
+}
