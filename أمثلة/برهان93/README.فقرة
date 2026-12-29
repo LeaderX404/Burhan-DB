@@ -1,0 +1,35 @@
+# حزمة برهان مركزة 0.1.0-rc.84
+
+تحتوي المشغل والفهرس والشجرة والدلو وإشعارات الترخيص والوثائق والبيان الموثق. تتحقق من الأعضاء الثلاثة عشر كلهم من بصمة البيان المثبتة الخاصة بها، ولا تستخدم بيان الحزمة الكاملة.
+
+التشغيل:
+- burhan-proof doctor MANIFEST_SHA256
+- burhan-proof version MANIFEST_SHA256
+- burhan-proof proof|proof-hex MANIFEST_SHA256 /db HEAD /new-stage SUBJECT GENERATION
+- burhan-proof proof-sealed|proof-hex-sealed MANIFEST_SHA256 /db HEAD /new-stage SUBJECT GENERATION
+
+- burhan-proof proof-session|proof-session-sealed PIN /db HEAD /new-stage SECONDS BYTES
+- burhan-proof proof-session-budget|proof-session-sealed-budget|proof-session-sealed-ephemeral PIN /db HEAD /new-stage SECONDS BYTES TOTAL [INPUT_SECONDS [OUTPUT_SECONDS]]
+
+- burhan-proof proof-batch|proof-batch-sealed PIN /db HEAD /new-stage /private-requests.tsv
+- burhan-proof proof-batch-parallel|proof-batch-parallel-sealed PIN /db HEAD /new-stage /private-requests.tsv 2|4
+- burhan-proof proof-batch-parallel-bounded|proof-batch-parallel-sealed-bounded PIN /db HEAD /new-stage /private-requests.tsv 2|4 SECONDS
+- burhan-proof proof-batch-parallel-budget|proof-batch-parallel-sealed-budget|proof-batch-sliding|proof-batch-sliding-sealed PIN /db HEAD /new-stage /private-requests.tsv 2|4 SECONDS BYTES [OUTPUT_SECONDS]
+
+الاسم الفعلي للملف التنفيذي burhan-proof يحدد نمط الجرد. لا تقبل الواجهة أوامر الكتابة أو SQL أو الخوادم أو النسخ الاحتياطي، ولا تعد الحزمة آلية لعزل صلاحيات تنفيذ الفهرس الداخلي أو تقييد المستخدم الذي يستطيع استدعاء محركه مباشرة. استخدم صلاحيات نظام الملفات والدفتر المناسبة. الحزمة الكاملة منفصلة ومتاحة لكل الوظائف؛ لا نشر إنتاجي.
+
+P156: تشترك الحزمتان في محرك ينتقي الصفوف في فحص الدلو الخام الصغير الخالص O نفسه؛ تنشر النتيجة الخاصة بعد فحص كل الصفوف.
+
+P157: تصنيف الخالص O بمسح واحد لتسعة فواصل وذيل معياري، مع مسار مرجعي لبقية الأشكال وفحص دلالي كامل كما كان.
+
+P158: علامة دورة محلية لكل خانة في جدول المفاتيح الخام؛ تصفير آمن عند الالتفاف، دون تغيير التحقق الدلالي.
+
+P159: ذاكرة محلية للقرار داخل سلسلة مفاتيح متساوية تمامًا؛ تعاد المقارنة عند تغير المفتاح أو التحقق.
+
+P160: مسح واحد للحقل العددي الخام المعياري والعودة إلى المرجع عند أي شكل مختلف.
+
+P161: قراءة واحدة لكل بايت في قارئ الحقل وتحديد أول فاصل مطابق.
+
+P162: إثبات البايتات الأربع للذيل المعياري داخل الحد والرجوع للمحلل المرجعي عند الاختلاف.
+
+P164: مساعد شجرة مقيم داخلي يحرر القفل في الخمول، بينما وضع الجلسة العام لم يغير مساره الافتراضي.
