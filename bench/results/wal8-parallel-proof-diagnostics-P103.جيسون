@@ -1,0 +1,532 @@
+{
+  "stage": "P103",
+  "prototype_faults": [
+    {
+      "name": "ordered",
+      "seconds": 0.028963240998564288,
+      "status": 0,
+      "stdout_bytes": 12,
+      "stderr_bytes": 40,
+      "stderr_sha256": "5e30d73012f5445fa81e5bc2bb5b64f46eb6d76b5c0d98d0382ebcaefd536786"
+    },
+    {
+      "name": "exact",
+      "seconds": 0.012525055994046852,
+      "status": 0,
+      "stdout_bytes": 12,
+      "stderr_bytes": 262144,
+      "stderr_sha256": "97a2fc5541dcc9c06b99b2a84c34961fa0c3af20dba3968df2f96a56c6bc00c9"
+    },
+    {
+      "name": "over",
+      "seconds": 0.011118412992800586,
+      "status": 0,
+      "stdout_bytes": 12,
+      "stderr_bytes": 262356,
+      "stderr_sha256": "48e544351205020ab7bc831ff60fe650ffea932b637387cb39cebc6636a0c6c4"
+    },
+    {
+      "name": "late-fail",
+      "seconds": 0.05864602800284047,
+      "status": 1,
+      "stdout_bytes": 0,
+      "stderr_bytes": 50,
+      "stderr_sha256": "6efb859e3282850edf5e320f85404476e755e8a60fb0d99417476f5879af7266"
+    }
+  ],
+  "prototype_actual": [
+    "Prototype actual 48 request serial/2/4:",
+    "1 0 383466 2056 4.775440886995057",
+    "2 0 383466 2056 3.376632134997635",
+    "4 0 383466 2056 2.01978821499506",
+    "PASS_EXACT_STDOUT_STDERR_48 d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+  ],
+  "native_prototype": "PASS_P103_ORDERED_DIAGNOSTICS_EXACT_TRUNCATED_LATE_REFUSAL",
+  "native_final": "PASS_P103_ORDERED_DIAGNOSTICS_EXACT_TRUNCATED_LATE_REFUSAL",
+  "official": {
+    "faults": [
+      {
+        "name": "ordered",
+        "seconds": 0.12997820100281388,
+        "status": 0,
+        "stdout_bytes": 12,
+        "stderr_bytes": 40,
+        "stderr_sha256": "5e30d73012f5445fa81e5bc2bb5b64f46eb6d76b5c0d98d0382ebcaefd536786"
+      },
+      {
+        "name": "exact",
+        "seconds": 0.010084855006425641,
+        "status": 0,
+        "stdout_bytes": 12,
+        "stderr_bytes": 262144,
+        "stderr_sha256": "97a2fc5541dcc9c06b99b2a84c34961fa0c3af20dba3968df2f96a56c6bc00c9"
+      },
+      {
+        "name": "over",
+        "seconds": 0.008139544006553479,
+        "status": 0,
+        "stdout_bytes": 12,
+        "stderr_bytes": 262356,
+        "stderr_sha256": "48e544351205020ab7bc831ff60fe650ffea932b637387cb39cebc6636a0c6c4"
+      },
+      {
+        "name": "late-fail",
+        "seconds": 0.05796236499736551,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr_bytes": 50,
+        "stderr_sha256": "6efb859e3282850edf5e320f85404476e755e8a60fb0d99417476f5879af7266"
+      }
+    ],
+    "actual": [
+      {
+        "workers": 1,
+        "seconds": 4.4452926450030645,
+        "stdout_bytes": 383466,
+        "stderr_bytes": 2056,
+        "stdout_sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "workers": 2,
+        "seconds": 3.3173716150049586,
+        "stdout_bytes": 383466,
+        "stderr_bytes": 2056,
+        "stdout_sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "workers": 4,
+        "seconds": 2.231248748008511,
+        "stdout_bytes": 383466,
+        "stderr_bytes": 2056,
+        "stdout_sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "workers": 4,
+        "seconds": 2.306961397989653,
+        "stdout_bytes": 383466,
+        "stderr_bytes": 2056,
+        "stdout_sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "workers": 2,
+        "seconds": 3.56967687800352,
+        "stdout_bytes": 383466,
+        "stderr_bytes": 2056,
+        "stdout_sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "workers": 1,
+        "seconds": 4.36494513200887,
+        "stdout_bytes": 383466,
+        "stderr_bytes": 2056,
+        "stdout_sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "workers": 4,
+        "seconds": 1.9371064250008203,
+        "stdout_bytes": 383466,
+        "stderr_bytes": 2056,
+        "stdout_sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "workers": 2,
+        "seconds": 3.5141136739985086,
+        "stdout_bytes": 383466,
+        "stderr_bytes": 2056,
+        "stdout_sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "workers": 1,
+        "seconds": 4.415964037005324,
+        "stdout_bytes": 383466,
+        "stderr_bytes": 2056,
+        "stdout_sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "workers": 1,
+        "seconds": 4.54979401199671,
+        "stdout_bytes": 383466,
+        "stderr_bytes": 2056,
+        "stdout_sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "workers": 2,
+        "seconds": 3.9818080619879765,
+        "stdout_bytes": 383466,
+        "stderr_bytes": 2056,
+        "stdout_sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "workers": 4,
+        "seconds": 2.5506427159998566,
+        "stdout_bytes": 383466,
+        "stderr_bytes": 2056,
+        "stdout_sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      }
+    ],
+    "medians": {
+      "1": 4.430628341004194,
+      "2": 3.5418952760010143,
+      "4": 2.269105072999082
+    },
+    "tiny256": [
+      {
+        "workers": 1,
+        "seconds": 1.0827919059956912,
+        "stdout_bytes": 40448,
+        "stderr_bytes": 9984,
+        "stdout_sha256": "96025a2807cec112f927ea42071de826956afd1c3b4819628d482e85a289e23d",
+        "stderr_sha256": "7985492b9b1be6cfbc845c5c0a7baa4d390309e8dc6653e922bc8c6fe12f1546"
+      },
+      {
+        "workers": 4,
+        "seconds": 0.7784630289970664,
+        "stdout_bytes": 40448,
+        "stderr_bytes": 9984,
+        "stdout_sha256": "96025a2807cec112f927ea42071de826956afd1c3b4819628d482e85a289e23d",
+        "stderr_sha256": "7985492b9b1be6cfbc845c5c0a7baa4d390309e8dc6653e922bc8c6fe12f1546"
+      }
+    ],
+    "head_unchanged": true
+  },
+  "pressure_and_parent_cuts": [
+    {
+      "kind": "pressure_timeout",
+      "elapsed": 1.0206252259959,
+      "status": 1,
+      "stdout_bytes": 0,
+      "stderr_bytes": 74,
+      "reaped": []
+    },
+    {
+      "kind": "parent_pressure_cut",
+      "cut": 0,
+      "stdout_bytes": 0,
+      "stderr_bytes": 0,
+      "reaped": [
+        [
+          16,
+          13
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          18,
+          13
+        ],
+        [
+          19,
+          13
+        ]
+      ]
+    },
+    {
+      "kind": "parent_pressure_cut",
+      "cut": 1,
+      "stdout_bytes": 0,
+      "stderr_bytes": 0,
+      "reaped": [
+        [
+          23,
+          13
+        ],
+        [
+          24,
+          9
+        ],
+        [
+          25,
+          13
+        ],
+        [
+          26,
+          13
+        ]
+      ]
+    }
+  ],
+  "qualification": [
+    "53648849d5ffc9588f4a4a0bb59731ac4d35129b73ed0c590f2f1295555efd24  /workspace/scratch/786dfed8dcdb/p103-parallel-diagnostic-channels-build/a.tar.gz",
+    "PASS_OPERATIONAL_WAL8_INIT_QUERY_COMMIT_BACKUP_RESTORE_READONLY",
+    "HEAD|aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a",
+    "PASS_P84_2_ACCEPTS_11_STRUCTURALLY_VALID_SEMANTIC_REFUSALS_AND_2_SCOPE_REFUSALS",
+    "PASS_P89_EIGHT_IDENTICAL_PROOFS_NINE_REFUSALS",
+    "PASS_P90_FOUR_PROOFS_ATOMIC_SIX_REFUSALS",
+    "PASS_P102_BOUNDED_ORDERED_FOUR_PROOFS_SIX_REFUSALS",
+    "PASS_P102_BOUNDED_ORDERED_FOUR_PROOFS_SIX_REFUSALS",
+    "PASS_P101_ORDERED_FOUR_PROOFS_SIX_REFUSALS",
+    "PASS_P101_ORDERED_FOUR_PROOFS_SIX_REFUSALS",
+    "PASS_P94_72_PINNED_ADDRESSES_3_PROTOCOL_REFUSALS",
+    "PASS_P96_192_EXACT_ADDRESSES_BOUNDED_SLOTS",
+    "16",
+    "0",
+    "PASS_P96_192_EXACT_ADDRESSES_BOUNDED_SLOTS",
+    "1",
+    "1",
+    "PASS_P97_5140_FRAGMENTED_INDEX_DIGESTS",
+    "PASS_P99_2048_CANONICAL_REQUESTS_CACHE_128",
+    "PASS_P96_WORD_COMPARE_5128_EXACT",
+    "PASS_P103_MILLION",
+    "PASS mode 0 اسأل8-كائن 156",
+    "PASS mode 1 اسأل8-كائن 315",
+    "PASS mode 2 اسأل8-كائن 488",
+    "PASS mode 3 اسأل8-كائن 1544",
+    "PASS mode 4 اسأل8-كائن 162",
+    "PASS mode 5 اسأل8-كائن 162",
+    "PASS mode 6 اسأل8-كائن 162",
+    "PASS mode 7 اسأل8-كائن 358",
+    "PASS mode 8 اسأل8-كائن 158",
+    "PASS mode 9 اسأل8-كائن 158",
+    "PASS mode 10 اسأل8-كائن 158",
+    "PASS mode 11 اسأل8-كائن 158",
+    "PASS mode 12 اسأل8-كائن 11685",
+    "PASS mode 13 اسأل8-تدفق 11685",
+    "PASS mode 14 اسأل8-صفحات-تدفق 11685",
+    "PASS mode 15 اسأل8-صفحات-أصلي 11685",
+    "PASS mode 16 اسأل8-صفحات-دفعي 11685",
+    "PASS mode 17 اسأل8-صفحات-سريعة 11685",
+    "PASS mode 18 صفوف8-O-مضغوطة 11685",
+    "PASS mode 19 ملخص8-O 11685",
+    "PASS_P103_FOUR_CORRUPTION_REFUSALS"
+  ],
+  "million": {
+    "status": "verified",
+    "scope": "pinned-wal8",
+    "head": "ccd91fadf38803f2f3b33f419a6223db9828680448cf43bb98d4d07da30ecf46",
+    "segments": 288,
+    "generation": 16512,
+    "events": 1056768,
+    "verified_segment_bytes": 81902807,
+    "verified_object_reads": 41050,
+    "verified_object_read_bytes": 156802542,
+    "authenticated_space_leaves": [
+      3948,
+      4078,
+      16512,
+      16512,
+      0,
+      0
+    ],
+    "elapsed_seconds": 12,
+    "elapsed_nanoseconds": 482659963,
+    "verifier_peak_rss_kib": 512,
+    "child_peak_rss_kib": 524,
+    "min_available_percent": null,
+    "disk_gate": null,
+    "filesystems": {
+      "source": {
+        "device": 27,
+        "fragment_size": 4096,
+        "total_blocks": 16500619,
+        "free_blocks": 1233833,
+        "available_blocks": 390877,
+        "total_inodes": 4194304,
+        "free_inodes": 35861
+      },
+      "objects": {
+        "device": 27,
+        "fragment_size": 4096,
+        "total_blocks": 16500619,
+        "free_blocks": 1233833,
+        "available_blocks": 390877,
+        "total_inodes": 4194304,
+        "free_inodes": 35861
+      },
+      "tree": {
+        "device": 27,
+        "fragment_size": 4096,
+        "total_blocks": 16500619,
+        "free_blocks": 1233833,
+        "available_blocks": 390877,
+        "total_inodes": 4194304,
+        "free_inodes": 35861
+      }
+    }
+  },
+  "raw_mode_parity": [
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "order-1",
+      "generation": 0,
+      "output_bytes": 156,
+      "sha256": "9145325961c4f03348df40582695f69d79732c221f2437f64480401a7b4b02de"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "order-1",
+      "generation": 1,
+      "output_bytes": 315,
+      "sha256": "426ab77cb07fe19dd08a1fc13234380147deec2089740bbe38a33e973e307004"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "order-1",
+      "generation": 2,
+      "output_bytes": 488,
+      "sha256": "ab9f5fee1dd114046c5ed8694bdc58a5057db4c6d1064680cee7f04475f50933"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "order-1",
+      "generation": 3,
+      "output_bytes": 1544,
+      "sha256": "71c8f4095f42a4afeb9fb091e563853e8f9691547c53ee269ed0333ec7ab94ba"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "دليل 🌿",
+      "generation": 0,
+      "output_bytes": 162,
+      "sha256": "755d6c55c0bbd89a2b2bd109caac94fe4863a1b62028a36566cbcfe346ff6025"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "دليل 🌿",
+      "generation": 1,
+      "output_bytes": 162,
+      "sha256": "babd1970c9562a05aed0a543632dce33af4a9e9aa06e64655c27ab7c1c77f8c8"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "دليل 🌿",
+      "generation": 2,
+      "output_bytes": 162,
+      "sha256": "590ece8321c02c537bfdbe4030874bf1fecb8b7f71c2e3b7b9e5821d216a480d"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "دليل 🌿",
+      "generation": 3,
+      "output_bytes": 358,
+      "sha256": "10bc037db8454aab899237511efcdc8d702a69d811dc720e293cb4d68f6d1e4a"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "not-found",
+      "generation": 0,
+      "output_bytes": 158,
+      "sha256": "8faab362442bc9f3bf8ebb1efa8fb7fa48df028af18dd23050a7be51f34d32a6"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "not-found",
+      "generation": 1,
+      "output_bytes": 158,
+      "sha256": "d169d3fa128fe268dd8315ad748a46272512e8055195c4042f3963873e352ed3"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "not-found",
+      "generation": 2,
+      "output_bytes": 158,
+      "sha256": "84fe1c4a53243dcebce67ee2ca3805a364feba81bb23b26f05120a80c3e3e44c"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "not-found",
+      "generation": 3,
+      "output_bytes": 158,
+      "sha256": "3dc51bc7bbba209b43b71a5b3e37975f1fbc35e9b30f6ebe21480a97eacfce19"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "موضوع-863",
+      "generation": 16384,
+      "output_bytes": 11685,
+      "sha256": "4f233a0b5e78bdcd4169841a3470825fef295fb5b4f2a7d8b7e088db491c0a85"
+    },
+    {
+      "mode": "اسأل8-تدفق",
+      "topic": "موضوع-863",
+      "generation": 16384,
+      "output_bytes": 11685,
+      "sha256": "4f233a0b5e78bdcd4169841a3470825fef295fb5b4f2a7d8b7e088db491c0a85"
+    },
+    {
+      "mode": "اسأل8-صفحات-تدفق",
+      "topic": "موضوع-863",
+      "generation": 16384,
+      "output_bytes": 11685,
+      "sha256": "4f233a0b5e78bdcd4169841a3470825fef295fb5b4f2a7d8b7e088db491c0a85"
+    },
+    {
+      "mode": "اسأل8-صفحات-أصلي",
+      "topic": "موضوع-863",
+      "generation": 16384,
+      "output_bytes": 11685,
+      "sha256": "4f233a0b5e78bdcd4169841a3470825fef295fb5b4f2a7d8b7e088db491c0a85"
+    },
+    {
+      "mode": "اسأل8-صفحات-دفعي",
+      "topic": "موضوع-863",
+      "generation": 16384,
+      "output_bytes": 11685,
+      "sha256": "4f233a0b5e78bdcd4169841a3470825fef295fb5b4f2a7d8b7e088db491c0a85"
+    },
+    {
+      "mode": "اسأل8-صفحات-سريعة",
+      "topic": "موضوع-863",
+      "generation": 16384,
+      "output_bytes": 11685,
+      "sha256": "4f233a0b5e78bdcd4169841a3470825fef295fb5b4f2a7d8b7e088db491c0a85"
+    },
+    {
+      "mode": "صفوف8-O-مضغوطة",
+      "topic": "موضوع-863",
+      "generation": 16384,
+      "output_bytes": 11685,
+      "sha256": "4f233a0b5e78bdcd4169841a3470825fef295fb5b4f2a7d8b7e088db491c0a85"
+    },
+    {
+      "mode": "ملخص8-O",
+      "topic": "موضوع-863",
+      "generation": 16384,
+      "output_bytes": 11685,
+      "sha256": "4f233a0b5e78bdcd4169841a3470825fef295fb5b4f2a7d8b7e088db491c0a85"
+    }
+  ],
+  "corruption": [
+    {
+      "mode": "descriptor",
+      "exit": 1,
+      "stdout_bytes": 0,
+      "diagnostic": "واصف WAL8 غير مطابق للبصمة.\n"
+    },
+    {
+      "mode": "map",
+      "exit": 1,
+      "stdout_bytes": 0,
+      "diagnostic": "بصمة عقدة خريطة الرزم مختلفة.\nلم تكتمل قراءة الجزء المثبت من سجل الإلحاق.\n"
+    },
+    {
+      "mode": "pack",
+      "exit": 1,
+      "stdout_bytes": 0,
+      "diagnostic": "بايتات رزمة الجلسة لا تطابق عنوانها.\nلم تكتمل قراءة الجزء المثبت من سجل الإلحاق.\n"
+    },
+    {
+      "mode": "wrong_root",
+      "exit": 1,
+      "stdout_bytes": 0,
+      "diagnostic": "تعذر فحص ملف المخزن.\n"
+    }
+  ],
+  "package_manifest": "8c091cb6799be246da3a554ee7236ef58ead84764db2c3c5f064fa534584d3df",
+  "archive_sha256": "53648849d5ffc9588f4a4a0bb59731ac4d35129b73ed0c590f2f1295555efd24",
+  "archive_identical": true,
+  "unpublished": true
+}
