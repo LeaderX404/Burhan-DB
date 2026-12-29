@@ -1,0 +1,569 @@
+{
+  "stage": "P170",
+  "runtime_changed": false,
+  "package_release": "0.1.0-rc.89 unchanged",
+  "production_deployment": false,
+  "retained_radix_source_sha256": "4a57b163922fe82a1b831068bba8f431e6d5e28956f5b067d3334d15db79c7d5",
+  "retained_radix_binary_sha256": "56eb57815e59f255a02058678cb5f8ae82386637c474ebb1c6012f7c298e13da",
+  "native_test_sha256": "f49efd05ed4c06180499ff9626243cf367305089b9f1910bfbea3dbe520292e6",
+  "test_entry_sha256": "b9c585615057a797b4f2f1bdfb95ed9a7fe79f8f346898c08b9396b77d64adc7",
+  "host": {
+    "status": 1,
+    "guard_refusal": true,
+    "clean_reauthenticated": true,
+    "mutated_only_private_copy": "packsha-b8156916fbe384c75709a568828c3830ffda7579725bc5e12f1e89039f0aabe3.bpk",
+    "original_sha256": "b8156916fbe384c75709a568828c3830ffda7579725bc5e12f1e89039f0aabe3",
+    "corrupt_sha256": "5b3a4c5db1b2ce4ce679a131750a0e6530417840baaf9724a9839831b8b6c2ce",
+    "unchanged_original": true,
+    "verified_files": 129,
+    "bytes": 61936,
+    "diagnostic": "بايتات رزمة مجزأة لا تطابق عنوانها."
+  },
+  "qemu": {
+    "head": "ccd91fadf38803f2f3b33f419a6223db9828680448cf43bb98d4d07da30ecf46",
+    "inventory_sha256": "b66d8bbc5bc08d1811fa9a2bbb486c4d2f07916d410e77055ee5532601dc545e",
+    "inventory_files": 129,
+    "guard_refused": true,
+    "clean_reauthenticated": true,
+    "evicted_corruption_refused": true,
+    "exact_changed_copy_digest": "5b3a4c5db1b2ce4ce679a131750a0e6530417840baaf9724a9839831b8b6c2ce",
+    "original_unchanged": true,
+    "read_only_original_disk": true,
+    "console_sha256": "70d28b3f605bf912d4a318f784c0b29a0e1ca7f5f9e381cbcebe7b4adee403d6"
+  },
+  "rejected_prototype_total_exact_answers": 4608,
+  "variants": {
+    "arena-linear": {
+      "answers": 1152,
+      "metrics": {
+        "before": {
+          "0": {
+            "p50": 34887,
+            "p95": 43655,
+            "p99": 47511
+          },
+          "1": {
+            "p50": 35084,
+            "p95": 44470,
+            "p99": 49857
+          },
+          "2": {
+            "p50": 24411,
+            "p95": 31838,
+            "p99": 34148
+          }
+        },
+        "after": {
+          "0": {
+            "p50": 34267,
+            "p95": 42481,
+            "p99": 47971
+          },
+          "1": {
+            "p50": 34534,
+            "p95": 44802,
+            "p99": 53224
+          },
+          "2": {
+            "p50": 23363,
+            "p95": 29375,
+            "p99": 33438
+          }
+        }
+      },
+      "abba": {
+        "before": {
+          "0": {
+            "p50": 35871,
+            "p95": 45159,
+            "p99": 47620
+          },
+          "1": {
+            "p50": 35993,
+            "p95": 45724,
+            "p99": 57975
+          },
+          "2": {
+            "p50": 24834,
+            "p95": 31838,
+            "p99": 40582
+          }
+        },
+        "after": {
+          "0": {
+            "p50": 33288,
+            "p95": 39720,
+            "p99": 47971
+          },
+          "1": {
+            "p50": 33862,
+            "p95": 41934,
+            "p99": 60232
+          },
+          "2": {
+            "p50": 23001,
+            "p95": 27564,
+            "p99": 33108
+          }
+        }
+      },
+      "baab": {
+        "before": {
+          "0": {
+            "p50": 34240,
+            "p95": 41220,
+            "p99": 47511
+          },
+          "1": {
+            "p50": 34034,
+            "p95": 41257,
+            "p99": 46951
+          },
+          "2": {
+            "p50": 24277,
+            "p95": 32054,
+            "p99": 33698
+          }
+        },
+        "after": {
+          "0": {
+            "p50": 34859,
+            "p95": 43442,
+            "p99": 48620
+          },
+          "1": {
+            "p50": 35632,
+            "p95": 47568,
+            "p99": 53224
+          },
+          "2": {
+            "p50": 23589,
+            "p95": 30927,
+            "p99": 33781
+          }
+        }
+      },
+      "evictions": 97,
+      "disposition": "rejected mixed/regressing matched performance",
+      "logs": {
+        "abba": {
+          "file": "wal8-P170-arena-linear-abba.سجل",
+          "raw_sha256": "cb21f43900adfb55773a766050d01d1c7930a6115a2c0cb847e8214f505b75af",
+          "normalized_sha256": "3a0098c0cb455e124c61bc0b462a5571de4953d4e2dd3eea86fc2a3009dae450"
+        },
+        "baab": {
+          "file": "wal8-P170-arena-linear-baab.سجل",
+          "raw_sha256": "79502cbc7b9ccf4f014d4ef316d08ccab0ee592efee2802bda0b168de25e232a",
+          "normalized_sha256": "68c79030f14da14eedb575e8fc16625afcd29615ba2d36eb1374bac4dfa23be6"
+        }
+      }
+    },
+    "arena-direct": {
+      "answers": 1152,
+      "metrics": {
+        "before": {
+          "0": {
+            "p50": 33780,
+            "p95": 41831,
+            "p99": 53672
+          },
+          "1": {
+            "p50": 33498,
+            "p95": 43797,
+            "p99": 48419
+          },
+          "2": {
+            "p50": 23466,
+            "p95": 30495,
+            "p99": 37341
+          }
+        },
+        "after": {
+          "0": {
+            "p50": 33798,
+            "p95": 43977,
+            "p99": 51156
+          },
+          "1": {
+            "p50": 34520,
+            "p95": 44352,
+            "p99": 90357
+          },
+          "2": {
+            "p50": 22902,
+            "p95": 29285,
+            "p99": 33848
+          }
+        }
+      },
+      "abba": {
+        "before": {
+          "0": {
+            "p50": 33875,
+            "p95": 42351,
+            "p99": 46102
+          },
+          "1": {
+            "p50": 33915,
+            "p95": 45607,
+            "p99": 51424
+          },
+          "2": {
+            "p50": 23669,
+            "p95": 30495,
+            "p99": 37341
+          }
+        },
+        "after": {
+          "0": {
+            "p50": 33424,
+            "p95": 38325,
+            "p99": 45571
+          },
+          "1": {
+            "p50": 33571,
+            "p95": 41704,
+            "p99": 90357
+          },
+          "2": {
+            "p50": 22446,
+            "p95": 29176,
+            "p99": 33848
+          }
+        }
+      },
+      "baab": {
+        "before": {
+          "0": {
+            "p50": 33761,
+            "p95": 41415,
+            "p99": 55689
+          },
+          "1": {
+            "p50": 33225,
+            "p95": 43160,
+            "p99": 48419
+          },
+          "2": {
+            "p50": 23363,
+            "p95": 31485,
+            "p99": 37707
+          }
+        },
+        "after": {
+          "0": {
+            "p50": 34119,
+            "p95": 44602,
+            "p99": 52843
+          },
+          "1": {
+            "p50": 35721,
+            "p95": 45682,
+            "p99": 95342
+          },
+          "2": {
+            "p50": 23240,
+            "p95": 30313,
+            "p99": 38932
+          }
+        }
+      },
+      "evictions": 97,
+      "disposition": "rejected mixed/regressing matched performance",
+      "logs": {
+        "abba": {
+          "file": "wal8-P170-arena-direct-abba.سجل",
+          "raw_sha256": "f1d56ef197fe3f676f9df2ab04fc32717a0c9b8f87ade4a46f132015a239ca85",
+          "normalized_sha256": "ec2ba4ae054870bf73b8385160e47f21522bfd4cc5f27e0a85247bdef2aa9fb2"
+        },
+        "baab": {
+          "file": "wal8-P170-arena-direct-baab.سجل",
+          "raw_sha256": "9bf82e008358368f0c6357a07661a4333f955f0d1c503f71b2f22fe5235cdaf7",
+          "normalized_sha256": "b9141a19a8d7d5fd871da1ab81904f0965b4bfef077afb35feeb2d78a1496425"
+        }
+      }
+    },
+    "directory-call": {
+      "answers": 1152,
+      "metrics": {
+        "before": {
+          "0": {
+            "p50": 34571,
+            "p95": 42115,
+            "p99": 46240
+          },
+          "1": {
+            "p50": 35005,
+            "p95": 44757,
+            "p99": 56229
+          },
+          "2": {
+            "p50": 24231,
+            "p95": 31512,
+            "p99": 35474
+          }
+        },
+        "after": {
+          "0": {
+            "p50": 36669,
+            "p95": 44176,
+            "p99": 52003
+          },
+          "1": {
+            "p50": 36733,
+            "p95": 45943,
+            "p99": 50061
+          },
+          "2": {
+            "p50": 25505,
+            "p95": 32079,
+            "p99": 39706
+          }
+        }
+      },
+      "abba": {
+        "before": {
+          "0": {
+            "p50": 34265,
+            "p95": 40791,
+            "p99": 42270
+          },
+          "1": {
+            "p50": 34974,
+            "p95": 44757,
+            "p99": 50311
+          },
+          "2": {
+            "p50": 24175,
+            "p95": 32312,
+            "p99": 35081
+          }
+        },
+        "after": {
+          "0": {
+            "p50": 36669,
+            "p95": 44669,
+            "p99": 47665
+          },
+          "1": {
+            "p50": 36733,
+            "p95": 46077,
+            "p99": 50061
+          },
+          "2": {
+            "p50": 26101,
+            "p95": 32928,
+            "p99": 39706
+          }
+        }
+      },
+      "baab": {
+        "before": {
+          "0": {
+            "p50": 34778,
+            "p95": 43325,
+            "p99": 49415
+          },
+          "1": {
+            "p50": 35005,
+            "p95": 47770,
+            "p99": 59319
+          },
+          "2": {
+            "p50": 24231,
+            "p95": 31512,
+            "p99": 46776
+          }
+        },
+        "after": {
+          "0": {
+            "p50": 36579,
+            "p95": 43627,
+            "p99": 52885
+          },
+          "1": {
+            "p50": 36567,
+            "p95": 45943,
+            "p99": 50103
+          },
+          "2": {
+            "p50": 24926,
+            "p95": 31964,
+            "p99": 45552
+          }
+        }
+      },
+      "evictions": 118,
+      "disposition": "rejected mixed/regressing matched performance",
+      "logs": {
+        "abba": {
+          "file": "wal8-P170-directory-call-abba.سجل",
+          "raw_sha256": "d3acc95d4aef829b1a0321c49a2ceb63cdcce22ff497cc14a97251a1aee6880f",
+          "normalized_sha256": "04260c8117e76cb16755027b212ad91cfd8059b5b6f8e16ca0cefba5c9fbc2c1"
+        },
+        "baab": {
+          "file": "wal8-P170-directory-call-baab.سجل",
+          "raw_sha256": "2678aea2a5d10cd635ddc1d01036a871f9bbd5e0ec46f6fe112ebdb22c018242",
+          "normalized_sha256": "71278a664db538771a6d4b254f125e77d9882c2d280df058cc3ba4dde41e7b42"
+        }
+      }
+    },
+    "directory-inline": {
+      "answers": 1152,
+      "metrics": {
+        "before": {
+          "0": {
+            "p50": 34576,
+            "p95": 40700,
+            "p99": 46726
+          },
+          "1": {
+            "p50": 34327,
+            "p95": 46046,
+            "p99": 52553
+          },
+          "2": {
+            "p50": 24309,
+            "p95": 29511,
+            "p99": 35382
+          }
+        },
+        "after": {
+          "0": {
+            "p50": 35110,
+            "p95": 41879,
+            "p99": 53628
+          },
+          "1": {
+            "p50": 35360,
+            "p95": 42748,
+            "p99": 52731
+          },
+          "2": {
+            "p50": 24879,
+            "p95": 31221,
+            "p99": 38028
+          }
+        }
+      },
+      "abba": {
+        "before": {
+          "0": {
+            "p50": 35008,
+            "p95": 43004,
+            "p99": 83582
+          },
+          "1": {
+            "p50": 35044,
+            "p95": 47362,
+            "p99": 52676
+          },
+          "2": {
+            "p50": 24593,
+            "p95": 30126,
+            "p99": 35781
+          }
+        },
+        "after": {
+          "0": {
+            "p50": 35787,
+            "p95": 43462,
+            "p99": 53628
+          },
+          "1": {
+            "p50": 35123,
+            "p95": 42245,
+            "p99": 49763
+          },
+          "2": {
+            "p50": 25001,
+            "p95": 32121,
+            "p99": 42192
+          }
+        }
+      },
+      "baab": {
+        "before": {
+          "0": {
+            "p50": 33703,
+            "p95": 39425,
+            "p99": 42634
+          },
+          "1": {
+            "p50": 33589,
+            "p95": 45402,
+            "p99": 47182
+          },
+          "2": {
+            "p50": 23498,
+            "p95": 29034,
+            "p99": 35382
+          }
+        },
+        "after": {
+          "0": {
+            "p50": 34874,
+            "p95": 41120,
+            "p99": 81944
+          },
+          "1": {
+            "p50": 35435,
+            "p95": 46282,
+            "p99": 74028
+          },
+          "2": {
+            "p50": 24607,
+            "p95": 29932,
+            "p99": 32594
+          }
+        }
+      },
+      "evictions": 118,
+      "disposition": "rejected mixed/regressing matched performance",
+      "logs": {
+        "abba": {
+          "file": "wal8-P170-directory-inline-abba.سجل",
+          "raw_sha256": "0ec634fe3aa72a2d8fff20a4acda3f72fd727a4f320f2aee41a1d16b219bf2b2",
+          "normalized_sha256": "a39eca0d56b44db2ca828e2667a6fbeb1f093511a5fbbbce228a163ae78e735f"
+        },
+        "baab": {
+          "file": "wal8-P170-directory-inline-baab.سجل",
+          "raw_sha256": "65310ba189c4d423d407cb1b9cfeba8e441f67f6ee2a677d8d942897629df886",
+          "normalized_sha256": "142e2725a38e98dd4eed305dc8c14e4c2c44f80cf6f7123ea30937f8473f2027"
+        }
+      }
+    }
+  },
+  "logs": {
+    "eviction-guest": {
+      "file": "wal8-P170-eviction-guest.سجل",
+      "raw_sha256": "70d28b3f605bf912d4a318f784c0b29a0e1ca7f5f9e381cbcebe7b4adee403d6",
+      "normalized_sha256": "27ad7b3d6c7ef4bfcc226642c47ce1f7f96c9abd83de06ae99f58df2b53bb1c7"
+    },
+    "eviction-first-observer": {
+      "file": "wal8-P170-eviction-first-observer.سجل",
+      "raw_sha256": "297d20c93d33b27497eb2f36a6fa70503b525ac6a6a36b6dfe3677a8f664ff85",
+      "normalized_sha256": "4d0926c6031040392eb4a173550aef2efb1ddfce9d25d22dcd968c6e49dab620"
+    },
+    "host-clean": {
+      "file": "wal8-P170-host-clean.سجل",
+      "raw_sha256": "80da59e50c5279cf6260c7e3ee1e86beb71e435cc44b7dcf0cd45e27765d1be2",
+      "normalized_sha256": "80da59e50c5279cf6260c7e3ee1e86beb71e435cc44b7dcf0cd45e27765d1be2"
+    },
+    "host-refusal": {
+      "file": "wal8-P170-host-refusal.سجل",
+      "raw_sha256": "34a0ae4d73144df610bd14f7f307734f75a97f740112630a7f35d2bccc59a769",
+      "normalized_sha256": "34a0ae4d73144df610bd14f7f307734f75a97f740112630a7f35d2bccc59a769"
+    },
+    "host-diagnostic": {
+      "file": "wal8-P170-host-diagnostic.سجل",
+      "raw_sha256": "70b72a43dab94ee89491b7610b710d77e91245fbfc8702f6fda7aae21d13530f",
+      "normalized_sha256": "70b72a43dab94ee89491b7610b710d77e91245fbfc8702f6fda7aae21d13530f"
+    },
+    "host-marker-refusal": {
+      "file": "wal8-P170-host-marker-refusal.سجل",
+      "raw_sha256": "466d3f8bc5dcc8574fa366115872e5f07653f99311edb3602f9c96d864a5d1b0",
+      "normalized_sha256": "466d3f8bc5dcc8574fa366115872e5f07653f99311edb3602f9c96d864a5d1b0"
+    }
+  }
+}
