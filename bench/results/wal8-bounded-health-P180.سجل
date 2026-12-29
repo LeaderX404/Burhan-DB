@@ -276,3 +276,145 @@ verified_pages
 0
 verified_leaf_bytes
 7
+
+=== qualification/million-corpus.out SHA256 78a63e5aabefd3639334ca8c395e1e0b57f691b4ab472d755db5dff43a52992f ===
+{"status":"verified","scope":"pinned-wal8","head":"e4e33b63a990211f2a9e4f3f0115f28a71e98067c10d030ac9e3b74c434df28d","segments":256,"generation":16384,"events":1048576,"verified_segment_bytes":84614794,"verified_object_reads":40804,"verified_object_read_bytes":160582904,"authenticated_space_leaves":[3940,4096,16384,16384,0,0],"min_available_percent":null,"disk_gate":null}
+
+=== qualification/million-matched-parallel.out SHA256 7e2ed816d8fbf95d27c5bd5256a8268bef9e6b19f8e0afc90f3beebef58258ab ===
+{"status":"verified","scope":"pinned-wal8","head":"dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf","segments":256,"generation":16384,"events":1048576,"verified_segment_bytes":81220636,"verified_object_reads":40563,"verified_object_read_bytes":155491658,"authenticated_space_leaves":[3940,3855,16384,16384,0,0],"min_available_percent":null,"disk_gate":null}
+
+=== qualification/million-dual.out SHA256 b07042e6e88ff8de14558c411b27b8870d4a208d4b010d5894398bab6901949b ===
+{"status":"verified","scope":"pinned-wal8","head":"dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf","segments":256,"generation":16384,"events":1048576,"verified_segment_bytes":81220636,"verified_object_reads":40563,"verified_object_read_bytes":155491658,"authenticated_space_leaves":[3940,3855,16384,16384,0,0],"min_available_percent":null,"disk_gate":null}
+BURHAN-WAL8-SEMANTIC/1
+dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf
+1048576
+16384
+3940
+3855
+16384
+16384
+0
+0
+
+=== qualification/results.json SHA256 4522452a07176d9a9bc7d69bd8865661901bc148207051230085fa51081e33be ===
+{
+  "small_head": "aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a",
+  "small_health_sha256": "a9f24bec45a639aec64b4d27d55bf9ca863a40f02bb51de0ee58325f47c19a10",
+  "small_dual_sha256": "f5fc893492bc45aed32386c865bec1064dda2ab2c518c4cc35592e9578a69982",
+  "synthetic_parser_cases": {
+    "accepted": 1,
+    "refused": 18,
+    "cases": [
+      "valid",
+      "bad-status",
+      "bad-scope",
+      "bad-head",
+      "bad-segments",
+      "bad-generation",
+      "bad-events",
+      "bad-verified_object_reads",
+      "bad-elapsed_seconds",
+      "bad-disk_gate",
+      "bad-min_available_percent",
+      "missing-filesystems",
+      "missing-elapsed_nanoseconds",
+      "missing-verified_segment_bytes",
+      "missing-authenticated_space_leaves",
+      "leaf-count",
+      "duplicate",
+      "trailing",
+      "noncanonical-number"
+    ]
+  },
+  "controlled": [
+    {
+      "case": "quota",
+      "exit": 1,
+      "stdout_bytes": 0,
+      "seconds": 0.556,
+      "obs": {
+        "values": [
+          189,
+          4096,
+          16385
+        ],
+        "live_before": [
+          true
+        ]
+      },
+      "after": [
+        "gone"
+      ],
+      "diagnostic": "تجاوز تقرير المدقق الحصة أو فشلت قراءته؛ لا تقرير قبول."
+    },
+    {
+      "case": "inherited",
+      "exit": 1,
+      "stdout_bytes": 0,
+      "seconds": 0.553,
+      "obs": {
+        "values": [
+          192,
+          193
+        ],
+        "live_before": [
+          true,
+          true
+        ]
+      },
+      "after": [
+        "gone",
+        "gone"
+      ],
+      "diagnostic": "قناة التقرير البنيوي غير مكتملة؛ لا تقرير قبول."
+    },
+    {
+      "case": "timeout",
+      "exit": 1,
+      "stdout_bytes": 0,
+      "seconds": 3.051,
+      "obs": {
+        "values": [
+          196,
+          197
+        ],
+        "live_before": [
+          true,
+          true
+        ]
+      },
+      "after": [
+        "gone",
+        "gone"
+      ],
+      "diagnostic": "انتهت مهلة التدقيق؛ لا تقرير قبول."
+    }
+  ],
+  "actual_corrupt_refusals": 3,
+  "proof_only_and_wrong_head_refusals": 2,
+  "native": "2 exact, 10 invalid, 2 million worker timeouts, full-pipe refused",
+  "corpus": {
+    "head": "e4e33b63a990211f2a9e4f3f0115f28a71e98067c10d030ac9e3b74c434df28d",
+    "events": 1048576,
+    "sha256": "78a63e5aabefd3639334ca8c395e1e0b57f691b4ab472d755db5dff43a52992f",
+    "bytes": 375
+  },
+  "matched-parallel": {
+    "head": "dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf",
+    "events": 1048576,
+    "sha256": "7e2ed816d8fbf95d27c5bd5256a8268bef9e6b19f8e0afc90f3beebef58258ab",
+    "bytes": 375
+  },
+  "closed_dual": {
+    "head": "dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf",
+    "events": 1048576,
+    "sha256": "b07042e6e88ff8de14558c411b27b8870d4a208d4b010d5894398bab6901949b",
+    "bytes": 503
+  }
+}
+
+=== qualify-health.log SHA256 cce0e70bea4a3b42a550ab78ea80455f0e98094aa0a1aa19dd01f8229d989516 ===
+P180_SMALL_AND_REPORT_GATES_PASS
+P180_MILLION_HEALTH_EXACT corpus 78a63e5aabefd3639334ca8c395e1e0b57f691b4ab472d755db5dff43a52992f
+P180_MILLION_HEALTH_EXACT matched-parallel 7e2ed816d8fbf95d27c5bd5256a8268bef9e6b19f8e0afc90f3beebef58258ab
+P180_MILLION_DUAL_REGRESSION_EXACT b07042e6e88ff8de14558c411b27b8870d4a208d4b010d5894398bab6901949b
