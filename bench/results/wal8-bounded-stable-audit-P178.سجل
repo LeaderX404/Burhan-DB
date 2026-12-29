@@ -30,3 +30,354 @@ PASS_P178_STABLE_BOUNDED_2_EXACT_10_INVALID_2_MILLION_TIMEOUTS
 PASS_P178_FULL_PIPE_NO_REPORT_AND_CLOSED_WRITER
 
 === preflight-blocked.err ===
+
+=== qualification/small-results.json SHA256 79439caf86cc4c69a2d4ff2e57e8a6bc18af5b89d0cad4d73985d3c9ca033cf6 ===
+{
+  "small_head": "aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a",
+  "small_report_sha256": "f5fc893492bc45aed32386c865bec1064dda2ab2c518c4cc35592e9578a69982",
+  "small_report_bytes": 438,
+  "native_test": "2 exact, 10 invalid, 2 actual million timeouts",
+  "controlled_refusals": [
+    {
+      "case": "stdout-full",
+      "exit": 1,
+      "seconds": 1.094,
+      "known_descendants": 0,
+      "alive_descendants": 0,
+      "report_bytes": 0,
+      "prefilled_stdout_bytes": 65536,
+      "prefilled_stderr_bytes": 0
+    },
+    {
+      "case": "both-full",
+      "exit": 1,
+      "seconds": 1.14,
+      "known_descendants": 0,
+      "alive_descendants": 0,
+      "report_bytes": 0,
+      "prefilled_stdout_bytes": 65536,
+      "prefilled_stderr_bytes": 65536
+    },
+    {
+      "case": "reader-closed",
+      "exit": 1,
+      "seconds": 0.081,
+      "known_descendants": 0,
+      "alive_descendants": 0
+    },
+    {
+      "case": "structural-hang",
+      "exit": 1,
+      "seconds": 1.056,
+      "known_descendants": 0,
+      "alive_descendants": 0,
+      "report_bytes": 0
+    },
+    {
+      "case": "semantic-hang",
+      "exit": 1,
+      "seconds": 1.018,
+      "known_descendants": 0,
+      "alive_descendants": 0,
+      "report_bytes": 0
+    },
+    {
+      "case": "both-hang",
+      "exit": 1,
+      "seconds": 1.041,
+      "known_descendants": 0,
+      "alive_descendants": 0,
+      "report_bytes": 0
+    }
+  ]
+}
+
+=== qualification/native-bounded-test.out SHA256 ef70119d5e2fd2c99b0dbace36a22508efb321475479f19dfa7917d56e4f6b87 ===
+PASS_P178_STABLE_BOUNDED_2_EXACT_10_INVALID_2_MILLION_TIMEOUTS
+
+=== qualification/native-bounded-test.err SHA256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 ===
+
+
+=== qualification/rc95-small.out SHA256 f5fc893492bc45aed32386c865bec1064dda2ab2c518c4cc35592e9578a69982 ===
+{"status":"verified","scope":"pinned-wal8","head":"aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a","segments":2,"generation":2,"events":2,"verified_segment_bytes":435,"verified_object_reads":6,"verified_object_read_bytes":445,"authenticated_space_leaves":[2,1,1,2,0,0],"min_available_percent":null,"disk_gate":null}
+BURHAN-WAL8-SEMANTIC/1
+aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a
+2
+2
+2
+1
+1
+2
+0
+0
+
+=== qualification/rc96-small-stable.out SHA256 f5fc893492bc45aed32386c865bec1064dda2ab2c518c4cc35592e9578a69982 ===
+{"status":"verified","scope":"pinned-wal8","head":"aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a","segments":2,"generation":2,"events":2,"verified_segment_bytes":435,"verified_object_reads":6,"verified_object_read_bytes":445,"authenticated_space_leaves":[2,1,1,2,0,0],"min_available_percent":null,"disk_gate":null}
+BURHAN-WAL8-SEMANTIC/1
+aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a
+2
+2
+2
+1
+1
+2
+0
+0
+
+=== qualification/rc96-small-bounded.out SHA256 f5fc893492bc45aed32386c865bec1064dda2ab2c518c4cc35592e9578a69982 ===
+{"status":"verified","scope":"pinned-wal8","head":"aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a","segments":2,"generation":2,"events":2,"verified_segment_bytes":435,"verified_object_reads":6,"verified_object_read_bytes":445,"authenticated_space_leaves":[2,1,1,2,0,0],"min_available_percent":null,"disk_gate":null}
+BURHAN-WAL8-SEMANTIC/1
+aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a
+2
+2
+2
+1
+1
+2
+0
+0
+
+=== qualification/after-delivery-refusals.out SHA256 f5fc893492bc45aed32386c865bec1064dda2ab2c518c4cc35592e9578a69982 ===
+{"status":"verified","scope":"pinned-wal8","head":"aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a","segments":2,"generation":2,"events":2,"verified_segment_bytes":435,"verified_object_reads":6,"verified_object_read_bytes":445,"authenticated_space_leaves":[2,1,1,2,0,0],"min_available_percent":null,"disk_gate":null}
+BURHAN-WAL8-SEMANTIC/1
+aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a
+2
+2
+2
+1
+1
+2
+0
+0
+
+=== qualification/after-worker-refusals.out SHA256 f5fc893492bc45aed32386c865bec1064dda2ab2c518c4cc35592e9578a69982 ===
+{"status":"verified","scope":"pinned-wal8","head":"aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a","segments":2,"generation":2,"events":2,"verified_segment_bytes":435,"verified_object_reads":6,"verified_object_read_bytes":445,"authenticated_space_leaves":[2,1,1,2,0,0],"min_available_percent":null,"disk_gate":null}
+BURHAN-WAL8-SEMANTIC/1
+aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a
+2
+2
+2
+1
+1
+2
+0
+0
+
+=== qualification/structural-hang.err SHA256 eebf50342c565b7a12819bfc8b301e79894cbc01b0a0cc64716ef8cc9d29e471 ===
+انتهت مهلة التدقيق؛ لا تقرير قبول.
+
+=== qualification/semantic-hang.err SHA256 eebf50342c565b7a12819bfc8b301e79894cbc01b0a0cc64716ef8cc9d29e471 ===
+انتهت مهلة التدقيق؛ لا تقرير قبول.
+
+=== qualification/both-hang.err SHA256 eebf50342c565b7a12819bfc8b301e79894cbc01b0a0cc64716ef8cc9d29e471 ===
+انتهت مهلة التدقيق؛ لا تقرير قبول.
+
+=== observed-workers.log SHA256 f0dd6b4972f3abed64866d41d6170dace26d158e9982206b90d495a7bc2b1f99 ===
+[
+  {
+    "case": "structural",
+    "seconds": 3.048,
+    "exit": 1,
+    "recorded_pids": [
+      9,
+      11
+    ],
+    "all_live_before": true,
+    "states_after": [
+      "gone",
+      "gone"
+    ],
+    "stdout_bytes": 0
+  },
+  {
+    "case": "semantic",
+    "seconds": 3.059,
+    "exit": 1,
+    "recorded_pids": [
+      15,
+      16
+    ],
+    "all_live_before": true,
+    "states_after": [
+      "gone",
+      "gone"
+    ],
+    "stdout_bytes": 0
+  },
+  {
+    "case": "both",
+    "seconds": 3.044,
+    "exit": 1,
+    "recorded_pids": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "all_live_before": true,
+    "states_after": [
+      "gone",
+      "gone",
+      "gone",
+      "gone"
+    ],
+    "stdout_bytes": 0
+  }
+]
+P178_OBSERVED_WORKER_GROUPS_NO_LIVE_MEMBERS
+
+=== guest-bounded.log SHA256 0d15a146ee9466eca92b65038ea342833669f910ec5686243b353c4f9b4e75af ===
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from ROM...
+c[?7l[2JPASS_P178_FULL_PIPE_NO_REPORT_AND_CLOSED_WRITER
+f5fc893492bc45aed32386c865bec1064dda2ab2c518c4cc35592e9578a69982  /lab/bounded
+مهلة غير معيارية.
+مهلة غير معيارية.
+P178_GUEST_STABLE_BOUNDED_2_EXACT_2_REFUSALS
+[   15.653769] reboot: Power down
+
+=== proof-regression.log SHA256 70b99ce3080a523424e159e02b42f0bf525cf53f5d29d1794cb4cc806e12cee4 ===
+{
+  "head": "aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a",
+  "modes": [
+    {
+      "mode": "proof",
+      "bytes": 488,
+      "sha256": "ab9f5fee1dd114046c5ed8694bdc58a5057db4c6d1064680cee7f04475f50933"
+    },
+    {
+      "mode": "proof-hex",
+      "bytes": 488,
+      "sha256": "ab9f5fee1dd114046c5ed8694bdc58a5057db4c6d1064680cee7f04475f50933"
+    },
+    {
+      "mode": "proof-sealed",
+      "bytes": 488,
+      "sha256": "ab9f5fee1dd114046c5ed8694bdc58a5057db4c6d1064680cee7f04475f50933"
+    },
+    {
+      "mode": "proof-hex-sealed",
+      "bytes": 488,
+      "sha256": "ab9f5fee1dd114046c5ed8694bdc58a5057db4c6d1064680cee7f04475f50933"
+    },
+    {
+      "mode": "proof-session",
+      "bytes": 1171,
+      "sha256": "77562cde7bf9dcabf2d8ba198e209acb599b39f96c3016bf7536239e37c69aad"
+    },
+    {
+      "mode": "proof-session-sealed",
+      "bytes": 1171,
+      "sha256": "77562cde7bf9dcabf2d8ba198e209acb599b39f96c3016bf7536239e37c69aad"
+    },
+    {
+      "mode": "proof-session-budget",
+      "bytes": 1171,
+      "sha256": "77562cde7bf9dcabf2d8ba198e209acb599b39f96c3016bf7536239e37c69aad"
+    },
+    {
+      "mode": "proof-session-sealed-budget",
+      "bytes": 1171,
+      "sha256": "77562cde7bf9dcabf2d8ba198e209acb599b39f96c3016bf7536239e37c69aad"
+    },
+    {
+      "mode": "proof-session-sealed-ephemeral",
+      "bytes": 1171,
+      "sha256": "77562cde7bf9dcabf2d8ba198e209acb599b39f96c3016bf7536239e37c69aad"
+    },
+    {
+      "mode": "proof-session-sealed-resident-radix",
+      "bytes": 1171,
+      "sha256": "77562cde7bf9dcabf2d8ba198e209acb599b39f96c3016bf7536239e37c69aad"
+    },
+    {
+      "mode": "proof-batch",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-sealed",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-parallel",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-parallel-sealed",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-parallel-bounded",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-parallel-sealed-bounded",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-parallel-budget",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-parallel-sealed-budget",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-sliding",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-sliding-sealed",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    }
+  ],
+  "count": 20
+}
+P178_RC96_20_REGRESSION_MODES_EXACT_PASS
+
+=== extracted-demo.log SHA256 66297de8819c152a7fe25b704efb346b2c3f38d33396c5330700876c43f13771 ===
+PASS_OPERATIONAL_WAL8_INIT_QUERY_COMMIT_BACKUP_RESTORE_READONLY
+HEAD|aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a
+
+=== extracted-wide.err SHA256 cc2f2dd53940b9ad94ec41232df18fbcc1d00125fe46094235f5b02c742aef96 ===
+verified_pages
+9
+verified_leaf_bytes
+59536
+verified_pages
+5
+verified_leaf_bytes
+48324
+verified_pages
+2
+verified_leaf_bytes
+37243
+verified_pages
+0
+verified_leaf_bytes
+7
+
+=== million-bounded.out ===
+{"status":"verified","scope":"pinned-wal8","head":"dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf","segments":256,"generation":16384,"events":1048576,"verified_segment_bytes":81220636,"verified_object_reads":40563,"verified_object_read_bytes":155491658,"authenticated_space_leaves":[3940,3855,16384,16384,0,0],"min_available_percent":null,"disk_gate":null}
+BURHAN-WAL8-SEMANTIC/1
+dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf
+1048576
+16384
+3940
+3855
+16384
+16384
+0
+0
+
+P178_MILLION_EXACT_GATE_PASS b07042e6e88ff8de14558c411b27b8870d4a208d4b010d5894398bab6901949b
