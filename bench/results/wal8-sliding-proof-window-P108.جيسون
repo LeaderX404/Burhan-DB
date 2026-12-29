@@ -1,0 +1,729 @@
+{
+  "stage": "P108",
+  "prototype_faults": [
+    {
+      "name": "fixed2",
+      "mode": "proof-batch-parallel-budget",
+      "workers": 2,
+      "quota": "100",
+      "seconds": 1.019272622987046,
+      "status": 1,
+      "stdout": 0,
+      "stderr": 74,
+      "diagnostic": "انتهت مهلة تحضير دفعة البرهان؛ لا إخراج.\n",
+      "marker_exists": false
+    },
+    {
+      "name": "slide2",
+      "mode": "proof-batch-sliding",
+      "workers": 2,
+      "quota": "100",
+      "seconds": 0.020899814990116283,
+      "status": 0,
+      "stdout": 24,
+      "stderr": 15,
+      "diagnostic": "tag1\ntag2\ntag3\n",
+      "marker_exists": true
+    },
+    {
+      "name": "fixed4",
+      "mode": "proof-batch-parallel-budget",
+      "workers": 4,
+      "quota": "100",
+      "seconds": 1.0203551819868153,
+      "status": 1,
+      "stdout": 0,
+      "stderr": 74,
+      "diagnostic": "انتهت مهلة تحضير دفعة البرهان؛ لا إخراج.\n",
+      "marker_exists": false
+    },
+    {
+      "name": "slide4",
+      "mode": "proof-batch-sliding",
+      "workers": 4,
+      "quota": "100",
+      "seconds": 0.02052887399622705,
+      "status": 0,
+      "stdout": 40,
+      "stderr": 25,
+      "diagnostic": "tag1\ntag1\ntag1\ntag2\ntag3\n",
+      "marker_exists": true
+    },
+    {
+      "name": "slide-quota",
+      "mode": "proof-batch-sliding",
+      "workers": 2,
+      "quota": "23",
+      "seconds": 0.018815817005815916,
+      "status": 1,
+      "stdout": 0,
+      "stderr": 62,
+      "diagnostic": "تجاوز مجموع الدفعة المنزلق حصتها.\n",
+      "marker_exists": true
+    },
+    {
+      "name": "slide-exact",
+      "mode": "proof-batch-sliding",
+      "workers": 2,
+      "quota": "24",
+      "seconds": 0.017326229004538618,
+      "status": 0,
+      "stdout": 24,
+      "stderr": 15,
+      "diagnostic": "tag1\ntag2\ntag3\n",
+      "marker_exists": true
+    },
+    {
+      "name": "slide-late-fault",
+      "mode": "proof-batch-sliding",
+      "workers": 2,
+      "quota": "100",
+      "seconds": 0.01966553599049803,
+      "status": 1,
+      "stdout": 0,
+      "stderr": 56,
+      "diagnostic": "رفض أحد أطفال البرهان المنزلق.\n",
+      "marker_exists": true
+    }
+  ],
+  "prototype_actual": [
+    {
+      "mode": "proof-batch-parallel-budget",
+      "workers": 4,
+      "seconds": 2.075296556999092,
+      "stdout": 383466,
+      "stderr": 2056,
+      "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6"
+    },
+    {
+      "mode": "proof-batch-sliding",
+      "workers": 4,
+      "seconds": 1.6173808140010806,
+      "stdout": 383466,
+      "stderr": 2056,
+      "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6"
+    },
+    {
+      "mode": "proof-batch-sliding",
+      "workers": 4,
+      "seconds": 1.5234254120005062,
+      "stdout": 383466,
+      "stderr": 2056,
+      "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6"
+    },
+    {
+      "mode": "proof-batch-parallel-budget",
+      "workers": 4,
+      "seconds": 2.0416042239958188,
+      "stdout": 383466,
+      "stderr": 2056,
+      "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6"
+    },
+    {
+      "mode": "proof-batch-sliding",
+      "workers": 4,
+      "seconds": 1.4265835779951885,
+      "stdout": 383466,
+      "stderr": 2056,
+      "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6"
+    },
+    {
+      "mode": "proof-batch-parallel-budget",
+      "workers": 4,
+      "seconds": 2.258769043008215,
+      "stdout": 383466,
+      "stderr": 2056,
+      "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6"
+    },
+    {
+      "mode": "proof-batch-parallel-budget",
+      "workers": 4,
+      "seconds": 1.878860209006234,
+      "stdout": 383466,
+      "stderr": 2056,
+      "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6"
+    },
+    {
+      "mode": "proof-batch-sliding",
+      "workers": 4,
+      "seconds": 1.6144782159972237,
+      "stdout": 383466,
+      "stderr": 2056,
+      "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6"
+    },
+    {
+      "mode": "proof-batch-sliding",
+      "workers": 2,
+      "seconds": 2.8828655109973624,
+      "stdout": 383466,
+      "stderr": 2056,
+      "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6"
+    }
+  ],
+  "native_final": "PASS_P108_TWO_SLIDING_ACCEPTS_FOUR_ATOMIC_REFUSALS",
+  "p106_regression": "PASS_P106_THREE_ACCEPTS_EIGHT_BUDGET_REFUSALS",
+  "p107_regression": "PASS_P107_64MIB_EXACT_SMALL_AND_ONE_BYTE_REFUSAL",
+  "official": {
+    "faults": [
+      {
+        "name": "fixed2",
+        "mode": "proof-batch-parallel-budget",
+        "workers": 2,
+        "quota": "100",
+        "seconds": 1.0199457609996898,
+        "status": 1,
+        "stdout": 0,
+        "stderr": 74,
+        "marker_exists": false
+      },
+      {
+        "name": "slide2",
+        "mode": "proof-batch-sliding",
+        "workers": 2,
+        "quota": "100",
+        "seconds": 0.02023292300873436,
+        "status": 0,
+        "stdout": 24,
+        "stderr": 15,
+        "marker_exists": true
+      },
+      {
+        "name": "fixed4",
+        "mode": "proof-batch-parallel-budget",
+        "workers": 4,
+        "quota": "100",
+        "seconds": 1.0145301509910496,
+        "status": 1,
+        "stdout": 0,
+        "stderr": 74,
+        "marker_exists": false
+      },
+      {
+        "name": "slide4",
+        "mode": "proof-batch-sliding",
+        "workers": 4,
+        "quota": "100",
+        "seconds": 0.02457069700176362,
+        "status": 0,
+        "stdout": 40,
+        "stderr": 25,
+        "marker_exists": true
+      },
+      {
+        "name": "slide-quota",
+        "mode": "proof-batch-sliding",
+        "workers": 2,
+        "quota": "23",
+        "seconds": 0.019956648990046233,
+        "status": 1,
+        "stdout": 0,
+        "stderr": 62,
+        "marker_exists": true
+      },
+      {
+        "name": "slide-exact",
+        "mode": "proof-batch-sliding",
+        "workers": 2,
+        "quota": "24",
+        "seconds": 0.01922249600465875,
+        "status": 0,
+        "stdout": 24,
+        "stderr": 15,
+        "marker_exists": true
+      },
+      {
+        "name": "slide-late-fault",
+        "mode": "proof-batch-sliding",
+        "workers": 2,
+        "quota": "100",
+        "seconds": 0.01817958200990688,
+        "status": 1,
+        "stdout": 0,
+        "stderr": 56,
+        "marker_exists": true
+      }
+    ],
+    "pressure_and_cuts": [
+      {
+        "kind": "pressure_timeout",
+        "seconds": 1.0188923359964974,
+        "status": 1,
+        "stdout": 0,
+        "stderr": 74,
+        "reaped": []
+      },
+      {
+        "kind": "parent_cut",
+        "cut": 0,
+        "stdout": 0,
+        "stderr": 0,
+        "reaped": [
+          [
+            1385,
+            13
+          ],
+          [
+            1386,
+            13
+          ],
+          [
+            1387,
+            13
+          ],
+          [
+            1388,
+            13
+          ]
+        ]
+      },
+      {
+        "kind": "parent_cut",
+        "cut": 1,
+        "stdout": 0,
+        "stderr": 0,
+        "reaped": [
+          [
+            1392,
+            13
+          ],
+          [
+            1393,
+            13
+          ],
+          [
+            1394,
+            13
+          ],
+          [
+            1395,
+            13
+          ]
+        ]
+      }
+    ],
+    "large": [
+      {
+        "quota": "67108864",
+        "status": 0,
+        "stdout": 67108864,
+        "sha256": "9dc228465adb00e4bd0b173682881a108aa387d9745e3e1eded8a1a964768eed"
+      },
+      {
+        "quota": "67108863",
+        "status": 1,
+        "stdout": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "actual": [
+      {
+        "mode": "proof-batch-parallel-budget",
+        "workers": 4,
+        "seconds": 1.756277291002334,
+        "stdout": 383466,
+        "stderr": 2056,
+        "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "mode": "proof-batch-sliding",
+        "workers": 4,
+        "seconds": 1.6722082990017952,
+        "stdout": 383466,
+        "stderr": 2056,
+        "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "mode": "proof-batch-sliding",
+        "workers": 4,
+        "seconds": 1.4478935569932219,
+        "stdout": 383466,
+        "stderr": 2056,
+        "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "mode": "proof-batch-parallel-budget",
+        "workers": 4,
+        "seconds": 2.302231933004805,
+        "stdout": 383466,
+        "stderr": 2056,
+        "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "mode": "proof-batch-sliding",
+        "workers": 4,
+        "seconds": 1.5729331400070805,
+        "stdout": 383466,
+        "stderr": 2056,
+        "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "mode": "proof-batch-parallel-budget",
+        "workers": 4,
+        "seconds": 2.0861061890027486,
+        "stdout": 383466,
+        "stderr": 2056,
+        "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "mode": "proof-batch-parallel-budget",
+        "workers": 4,
+        "seconds": 2.1797814190067584,
+        "stdout": 383466,
+        "stderr": 2056,
+        "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "mode": "proof-batch-sliding",
+        "workers": 4,
+        "seconds": 1.4193752959981794,
+        "stdout": 383466,
+        "stderr": 2056,
+        "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "mode": "proof-batch-parallel-budget",
+        "workers": 2,
+        "seconds": 3.6787509529967792,
+        "stdout": 383466,
+        "stderr": 2056,
+        "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "mode": "proof-batch-sliding",
+        "workers": 2,
+        "seconds": 3.092483123007696,
+        "stdout": 383466,
+        "stderr": 2056,
+        "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "mode": "proof-batch-sliding",
+        "workers": 2,
+        "seconds": 2.9901629999949364,
+        "stdout": 383466,
+        "stderr": 2056,
+        "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      },
+      {
+        "mode": "proof-batch-parallel-budget",
+        "workers": 2,
+        "seconds": 3.622330536993104,
+        "stdout": 383466,
+        "stderr": 2056,
+        "sha256": "655c8894e0e68bc2d9cb3b92d105fc5c4ef2a3bf5a3ea3832e3eddbc4a62efc6",
+        "stderr_sha256": "d7c1895f28240c832491e848f50e2d2f57f8425ad8edec9f5ae82841acec4c66"
+      }
+    ],
+    "medians": {
+      "2": {
+        "proof-batch-parallel-budget": 3.6505407449949416,
+        "proof-batch-sliding": 3.0413230615013163
+      },
+      "4": {
+        "proof-batch-parallel-budget": 2.1329438040047535,
+        "proof-batch-sliding": 1.5104133485001512
+      }
+    },
+    "tiny256": [
+      {
+        "mode": "proof-batch-parallel-budget",
+        "seconds": 1.2140968189924024,
+        "stdout": 40448,
+        "stderr": 9984,
+        "sha256": "96025a2807cec112f927ea42071de826956afd1c3b4819628d482e85a289e23d"
+      },
+      {
+        "mode": "proof-batch-sliding",
+        "seconds": 0.6891463789943373,
+        "stdout": 40448,
+        "stderr": 9984,
+        "sha256": "96025a2807cec112f927ea42071de826956afd1c3b4819628d482e85a289e23d"
+      }
+    ],
+    "tiny257_refused_preflight": true,
+    "head_unchanged": true
+  },
+  "qualification": [
+    "83b43b43a0b4a409860c190da78b7ff80562845be40792a70fb171920736b433  /workspace/scratch/786dfed8dcdb/p108-sliding-proof-window-build/a.tar.gz",
+    "PASS_OPERATIONAL_WAL8_INIT_QUERY_COMMIT_BACKUP_RESTORE_READONLY",
+    "HEAD|aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a",
+    "PASS_P84_2_ACCEPTS_11_STRUCTURALLY_VALID_SEMANTIC_REFUSALS_AND_2_SCOPE_REFUSALS",
+    "PASS_P89_EIGHT_IDENTICAL_PROOFS_NINE_REFUSALS",
+    "PASS_P90_FOUR_PROOFS_ATOMIC_SIX_REFUSALS",
+    "PASS_P102_BOUNDED_ORDERED_FOUR_PROOFS_SIX_REFUSALS",
+    "PASS_P102_BOUNDED_ORDERED_FOUR_PROOFS_SIX_REFUSALS",
+    "PASS_P101_ORDERED_FOUR_PROOFS_SIX_REFUSALS",
+    "PASS_P101_ORDERED_FOUR_PROOFS_SIX_REFUSALS",
+    "PASS_P105_EXHAUSTIVE_20480_BYTE_MUTATIONS_AND_104_BOUNDARIES",
+    "PASS_P104_VALID_ROW_PROOF_AND_15_CANONICAL_REFUSALS",
+    "PASS_P94_72_PINNED_ADDRESSES_3_PROTOCOL_REFUSALS",
+    "PASS_P96_192_EXACT_ADDRESSES_BOUNDED_SLOTS",
+    "16",
+    "0",
+    "PASS_P96_192_EXACT_ADDRESSES_BOUNDED_SLOTS",
+    "1",
+    "1",
+    "PASS_P97_5140_FRAGMENTED_INDEX_DIGESTS",
+    "PASS_P99_2048_CANONICAL_REQUESTS_CACHE_128",
+    "PASS_P96_WORD_COMPARE_5128_EXACT",
+    "PASS_P108_MILLION",
+    "PASS mode 0 اسأل8-كائن 156",
+    "PASS mode 1 اسأل8-كائن 315",
+    "PASS mode 2 اسأل8-كائن 488",
+    "PASS mode 3 اسأل8-كائن 1544",
+    "PASS mode 4 اسأل8-كائن 162",
+    "PASS mode 5 اسأل8-كائن 162",
+    "PASS mode 6 اسأل8-كائن 162",
+    "PASS mode 7 اسأل8-كائن 358",
+    "PASS mode 8 اسأل8-كائن 158",
+    "PASS mode 9 اسأل8-كائن 158",
+    "PASS mode 10 اسأل8-كائن 158",
+    "PASS mode 11 اسأل8-كائن 158",
+    "PASS mode 12 اسأل8-كائن 11685",
+    "PASS mode 13 اسأل8-تدفق 11685",
+    "PASS mode 14 اسأل8-صفحات-تدفق 11685",
+    "PASS mode 15 اسأل8-صفحات-أصلي 11685",
+    "PASS mode 16 اسأل8-صفحات-دفعي 11685",
+    "PASS mode 17 اسأل8-صفحات-سريعة 11685",
+    "PASS mode 18 صفوف8-O-مضغوطة 11685",
+    "PASS mode 19 ملخص8-O 11685",
+    "PASS_P108_FOUR_CORRUPTION_REFUSALS"
+  ],
+  "million": {
+    "status": "verified",
+    "scope": "pinned-wal8",
+    "head": "ccd91fadf38803f2f3b33f419a6223db9828680448cf43bb98d4d07da30ecf46",
+    "segments": 288,
+    "generation": 16512,
+    "events": 1056768,
+    "verified_segment_bytes": 81902807,
+    "verified_object_reads": 41050,
+    "verified_object_read_bytes": 156802542,
+    "authenticated_space_leaves": [
+      3948,
+      4078,
+      16512,
+      16512,
+      0,
+      0
+    ],
+    "elapsed_seconds": 14,
+    "elapsed_nanoseconds": 805317636,
+    "verifier_peak_rss_kib": 512,
+    "child_peak_rss_kib": 520,
+    "min_available_percent": null,
+    "disk_gate": null,
+    "filesystems": {
+      "source": {
+        "device": 27,
+        "fragment_size": 4096,
+        "total_blocks": 16500619,
+        "free_blocks": 1173289,
+        "available_blocks": 330333,
+        "total_inodes": 4194304,
+        "free_inodes": 29474
+      },
+      "objects": {
+        "device": 27,
+        "fragment_size": 4096,
+        "total_blocks": 16500619,
+        "free_blocks": 1173289,
+        "available_blocks": 330333,
+        "total_inodes": 4194304,
+        "free_inodes": 29474
+      },
+      "tree": {
+        "device": 27,
+        "fragment_size": 4096,
+        "total_blocks": 16500619,
+        "free_blocks": 1173289,
+        "available_blocks": 330333,
+        "total_inodes": 4194304,
+        "free_inodes": 29474
+      }
+    }
+  },
+  "raw_mode_parity": [
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "order-1",
+      "generation": 0,
+      "output_bytes": 156,
+      "sha256": "9145325961c4f03348df40582695f69d79732c221f2437f64480401a7b4b02de"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "order-1",
+      "generation": 1,
+      "output_bytes": 315,
+      "sha256": "426ab77cb07fe19dd08a1fc13234380147deec2089740bbe38a33e973e307004"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "order-1",
+      "generation": 2,
+      "output_bytes": 488,
+      "sha256": "ab9f5fee1dd114046c5ed8694bdc58a5057db4c6d1064680cee7f04475f50933"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "order-1",
+      "generation": 3,
+      "output_bytes": 1544,
+      "sha256": "71c8f4095f42a4afeb9fb091e563853e8f9691547c53ee269ed0333ec7ab94ba"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "دليل 🌿",
+      "generation": 0,
+      "output_bytes": 162,
+      "sha256": "755d6c55c0bbd89a2b2bd109caac94fe4863a1b62028a36566cbcfe346ff6025"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "دليل 🌿",
+      "generation": 1,
+      "output_bytes": 162,
+      "sha256": "babd1970c9562a05aed0a543632dce33af4a9e9aa06e64655c27ab7c1c77f8c8"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "دليل 🌿",
+      "generation": 2,
+      "output_bytes": 162,
+      "sha256": "590ece8321c02c537bfdbe4030874bf1fecb8b7f71c2e3b7b9e5821d216a480d"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "دليل 🌿",
+      "generation": 3,
+      "output_bytes": 358,
+      "sha256": "10bc037db8454aab899237511efcdc8d702a69d811dc720e293cb4d68f6d1e4a"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "not-found",
+      "generation": 0,
+      "output_bytes": 158,
+      "sha256": "8faab362442bc9f3bf8ebb1efa8fb7fa48df028af18dd23050a7be51f34d32a6"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "not-found",
+      "generation": 1,
+      "output_bytes": 158,
+      "sha256": "d169d3fa128fe268dd8315ad748a46272512e8055195c4042f3963873e352ed3"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "not-found",
+      "generation": 2,
+      "output_bytes": 158,
+      "sha256": "84fe1c4a53243dcebce67ee2ca3805a364feba81bb23b26f05120a80c3e3e44c"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "not-found",
+      "generation": 3,
+      "output_bytes": 158,
+      "sha256": "3dc51bc7bbba209b43b71a5b3e37975f1fbc35e9b30f6ebe21480a97eacfce19"
+    },
+    {
+      "mode": "اسأل8-كائن",
+      "topic": "موضوع-863",
+      "generation": 16384,
+      "output_bytes": 11685,
+      "sha256": "4f233a0b5e78bdcd4169841a3470825fef295fb5b4f2a7d8b7e088db491c0a85"
+    },
+    {
+      "mode": "اسأل8-تدفق",
+      "topic": "موضوع-863",
+      "generation": 16384,
+      "output_bytes": 11685,
+      "sha256": "4f233a0b5e78bdcd4169841a3470825fef295fb5b4f2a7d8b7e088db491c0a85"
+    },
+    {
+      "mode": "اسأل8-صفحات-تدفق",
+      "topic": "موضوع-863",
+      "generation": 16384,
+      "output_bytes": 11685,
+      "sha256": "4f233a0b5e78bdcd4169841a3470825fef295fb5b4f2a7d8b7e088db491c0a85"
+    },
+    {
+      "mode": "اسأل8-صفحات-أصلي",
+      "topic": "موضوع-863",
+      "generation": 16384,
+      "output_bytes": 11685,
+      "sha256": "4f233a0b5e78bdcd4169841a3470825fef295fb5b4f2a7d8b7e088db491c0a85"
+    },
+    {
+      "mode": "اسأل8-صفحات-دفعي",
+      "topic": "موضوع-863",
+      "generation": 16384,
+      "output_bytes": 11685,
+      "sha256": "4f233a0b5e78bdcd4169841a3470825fef295fb5b4f2a7d8b7e088db491c0a85"
+    },
+    {
+      "mode": "اسأل8-صفحات-سريعة",
+      "topic": "موضوع-863",
+      "generation": 16384,
+      "output_bytes": 11685,
+      "sha256": "4f233a0b5e78bdcd4169841a3470825fef295fb5b4f2a7d8b7e088db491c0a85"
+    },
+    {
+      "mode": "صفوف8-O-مضغوطة",
+      "topic": "موضوع-863",
+      "generation": 16384,
+      "output_bytes": 11685,
+      "sha256": "4f233a0b5e78bdcd4169841a3470825fef295fb5b4f2a7d8b7e088db491c0a85"
+    },
+    {
+      "mode": "ملخص8-O",
+      "topic": "موضوع-863",
+      "generation": 16384,
+      "output_bytes": 11685,
+      "sha256": "4f233a0b5e78bdcd4169841a3470825fef295fb5b4f2a7d8b7e088db491c0a85"
+    }
+  ],
+  "corruption": [
+    {
+      "mode": "descriptor",
+      "exit": 1,
+      "stdout_bytes": 0,
+      "diagnostic": "واصف WAL8 غير مطابق للبصمة.\n"
+    },
+    {
+      "mode": "map",
+      "exit": 1,
+      "stdout_bytes": 0,
+      "diagnostic": "بصمة عقدة خريطة الرزم مختلفة.\nلم تكتمل قراءة الجزء المثبت من سجل الإلحاق.\n"
+    },
+    {
+      "mode": "pack",
+      "exit": 1,
+      "stdout_bytes": 0,
+      "diagnostic": "بايتات رزمة الجلسة لا تطابق عنوانها.\nلم تكتمل قراءة الجزء المثبت من سجل الإلحاق.\n"
+    },
+    {
+      "mode": "wrong_root",
+      "exit": 1,
+      "stdout_bytes": 0,
+      "diagnostic": "تعذر فحص ملف المخزن.\n"
+    }
+  ],
+  "package_manifest": "f1f6e1765cf179c4f291e2bbabde0976b7588d4c76834c98f3270304d0552ef3",
+  "archive_sha256": "83b43b43a0b4a409860c190da78b7ff80562845be40792a70fb171920736b433",
+  "archive_identical": true,
+  "unpublished": true
+}
