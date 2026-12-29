@@ -1,0 +1,43 @@
+{
+  "stage": "P182",
+  "candidate": "RC100",
+  "source_lock_sha256": "274eb6a1b0c8f7c91c383a4e3f755aee8bc398945479c2154b7489eb346e253f",
+  "measured_semantic_binary_sha256": "88d0408fd33cd341ac036bc5a8cbe01dd348a75d381e315e3b2fe872f7bb5199",
+  "guest_AB": {
+    "qemu": "10.0.13 TCG",
+    "kernel": "6.12.117+deb13-amd64",
+    "vcpus": 1,
+    "memory_MiB": 1536,
+    "network": "none",
+    "disk": "ext4 virtio remounted read-only",
+    "order": [
+      "native",
+      "kernel"
+    ],
+    "seconds": [
+      421.67,
+      280.28
+    ],
+    "timing_resolution_seconds": 0.01,
+    "speedup": 1.5044598258883974,
+    "reduction_pct": 33.53096022956341,
+    "head": "dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf",
+    "events": 1048576,
+    "generation": 16384,
+    "leaf_counts": [
+      3940,
+      3855,
+      16384,
+      16384,
+      0,
+      0
+    ],
+    "report_bytes_exact": true,
+    "kernel_calls": 49488,
+    "kernel_bytes": 223948790,
+    "raw_console": "wal8-kernel-semantic-P182-ab.log",
+    "raw_sha256": "0b98e7b1c717b45baf12c484c687858cf5254c43e57d70126c7ee646fda211a6",
+    "vectors_active_and_forced_fallback": "PASS_P182_64_VECTOR_SHA_AND_FALLBACK"
+  },
+  "host_vector_fallback": "PASS_P182_64_VECTOR_SHA_AND_FALLBACK"
+}
