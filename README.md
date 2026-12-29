@@ -131,3 +131,5 @@ work="$(mktemp -d)"; "$seed" ادعاءات.برهان -o "$work/claims"
 **Burhan-DB is an Arabic-native, proof-carrying knowledge database.** Queries return a claim, its epistemic state, and supporting or conflicting evidence. The project is a Linux x86-64 development preview with a documented local WAL8 engine, read interfaces, and optional external connectors. See the [build and test guide](tests/README.md) and [architecture and evaluation record](docs/سجل-التطوير-والتأهيل.فقرة).
 
 - [P123: أدوات الجلسة التنفيذية المختومة](docs/واصف-جلسة-P123.فقرة).
+
+- [P124: انتظار أحداث عامل البرهان](docs/حدث-جلسة-P124.فقرة).
