@@ -1,0 +1,278 @@
+P180 preflight and final small gates
+
+=== preflight-native.log SHA256 a18b8ab6eba46aede5d2a9aaa5803227dcd0b13539b1177a5e867b138a8b930e ===
+PASS_P180_HEALTH_BOUNDED_2_EXACT_10_INVALID_2_MILLION_TIMEOUTS
+
+=== preflight-blocked.log SHA256 7261dae163f8ddeb0b64f319e7c71be97ebb1ee8347fa7dc07446856384bc3f1 ===
+PASS_P180_HEALTH_FULL_PIPE_NO_REPORT_AND_CLOSED_WRITER
+
+=== preflight-corpus.out SHA256 78a63e5aabefd3639334ca8c395e1e0b57f691b4ab472d755db5dff43a52992f ===
+{"status":"verified","scope":"pinned-wal8","head":"e4e33b63a990211f2a9e4f3f0115f28a71e98067c10d030ac9e3b74c434df28d","segments":256,"generation":16384,"events":1048576,"verified_segment_bytes":84614794,"verified_object_reads":40804,"verified_object_read_bytes":160582904,"authenticated_space_leaves":[3940,4096,16384,16384,0,0],"min_available_percent":null,"disk_gate":null}
+
+=== preflight-matched-parallel.out SHA256 7e2ed816d8fbf95d27c5bd5256a8268bef9e6b19f8e0afc90f3beebef58258ab ===
+{"status":"verified","scope":"pinned-wal8","head":"dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf","segments":256,"generation":16384,"events":1048576,"verified_segment_bytes":81220636,"verified_object_reads":40563,"verified_object_read_bytes":155491658,"authenticated_space_leaves":[3940,3855,16384,16384,0,0],"min_available_percent":null,"disk_gate":null}
+
+=== qualification/small-results.json SHA256 8e392209fcaccd7b55f5920999abd8a8d5752a14a42415f45bda45db2fc9a820 ===
+{
+  "small_head": "aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a",
+  "small_health_sha256": "a9f24bec45a639aec64b4d27d55bf9ca863a40f02bb51de0ee58325f47c19a10",
+  "small_dual_sha256": "f5fc893492bc45aed32386c865bec1064dda2ab2c518c4cc35592e9578a69982",
+  "synthetic_parser_cases": {
+    "accepted": 1,
+    "refused": 18,
+    "cases": [
+      "valid",
+      "bad-status",
+      "bad-scope",
+      "bad-head",
+      "bad-segments",
+      "bad-generation",
+      "bad-events",
+      "bad-verified_object_reads",
+      "bad-elapsed_seconds",
+      "bad-disk_gate",
+      "bad-min_available_percent",
+      "missing-filesystems",
+      "missing-elapsed_nanoseconds",
+      "missing-verified_segment_bytes",
+      "missing-authenticated_space_leaves",
+      "leaf-count",
+      "duplicate",
+      "trailing",
+      "noncanonical-number"
+    ]
+  },
+  "controlled": [
+    {
+      "case": "quota",
+      "exit": 1,
+      "stdout_bytes": 0,
+      "seconds": 0.556,
+      "obs": {
+        "values": [
+          189,
+          4096,
+          16385
+        ],
+        "live_before": [
+          true
+        ]
+      },
+      "after": [
+        "gone"
+      ],
+      "diagnostic": "تجاوز تقرير المدقق الحصة أو فشلت قراءته؛ لا تقرير قبول."
+    },
+    {
+      "case": "inherited",
+      "exit": 1,
+      "stdout_bytes": 0,
+      "seconds": 0.553,
+      "obs": {
+        "values": [
+          192,
+          193
+        ],
+        "live_before": [
+          true,
+          true
+        ]
+      },
+      "after": [
+        "gone",
+        "gone"
+      ],
+      "diagnostic": "قناة التقرير البنيوي غير مكتملة؛ لا تقرير قبول."
+    },
+    {
+      "case": "timeout",
+      "exit": 1,
+      "stdout_bytes": 0,
+      "seconds": 3.051,
+      "obs": {
+        "values": [
+          196,
+          197
+        ],
+        "live_before": [
+          true,
+          true
+        ]
+      },
+      "after": [
+        "gone",
+        "gone"
+      ],
+      "diagnostic": "انتهت مهلة التدقيق؛ لا تقرير قبول."
+    }
+  ],
+  "actual_corrupt_refusals": 3,
+  "proof_only_and_wrong_head_refusals": 2,
+  "native": "2 exact, 10 invalid, 2 million worker timeouts, full-pipe refused"
+}
+
+=== qualification/native-health.out SHA256 a18b8ab6eba46aede5d2a9aaa5803227dcd0b13539b1177a5e867b138a8b930e ===
+PASS_P180_HEALTH_BOUNDED_2_EXACT_10_INVALID_2_MILLION_TIMEOUTS
+
+=== qualification/native-blocked-health.out SHA256 7261dae163f8ddeb0b64f319e7c71be97ebb1ee8347fa7dc07446856384bc3f1 ===
+PASS_P180_HEALTH_FULL_PIPE_NO_REPORT_AND_CLOSED_WRITER
+
+=== qualification/health-small.out SHA256 a9f24bec45a639aec64b4d27d55bf9ca863a40f02bb51de0ee58325f47c19a10 ===
+{"status":"verified","scope":"pinned-wal8","head":"aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a","segments":2,"generation":2,"events":2,"verified_segment_bytes":435,"verified_object_reads":6,"verified_object_read_bytes":445,"authenticated_space_leaves":[2,1,1,2,0,0],"min_available_percent":null,"disk_gate":null}
+
+=== qualification/dual-small.out SHA256 f5fc893492bc45aed32386c865bec1064dda2ab2c518c4cc35592e9578a69982 ===
+{"status":"verified","scope":"pinned-wal8","head":"aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a","segments":2,"generation":2,"events":2,"verified_segment_bytes":435,"verified_object_reads":6,"verified_object_read_bytes":445,"authenticated_space_leaves":[2,1,1,2,0,0],"min_available_percent":null,"disk_gate":null}
+BURHAN-WAL8-SEMANTIC/1
+aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a
+2
+2
+2
+1
+1
+2
+0
+0
+
+=== qualification/health-after-refusals.out SHA256 a9f24bec45a639aec64b4d27d55bf9ca863a40f02bb51de0ee58325f47c19a10 ===
+{"status":"verified","scope":"pinned-wal8","head":"aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a","segments":2,"generation":2,"events":2,"verified_segment_bytes":435,"verified_object_reads":6,"verified_object_read_bytes":445,"authenticated_space_leaves":[2,1,1,2,0,0],"min_available_percent":null,"disk_gate":null}
+
+=== guest-health.log SHA256 fe57138ce4003e14cdb251a87085f9102bf563d2360073685b6eb2c8563bdf41 ===
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from ROM..c[?7l[2Ja9f24bec45a639aec64b4d27d55bf9ca863a40f02bb51de0ee58325f47c19a10  /lab/bounded
+مهلة غير معيارية.
+مهلة غير معيارية.
+PASS_P180_HEALTH_FULL_PIPE_NO_REPORT_AND_CLOSED_WRITER
+f5fc893492bc45aed32386c865bec1064dda2ab2c518c4cc35592e9578a69982  /lab/dual
+P180_GUEST_HEALTH_AND_DUAL_EXACT_PASS
+[   14.563004] reboot: Power down
+
+=== proof-regression.log SHA256 cba67a29a6317f3a1f341154a5e7cee311f92a224fb85be469f5041c4cbe06f9 ===
+{
+  "head": "aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a",
+  "modes": [
+    {
+      "mode": "proof",
+      "bytes": 488,
+      "sha256": "ab9f5fee1dd114046c5ed8694bdc58a5057db4c6d1064680cee7f04475f50933"
+    },
+    {
+      "mode": "proof-hex",
+      "bytes": 488,
+      "sha256": "ab9f5fee1dd114046c5ed8694bdc58a5057db4c6d1064680cee7f04475f50933"
+    },
+    {
+      "mode": "proof-sealed",
+      "bytes": 488,
+      "sha256": "ab9f5fee1dd114046c5ed8694bdc58a5057db4c6d1064680cee7f04475f50933"
+    },
+    {
+      "mode": "proof-hex-sealed",
+      "bytes": 488,
+      "sha256": "ab9f5fee1dd114046c5ed8694bdc58a5057db4c6d1064680cee7f04475f50933"
+    },
+    {
+      "mode": "proof-session",
+      "bytes": 1171,
+      "sha256": "77562cde7bf9dcabf2d8ba198e209acb599b39f96c3016bf7536239e37c69aad"
+    },
+    {
+      "mode": "proof-session-sealed",
+      "bytes": 1171,
+      "sha256": "77562cde7bf9dcabf2d8ba198e209acb599b39f96c3016bf7536239e37c69aad"
+    },
+    {
+      "mode": "proof-session-budget",
+      "bytes": 1171,
+      "sha256": "77562cde7bf9dcabf2d8ba198e209acb599b39f96c3016bf7536239e37c69aad"
+    },
+    {
+      "mode": "proof-session-sealed-budget",
+      "bytes": 1171,
+      "sha256": "77562cde7bf9dcabf2d8ba198e209acb599b39f96c3016bf7536239e37c69aad"
+    },
+    {
+      "mode": "proof-session-sealed-ephemeral",
+      "bytes": 1171,
+      "sha256": "77562cde7bf9dcabf2d8ba198e209acb599b39f96c3016bf7536239e37c69aad"
+    },
+    {
+      "mode": "proof-session-sealed-resident-radix",
+      "bytes": 1171,
+      "sha256": "77562cde7bf9dcabf2d8ba198e209acb599b39f96c3016bf7536239e37c69aad"
+    },
+    {
+      "mode": "proof-batch",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-sealed",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-parallel",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-parallel-sealed",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-parallel-bounded",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-parallel-sealed-bounded",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-parallel-budget",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-parallel-sealed-budget",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-sliding",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-sliding-sealed",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    }
+  ],
+  "count": 20
+}
+P180_RC98_20_REGRESSION_MODES_EXACT_PASS
+
+=== extracted-demo.log SHA256 66297de8819c152a7fe25b704efb346b2c3f38d33396c5330700876c43f13771 ===
+PASS_OPERATIONAL_WAL8_INIT_QUERY_COMMIT_BACKUP_RESTORE_READONLY
+HEAD|aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a
+
+=== extracted-wide.err SHA256 cc2f2dd53940b9ad94ec41232df18fbcc1d00125fe46094235f5b02c742aef96 ===
+verified_pages
+9
+verified_leaf_bytes
+59536
+verified_pages
+5
+verified_leaf_bytes
+48324
+verified_pages
+2
+verified_leaf_bytes
+37243
+verified_pages
+0
+verified_leaf_bytes
+7
