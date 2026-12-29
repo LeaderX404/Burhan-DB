@@ -1,0 +1,61 @@
+{
+  "stage": "P184",
+  "initial_always_enabled_candidate_sha256": "b80cac00272885d3ab23237e5d79b2440ef61008f5030415c661a2d4863f42b3",
+  "initial_decision": "Do not change default; expose explicit high-locality cache only. Unique workload slowed.",
+  "matched-parallel": {
+    "rows": [
+      {
+        "arm": "reference",
+        "seconds": 50.273231666,
+        "sha256": "eb254316df9dd6ba8512bb8ee4038a2adc13996d15578d1a76512debafce2feb"
+      },
+      {
+        "arm": "candidate",
+        "seconds": 39.260463985,
+        "sha256": "eb254316df9dd6ba8512bb8ee4038a2adc13996d15578d1a76512debafce2feb"
+      },
+      {
+        "arm": "candidate",
+        "seconds": 40.024755922,
+        "sha256": "eb254316df9dd6ba8512bb8ee4038a2adc13996d15578d1a76512debafce2feb"
+      },
+      {
+        "arm": "reference",
+        "seconds": 44.452481756,
+        "sha256": "eb254316df9dd6ba8512bb8ee4038a2adc13996d15578d1a76512debafce2feb"
+      }
+    ],
+    "reference_median_seconds": 47.362856711,
+    "cache_median_seconds": 39.6426099535,
+    "reduction_pct": 16.300213487137437
+  },
+  "corpus": {
+    "rows": [
+      {
+        "arm": "candidate",
+        "seconds": 56.612717207,
+        "sha256": "6bca4c9fefeb4a8f07c6279987e3f23385836db42153676ed20d3e98f38cd688"
+      },
+      {
+        "arm": "reference",
+        "seconds": 48.962562028,
+        "sha256": "6bca4c9fefeb4a8f07c6279987e3f23385836db42153676ed20d3e98f38cd688"
+      },
+      {
+        "arm": "reference",
+        "seconds": 50.379982986,
+        "sha256": "6bca4c9fefeb4a8f07c6279987e3f23385836db42153676ed20d3e98f38cd688"
+      },
+      {
+        "arm": "candidate",
+        "seconds": 49.851810353,
+        "sha256": "6bca4c9fefeb4a8f07c6279987e3f23385836db42153676ed20d3e98f38cd688"
+      }
+    ],
+    "reference_median_seconds": 49.671272507,
+    "cache_median_seconds": 53.23226378,
+    "reduction_pct": -7.169116258292285
+  },
+  "selected_optional_candidate_sha256": "01f4ba23d407c24fecb8901f6329b744994da4ce6e2377430c49271af8174c43",
+  "native_unit_gate": "PASS_P184_PURE_IDENTITY_DIGEST_161_LENGTHS_AND_BACKOFF"
+}
