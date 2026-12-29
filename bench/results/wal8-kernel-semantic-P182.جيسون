@@ -39,5 +39,64 @@
     "raw_sha256": "0b98e7b1c717b45baf12c484c687858cf5254c43e57d70126c7ee646fda211a6",
     "vectors_active_and_forced_fallback": "PASS_P182_64_VECTOR_SHA_AND_FALLBACK"
   },
-  "host_vector_fallback": "PASS_P182_64_VECTOR_SHA_AND_FALLBACK"
+  "host_vector_fallback": "PASS_P182_64_VECTOR_SHA_AND_FALLBACK",
+  "host_fallback": [
+    {
+      "corpus": "corpus",
+      "report_sha256": "6bca4c9fefeb4a8f07c6279987e3f23385836db42153676ed20d3e98f38cd688",
+      "kernel_calls": 0,
+      "kernel_bytes": 0,
+      "events": 1048576
+    },
+    {
+      "corpus": "matched-parallel",
+      "report_sha256": "eb254316df9dd6ba8512bb8ee4038a2adc13996d15578d1a76512debafce2feb",
+      "kernel_calls": 0,
+      "kernel_bytes": 0,
+      "events": 1048576
+    }
+  ],
+  "packages": {
+    "full": {
+      "manifest_sha256": "18ae8f43d46ccc02e2f7bd9a8d45c1e604567af064953e7b93ff1b06ddea34f8",
+      "archive_sha256": "083be2195fa790c481eba21b1de510a671d1ce94ab7852725b4647c04a536e8e",
+      "independent_builds": 2
+    },
+    "compact": {
+      "manifest_sha256": "fe283278d53efed949f63cd1529aa7b86ac2f48fe15971cb5ad85accab39ed3d",
+      "archive_sha256": "9605a65dac70f044476a36fefa682f0de613f3b776dac6ff52eeaf115bd910a6",
+      "independent_builds": 2
+    }
+  },
+  "guest_full_package_small": {
+    "dual_reports_exact": true,
+    "active_vectors": true,
+    "accepts": 2,
+    "semantic_refusals": 11,
+    "scope_refusals": 2,
+    "raw_console": "wal8-kernel-semantic-P182-package.log",
+    "sha256": "910b456be4e7a51d4b58712be4cd636f305fa9b95761ca5417aa90224ccde426"
+  },
+  "host_closed_million_dual": {
+    "actual_native_backup": true,
+    "head": "dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf",
+    "semantic_report_exact": true,
+    "timeout_no_stdout": true,
+    "raw_report": "wal8-kernel-semantic-P182-closed.log",
+    "sha256": "b07042e6e88ff8de14558c411b27b8870d4a208d4b010d5894398bab6901949b",
+    "scope": "host native fallback"
+  },
+  "guest_closed_million_dual": {
+    "completed": false,
+    "reason": "initial OS read-only mount refused structural lock; second isolated guest session disappeared before acceptance; not counted; host closed-million dual and guest small dual passed"
+  },
+  "qualification": {
+    "invalid_timeout_and_scope_refusals": 10,
+    "native_vector_accepts": 2,
+    "structurally_valid_semantic_refusals": 11,
+    "vector_scope_refusals": 2,
+    "full_compact_strict_resident_proof_rows_exact": 36,
+    "proof_pilots_excluded": 12,
+    "extracted_archive_exact": true
+  }
 }
