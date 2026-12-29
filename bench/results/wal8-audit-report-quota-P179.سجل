@@ -1,0 +1,343 @@
+P179 preflight
+
+=== preflight-small.out ===
+{"status":"verified","scope":"pinned-wal8","head":"aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a","segments":2,"generation":2,"events":2,"verified_segment_bytes":435,"verified_object_reads":6,"verified_object_read_bytes":445,"authenticated_space_leaves":[2,1,1,2,0,0],"min_available_percent":null,"disk_gate":null}
+BURHAN-WAL8-SEMANTIC/1
+aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a
+2
+2
+2
+1
+1
+2
+0
+0
+
+=== preflight-million.err ===
+تعذر تعداد الأوراق المصادقة.
+رفض أحد المدققين؛ لا تقرير قبول.
+
+=== pipe-audit-snapshot-stable-bounded-small.out ===
+{"status":"verified","scope":"pinned-wal8","head":"aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a","segments":2,"generation":2,"events":2,"verified_segment_bytes":435,"verified_object_reads":6,"verified_object_read_bytes":445,"authenticated_space_leaves":[2,1,1,2,0,0],"min_available_percent":null,"disk_gate":null}
+BURHAN-WAL8-SEMANTIC/1
+aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a
+2
+2
+2
+1
+1
+2
+0
+0
+
+=== pipe-million.out ===
+{"status":"verified","scope":"pinned-wal8","head":"dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf","segments":256,"generation":16384,"events":1048576,"verified_segment_bytes":81220636,"verified_object_reads":40563,"verified_object_read_bytes":155491658,"authenticated_space_leaves":[3940,3855,16384,16384,0,0],"min_available_percent":null,"disk_gate":null}
+BURHAN-WAL8-SEMANTIC/1
+dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf
+1048576
+16384
+3940
+3855
+16384
+16384
+0
+0
+
+=== structural-exact.log ===
+PASS_P179_EXACT_REPORT_PIPE_BOUND
+
+=== semantic-exact.log ===
+PASS_P179_EXACT_REPORT_PIPE_BOUND
+
+=== structural-extra.err ===
+تجاوز تقرير المدقق الحصة أو فشلت قراءته؛ لا تقرير قبول.
+
+=== semantic-extra.err ===
+تجاوز تقرير المدقق الحصة أو فشلت قراءته؛ لا تقرير قبول.
+
+=== quota-workers-preflight.log ===
+seq-structural 1 0.583 ['gone']
+seq-semantic 1 0.583 ['gone']
+parallel-structural 1 0.579 ['gone', 'gone', 'gone']
+stable-semantic 1 0.538 ['gone', 'gone', 'gone']
+bounded-structural 1 0.597 ['gone', 'gone', 'gone']
+bounded-semantic 1 0.563 ['gone', 'gone', 'gone']
+inherited-structural 1 0.541 ['gone', 'gone', 'gone', 'gone']
+inherited-semantic 1 0.562 ['gone', 'gone', 'gone', 'gone']
+P179_EIGHT_QUOTA_AND_INHERITED_WORKER_REFUSALS_PASS
+
+=== worker-quota-preflight/results.json ===
+[
+  {
+    "case": "seq-structural",
+    "mode": "audit-snapshot",
+    "seconds": 0.583,
+    "exit": 1,
+    "stdout_bytes": 0,
+    "observed": {
+      "structural.quota": {
+        "kind": "quota",
+        "values": [
+          8,
+          4096,
+          16385
+        ],
+        "live_before": [
+          true
+        ]
+      }
+    },
+    "states_after": [
+      "gone"
+    ],
+    "diagnostic": "تجاوز تقرير المدقق الحصة أو فشلت قراءته؛ لا تقرير قبول."
+  },
+  {
+    "case": "seq-semantic",
+    "mode": "audit-snapshot",
+    "seconds": 0.583,
+    "exit": 1,
+    "stdout_bytes": 0,
+    "observed": {
+      "semantic.quota": {
+        "kind": "quota",
+        "values": [
+          18,
+          4096,
+          1025
+        ],
+        "live_before": [
+          true
+        ]
+      }
+    },
+    "states_after": [
+      "gone"
+    ],
+    "diagnostic": "تجاوز تقرير المدقق الحصة أو فشلت قراءته؛ لا تقرير قبول."
+  },
+  {
+    "case": "parallel-structural",
+    "mode": "audit-snapshot-parallel",
+    "seconds": 0.579,
+    "exit": 1,
+    "stdout_bytes": 0,
+    "observed": {
+      "structural.quota": {
+        "kind": "quota",
+        "values": [
+          21,
+          4096,
+          16385
+        ],
+        "live_before": [
+          true
+        ]
+      },
+      "semantic.pids": {
+        "kind": "hang",
+        "values": [
+          22,
+          23
+        ],
+        "live_before": [
+          true,
+          true
+        ]
+      }
+    },
+    "states_after": [
+      "gone",
+      "gone",
+      "gone"
+    ],
+    "diagnostic": "تجاوز تقرير المدقق الحصة أو فشلت قراءته؛ لا تقرير قبول."
+  },
+  {
+    "case": "stable-semantic",
+    "mode": "audit-snapshot-stable",
+    "seconds": 0.538,
+    "exit": 1,
+    "stdout_bytes": 0,
+    "observed": {
+      "semantic.quota": {
+        "kind": "quota",
+        "values": [
+          27,
+          4096,
+          1025
+        ],
+        "live_before": [
+          true
+        ]
+      },
+      "structural.pids": {
+        "kind": "hang",
+        "values": [
+          26,
+          28
+        ],
+        "live_before": [
+          true,
+          true
+        ]
+      }
+    },
+    "states_after": [
+      "gone",
+      "gone",
+      "gone"
+    ],
+    "diagnostic": "تجاوز تقرير المدقق الحصة أو فشلت قراءته؛ لا تقرير قبول."
+  },
+  {
+    "case": "bounded-structural",
+    "mode": "audit-snapshot-stable-bounded",
+    "seconds": 0.597,
+    "exit": 1,
+    "stdout_bytes": 0,
+    "observed": {
+      "structural.quota": {
+        "kind": "quota",
+        "values": [
+          31,
+          4096,
+          16385
+        ],
+        "live_before": [
+          true
+        ]
+      },
+      "semantic.pids": {
+        "kind": "hang",
+        "values": [
+          32,
+          33
+        ],
+        "live_before": [
+          true,
+          true
+        ]
+      }
+    },
+    "states_after": [
+      "gone",
+      "gone",
+      "gone"
+    ],
+    "diagnostic": "تجاوز تقرير المدقق الحصة أو فشلت قراءته؛ لا تقرير قبول."
+  },
+  {
+    "case": "bounded-semantic",
+    "mode": "audit-snapshot-stable-bounded",
+    "seconds": 0.563,
+    "exit": 1,
+    "stdout_bytes": 0,
+    "observed": {
+      "semantic.quota": {
+        "kind": "quota",
+        "values": [
+          37,
+          4096,
+          1025
+        ],
+        "live_before": [
+          true
+        ]
+      },
+      "structural.pids": {
+        "kind": "hang",
+        "values": [
+          36,
+          38
+        ],
+        "live_before": [
+          true,
+          true
+        ]
+      }
+    },
+    "states_after": [
+      "gone",
+      "gone",
+      "gone"
+    ],
+    "diagnostic": "تجاوز تقرير المدقق الحصة أو فشلت قراءته؛ لا تقرير قبول."
+  },
+  {
+    "case": "inherited-structural",
+    "mode": "audit-snapshot-stable-bounded",
+    "seconds": 0.541,
+    "exit": 1,
+    "stdout_bytes": 0,
+    "observed": {
+      "structural.inherited": {
+        "kind": "inherited",
+        "values": [
+          41,
+          43
+        ],
+        "live_before": [
+          true,
+          true
+        ]
+      },
+      "semantic.pids": {
+        "kind": "hang",
+        "values": [
+          42,
+          44
+        ],
+        "live_before": [
+          true,
+          true
+        ]
+      }
+    },
+    "states_after": [
+      "gone",
+      "gone",
+      "gone",
+      "gone"
+    ],
+    "diagnostic": "قناة التقرير البنيوي غير مكتملة؛ لا تقرير قبول."
+  },
+  {
+    "case": "inherited-semantic",
+    "mode": "audit-snapshot-stable-bounded",
+    "seconds": 0.562,
+    "exit": 1,
+    "stdout_bytes": 0,
+    "observed": {
+      "semantic.inherited": {
+        "kind": "inherited",
+        "values": [
+          48,
+          49
+        ],
+        "live_before": [
+          true,
+          true
+        ]
+      },
+      "structural.pids": {
+        "kind": "hang",
+        "values": [
+          47,
+          50
+        ],
+        "live_before": [
+          true,
+          true
+        ]
+      }
+    },
+    "states_after": [
+      "gone",
+      "gone",
+      "gone",
+      "gone"
+    ],
+    "diagnostic": "قناة التقرير الدلالي غير مكتملة؛ لا تقرير قبول."
+  }
+]
