@@ -341,3 +341,502 @@ P179_EIGHT_QUOTA_AND_INHERITED_WORKER_REFUSALS_PASS
     "diagnostic": "قناة التقرير الدلالي غير مكتملة؛ لا تقرير قبول."
   }
 ]
+
+=== quota-workers-final.log SHA256 4f5335c7842a9c8c8d5f86b8af25e91d831bb915f43ffbfcba1e8d0d2c7f4dbc ===
+seq-structural 1 0.561 ['gone']
+seq-semantic 1 0.555 ['gone']
+parallel-structural 1 0.584 ['gone', 'gone', 'gone']
+stable-semantic 1 0.554 ['gone', 'gone', 'gone']
+bounded-structural 1 0.616 ['gone', 'gone', 'gone']
+bounded-semantic 1 0.555 ['gone', 'gone', 'gone']
+inherited-structural 1 0.588 ['gone', 'gone', 'gone', 'gone']
+inherited-semantic 1 0.533 ['gone', 'gone', 'gone', 'gone']
+P179_EIGHT_QUOTA_AND_INHERITED_WORKER_REFUSALS_PASS
+
+=== worker-quota-final/results.json SHA256 ab675634bb2e3d71841ca643107f2889ac6afcf40caddeae1b5d36b6042ac524 ===
+[
+  {
+    "case": "seq-structural",
+    "mode": "audit-snapshot",
+    "seconds": 0.561,
+    "exit": 1,
+    "stdout_bytes": 0,
+    "observed": {
+      "structural.quota": {
+        "kind": "quota",
+        "values": [
+          8,
+          4096,
+          16385
+        ],
+        "live_before": [
+          true
+        ]
+      }
+    },
+    "states_after": [
+      "gone"
+    ],
+    "diagnostic": "تجاوز تقرير المدقق الحصة أو فشلت قراءته؛ لا تقرير قبول."
+  },
+  {
+    "case": "seq-semantic",
+    "mode": "audit-snapshot",
+    "seconds": 0.555,
+    "exit": 1,
+    "stdout_bytes": 0,
+    "observed": {
+      "semantic.quota": {
+        "kind": "quota",
+        "values": [
+          18,
+          4096,
+          1025
+        ],
+        "live_before": [
+          true
+        ]
+      }
+    },
+    "states_after": [
+      "gone"
+    ],
+    "diagnostic": "تجاوز تقرير المدقق الحصة أو فشلت قراءته؛ لا تقرير قبول."
+  },
+  {
+    "case": "parallel-structural",
+    "mode": "audit-snapshot-parallel",
+    "seconds": 0.584,
+    "exit": 1,
+    "stdout_bytes": 0,
+    "observed": {
+      "structural.quota": {
+        "kind": "quota",
+        "values": [
+          21,
+          4096,
+          16385
+        ],
+        "live_before": [
+          true
+        ]
+      },
+      "semantic.pids": {
+        "kind": "hang",
+        "values": [
+          22,
+          23
+        ],
+        "live_before": [
+          true,
+          true
+        ]
+      }
+    },
+    "states_after": [
+      "gone",
+      "gone",
+      "gone"
+    ],
+    "diagnostic": "تجاوز تقرير المدقق الحصة أو فشلت قراءته؛ لا تقرير قبول."
+  },
+  {
+    "case": "stable-semantic",
+    "mode": "audit-snapshot-stable",
+    "seconds": 0.554,
+    "exit": 1,
+    "stdout_bytes": 0,
+    "observed": {
+      "semantic.quota": {
+        "kind": "quota",
+        "values": [
+          27,
+          4096,
+          1025
+        ],
+        "live_before": [
+          true
+        ]
+      },
+      "structural.pids": {
+        "kind": "hang",
+        "values": [
+          26,
+          28
+        ],
+        "live_before": [
+          true,
+          true
+        ]
+      }
+    },
+    "states_after": [
+      "gone",
+      "gone",
+      "gone"
+    ],
+    "diagnostic": "تجاوز تقرير المدقق الحصة أو فشلت قراءته؛ لا تقرير قبول."
+  },
+  {
+    "case": "bounded-structural",
+    "mode": "audit-snapshot-stable-bounded",
+    "seconds": 0.616,
+    "exit": 1,
+    "stdout_bytes": 0,
+    "observed": {
+      "structural.quota": {
+        "kind": "quota",
+        "values": [
+          31,
+          4096,
+          16385
+        ],
+        "live_before": [
+          true
+        ]
+      },
+      "semantic.pids": {
+        "kind": "hang",
+        "values": [
+          32,
+          33
+        ],
+        "live_before": [
+          true,
+          true
+        ]
+      }
+    },
+    "states_after": [
+      "gone",
+      "gone",
+      "gone"
+    ],
+    "diagnostic": "تجاوز تقرير المدقق الحصة أو فشلت قراءته؛ لا تقرير قبول."
+  },
+  {
+    "case": "bounded-semantic",
+    "mode": "audit-snapshot-stable-bounded",
+    "seconds": 0.555,
+    "exit": 1,
+    "stdout_bytes": 0,
+    "observed": {
+      "semantic.quota": {
+        "kind": "quota",
+        "values": [
+          37,
+          4096,
+          1025
+        ],
+        "live_before": [
+          true
+        ]
+      },
+      "structural.pids": {
+        "kind": "hang",
+        "values": [
+          36,
+          38
+        ],
+        "live_before": [
+          true,
+          true
+        ]
+      }
+    },
+    "states_after": [
+      "gone",
+      "gone",
+      "gone"
+    ],
+    "diagnostic": "تجاوز تقرير المدقق الحصة أو فشلت قراءته؛ لا تقرير قبول."
+  },
+  {
+    "case": "inherited-structural",
+    "mode": "audit-snapshot-stable-bounded",
+    "seconds": 0.588,
+    "exit": 1,
+    "stdout_bytes": 0,
+    "observed": {
+      "structural.inherited": {
+        "kind": "inherited",
+        "values": [
+          41,
+          43
+        ],
+        "live_before": [
+          true,
+          true
+        ]
+      },
+      "semantic.pids": {
+        "kind": "hang",
+        "values": [
+          42,
+          44
+        ],
+        "live_before": [
+          true,
+          true
+        ]
+      }
+    },
+    "states_after": [
+      "gone",
+      "gone",
+      "gone",
+      "gone"
+    ],
+    "diagnostic": "قناة التقرير البنيوي غير مكتملة؛ لا تقرير قبول."
+  },
+  {
+    "case": "inherited-semantic",
+    "mode": "audit-snapshot-stable-bounded",
+    "seconds": 0.533,
+    "exit": 1,
+    "stdout_bytes": 0,
+    "observed": {
+      "semantic.inherited": {
+        "kind": "inherited",
+        "values": [
+          48,
+          49
+        ],
+        "live_before": [
+          true,
+          true
+        ]
+      },
+      "structural.pids": {
+        "kind": "hang",
+        "values": [
+          47,
+          50
+        ],
+        "live_before": [
+          true,
+          true
+        ]
+      }
+    },
+    "states_after": [
+      "gone",
+      "gone",
+      "gone",
+      "gone"
+    ],
+    "diagnostic": "قناة التقرير الدلالي غير مكتملة؛ لا تقرير قبول."
+  }
+]
+
+=== guest-quota.log SHA256 ca9da2f530eb3daca4e1edebf390c05e6da0acdc6e3d067420178c4cce21fc23 ===
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from ROM...
+c[?7l[2JPASS_P179_EXACT_REPORT_PIPE_BOUND
+تجاوز تقرير المدقق الحصة أو فشلت قراءته؛ لا تقرير قبول.
+PASS_P179_EXACT_REPORT_PIPE_BOUND
+تجاوز تقرير المدقق الحصة أو فشلت قراءته؛ لا تقرير قبول.
+f5fc893492bc45aed32386c865bec1064dda2ab2c518c4cc35592e9578a69982  /lab/bounded
+PASS_P178_FULL_PIPE_NO_REPORT_AND_CLOSED_WRITER
+P179_GUEST_EXACT_BOUNDS_AND_STABLE_AUDIT_PASS
+[    9.778689] reboot: Power down
+
+=== proof-regression.log SHA256 143031ee16740e6f4ff67c28b4dbfee248438690e9daa6738e05f2cd520a7aa8 ===
+{
+  "head": "aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a",
+  "modes": [
+    {
+      "mode": "proof",
+      "bytes": 488,
+      "sha256": "ab9f5fee1dd114046c5ed8694bdc58a5057db4c6d1064680cee7f04475f50933"
+    },
+    {
+      "mode": "proof-hex",
+      "bytes": 488,
+      "sha256": "ab9f5fee1dd114046c5ed8694bdc58a5057db4c6d1064680cee7f04475f50933"
+    },
+    {
+      "mode": "proof-sealed",
+      "bytes": 488,
+      "sha256": "ab9f5fee1dd114046c5ed8694bdc58a5057db4c6d1064680cee7f04475f50933"
+    },
+    {
+      "mode": "proof-hex-sealed",
+      "bytes": 488,
+      "sha256": "ab9f5fee1dd114046c5ed8694bdc58a5057db4c6d1064680cee7f04475f50933"
+    },
+    {
+      "mode": "proof-session",
+      "bytes": 1171,
+      "sha256": "77562cde7bf9dcabf2d8ba198e209acb599b39f96c3016bf7536239e37c69aad"
+    },
+    {
+      "mode": "proof-session-sealed",
+      "bytes": 1171,
+      "sha256": "77562cde7bf9dcabf2d8ba198e209acb599b39f96c3016bf7536239e37c69aad"
+    },
+    {
+      "mode": "proof-session-budget",
+      "bytes": 1171,
+      "sha256": "77562cde7bf9dcabf2d8ba198e209acb599b39f96c3016bf7536239e37c69aad"
+    },
+    {
+      "mode": "proof-session-sealed-budget",
+      "bytes": 1171,
+      "sha256": "77562cde7bf9dcabf2d8ba198e209acb599b39f96c3016bf7536239e37c69aad"
+    },
+    {
+      "mode": "proof-session-sealed-ephemeral",
+      "bytes": 1171,
+      "sha256": "77562cde7bf9dcabf2d8ba198e209acb599b39f96c3016bf7536239e37c69aad"
+    },
+    {
+      "mode": "proof-session-sealed-resident-radix",
+      "bytes": 1171,
+      "sha256": "77562cde7bf9dcabf2d8ba198e209acb599b39f96c3016bf7536239e37c69aad"
+    },
+    {
+      "mode": "proof-batch",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-sealed",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-parallel",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-parallel-sealed",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-parallel-bounded",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-parallel-sealed-bounded",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-parallel-budget",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-parallel-sealed-budget",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-sliding",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    },
+    {
+      "mode": "proof-batch-sliding-sealed",
+      "bytes": 1116,
+      "sha256": "cdd60390a3c9088b4c39781f78ed3b71d2fff2cf38200c235fac107b6bd9cfbc"
+    }
+  ],
+  "count": 20
+}
+P179_RC97_20_REGRESSION_MODES_EXACT_PASS
+
+=== extracted-demo.log SHA256 66297de8819c152a7fe25b704efb346b2c3f38d33396c5330700876c43f13771 ===
+PASS_OPERATIONAL_WAL8_INIT_QUERY_COMMIT_BACKUP_RESTORE_READONLY
+HEAD|aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a
+
+=== final/small-results.json SHA256 dc1e807c8c800b0be9bf57974460c9ad278ecd439cfdc52de5b2aadc108dc75d ===
+{
+  "small": {
+    "head": "aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a",
+    "modes": 5,
+    "stable_sha256": "f5fc893492bc45aed32386c865bec1064dda2ab2c518c4cc35592e9578a69982",
+    "proof_only_and_live_refusals": 2,
+    "P178_regression": "2 exact, 10 invalid, 2 million timeout, full consumer pipe refuses"
+  }
+}
+
+=== final/native-p178-regression.out SHA256 ef70119d5e2fd2c99b0dbace36a22508efb321475479f19dfa7917d56e4f6b87 ===
+PASS_P178_STABLE_BOUNDED_2_EXACT_10_INVALID_2_MILLION_TIMEOUTS
+
+=== final/blocked-p178-regression.out SHA256 eb8a0f88fe1b3b05be6d0aa87a07f6e9d1dbbea6d23f22ff3c37e3ec8d1407cf ===
+PASS_P178_FULL_PIPE_NO_REPORT_AND_CLOSED_WRITER
+
+=== final/small-audit-snapshot-stable-bounded.out SHA256 f5fc893492bc45aed32386c865bec1064dda2ab2c518c4cc35592e9578a69982 ===
+{"status":"verified","scope":"pinned-wal8","head":"aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a","segments":2,"generation":2,"events":2,"verified_segment_bytes":435,"verified_object_reads":6,"verified_object_read_bytes":445,"authenticated_space_leaves":[2,1,1,2,0,0],"min_available_percent":null,"disk_gate":null}
+BURHAN-WAL8-SEMANTIC/1
+aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a
+2
+2
+2
+1
+1
+2
+0
+0
+
+=== final/million-audit-snapshot.out SHA256 5814cf66afe2ef78c357bf6d61e14385aacce9e98c621681b066d213257fcf34 ===
+{"status":"verified","scope":"pinned-wal8","head":"dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf","segments":256,"generation":16384,"events":1048576,"verified_segment_bytes":81220636,"verified_object_reads":40563,"verified_object_read_bytes":155491658,"authenticated_space_leaves":[3940,3855,16384,16384,0,0],"elapsed_seconds":27,"elapsed_nanoseconds":664948532,"verifier_peak_rss_kib":512,"child_peak_rss_kib":520,"min_available_percent":null,"disk_gate":null,"filesystems":{"source":{"device":27,"fragment_size":4096,"total_blocks":16500619,"free_blocks":14437098,"available_blocks":13594142,"total_inodes":4194304,"free_inodes":3796181},"objects":{"device":27,"fragment_size":4096,"total_blocks":16500619,"free_blocks":14437098,"available_blocks":13594142,"total_inodes":4194304,"free_inodes":3796181},"tree":{"device":27,"fragment_size":4096,"total_blocks":16500619,"free_blocks":14437098,"available_blocks":13594142,"total_inodes":4194304,"free_inodes":3796181}}}
+BURHAN-WAL8-SEMANTIC/1
+dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf
+1048576
+16384
+3940
+3855
+16384
+16384
+0
+0
+
+=== final/million-audit-snapshot-stable-bounded.out SHA256 b07042e6e88ff8de14558c411b27b8870d4a208d4b010d5894398bab6901949b ===
+{"status":"verified","scope":"pinned-wal8","head":"dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf","segments":256,"generation":16384,"events":1048576,"verified_segment_bytes":81220636,"verified_object_reads":40563,"verified_object_read_bytes":155491658,"authenticated_space_leaves":[3940,3855,16384,16384,0,0],"min_available_percent":null,"disk_gate":null}
+BURHAN-WAL8-SEMANTIC/1
+dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf
+1048576
+16384
+3940
+3855
+16384
+16384
+0
+0
+
+=== final/results.json SHA256 1b28c0bbe02c960ac70bb170daebdb46cec64ec844be55d65ac49d99f20f9884 ===
+{
+  "small": {
+    "head": "aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a",
+    "modes": 5,
+    "stable_sha256": "f5fc893492bc45aed32386c865bec1064dda2ab2c518c4cc35592e9578a69982",
+    "proof_only_and_live_refusals": 2,
+    "P178_regression": "2 exact, 10 invalid, 2 million timeout, full consumer pipe refuses"
+  },
+  "audit-snapshot": {
+    "head": "dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf",
+    "events": 1048576,
+    "report_sha256": "b07042e6e88ff8de14558c411b27b8870d4a208d4b010d5894398bab6901949b",
+    "bytes": 503,
+    "raw_sha256": "5814cf66afe2ef78c357bf6d61e14385aacce9e98c621681b066d213257fcf34"
+  },
+  "audit-snapshot-stable-bounded": {
+    "head": "dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf",
+    "events": 1048576,
+    "report_sha256": "b07042e6e88ff8de14558c411b27b8870d4a208d4b010d5894398bab6901949b",
+    "bytes": 503,
+    "raw_sha256": "b07042e6e88ff8de14558c411b27b8870d4a208d4b010d5894398bab6901949b"
+  }
+}
+
+=== final-gate.log SHA256 d5518d0d2c124747d6ff5e7227f52ce26a1edce6c218fe1c3b10f27999d0ff2d ===
+P179_FINAL_SMALL_GATE_PASS
+P179_MILLION_EXACT audit-snapshot b07042e6e88ff8de14558c411b27b8870d4a208d4b010d5894398bab6901949b
+P179_MILLION_EXACT audit-snapshot-stable-bounded b07042e6e88ff8de14558c411b27b8870d4a208d4b010d5894398bab6901949b
+P179_FINAL_DUAL_MILLION_GATE_PASS
