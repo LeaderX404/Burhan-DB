@@ -1,0 +1,270 @@
+{
+  "stage": "P187",
+  "source_commit": "be6157dd117c857324c60cc47193ca6ecf201023",
+  "head": "dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf",
+  "corpus": {
+    "observations": 1048576,
+    "subjects": 16384,
+    "generations": 16384,
+    "segments": 256
+  },
+  "guest": {
+    "qemu": "10.0.13",
+    "linux": "6.12.117+deb13-amd64",
+    "vcpu": 1,
+    "memory_mib": 1536,
+    "nic": false,
+    "disks": "virtio/ext4/writethrough"
+  },
+  "postgresql": {
+    "version": "17.12",
+    "data_checksums": true,
+    "fsync": true,
+    "synchronous_commit": true,
+    "full_page_writes": true,
+    "jit": false
+  },
+  "raw_sha256": "63e5dc5f5ee513db19673565a07a9459e362472c368e4e3446384ffbe1f0ee60",
+  "native_harness_sha256": "08191dd0f2cf38ca3d5e9e4b840936e241b3c63b74d1ee7d0f2d6a7d1e0f6788",
+  "strict_harness_sha256": "900e82acebf7a978ed2a52d65d78e82415b858a4b61aaaddb232bf421c490dbd",
+  "scope": "logical answer only; PostgreSQL does not implement equivalent WAL8 proof",
+  "oracle_live_measured": false,
+  "cockroachdb_live_measured": false,
+  "tpc_official": false,
+  "reconstruction": "initial raw lost; exact native package and corpus restored, full rerun performed",
+  "packages": {
+    "full": {
+      "sha256": "17348cacbeb3a8cc5e291270a5efb3b0decd37a42378f9fd9d215fb42b2b6ab0",
+      "bytes": 1282098
+    },
+    "compact": {
+      "sha256": "a1b4747924217cf8c1cf6eba69ed17ae6f16e5593738aa37bd08139be25e10bb",
+      "bytes": 263162
+    }
+  },
+  "actual_samples": 4224,
+  "coordinates_exact": true,
+  "excluded_pilots": 66,
+  "results": {
+    "rc93-compact-cold": [
+      {
+        "p50_ms": 154.893,
+        "p95_ms": 218.335,
+        "p99_ms": 327.918,
+        "n": 128
+      },
+      {
+        "p50_ms": 163.637,
+        "p95_ms": 238.444,
+        "p99_ms": 278.703,
+        "n": 128
+      },
+      {
+        "p50_ms": 124.766,
+        "p95_ms": 161.763,
+        "p99_ms": 249.134,
+        "n": 128
+      }
+    ],
+    "latest-full-cold": [
+      {
+        "p50_ms": 258.024,
+        "p95_ms": 423.805,
+        "p99_ms": 503.442,
+        "n": 128
+      },
+      {
+        "p50_ms": 264.1,
+        "p95_ms": 415.011,
+        "p99_ms": 454.093,
+        "n": 128
+      },
+      {
+        "p50_ms": 229.933,
+        "p95_ms": 349.388,
+        "p99_ms": 440.553,
+        "n": 128
+      }
+    ],
+    "latest-compact-cold": [
+      {
+        "p50_ms": 138.372,
+        "p95_ms": 204.538,
+        "p99_ms": 312.588,
+        "n": 128
+      },
+      {
+        "p50_ms": 148.527,
+        "p95_ms": 204.919,
+        "p99_ms": 281.611,
+        "n": 128
+      },
+      {
+        "p50_ms": 115.889,
+        "p95_ms": 178.579,
+        "p99_ms": 210.73,
+        "n": 128
+      }
+    ],
+    "pg-cold": [
+      {
+        "p50_ms": 141.519,
+        "p95_ms": 216.545,
+        "p99_ms": 273.411,
+        "n": 128
+      },
+      {
+        "p50_ms": 135.802,
+        "p95_ms": 187.036,
+        "p99_ms": 264.36,
+        "n": 128
+      },
+      {
+        "p50_ms": 132.671,
+        "p95_ms": 186.47,
+        "p99_ms": 267.829,
+        "n": 128
+      }
+    ],
+    "rc93-compact-strict": [
+      {
+        "p50_ms": 118.877,
+        "p95_ms": 191.687,
+        "p99_ms": 267.864,
+        "n": 128
+      },
+      {
+        "p50_ms": 124.957,
+        "p95_ms": 202.544,
+        "p99_ms": 356.868,
+        "n": 128
+      },
+      {
+        "p50_ms": 89.317,
+        "p95_ms": 170.458,
+        "p99_ms": 244.898,
+        "n": 128
+      }
+    ],
+    "latest-full-strict": [
+      {
+        "p50_ms": 131.187,
+        "p95_ms": 228.078,
+        "p99_ms": 313.4,
+        "n": 128
+      },
+      {
+        "p50_ms": 146.527,
+        "p95_ms": 263.369,
+        "p99_ms": 301.499,
+        "n": 128
+      },
+      {
+        "p50_ms": 105.074,
+        "p95_ms": 202.728,
+        "p99_ms": 295.627,
+        "n": 128
+      }
+    ],
+    "latest-compact-strict": [
+      {
+        "p50_ms": 120.927,
+        "p95_ms": 245.105,
+        "p99_ms": 395.43,
+        "n": 128
+      },
+      {
+        "p50_ms": 131.316,
+        "p95_ms": 272.981,
+        "p99_ms": 506.794,
+        "n": 128
+      },
+      {
+        "p50_ms": 97.758,
+        "p95_ms": 217.633,
+        "p99_ms": 311.901,
+        "n": 128
+      }
+    ],
+    "rc93-compact-resident": [
+      {
+        "p50_ms": 61.088,
+        "p95_ms": 106.268,
+        "p99_ms": 136.819,
+        "n": 128
+      },
+      {
+        "p50_ms": 62.243,
+        "p95_ms": 97.931,
+        "p99_ms": 169.401,
+        "n": 128
+      },
+      {
+        "p50_ms": 45.873,
+        "p95_ms": 101.55,
+        "p99_ms": 146.822,
+        "n": 128
+      }
+    ],
+    "latest-full-resident": [
+      {
+        "p50_ms": 64.202,
+        "p95_ms": 108.825,
+        "p99_ms": 129.552,
+        "n": 128
+      },
+      {
+        "p50_ms": 65.436,
+        "p95_ms": 114.499,
+        "p99_ms": 156.376,
+        "n": 128
+      },
+      {
+        "p50_ms": 46.25,
+        "p95_ms": 88.184,
+        "p99_ms": 156.474,
+        "n": 128
+      }
+    ],
+    "latest-compact-resident": [
+      {
+        "p50_ms": 64.9,
+        "p95_ms": 139.514,
+        "p99_ms": 163.108,
+        "n": 128
+      },
+      {
+        "p50_ms": 69.496,
+        "p95_ms": 131.35,
+        "p99_ms": 176.12,
+        "n": 128
+      },
+      {
+        "p50_ms": 50.017,
+        "p95_ms": 105.748,
+        "p99_ms": 175.19,
+        "n": 128
+      }
+    ],
+    "pg-resident": [
+      {
+        "p50_ms": 16.268,
+        "p95_ms": 31.502,
+        "p99_ms": 40.798,
+        "n": 128
+      },
+      {
+        "p50_ms": 17.551,
+        "p95_ms": 28.743,
+        "p99_ms": 41.805,
+        "n": 128
+      },
+      {
+        "p50_ms": 12.391,
+        "p95_ms": 20.16,
+        "p99_ms": 25.506,
+        "n": 128
+      }
+    ]
+  }
+}
