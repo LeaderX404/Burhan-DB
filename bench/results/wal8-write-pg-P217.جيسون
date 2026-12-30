@@ -1,0 +1,230 @@
+{
+  "raw_sha256": "b2a6a761ff9588dbc59a29ae1498f3e415b036ff32e0a457f4946388eef77cf1",
+  "pg_status_before_after": [
+    "PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit\n1048576|16384|1|1048576\non\non\non\non\noff",
+    "PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit\n1048576|16384|1|1048576\non\non\non\non\noff"
+  ],
+  "burhan_group_commit_calls": 42,
+  "pg_group_commit_calls": 42,
+  "logical_transactions_per_engine": 96,
+  "observations_per_engine": 768,
+  "burhan_verified_topic_queries": 96,
+  "pg_exact_ordered_rows": 768,
+  "arms": [
+    {
+      "arm": 0,
+      "group": 1,
+      "first": "burhan",
+      "burhan_commit_us": [
+        2327511,
+        1798205,
+        1633097,
+        1848597,
+        1723029,
+        1915948,
+        1757105,
+        1899058,
+        1577057,
+        1740221,
+        1719649,
+        1649222,
+        1759782,
+        1993001,
+        2191735,
+        1948806
+      ],
+      "pg_commit_us": [
+        134155,
+        176826,
+        232517,
+        221860,
+        171925,
+        147743,
+        158945,
+        191067,
+        583637,
+        494428,
+        123809,
+        147428,
+        148154,
+        144828,
+        98002,
+        149348
+      ],
+      "burhan_head": "cdf484e7c53153fa6ee5cbe66efc2a4176af9d9753cd31241c190bcc19793e66",
+      "burhan_sum_us": 29482023,
+      "pg_sum_us": 3324672
+    },
+    {
+      "arm": 1,
+      "group": 4,
+      "first": "postgresql",
+      "burhan_commit_us": [
+        2885808,
+        2972286,
+        3018430,
+        3123078
+      ],
+      "pg_commit_us": [
+        109828,
+        155725,
+        154010,
+        129642
+      ],
+      "burhan_head": "a1ee31a8393413f69da777eebb43b8405724e09d3ba3b294b997055c5549e74d",
+      "burhan_sum_us": 11999602,
+      "pg_sum_us": 549205
+    },
+    {
+      "arm": 2,
+      "group": 16,
+      "first": "burhan",
+      "burhan_commit_us": [
+        7932499
+      ],
+      "pg_commit_us": [
+        139850
+      ],
+      "burhan_head": "7fad00a8c3a32cdd7d830c049a611180d80d7e2f0ac211646a8047c07e1fbe2a",
+      "burhan_sum_us": 7932499,
+      "pg_sum_us": 139850
+    },
+    {
+      "arm": 3,
+      "group": 16,
+      "first": "postgresql",
+      "burhan_commit_us": [
+        10188925
+      ],
+      "pg_commit_us": [
+        148582
+      ],
+      "burhan_head": "7fad00a8c3a32cdd7d830c049a611180d80d7e2f0ac211646a8047c07e1fbe2a",
+      "burhan_sum_us": 10188925,
+      "pg_sum_us": 148582
+    },
+    {
+      "arm": 4,
+      "group": 4,
+      "first": "burhan",
+      "burhan_commit_us": [
+        3166867,
+        3740469,
+        3416427,
+        3164732
+      ],
+      "pg_commit_us": [
+        118953,
+        103241,
+        106604,
+        117451
+      ],
+      "burhan_head": "a1ee31a8393413f69da777eebb43b8405724e09d3ba3b294b997055c5549e74d",
+      "burhan_sum_us": 13488495,
+      "pg_sum_us": 446249
+    },
+    {
+      "arm": 5,
+      "group": 1,
+      "first": "postgresql",
+      "burhan_commit_us": [
+        1302454,
+        1541750,
+        1631851,
+        1663540,
+        1623069,
+        1709647,
+        1756447,
+        2177523,
+        2071998,
+        1694123,
+        1755324,
+        2167327,
+        1968656,
+        1795601,
+        2276034,
+        2311377
+      ],
+      "pg_commit_us": [
+        148979,
+        138674,
+        144371,
+        140955,
+        264424,
+        284983,
+        111894,
+        128077,
+        112653,
+        132329,
+        114664,
+        99078,
+        112582,
+        118319,
+        121185,
+        121306
+      ],
+      "burhan_head": "cdf484e7c53153fa6ee5cbe66efc2a4176af9d9753cd31241c190bcc19793e66",
+      "burhan_sum_us": 29446721,
+      "pg_sum_us": 2294473
+    }
+  ],
+  "summary": {
+    "1": {
+      "burhan": {
+        "median_arm_seconds": 29.464372,
+        "logical_transactions_per_second": 0.5430287127789454,
+        "commit_samples": 32,
+        "commit_p50_ms": 1758.4435,
+        "commit_p95_ms": 2311.377,
+        "commit_p99_ms": 2327.511
+      },
+      "pg": {
+        "median_arm_seconds": 2.8095725,
+        "logical_transactions_per_second": 5.694816560170631,
+        "commit_samples": 32,
+        "commit_p50_ms": 144.5995,
+        "commit_p95_ms": 494.428,
+        "commit_p99_ms": 583.637
+      },
+      "pg_speedup": 10.487137100039241
+    },
+    "4": {
+      "burhan": {
+        "median_arm_seconds": 12.7440485,
+        "logical_transactions_per_second": 1.2554880028901334,
+        "commit_samples": 8,
+        "commit_p50_ms": 3143.905,
+        "commit_p95_ms": 3740.469,
+        "commit_p99_ms": 3740.469
+      },
+      "pg": {
+        "median_arm_seconds": 0.497727,
+        "logical_transactions_per_second": 32.146136335782465,
+        "commit_samples": 8,
+        "commit_p50_ms": 118.202,
+        "commit_p95_ms": 155.725,
+        "commit_p99_ms": 155.725
+      },
+      "pg_speedup": 25.604495034426503
+    },
+    "16": {
+      "burhan": {
+        "median_arm_seconds": 9.060712,
+        "logical_transactions_per_second": 1.765865640581005,
+        "commit_samples": 2,
+        "commit_p50_ms": 9060.712,
+        "commit_p95_ms": 10188.925,
+        "commit_p99_ms": 10188.925
+      },
+      "pg": {
+        "median_arm_seconds": 0.144216,
+        "logical_transactions_per_second": 110.9446940700061,
+        "commit_samples": 2,
+        "commit_p50_ms": 144.216,
+        "commit_p95_ms": 148.582,
+        "commit_p99_ms": 148.582
+      },
+      "pg_speedup": 62.82737005602707
+    }
+  }
+}
