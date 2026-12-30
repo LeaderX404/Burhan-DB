@@ -1,0 +1,275 @@
+{
+  "stage": "P199",
+  "source_commit": "2d9cb462f9143a037baa39b064404e920d4bea37",
+  "head": "dbaa2d9067456b93f4a0f5951e9e8d8f71a9471b8ea13ab77c22d905c43cefaf",
+  "corpus": {
+    "observations": 1048576,
+    "subjects": 16384,
+    "generations": 16384,
+    "segments": 256
+  },
+  "guest": {
+    "qemu": "10.0.13",
+    "linux": "6.12.117+deb13-amd64",
+    "vcpu": 1,
+    "memory_mib": 1536,
+    "nic": false,
+    "disks": "virtio/ext4/writethrough"
+  },
+  "postgresql": {
+    "version": "17.12",
+    "data_checksums": true,
+    "fsync": true,
+    "synchronous_commit": true,
+    "full_page_writes": true,
+    "jit": false
+  },
+  "raw_sha256": "a1bb013141f87ce6e75e910e9980910e4d2a4a5921b213c9759b3d5a43d75b84",
+  "native_harness_sha256": "08191dd0f2cf38ca3d5e9e4b840936e241b3c63b74d1ee7d0f2d6a7d1e0f6788",
+  "strict_harness_sha256": "900e82acebf7a978ed2a52d65d78e82415b858a4b61aaaddb232bf421c490dbd",
+  "scope": "logical answers only; no WAL8 proof equivalent in PostgreSQL",
+  "oracle_live_measured": false,
+  "cockroachdb_live_measured": false,
+  "tpc_official": false,
+  "packages": {
+    "baseline_rc104_compact": {
+      "manifest": "f26fe7b8d20ff9093fe5d55246d43640c77344e95945dd303e6956757b9e3a97",
+      "archive_sha256": "a1b4747924217cf8c1cf6eba69ed17ae6f16e5593738aa37bd08139be25e10bb"
+    },
+    "rc107_full": {
+      "manifest": "85bc1e56b7fd429e7afeccb21ff315fb706c1037316c15bea27a3a7cdd709e1c",
+      "archive_sha256": "3a328610d7eb884bae1f920968832ecb69c5b6f0077de20da0aae53ef4baf588",
+      "bytes": 1284603
+    },
+    "rc107_compact": {
+      "manifest": "f02c04836f0eea21d26e23ee08402b6f318d09dc2c95e16b551b837d08f5456c",
+      "archive_sha256": "3d97a0532f3c2cd729f507f340d05b7e8d94914b2535322360355ef2b18e6a53",
+      "bytes": 265349
+    }
+  },
+  "actual_samples": 4224,
+  "coordinates_exact": true,
+  "excluded_pilots": 66,
+  "results": {
+    "rc104-compact-cold": [
+      {
+        "p50_ms": 147.153,
+        "p95_ms": 202.09,
+        "p99_ms": 264.429,
+        "n": 128
+      },
+      {
+        "p50_ms": 154.202,
+        "p95_ms": 227.266,
+        "p99_ms": 278.327,
+        "n": 128
+      },
+      {
+        "p50_ms": 117.26,
+        "p95_ms": 168.396,
+        "p99_ms": 245.063,
+        "n": 128
+      }
+    ],
+    "latest-full-cold": [
+      {
+        "p50_ms": 197.963,
+        "p95_ms": 326.327,
+        "p99_ms": 449.843,
+        "n": 128
+      },
+      {
+        "p50_ms": 199.584,
+        "p95_ms": 310.19,
+        "p99_ms": 354.095,
+        "n": 128
+      },
+      {
+        "p50_ms": 175.363,
+        "p95_ms": 306.137,
+        "p99_ms": 353.092,
+        "n": 128
+      }
+    ],
+    "latest-compact-cold": [
+      {
+        "p50_ms": 140.282,
+        "p95_ms": 192.78,
+        "p99_ms": 251.035,
+        "n": 128
+      },
+      {
+        "p50_ms": 143.348,
+        "p95_ms": 194.309,
+        "p99_ms": 234.331,
+        "n": 128
+      },
+      {
+        "p50_ms": 120.732,
+        "p95_ms": 199.093,
+        "p99_ms": 229.296,
+        "n": 128
+      }
+    ],
+    "pg-cold": [
+      {
+        "p50_ms": 154.635,
+        "p95_ms": 269.451,
+        "p99_ms": 329.896,
+        "n": 128
+      },
+      {
+        "p50_ms": 159.467,
+        "p95_ms": 292.63,
+        "p99_ms": 328.801,
+        "n": 128
+      },
+      {
+        "p50_ms": 151.62,
+        "p95_ms": 235.142,
+        "p99_ms": 389.839,
+        "n": 128
+      }
+    ],
+    "rc104-compact-strict": [
+      {
+        "p50_ms": 137.849,
+        "p95_ms": 183.898,
+        "p99_ms": 254.493,
+        "n": 128
+      },
+      {
+        "p50_ms": 142.534,
+        "p95_ms": 194.878,
+        "p99_ms": 259.871,
+        "n": 128
+      },
+      {
+        "p50_ms": 104.213,
+        "p95_ms": 167.09,
+        "p99_ms": 194.38,
+        "n": 128
+      }
+    ],
+    "latest-full-strict": [
+      {
+        "p50_ms": 77.36,
+        "p95_ms": 167.735,
+        "p99_ms": 195.846,
+        "n": 128
+      },
+      {
+        "p50_ms": 82.808,
+        "p95_ms": 166.54,
+        "p99_ms": 221.287,
+        "n": 128
+      },
+      {
+        "p50_ms": 60.192,
+        "p95_ms": 131.987,
+        "p99_ms": 184.466,
+        "n": 128
+      }
+    ],
+    "latest-compact-strict": [
+      {
+        "p50_ms": 72.945,
+        "p95_ms": 114.447,
+        "p99_ms": 172.158,
+        "n": 128
+      },
+      {
+        "p50_ms": 78.503,
+        "p95_ms": 123.644,
+        "p99_ms": 167.601,
+        "n": 128
+      },
+      {
+        "p50_ms": 55.393,
+        "p95_ms": 102.014,
+        "p99_ms": 111.251,
+        "n": 128
+      }
+    ],
+    "rc104-compact-resident": [
+      {
+        "p50_ms": 45.38,
+        "p95_ms": 77.03,
+        "p99_ms": 94.05,
+        "n": 128
+      },
+      {
+        "p50_ms": 46.786,
+        "p95_ms": 72.6,
+        "p99_ms": 109.011,
+        "n": 128
+      },
+      {
+        "p50_ms": 33.981,
+        "p95_ms": 59.449,
+        "p99_ms": 92.325,
+        "n": 128
+      }
+    ],
+    "latest-full-resident": [
+      {
+        "p50_ms": 44.179,
+        "p95_ms": 60.916,
+        "p99_ms": 72.103,
+        "n": 128
+      },
+      {
+        "p50_ms": 44.109,
+        "p95_ms": 56.983,
+        "p99_ms": 67.097,
+        "n": 128
+      },
+      {
+        "p50_ms": 32.513,
+        "p95_ms": 55.179,
+        "p99_ms": 86.41,
+        "n": 128
+      }
+    ],
+    "latest-compact-resident": [
+      {
+        "p50_ms": 46.032,
+        "p95_ms": 68.019,
+        "p99_ms": 101.24,
+        "n": 128
+      },
+      {
+        "p50_ms": 47.66,
+        "p95_ms": 67.143,
+        "p99_ms": 123.743,
+        "n": 128
+      },
+      {
+        "p50_ms": 33.601,
+        "p95_ms": 66.318,
+        "p99_ms": 119.842,
+        "n": 128
+      }
+    ],
+    "pg-resident": [
+      {
+        "p50_ms": 11.456,
+        "p95_ms": 17.625,
+        "p99_ms": 66.603,
+        "n": 128
+      },
+      {
+        "p50_ms": 12.14,
+        "p95_ms": 18.629,
+        "p99_ms": 29.432,
+        "n": 128
+      },
+      {
+        "p50_ms": 8.47,
+        "p95_ms": 15.114,
+        "p99_ms": 26.759,
+        "n": 128
+      }
+    ]
+  }
+}
