@@ -1,0 +1,173 @@
+{
+  "raw_sha256": "2fc4f15b8b59ddffefa2040631dc6cf2736ab22f131927f9abf15fb4b3f21c92",
+  "actual_commit_calls": 16,
+  "logical_transactions": 256,
+  "observations": 2048,
+  "topic_queries": 256,
+  "arms": [
+    {
+      "shape": "repeated",
+      "pair": 0,
+      "mode": "baseline",
+      "elapsed_us": 10288519,
+      "head": "7fad00a8c3a32cdd7d830c049a611180d80d7e2f0ac211646a8047c07e1fbe2a"
+    },
+    {
+      "shape": "repeated",
+      "pair": 0,
+      "mode": "candidate",
+      "elapsed_us": 9956139,
+      "head": "7fad00a8c3a32cdd7d830c049a611180d80d7e2f0ac211646a8047c07e1fbe2a"
+    },
+    {
+      "shape": "unique",
+      "pair": 0,
+      "mode": "baseline",
+      "elapsed_us": 13306272,
+      "head": "9ce5e5774942758288f260f4066e1be48895fb8001d0a44d8e99cd6102905aed"
+    },
+    {
+      "shape": "unique",
+      "pair": 0,
+      "mode": "candidate",
+      "elapsed_us": 13065256,
+      "head": "9ce5e5774942758288f260f4066e1be48895fb8001d0a44d8e99cd6102905aed"
+    },
+    {
+      "shape": "unique",
+      "pair": 1,
+      "mode": "candidate",
+      "elapsed_us": 14515035,
+      "head": "9ce5e5774942758288f260f4066e1be48895fb8001d0a44d8e99cd6102905aed"
+    },
+    {
+      "shape": "unique",
+      "pair": 1,
+      "mode": "baseline",
+      "elapsed_us": 13260380,
+      "head": "9ce5e5774942758288f260f4066e1be48895fb8001d0a44d8e99cd6102905aed"
+    },
+    {
+      "shape": "repeated",
+      "pair": 1,
+      "mode": "candidate",
+      "elapsed_us": 7895051,
+      "head": "7fad00a8c3a32cdd7d830c049a611180d80d7e2f0ac211646a8047c07e1fbe2a"
+    },
+    {
+      "shape": "repeated",
+      "pair": 1,
+      "mode": "baseline",
+      "elapsed_us": 7349755,
+      "head": "7fad00a8c3a32cdd7d830c049a611180d80d7e2f0ac211646a8047c07e1fbe2a"
+    },
+    {
+      "shape": "repeated",
+      "pair": 2,
+      "mode": "baseline",
+      "elapsed_us": 7852613,
+      "head": "7fad00a8c3a32cdd7d830c049a611180d80d7e2f0ac211646a8047c07e1fbe2a"
+    },
+    {
+      "shape": "repeated",
+      "pair": 2,
+      "mode": "candidate",
+      "elapsed_us": 10560280,
+      "head": "7fad00a8c3a32cdd7d830c049a611180d80d7e2f0ac211646a8047c07e1fbe2a"
+    },
+    {
+      "shape": "unique",
+      "pair": 2,
+      "mode": "baseline",
+      "elapsed_us": 15598603,
+      "head": "9ce5e5774942758288f260f4066e1be48895fb8001d0a44d8e99cd6102905aed"
+    },
+    {
+      "shape": "unique",
+      "pair": 2,
+      "mode": "candidate",
+      "elapsed_us": 14061094,
+      "head": "9ce5e5774942758288f260f4066e1be48895fb8001d0a44d8e99cd6102905aed"
+    },
+    {
+      "shape": "unique",
+      "pair": 3,
+      "mode": "candidate",
+      "elapsed_us": 11889016,
+      "head": "9ce5e5774942758288f260f4066e1be48895fb8001d0a44d8e99cd6102905aed"
+    },
+    {
+      "shape": "unique",
+      "pair": 3,
+      "mode": "baseline",
+      "elapsed_us": 11269908,
+      "head": "9ce5e5774942758288f260f4066e1be48895fb8001d0a44d8e99cd6102905aed"
+    },
+    {
+      "shape": "repeated",
+      "pair": 3,
+      "mode": "candidate",
+      "elapsed_us": 9171026,
+      "head": "7fad00a8c3a32cdd7d830c049a611180d80d7e2f0ac211646a8047c07e1fbe2a"
+    },
+    {
+      "shape": "repeated",
+      "pair": 3,
+      "mode": "baseline",
+      "elapsed_us": 8456432,
+      "head": "7fad00a8c3a32cdd7d830c049a611180d80d7e2f0ac211646a8047c07e1fbe2a"
+    }
+  ],
+  "summary": {
+    "repeated": {
+      "baseline": {
+        "median_s": 8.1545225,
+        "p95_s": 10.288519,
+        "p99_s": 10.288519,
+        "samples_s": [
+          10.288519,
+          7.349755,
+          7.852613,
+          8.456432
+        ]
+      },
+      "candidate": {
+        "median_s": 9.5635825,
+        "p95_s": 10.56028,
+        "p99_s": 10.56028,
+        "samples_s": [
+          9.956139,
+          7.895051,
+          10.56028,
+          9.171026
+        ]
+      },
+      "change_pct": 17.279491227107414
+    },
+    "unique": {
+      "baseline": {
+        "median_s": 13.283326,
+        "p95_s": 15.598603,
+        "p99_s": 15.598603,
+        "samples_s": [
+          13.306272,
+          13.26038,
+          15.598603,
+          11.269908
+        ]
+      },
+      "candidate": {
+        "median_s": 13.563175,
+        "p95_s": 14.515035,
+        "p99_s": 14.515035,
+        "samples_s": [
+          13.065256,
+          14.515035,
+          14.061094,
+          11.889016
+        ]
+      },
+      "change_pct": 2.106769042632828
+    }
+  }
+}
