@@ -1,0 +1,193 @@
+{
+  "arms": [
+    {
+      "O": [
+        0
+      ],
+      "T": [
+        128
+      ],
+      "elapsed_us": 7583415,
+      "engine": "burhan",
+      "exact_replay": [
+        128
+      ],
+      "head": "654b35c687cfe22506a75ad89974660795453c1fa294b36f0c2bce5f57ba7a13",
+      "new_observations": 0,
+      "order": "fwd",
+      "queries": 4,
+      "transactions": 128,
+      "workload": "occupied-new128"
+    },
+    {
+      "O": [],
+      "T": [],
+      "elapsed_us": 245020,
+      "engine": "pg",
+      "exact_replay": [],
+      "head": "sql",
+      "new_observations": 0,
+      "order": "fwd",
+      "queries": 4,
+      "transactions": 128,
+      "workload": "occupied-new128"
+    },
+    {
+      "O": [
+        0
+      ],
+      "T": [
+        128
+      ],
+      "elapsed_us": 8123169,
+      "engine": "burhan",
+      "exact_replay": [
+        128
+      ],
+      "head": "1764d220f61549fc56841889bf2981ce45a7ddc942898b3c0e1c2d04d77f5985",
+      "new_observations": 0,
+      "order": "fwd",
+      "queries": 4,
+      "transactions": 128,
+      "workload": "occupied-replay128"
+    },
+    {
+      "O": [],
+      "T": [],
+      "elapsed_us": 135471,
+      "engine": "pg",
+      "exact_replay": [],
+      "head": "sql",
+      "new_observations": 0,
+      "order": "fwd",
+      "queries": 4,
+      "transactions": 128,
+      "workload": "occupied-replay128"
+    },
+    {
+      "O": [],
+      "T": [],
+      "elapsed_us": 120927,
+      "engine": "pg",
+      "exact_replay": [],
+      "head": "sql",
+      "new_observations": 0,
+      "order": "rev",
+      "queries": 4,
+      "transactions": 128,
+      "workload": "occupied-replay128"
+    },
+    {
+      "O": [
+        0
+      ],
+      "T": [
+        128
+      ],
+      "elapsed_us": 7839409,
+      "engine": "burhan",
+      "exact_replay": [
+        128
+      ],
+      "head": "1764d220f61549fc56841889bf2981ce45a7ddc942898b3c0e1c2d04d77f5985",
+      "new_observations": 0,
+      "order": "rev",
+      "queries": 4,
+      "transactions": 128,
+      "workload": "occupied-replay128"
+    },
+    {
+      "O": [],
+      "T": [],
+      "elapsed_us": 162642,
+      "engine": "pg",
+      "exact_replay": [],
+      "head": "sql",
+      "new_observations": 0,
+      "order": "rev",
+      "queries": 4,
+      "transactions": 128,
+      "workload": "occupied-new128"
+    },
+    {
+      "O": [
+        0
+      ],
+      "T": [
+        128
+      ],
+      "elapsed_us": 8783433,
+      "engine": "burhan",
+      "exact_replay": [
+        128
+      ],
+      "head": "654b35c687cfe22506a75ad89974660795453c1fa294b36f0c2bce5f57ba7a13",
+      "new_observations": 0,
+      "order": "rev",
+      "queries": 4,
+      "transactions": 128,
+      "workload": "occupied-new128"
+    }
+  ],
+  "log_sha256": "0cc19e6ca2bfeff4e56ae56a4c90619de88905b27db18c9b5c5b383484fad8aa",
+  "observations": 0,
+  "pg_status": {
+    "after": [
+      "PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+      "1048576|16384|1|1048576",
+      "on",
+      "on",
+      "on",
+      "on",
+      "off"
+    ],
+    "before": [
+      "PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+      "1048576|16384|1|1048576",
+      "on",
+      "on",
+      "on",
+      "on",
+      "off"
+    ]
+  },
+  "queries": 32,
+  "receipts": 1024,
+  "seed_head": "4ebbc30d4c2287289ea2040a22262e5aa3ce7ef201393de31cb410c6a3e49f3d",
+  "summary": {
+    "occupied-new128": {
+      "burhan": {
+        "median_us": 8183424.0,
+        "raw_us": [
+          7583415,
+          8783433
+        ]
+      },
+      "burhan_to_pg_ratio": 40.14808346129882,
+      "pg": {
+        "median_us": 203831.0,
+        "raw_us": [
+          245020,
+          162642
+        ]
+      }
+    },
+    "occupied-replay128": {
+      "burhan": {
+        "median_us": 7981289.0,
+        "raw_us": [
+          8123169,
+          7839409
+        ]
+      },
+      "burhan_to_pg_ratio": 62.257030086038114,
+      "pg": {
+        "median_us": 128199.0,
+        "raw_us": [
+          135471,
+          120927
+        ]
+      }
+    }
+  }
+}
