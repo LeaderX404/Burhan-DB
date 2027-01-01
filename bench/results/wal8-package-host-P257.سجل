@@ -1,0 +1,179 @@
+### host-demo.log
+sha256sum: WARNING: 1 computed checksum did NOT match
+رفضت الأداة الأصلية الطلب.
+converted_leaves
+4
+new_objects
+4
+الهدف موجود؛ لا استبدال.
+verified_pages
+1
+verified_leaf_bytes
+96
+verified_dependency_count
+3
+verified_dependency_bytes
+92
+changed_leaves
+4
+new_objects
+4
+additional_authenticated_bucket_bytes
+36
+verified_dependency_count
+3
+verified_dependency_bytes
+92
+changed_leaves
+4
+new_objects
+0
+additional_authenticated_bucket_bytes
+36
+مرشح WAL7 لا يطابق الرأس المتوقع؛ لا نشر ولا إقرار.
+رفضت الأداة الأصلية الطلب.
+verified_dependency_count
+3
+verified_dependency_bytes
+92
+changed_leaves
+4
+new_objects
+0
+additional_authenticated_bucket_bytes
+36
+verified_pages
+1
+verified_leaf_bytes
+165
+verified_pages
+1
+verified_leaf_bytes
+165
+الاستعادة للقراءة فقط؛ لا تحضير ولا كتابة.
+PASS_OPERATIONAL_WAL8_INIT_QUERY_COMMIT_BACKUP_RESTORE_READONLY
+HEAD|aa90fdc9b6216bc915dd7eea4b14a3f950754e139c7136d74e1940827a16123a
+DEMO_PASS
+gens
+index
+objects
+source
+stage6
+tree
+### p82.log
+verified_dependency_count
+10
+verified_dependency_bytes
+89
+changed_leaves
+26
+new_objects
+26
+additional_authenticated_bucket_bytes
+0
+cached_address_hits
+35
+cached_address_misses
+2
+prefetched_addresses
+8
+address_batches
+1
+verified_dependency_count
+10
+verified_dependency_bytes
+89
+changed_leaves
+26
+new_objects
+26
+additional_authenticated_bucket_bytes
+0
+cached_address_hits
+35
+cached_address_misses
+2
+prefetched_addresses
+8
+address_batches
+1
+verified_dependency_count
+8
+verified_dependency_bytes
+61261
+بصمة رأس WAL4 الخارجية مختلفة.
+رفضت الأداة الأصلية الطلب.
+معرف المعاملة مستخدم لطلب مختلف.
+منطق التحضير رفض الاعتماديات؛ لا التزام.
+رفضت الأداة الأصلية الطلب.
+الاستعادة للقراءة فقط؛ لا تحضير ولا كتابة.
+PASS_P82_SAME_RECEIPTS_HEAD_RETRY_AND_THREE_REFUSALS
+d13faa1ba060a3788a06ef96aba92a3cf9e7ffb1dd1146612e216a163b9b6765
+### mixed.log
+8fb3133d5d83a3a47325409e0c70d35b7287a3f029b63476e36beecac2239659
+PASS_MIXED kind-sign 5
+PASS_MIXED aggregate 1
+PASS_MIXED distinct 1
+PASS_MIXED negative 1
+PASS_MIXED complete 2
+PASS_MIXED top 3
+PASS_MIXED historical 1
+PASS_MIXED empty 1
+PASS_DENIAL malformed 1
+PASS_DENIAL wrong-pin 1
+PASS_DENIAL compact 1
+PASS_DENIAL missing-args 1
+P257_MIXED_PASS 16 4
+### mixed-commit.err
+verified_dependency_count
+4
+verified_dependency_bytes
+89
+changed_leaves
+5
+new_objects
+5
+additional_authenticated_bucket_bytes
+0
+cached_address_hits
+9
+cached_address_misses
+4
+prefetched_addresses
+0
+address_batches
+0
+### mixed-backup.log
+8fb3133d5d83a3a47325409e0c70d35b7287a3f029b63476e36beecac2239659
+### mixed-restore.log
+8fb3133d5d83a3a47325409e0c70d35b7287a3f029b63476e36beecac2239659
+### proof.log
+PASS manifest and 39 operational package files
+Burhan-DB 0.1.0-rc.112 local WAL8 + verified audit-page prefetch; empty-directory scan elimination; SQL summary opt-in
+PASS full cold 36
+PASS full strict 36
+PASS full resident 36
+PASS full proof 0 11685
+PASS full proof-sealed 0 11685
+PASS full proof-hex-sealed 0 11685
+PASS full proof 1 11683
+PASS full proof-sealed 1 11683
+PASS full proof-hex-sealed 1 11683
+PASS full proof 2 171
+PASS full proof-sealed 2 171
+PASS full proof-hex-sealed 2 171
+PASS manifest and 13 proof package files
+Burhan-Proof 0.1.0-rc.112 local WAL8 proof-only
+PASS compact cold 36
+PASS compact strict 36
+PASS compact resident 36
+PASS compact proof 0 11685
+PASS compact proof-sealed 0 11685
+PASS compact proof-hex-sealed 0 11685
+PASS compact proof 1 11683
+PASS compact proof-sealed 1 11683
+PASS compact proof-hex-sealed 1 11683
+PASS compact proof 2 171
+PASS compact proof-sealed 2 171
+PASS compact proof-hex-sealed 2 171
+PASS_P257_FINAL_NATIVE 216 plus 18 exact direct/sealed queries and 18 excluded pilots
