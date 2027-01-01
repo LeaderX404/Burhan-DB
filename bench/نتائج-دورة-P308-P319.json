@@ -1,0 +1,263 @@
+{
+  "P308_counts": {
+    "fallbacks": 12,
+    "populated_bucket": 4,
+    "staged_absent": 528,
+    "staged_nonempty_absent": 1,
+    "staged_present": 528
+  },
+  "P309_launches": [
+    13,
+    10
+  ],
+  "P310_seed": {
+    "seed_events": 1031,
+    "seed_generation": 1027,
+    "seed_head": "4ebbc30d4c2287289ea2040a22262e5aa3ce7ef201393de31cb410c6a3e49f3d",
+    "seed_initial_T_occupied": 802
+  },
+  "P311_timing": {
+    "occupied-new128": {
+      "conditional": {
+        "median_us": 64250458.0,
+        "raw_us": [
+          67178545,
+          61322371
+        ]
+      },
+      "fullkey": {
+        "median_us": 55920976.0,
+        "raw_us": [
+          52567577,
+          59274375
+        ]
+      },
+      "fullkey_vs_conditional": {
+        "median_delta_pct": -12.96408190584416,
+        "paired_delta_pct": [
+          -21.749455871662594,
+          -3.3397208336905293
+        ]
+      },
+      "fullkey_vs_reference": {
+        "median_delta_pct": -21.771458872268667,
+        "paired_delta_pct": [
+          -25.26689598669851,
+          -18.386109220268022
+        ]
+      },
+      "reference": {
+        "median_us": 71484109.5,
+        "raw_us": [
+          70340417,
+          72627802
+        ]
+      }
+    },
+    "occupied-new64": {
+      "conditional": {
+        "median_us": 28398303.5,
+        "raw_us": [
+          27661702,
+          29134905
+        ]
+      },
+      "fullkey": {
+        "median_us": 24420807.5,
+        "raw_us": [
+          24272401,
+          24569214
+        ]
+      },
+      "fullkey_vs_conditional": {
+        "median_delta_pct": -14.006104273095044,
+        "paired_delta_pct": [
+          -12.25268423468664,
+          -15.67086283617537
+        ]
+      },
+      "fullkey_vs_reference": {
+        "median_delta_pct": -14.349543911496475,
+        "paired_delta_pct": [
+          -19.957377480041206,
+          -7.980485695807382
+        ]
+      },
+      "reference": {
+        "median_us": 28512174.5,
+        "raw_us": [
+          30324345,
+          26700004
+        ]
+      }
+    },
+    "occupied-replay128": {
+      "conditional": {
+        "median_us": 174137559.5,
+        "raw_us": [
+          176074159,
+          172200960
+        ]
+      },
+      "fullkey": {
+        "median_us": 170298756.0,
+        "raw_us": [
+          176228790,
+          164368722
+        ]
+      },
+      "fullkey_vs_conditional": {
+        "median_delta_pct": -2.204466119211923,
+        "paired_delta_pct": [
+          0.08782151843189645,
+          -4.5483126226473996
+        ]
+      }
+    }
+  },
+  "P312_process_cuts": 10,
+  "P312_virtual_cuts": [
+    {
+      "after_virtual_boot": "4ebbc30d4c2287289ea2040a22262e5aa3ce7ef201393de31cb410c6a3e49f3d",
+      "before_virtual_cut": "654b35c687cfe22506a75ad89974660795453c1fa294b36f0c2bce5f57ba7a13",
+      "cut_log_sha256": "082f3c38f650fc34e64f45a510abd3a96cd20a93f02eeb9c6d6011ae1acaf8f1",
+      "exact_retry_batches": 2,
+      "final_head": "654b35c687cfe22506a75ad89974660795453c1fa294b36f0c2bce5f57ba7a13",
+      "final_observations": 512,
+      "guest_writer_SIGKILL": 9,
+      "host_QEMU_SIGKILL": 9,
+      "logical_receipts_compared": 256,
+      "phase": 8,
+      "recover_log_sha256": "e3f5b96e07d29d44f56503d7c9acb6a3d59f774a1acc079a17562661009d191c"
+    },
+    {
+      "after_virtual_boot": "654b35c687cfe22506a75ad89974660795453c1fa294b36f0c2bce5f57ba7a13",
+      "before_virtual_cut": "654b35c687cfe22506a75ad89974660795453c1fa294b36f0c2bce5f57ba7a13",
+      "cut_log_sha256": "f03a2b022ec9d9f232b9d3508cc5da2d26ee389d0441667423997d7464c40bc2",
+      "exact_retry_batches": 2,
+      "final_head": "654b35c687cfe22506a75ad89974660795453c1fa294b36f0c2bce5f57ba7a13",
+      "final_observations": 512,
+      "guest_writer_SIGKILL": 9,
+      "host_QEMU_SIGKILL": 9,
+      "logical_receipts_compared": 256,
+      "phase": 9,
+      "recover_log_sha256": "3aedb3969dec6dc349f4118e00047f2fa27000870407d010ed85f512c472f852"
+    }
+  ],
+  "P313_split_pairs": 3,
+  "P314_counts": {
+    "ABSENT": 319,
+    "CONFLICT_OR_ENCODING": 1,
+    "EXACT_REPLAY": 1,
+    "fallback": 6
+  },
+  "P315_functional": {
+    "new_observations": 1276,
+    "queries": 12,
+    "receipts": 640
+  },
+  "P316_pairs": 5,
+  "P316_sealed_replacements": 2,
+  "P317_timing": {
+    "occupied-new128": {
+      "candidate_delta_pct": 4.058176686174653,
+      "fullkey": {
+        "median_us": 54643160.5,
+        "raw_us": [
+          52721736,
+          56564585
+        ]
+      },
+      "mixed": {
+        "median_us": 56860676.5,
+        "raw_us": [
+          57094377,
+          56626976
+        ]
+      },
+      "paired_delta_pct": [
+        8.293810734912066,
+        0.11030046450442033
+      ]
+    },
+    "occupied-replay128": {
+      "candidate_delta_pct": -68.52618413734646,
+      "fullkey": {
+        "median_us": 171388279.5,
+        "raw_us": [
+          166530250,
+          176246309
+        ]
+      },
+      "mixed": {
+        "median_us": 53942431.5,
+        "raw_us": [
+          57242202,
+          50642661
+        ]
+      },
+      "paired_delta_pct": [
+        -65.62654412636743,
+        -71.26597357565088
+      ]
+    }
+  },
+  "P318_pg": {
+    "occupied-new128": {
+      "burhan": {
+        "median_us": 56486572.0,
+        "raw_us": [
+          57188587,
+          55784557
+        ]
+      },
+      "burhan_to_pg_ratio": 472.1161431060926,
+      "pg": {
+        "median_us": 119645.5,
+        "raw_us": [
+          130448,
+          108843
+        ]
+      }
+    },
+    "occupied-replay128": {
+      "burhan": {
+        "median_us": 54125942.0,
+        "raw_us": [
+          56554551,
+          51697333
+        ]
+      },
+      "burhan_to_pg_ratio": 370.99116833624066,
+      "pg": {
+        "median_us": 145895.5,
+        "raw_us": [
+          153528,
+          138263
+        ]
+      }
+    }
+  },
+  "P318_pg_status": {
+    "after": [
+      "PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+      "1048576|16384|1|1048576",
+      "on",
+      "on",
+      "on",
+      "on",
+      "off"
+    ],
+    "before": [
+      "PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+      "1048576|16384|1|1048576",
+      "on",
+      "on",
+      "on",
+      "on",
+      "off"
+    ]
+  },
+  "checked_raw_sha256": 95,
+  "cycle": "P308-P319"
+}
