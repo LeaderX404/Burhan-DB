@@ -1,0 +1,67 @@
+#!/bin/sh
+export PATH=/bin
+bb=/bin/busybox
+$bb chmod 755 /
+die(){ $bb echo "P297_FAIL:$*"; $bb poweroff -f; }
+$bb mount -t proc proc /proc || die proc
+$bb mount -t sysfs sysfs /sys || die sys
+$bb mount -t devtmpfs devtmpfs /dev || die dev
+for m in af_alg algif_hash virtio_blk crc32c_generic crc16 mbcache jbd2 ext4; do [ ! -f /mods/$m.ko ] || $bb insmod /mods/$m.ko || die "$m"; done
+$bb mount -t ext4 /dev/vda /db || die disk
+$bb chown -R 0:0 /db/store; $bb chmod 700 /db/store
+$bb mkdir -m700 /stages || die stages
+$bb mkdir -p /tmp
+pin=352a8df018001d1e4f293e98ad169a9173f340133bbf6f0fa42e39f575461508
+old=8fb3133d5d83a3a47325409e0c70d35b7287a3f029b63476e36beecac2239659
+new=a590b3ef961345826db079f3a82dbe7a138886e4518a79aec00b457f2702e2c6
+mode=; phase=
+for arg in $($bb cat /proc/cmdline); do
+ case "$arg" in p297mode=*) mode=${arg#*=};; p297phase=*) phase=${arg#*=};; esac
+done
+case "$phase" in 6|7|8|9) ;; *) die phase;; esac
+pkg=/lab/full; db=/db/store; request=/lab/request.json
+head(){ $bb sha256sum "$db/source/head.bws" | $bb cut -d' ' -f1; }
+verify(){ [ "$("$pkg/burhan-db" verify "$pin" "$db" "$1")" = "$1" ] || die "verify:$1"; }
+published(){
+ (cd "$db" && $bb find source gens -type f | $bb sort | while IFS= read -r f; do $bb sha256sum "$f"; done)
+}
+"$pkg/burhan-db" doctor "$pin" || die doctor
+if [ "$mode" = cut ]; then
+ [ "$(head)" = "$old" ] || die old
+ verify "$old"
+ "$pkg/index" التزم8-محلي-استباق "$db/source" "$db/objects" "$db/tree" "$pkg/radix" "$old" "$pkg/logic" "$request" /stages/cut "$pkg/worker" "$pkg/delta-split" "$db/gens" "$phase" > /tmp/cut.out
+ result=$?
+ [ "$result" = 137 ] || die "exit:$result"
+ [ ! -s /tmp/cut.out ] || die premature
+ visible=$(head)
+ case "$phase" in 6|7) [ "$visible" = "$old" ] || die visible-old;; 8|9) [ "$visible" = "$new" ] || die visible-new;; esac
+ $bb echo "P297_CUT_READY:$phase:$visible"
+ # Host terminates QEMU without guest sync or shutdown after this marker.
+ while :; do $bb sleep 1; done
+elif [ "$mode" = recover ]; then
+ visible=$(head)
+ case "$phase" in
+ 6|7) [ "$visible" = "$old" ] || die persisted-early;;
+ 8) [ "$visible" = "$old" ] || [ "$visible" = "$new" ] || die invalid-head;;
+ 9) [ "$visible" = "$new" ] || die lost-durable;;
+ esac
+ if [ "$visible" = "$new" ]; then
+   recovered=$("$pkg/index" استعد8-استباق "$db/source" "$db/objects" "$db/tree" "$pkg/radix" "$db/gens" "$old" "$pkg/logic" "$pkg/worker" "$pkg/delta-split" /lab/extractor /stages/recover) || die explicit-recover
+   [ "$recovered" = "$new" ] || die recovered-head
+ fi
+ verify "$visible"
+ "$pkg/burhan-db" commit-local-batch "$pin" "$db" "$visible" "$request" /stages/retry > /tmp/retry || die retry
+ $bb cmp /tmp/retry /lab/receipt || die receipt
+ verify "$new"
+ published >/tmp/before
+ "$pkg/burhan-db" commit-local-batch "$pin" "$db" "$new" "$request" /stages/again > /tmp/again || die again
+ $bb cmp /tmp/again /lab/receipt || die repeated-receipt
+ published >/tmp/after
+ $bb cmp /tmp/before /tmp/after || die publication-changed
+ verify "$new"
+ "$pkg/burhan-db" doctor "$pin" || die doctor-after
+ $bb echo "P297_RECOVER_PASS:$phase:$visible:$new:128:512"
+ $bb sync; $bb poweroff -f
+else
+ die mode
+fi
