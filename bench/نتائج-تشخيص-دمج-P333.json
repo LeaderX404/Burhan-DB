@@ -1,0 +1,896 @@
+{
+  "arms": [
+    {
+      "bucket_counts": {
+        "CACHE_HITS": 1220,
+        "CACHE_MISSES": 60,
+        "EMPTY": 397,
+        "ENUM_US": 15651,
+        "ENUM_WINDOWS": 2,
+        "LOAD_US": 118049,
+        "MERGES": 640,
+        "PAGED": 0,
+        "PARALLEL_WINDOWS": 0,
+        "PRESENT": 243,
+        "PRIOR_BYTES": 36137,
+        "SPLIT_LARGE": 0,
+        "STREAMED": 0,
+        "WRITE_US": 99479
+      },
+      "delta_subwindows": {
+        "delta_begin__delta_segment_verified": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 97632052,
+          "residual_ns": 470086,
+          "wall_ns": 98102138
+        },
+        "delta_bucket_merge_end__delta_tree_begin": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 588574,
+          "residual_ns": 8402,
+          "wall_ns": 596976
+        },
+        "delta_segment_verified__delta_split_init_begin": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 565248,
+          "residual_ns": 19069,
+          "wall_ns": 584317
+        },
+        "delta_split_init_begin__delta_split_init_end": {
+          "child_sys_ns": 6886000,
+          "child_total_ns": 6886000,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 2348434,
+          "residual_ns": 144862,
+          "wall_ns": 9379296
+        },
+        "delta_split_init_end__delta_split_report_end": {
+          "child_sys_ns": 28703000,
+          "child_total_ns": 41005000,
+          "child_user_ns": 12302000,
+          "parent_cpu_ns": 1859020,
+          "residual_ns": 804636,
+          "wall_ns": 43668656
+        },
+        "delta_split_report_end__delta_bucket_merge_end": {
+          "child_sys_ns": 422097000,
+          "child_total_ns": 17882674000,
+          "child_user_ns": 17460577000,
+          "parent_cpu_ns": 365835732,
+          "residual_ns": 67861510,
+          "wall_ns": 18316371242
+        },
+        "delta_tree_begin__delta_tree_end": {
+          "child_sys_ns": 490828000,
+          "child_total_ns": 6179319000,
+          "child_user_ns": 5688491000,
+          "parent_cpu_ns": 901882579,
+          "residual_ns": 1998321691,
+          "wall_ns": 9079523270
+        },
+        "delta_tree_end__delta_head_end": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 1688925,
+          "residual_ns": 185749,
+          "wall_ns": 1874674
+        }
+      },
+      "elapsed_us": 49728359,
+      "engine": "profile",
+      "head": "654b35c687cfe22506a75ad89974660795453c1fa294b36f0c2bce5f57ba7a13",
+      "label": "fwd-occupied-new128-profile",
+      "logic_attempts": [
+        {
+          "child_sys_ns": 83993000,
+          "child_total_ns": 10343115000,
+          "child_user_ns": 10259122000,
+          "parent_cpu_ns": 1676026,
+          "residual_ns": 17622698,
+          "wall_ns": 10362413724
+        }
+      ],
+      "marks": 21,
+      "observations": 512,
+      "order": "fwd",
+      "queries": 4,
+      "transactions": 128,
+      "windows": {
+        "aggregate": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 7282470,
+          "residual_ns": 293219,
+          "wall_ns": 7575689
+        },
+        "audit": {
+          "child_sys_ns": 220479000,
+          "child_total_ns": 7716762000,
+          "child_user_ns": 7496283000,
+          "parent_cpu_ns": 2906592,
+          "residual_ns": 11576093,
+          "wall_ns": 7731244685
+        },
+        "audit_prefetch": {
+          "child_sys_ns": 7940000,
+          "child_total_ns": 127031000,
+          "child_user_ns": 119091000,
+          "parent_cpu_ns": 5190079,
+          "residual_ns": 1032122,
+          "wall_ns": 133253201
+        },
+        "delta": {
+          "child_sys_ns": 948514000,
+          "child_total_ns": 24109884000,
+          "child_user_ns": 23161370000,
+          "parent_cpu_ns": 1373196108,
+          "residual_ns": 2069014112,
+          "wall_ns": 27552094220
+        },
+        "logic": {
+          "child_sys_ns": 83993000,
+          "child_total_ns": 10343115000,
+          "child_user_ns": 10259122000,
+          "parent_cpu_ns": 3015446,
+          "residual_ns": 19007797,
+          "wall_ns": 10365138243
+        },
+        "publish": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 13938018,
+          "residual_ns": 15945830,
+          "wall_ns": 29883848
+        },
+        "receipt_preflight": {
+          "child_sys_ns": 99247000,
+          "child_total_ns": 3407887000,
+          "child_user_ns": 3308640000,
+          "parent_cpu_ns": 190357769,
+          "residual_ns": 72818918,
+          "wall_ns": 3671063687
+        },
+        "setup": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 6392194,
+          "residual_ns": 18551620,
+          "wall_ns": 24943814
+        },
+        "source": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 194899653,
+          "residual_ns": 9334714,
+          "wall_ns": 204234367
+        }
+      },
+      "workload": "occupied-new128"
+    },
+    {
+      "bucket_counts": {
+        "CACHE_HITS": 1210,
+        "CACHE_MISSES": 60,
+        "EMPTY": 394,
+        "ENUM_US": 17868,
+        "ENUM_WINDOWS": 2,
+        "LOAD_US": 140861,
+        "MERGES": 635,
+        "PAGED": 0,
+        "PARALLEL_WINDOWS": 0,
+        "PRESENT": 241,
+        "PRIOR_BYTES": 35912,
+        "SPLIT_LARGE": 0,
+        "STREAMED": 0,
+        "WRITE_US": 108654
+      },
+      "delta_subwindows": {
+        "delta_begin__delta_segment_verified": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 87716782,
+          "residual_ns": 370035,
+          "wall_ns": 88086817
+        },
+        "delta_bucket_merge_end__delta_tree_begin": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 867162,
+          "residual_ns": 6889,
+          "wall_ns": 874051
+        },
+        "delta_segment_verified__delta_split_init_begin": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 451157,
+          "residual_ns": 24026,
+          "wall_ns": 475183
+        },
+        "delta_split_init_begin__delta_split_init_end": {
+          "child_sys_ns": 4345000,
+          "child_total_ns": 4345000,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 2041975,
+          "residual_ns": 170647,
+          "wall_ns": 6557622
+        },
+        "delta_split_init_end__delta_split_report_end": {
+          "child_sys_ns": 28454000,
+          "child_total_ns": 40648000,
+          "child_user_ns": 12194000,
+          "parent_cpu_ns": 1399050,
+          "residual_ns": 406547,
+          "wall_ns": 42453597
+        },
+        "delta_split_report_end__delta_bucket_merge_end": {
+          "child_sys_ns": 465639000,
+          "child_total_ns": 18838823000,
+          "child_user_ns": 18373184000,
+          "parent_cpu_ns": 407160654,
+          "residual_ns": 74180070,
+          "wall_ns": 19320163724
+        },
+        "delta_tree_begin__delta_tree_end": {
+          "child_sys_ns": 558750000,
+          "child_total_ns": 6575927000,
+          "child_user_ns": 6017177000,
+          "parent_cpu_ns": 1208774362,
+          "residual_ns": 1908857529,
+          "wall_ns": 9693558891
+        },
+        "delta_tree_end__delta_head_end": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 1609646,
+          "residual_ns": 197876,
+          "wall_ns": 1807522
+        }
+      },
+      "elapsed_us": 52991492,
+      "engine": "profile",
+      "head": "1764d220f61549fc56841889bf2981ce45a7ddc942898b3c0e1c2d04d77f5985",
+      "label": "fwd-occupied-replay128-profile",
+      "logic_attempts": [
+        {
+          "child_sys_ns": 111936000,
+          "child_total_ns": 11273610000,
+          "child_user_ns": 11161674000,
+          "parent_cpu_ns": 1554342,
+          "residual_ns": 13961614,
+          "wall_ns": 11289125956
+        }
+      ],
+      "marks": 21,
+      "observations": 508,
+      "order": "fwd",
+      "queries": 4,
+      "transactions": 128,
+      "windows": {
+        "aggregate": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 6202047,
+          "residual_ns": 202445,
+          "wall_ns": 6404492
+        },
+        "audit": {
+          "child_sys_ns": 208565000,
+          "child_total_ns": 8667488000,
+          "child_user_ns": 8458923000,
+          "parent_cpu_ns": 2865771,
+          "residual_ns": 24546068,
+          "wall_ns": 8694899839
+        },
+        "audit_prefetch": {
+          "child_sys_ns": 7935000,
+          "child_total_ns": 126959000,
+          "child_user_ns": 119024000,
+          "parent_cpu_ns": 5372123,
+          "residual_ns": 3685684,
+          "wall_ns": 136016807
+        },
+        "delta": {
+          "child_sys_ns": 1057188000,
+          "child_total_ns": 25459743000,
+          "child_user_ns": 24402555000,
+          "parent_cpu_ns": 1710629091,
+          "residual_ns": 1985248272,
+          "wall_ns": 29155620363
+        },
+        "logic": {
+          "child_sys_ns": 111936000,
+          "child_total_ns": 11273610000,
+          "child_user_ns": 11161674000,
+          "parent_cpu_ns": 2158880,
+          "residual_ns": 14491899,
+          "wall_ns": 11290260779
+        },
+        "publish": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 9719921,
+          "residual_ns": 17911286,
+          "wall_ns": 27631207
+        },
+        "receipt_preflight": {
+          "child_sys_ns": 88074000,
+          "child_total_ns": 3291511000,
+          "child_user_ns": 3203437000,
+          "parent_cpu_ns": 180211594,
+          "residual_ns": 47562675,
+          "wall_ns": 3519285269
+        },
+        "setup": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 3754525,
+          "residual_ns": 10685491,
+          "wall_ns": 14440016
+        },
+        "source": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 139558254,
+          "residual_ns": 2375124,
+          "wall_ns": 141933378
+        }
+      },
+      "workload": "occupied-replay128"
+    },
+    {
+      "bucket_counts": {
+        "CACHE_HITS": 1210,
+        "CACHE_MISSES": 60,
+        "EMPTY": 394,
+        "ENUM_US": 17518,
+        "ENUM_WINDOWS": 2,
+        "LOAD_US": 145889,
+        "MERGES": 635,
+        "PAGED": 0,
+        "PARALLEL_WINDOWS": 0,
+        "PRESENT": 241,
+        "PRIOR_BYTES": 35912,
+        "SPLIT_LARGE": 0,
+        "STREAMED": 0,
+        "WRITE_US": 103619
+      },
+      "delta_subwindows": {
+        "delta_begin__delta_segment_verified": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 102534845,
+          "residual_ns": 407120,
+          "wall_ns": 102941965
+        },
+        "delta_bucket_merge_end__delta_tree_begin": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 612069,
+          "residual_ns": 8282,
+          "wall_ns": 620351
+        },
+        "delta_segment_verified__delta_split_init_begin": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 720351,
+          "residual_ns": 12459,
+          "wall_ns": 732810
+        },
+        "delta_split_init_begin__delta_split_init_end": {
+          "child_sys_ns": 6439000,
+          "child_total_ns": 6439000,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 2013652,
+          "residual_ns": 318992,
+          "wall_ns": 8771644
+        },
+        "delta_split_init_end__delta_split_report_end": {
+          "child_sys_ns": 37791000,
+          "child_total_ns": 45349000,
+          "child_user_ns": 7558000,
+          "parent_cpu_ns": 1619891,
+          "residual_ns": 2959740,
+          "wall_ns": 49928631
+        },
+        "delta_split_report_end__delta_bucket_merge_end": {
+          "child_sys_ns": 431565000,
+          "child_total_ns": 18608884000,
+          "child_user_ns": 18177319000,
+          "parent_cpu_ns": 402193963,
+          "residual_ns": 67793022,
+          "wall_ns": 19078870985
+        },
+        "delta_tree_begin__delta_tree_end": {
+          "child_sys_ns": 548796000,
+          "child_total_ns": 6563756000,
+          "child_user_ns": 6014960000,
+          "parent_cpu_ns": 1460025437,
+          "residual_ns": 2431431728,
+          "wall_ns": 10455213165
+        },
+        "delta_tree_end__delta_head_end": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 1152660,
+          "residual_ns": 55243,
+          "wall_ns": 1207903
+        }
+      },
+      "elapsed_us": 53466677,
+      "engine": "profile",
+      "head": "1764d220f61549fc56841889bf2981ce45a7ddc942898b3c0e1c2d04d77f5985",
+      "label": "rev-occupied-replay128-profile",
+      "logic_attempts": [
+        {
+          "child_sys_ns": 83913000,
+          "child_total_ns": 11376248000,
+          "child_user_ns": 11292335000,
+          "parent_cpu_ns": 1676357,
+          "residual_ns": 14950216,
+          "wall_ns": 11392874573
+        }
+      ],
+      "marks": 21,
+      "observations": 508,
+      "order": "rev",
+      "queries": 4,
+      "transactions": 128,
+      "windows": {
+        "aggregate": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 6895318,
+          "residual_ns": 323366,
+          "wall_ns": 7218684
+        },
+        "audit": {
+          "child_sys_ns": 187992000,
+          "child_total_ns": 8327645000,
+          "child_user_ns": 8139653000,
+          "parent_cpu_ns": 2530287,
+          "residual_ns": 23751142,
+          "wall_ns": 8353926429
+        },
+        "audit_prefetch": {
+          "child_sys_ns": 7940000,
+          "child_total_ns": 158800000,
+          "child_user_ns": 150860000,
+          "parent_cpu_ns": 8250022,
+          "residual_ns": 2393602,
+          "wall_ns": 169443624
+        },
+        "delta": {
+          "child_sys_ns": 1024591000,
+          "child_total_ns": 25224428000,
+          "child_user_ns": 24199837000,
+          "parent_cpu_ns": 1971428962,
+          "residual_ns": 2503519987,
+          "wall_ns": 29699376949
+        },
+        "logic": {
+          "child_sys_ns": 83913000,
+          "child_total_ns": 11376248000,
+          "child_user_ns": 11292335000,
+          "parent_cpu_ns": 2310909,
+          "residual_ns": 15542395,
+          "wall_ns": 11394101304
+        },
+        "publish": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 9800769,
+          "residual_ns": 17168416,
+          "wall_ns": 26969185
+        },
+        "receipt_preflight": {
+          "child_sys_ns": 108538000,
+          "child_total_ns": 3427373000,
+          "child_user_ns": 3318835000,
+          "parent_cpu_ns": 173775881,
+          "residual_ns": 47165124,
+          "wall_ns": 3648314005
+        },
+        "setup": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 3896399,
+          "residual_ns": 9267577,
+          "wall_ns": 13163976
+        },
+        "source": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 145180383,
+          "residual_ns": 2879429,
+          "wall_ns": 148059812
+        }
+      },
+      "workload": "occupied-replay128"
+    },
+    {
+      "bucket_counts": {
+        "CACHE_HITS": 1220,
+        "CACHE_MISSES": 60,
+        "EMPTY": 397,
+        "ENUM_US": 14470,
+        "ENUM_WINDOWS": 2,
+        "LOAD_US": 131807,
+        "MERGES": 640,
+        "PAGED": 0,
+        "PARALLEL_WINDOWS": 0,
+        "PRESENT": 243,
+        "PRIOR_BYTES": 36137,
+        "SPLIT_LARGE": 0,
+        "STREAMED": 0,
+        "WRITE_US": 92899
+      },
+      "delta_subwindows": {
+        "delta_begin__delta_segment_verified": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 101162693,
+          "residual_ns": 516132,
+          "wall_ns": 101678825
+        },
+        "delta_bucket_merge_end__delta_tree_begin": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 478128,
+          "residual_ns": 8913,
+          "wall_ns": 487041
+        },
+        "delta_segment_verified__delta_split_init_begin": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 509104,
+          "residual_ns": 26991,
+          "wall_ns": 536095
+        },
+        "delta_split_init_begin__delta_split_init_end": {
+          "child_sys_ns": 5310000,
+          "child_total_ns": 5310000,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 2095875,
+          "residual_ns": 289674,
+          "wall_ns": 7695549
+        },
+        "delta_split_init_end__delta_split_report_end": {
+          "child_sys_ns": 40963000,
+          "child_total_ns": 45514000,
+          "child_user_ns": 4551000,
+          "parent_cpu_ns": 1746599,
+          "residual_ns": 561770,
+          "wall_ns": 47822369
+        },
+        "delta_split_report_end__delta_bucket_merge_end": {
+          "child_sys_ns": 457731000,
+          "child_total_ns": 18698222000,
+          "child_user_ns": 18240491000,
+          "parent_cpu_ns": 373626785,
+          "residual_ns": 73635402,
+          "wall_ns": 19145484187
+        },
+        "delta_tree_begin__delta_tree_end": {
+          "child_sys_ns": 531007000,
+          "child_total_ns": 6148222000,
+          "child_user_ns": 5617215000,
+          "parent_cpu_ns": 853929526,
+          "residual_ns": 1686181917,
+          "wall_ns": 8688333443
+        },
+        "delta_tree_end__delta_head_end": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 1049314,
+          "residual_ns": 53981,
+          "wall_ns": 1103295
+        }
+      },
+      "elapsed_us": 50078792,
+      "engine": "profile",
+      "head": "654b35c687cfe22506a75ad89974660795453c1fa294b36f0c2bce5f57ba7a13",
+      "label": "rev-occupied-new128-profile",
+      "logic_attempts": [
+        {
+          "child_sys_ns": 92097000,
+          "child_total_ns": 10567059000,
+          "child_user_ns": 10474962000,
+          "parent_cpu_ns": 1854824,
+          "residual_ns": 24368017,
+          "wall_ns": 10593281841
+        }
+      ],
+      "marks": 21,
+      "observations": 512,
+      "order": "rev",
+      "queries": 4,
+      "transactions": 128,
+      "windows": {
+        "aggregate": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 4784840,
+          "residual_ns": 156656,
+          "wall_ns": 4941496
+        },
+        "audit": {
+          "child_sys_ns": 184630000,
+          "child_total_ns": 7698235000,
+          "child_user_ns": 7513605000,
+          "parent_cpu_ns": 2440142,
+          "residual_ns": 11432783,
+          "wall_ns": 7712107925
+        },
+        "audit_prefetch": {
+          "child_sys_ns": 7849000,
+          "child_total_ns": 129521000,
+          "child_user_ns": 121672000,
+          "parent_cpu_ns": 5789179,
+          "residual_ns": 2324248,
+          "wall_ns": 137634427
+        },
+        "delta": {
+          "child_sys_ns": 1035011000,
+          "child_total_ns": 24897268000,
+          "child_user_ns": 23862257000,
+          "parent_cpu_ns": 1335095601,
+          "residual_ns": 1761733219,
+          "wall_ns": 27994096820
+        },
+        "logic": {
+          "child_sys_ns": 92097000,
+          "child_total_ns": 10567059000,
+          "child_user_ns": 10474962000,
+          "parent_cpu_ns": 2479071,
+          "residual_ns": 24860867,
+          "wall_ns": 10594398938
+        },
+        "publish": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 7906345,
+          "residual_ns": 15905261,
+          "wall_ns": 23811606
+        },
+        "receipt_preflight": {
+          "child_sys_ns": 96064000,
+          "child_total_ns": 3213404000,
+          "child_user_ns": 3117340000,
+          "parent_cpu_ns": 146961647,
+          "residual_ns": 47198696,
+          "wall_ns": 3407564343
+        },
+        "setup": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 4193975,
+          "residual_ns": 10165474,
+          "wall_ns": 14359449
+        },
+        "source": {
+          "child_sys_ns": 0,
+          "child_total_ns": 0,
+          "child_user_ns": 0,
+          "parent_cpu_ns": 179793248,
+          "residual_ns": 3928114,
+          "wall_ns": 183721362
+        }
+      },
+      "workload": "occupied-new128"
+    }
+  ],
+  "log_sha256": "83d5bf00c6d3935409d0f2386fc9790969576174b8ca99c16795581f179938b5",
+  "marks": 84,
+  "observations": 2040,
+  "queries": 16,
+  "seed_head": "4ebbc30d4c2287289ea2040a22262e5aa3ce7ef201393de31cb410c6a3e49f3d",
+  "summary": {
+    "occupied-new128-profile": {
+      "bucket_counts_mean": {
+        "CACHE_HITS": 1220,
+        "CACHE_MISSES": 60,
+        "EMPTY": 397,
+        "ENUM_US": 15060.5,
+        "ENUM_WINDOWS": 2,
+        "LOAD_US": 124928,
+        "MERGES": 640,
+        "PAGED": 0,
+        "PARALLEL_WINDOWS": 0,
+        "PRESENT": 243,
+        "PRIOR_BYTES": 36137,
+        "SPLIT_LARGE": 0,
+        "STREAMED": 0,
+        "WRITE_US": 96189
+      },
+      "delta_subwindow_mean_child_ms": {
+        "delta_begin__delta_segment_verified": 0.0,
+        "delta_bucket_merge_end__delta_tree_begin": 0.0,
+        "delta_segment_verified__delta_split_init_begin": 0.0,
+        "delta_split_init_begin__delta_split_init_end": 6.098,
+        "delta_split_init_end__delta_split_report_end": 43.2595,
+        "delta_split_report_end__delta_bucket_merge_end": 18290.448,
+        "delta_tree_begin__delta_tree_end": 6163.7705000000005,
+        "delta_tree_end__delta_head_end": 0.0
+      },
+      "delta_subwindow_mean_wall_ms": {
+        "delta_begin__delta_segment_verified": 99.89048149999999,
+        "delta_bucket_merge_end__delta_tree_begin": 0.5420085,
+        "delta_segment_verified__delta_split_init_begin": 0.560206,
+        "delta_split_init_begin__delta_split_init_end": 8.5374225,
+        "delta_split_init_end__delta_split_report_end": 45.745512500000004,
+        "delta_split_report_end__delta_bucket_merge_end": 18730.9277145,
+        "delta_tree_begin__delta_tree_end": 8883.9283565,
+        "delta_tree_end__delta_head_end": 1.4889845
+      },
+      "delta_subwindow_share_pct": {
+        "delta_begin__delta_segment_verified": 0.35966635922188334,
+        "delta_bucket_merge_end__delta_tree_begin": 0.001951559557376988,
+        "delta_segment_verified__delta_split_init_begin": 0.0020170816018566734,
+        "delta_split_init_begin__delta_split_init_end": 0.03073990255732214,
+        "delta_split_init_end__delta_split_report_end": 0.16471160899964385,
+        "delta_split_report_end__delta_bucket_merge_end": 67.44270800138739,
+        "delta_tree_begin__delta_tree_end": 31.98753394306549,
+        "delta_tree_end__delta_head_end": 0.00536124789880822
+      },
+      "logic_launches": [
+        1,
+        1
+      ],
+      "mean_child_cpu_ms": {
+        "aggregate": 0.0,
+        "audit": 7707.4985,
+        "audit_prefetch": 128.276,
+        "delta": 24503.576,
+        "logic": 10455.087,
+        "publish": 0.0,
+        "receipt_preflight": 3310.6455,
+        "setup": 0.0,
+        "source": 0.0
+      },
+      "mean_wall_ms": {
+        "aggregate": 6.2585925,
+        "audit": 7721.676305,
+        "audit_prefetch": 135.44381399999997,
+        "delta": 27773.09552,
+        "logic": 10479.7685905,
+        "publish": 26.847727,
+        "receipt_preflight": 3539.314015,
+        "setup": 19.6516315,
+        "source": 193.9778645
+      },
+      "negative_residual_windows": 0,
+      "wall_share_pct": {
+        "aggregate": 0.012543266449742359,
+        "audit": 15.475531172907813,
+        "audit_prefetch": 0.27145206337868205,
+        "delta": 55.661929937363034,
+        "logic": 21.003209549476566,
+        "publish": 0.053807336606584,
+        "receipt_preflight": 7.093377423031204,
+        "setup": 0.03938515729801072,
+        "source": 0.3887640934883553
+      }
+    },
+    "occupied-replay128-profile": {
+      "bucket_counts_mean": {
+        "CACHE_HITS": 1210,
+        "CACHE_MISSES": 60,
+        "EMPTY": 394,
+        "ENUM_US": 17693,
+        "ENUM_WINDOWS": 2,
+        "LOAD_US": 143375,
+        "MERGES": 635,
+        "PAGED": 0,
+        "PARALLEL_WINDOWS": 0,
+        "PRESENT": 241,
+        "PRIOR_BYTES": 35912,
+        "SPLIT_LARGE": 0,
+        "STREAMED": 0,
+        "WRITE_US": 106136.5
+      },
+      "delta_subwindow_mean_child_ms": {
+        "delta_begin__delta_segment_verified": 0.0,
+        "delta_bucket_merge_end__delta_tree_begin": 0.0,
+        "delta_segment_verified__delta_split_init_begin": 0.0,
+        "delta_split_init_begin__delta_split_init_end": 5.3919999999999995,
+        "delta_split_init_end__delta_split_report_end": 42.9985,
+        "delta_split_report_end__delta_bucket_merge_end": 18723.853499999997,
+        "delta_tree_begin__delta_tree_end": 6569.8415,
+        "delta_tree_end__delta_head_end": 0.0
+      },
+      "delta_subwindow_mean_wall_ms": {
+        "delta_begin__delta_segment_verified": 95.51439099999999,
+        "delta_bucket_merge_end__delta_tree_begin": 0.747201,
+        "delta_segment_verified__delta_split_init_begin": 0.6039965,
+        "delta_split_init_begin__delta_split_init_end": 7.664633,
+        "delta_split_init_end__delta_split_report_end": 46.191114,
+        "delta_split_report_end__delta_bucket_merge_end": 19199.5173545,
+        "delta_tree_begin__delta_tree_end": 10074.386028,
+        "delta_tree_end__delta_head_end": 1.5077125
+      },
+      "delta_subwindow_share_pct": {
+        "delta_begin__delta_segment_verified": 0.3245752964481929,
+        "delta_bucket_merge_end__delta_tree_begin": 0.002539125084107862,
+        "delta_segment_verified__delta_split_init_begin": 0.0020524901115808922,
+        "delta_split_init_begin__delta_split_init_end": 0.026045818877090492,
+        "delta_split_init_end__delta_split_report_end": 0.15696581806004786,
+        "delta_split_report_end__delta_bucket_merge_end": 65.24345673731054,
+        "delta_tree_begin__delta_tree_end": 34.23459854936031,
+        "delta_tree_end__delta_head_end": 0.005123481671428404
+      },
+      "logic_launches": [
+        1,
+        1
+      ],
+      "mean_child_cpu_ms": {
+        "aggregate": 0.0,
+        "audit": 8497.5665,
+        "audit_prefetch": 142.8795,
+        "delta": 25342.0855,
+        "logic": 11324.929,
+        "publish": 0.0,
+        "receipt_preflight": 3359.442,
+        "setup": 0.0,
+        "source": 0.0
+      },
+      "mean_wall_ms": {
+        "aggregate": 6.811588,
+        "audit": 8524.413133999999,
+        "audit_prefetch": 152.73021549999999,
+        "delta": 29427.498656000003,
+        "logic": 11342.1810415,
+        "publish": 27.300196,
+        "receipt_preflight": 3583.799637,
+        "setup": 13.801995999999999,
+        "source": 144.996595
+      },
+      "negative_residual_windows": 0,
+      "wall_share_pct": {
+        "aggregate": 0.012798075603979796,
+        "audit": 16.01624815953201,
+        "audit_prefetch": 0.286959934303297,
+        "delta": 55.29038935348142,
+        "logic": 21.310462477052823,
+        "publish": 0.051293468191479986,
+        "receipt_preflight": 6.73348692020735,
+        "setup": 0.025932130406863523,
+        "source": 0.27242948122077243
+      }
+    }
+  },
+  "transactions": 512
+}
